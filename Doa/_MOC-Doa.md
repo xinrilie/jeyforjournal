@@ -1,0 +1,24 @@
+# MOC — Doa
+
+Index doa & dzikir, dikelompokkan per tema. Lihat [[_MOC-Kajian]] untuk peta kajian lainnya.
+
+## Ketenangan Hati & Istiqamah
+- [[Doa Meminta Istiqamah]] | doa "ya muqallibal qulub", memohon hati teguh di atas agama, dari kisah Ummu Salamah
+- [[Dzikir dan Doa dengan Ya Hayyu Ya Qayyum]] | kumpulan dzikir dengan nama Al-Hayyu Al-Qayyum, termasuk saat dirundung duka
+
+## Ampunan & Taubat
+- [[DOA MEMINTA AMPUN DARI SEGALA DOSA]] | doa memohon ampun atas segala jenis dosa, sengaja maupun tidak
+
+## Kebaikan & Cinta Allah
+- [[Doa meminta semua kebaikan dan cinta Allah]] | doa mencakup permintaan kebaikan, cinta Allah, dan cinta orang-orang shalih
+
+## Perlindungan dari Keburukan & Dosa
+- [[Doa Perlindungan dari 8 Keburukan]] | perlindungan dari lemah, malas, pengecut, pikun, kikir, siksa kubur, fitnah hidup-mati
+- [[Doa untuk Menjaga Tubuh, Pendengaran, dan Penglihatan dari Perbuatan Dosa]] | doa "Allahumma 'afini", plus bahasan menjaga lisan & pandangan dari dosa
+
+## Waktu & Momen Khusus
+- [[Doa Terbangun di Malam Hari]] | dzikir tahlil-tahmid-takbir saat terbangun tengah malam
+- [[Doa Mustajab]] | dua doa dengan nama Allah yang paling agung (Al-Ahad Ash-Shamad & Al-Mannan Badi'us Samawati)
+
+---
+> **Catatan untuk AI:** kalau satu tema berkembang jadi banyak catatan, boleh dipecah jadi sub-bagian sendiri di sini.
