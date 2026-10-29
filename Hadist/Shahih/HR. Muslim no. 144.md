@@ -1,0 +1,5 @@
+> [!Hadits] HR. Muslim, no. 144
+> Suatu hari kami berada di sisi Umar bin Khattab. Umar bertanya, “Siapa di antara kalian yang pernah mendengar Rasulullah ﷺ tentang fitnah?” Kami menjawab, “Kami mendengarnya.” Umar berkata, “Mungkin maksud kalian fitnah seseorang pada keluarga dan tetangganya?” Mereka menjawab, “Benar.” Umar berkata, “Fitnah itu bisa dihapus dengan shalat, puasa, dan sedekah. Tapi siapa di antara kalian yang pernah mendengar tentang fitnah yang bergejolak seperti ombak di lautan?” Hudzaifah berkata, “Aku.” Aku mendengar Rasulullah ﷺ bersabda, “Fitnah-fitnah dibentangkan ke hati seperti tikar, satu batang demi satu batang. Hati yang menerimanya akan diberi satu titik hitam, sedangkan hati yang menolaknya diberi satu titik putih, hingga hati terbagi menjadi dua: hati putih seperti batu licin yang tidak tertimpa mudarat fitnah selama langit dan bumi masih ada, dan hati hitam seperti wadah terbalik yang tidak mengenal yang makruf dan tidak mengingkari yang mungkar, kecuali yang sesuai hawa nafsunya.” (Dari Hudzaifah bin al-Yaman; diriwayatkan oleh Muslim, no. 144. Terjemahan mengikuti isi catatan kajian.)
+> ^muslim144
+
+#fitnah #hati #iman
