@@ -3,12 +3,12 @@
 > [!As-Sajdah Ayat 23]
 > وَلَقَدْ ءَاتَيْنَا مُوسَى الْكِتَابَ فَلَا تَكُنْ فِي مِرْيَةٍ مِّن لِّقَائِهِ وَجَعَلْنَاهُ هُدًى لِّبَنِيٓ إِسْرَٰٓءِيلَ ۝٢٣
 >
-> Dan sungguh, telah Kami anugerahkan Kitab (Taurat) kepada Musa, maka janganlah engkau (Muhammad) ragu-ragu menerimanya (Al-Qur'an) dan Kami jadikan Kitab (Taurat) itu petunjuk bagi Bani Israil. ^sajdah23
+> Dan sungguh, telah Kami anugerahkan Kitab (Taurat) kepada Musa, maka janganlah engkau (Muhammad) ragu-ragu menerimanya (Al-Qur`an) dan Kami jadikan Kitab (Taurat) itu petunjuk bagi Bani Israil. ^sajdah23
 
 > [!As-Sajdah Ayat 24]
 > وَجَعَلْنَا مِنْهُمْ أَىِٕمَّةً يَهْدُونَ بِأَمْرِنَا لَمَّا صَبَرُوا وَكَانُوا بِـَٔايَاتِنَا يُوقِنُونَ ۝٢٤
 >
-> Dan Kami jadikan di antara mereka itu pemimpin-pemimpin yang memberi petunjuk dengan perintah Kami selama mereka sabar. Mereka meyakini ayat-ayat Kami. ^sajdah24
+> Dan Kami jadikan diantara mereka itu pemimpin-pemimpin yang memberi petunjuk dengan perintah Kami selama mereka sabar. Mereka meyakini ayat-ayat Kami. ^sajdah24
 
 ## Keputusan Allah dan pelajaran dari umat terdahulu (25-27)
 
@@ -32,12 +32,12 @@
 > [!As-Sajdah Ayat 28]
 > وَيَقُولُونَ مَتَىٰ هَٰذَا الْفَتْحُ إِن كُنتُمْ صَادِقِينَ ۝٢٨
 >
-> Dan mereka bertanya, “Kapankah kemenangan itu (datang) jika engkau orang yang benar?” ^sajdah28
+> Dan mereka bertanya, "Kapankah kemenangan itu (datang) jika engkau orang yang benar?" ^sajdah28
 
 > [!As-Sajdah Ayat 29]
 > قُلْ يَوْمَ الْفَتْحِ لَا يَنْفَعُ الَّذِينَ كَفَرُوا إِيمَانُهُمْ وَلَا هُمْ يُنظَرُونَ ۝٢٩
 >
-> Katakanlah, “Pada hari kemenangan itu, tidak berguna lagi bagi orang-orang kafir keimanan mereka dan mereka tidak diberi penangguhan.” ^sajdah29
+> Katakanlah, "Pada hari kemenangan itu, tidak berguna lagi bagi orang-orang kafir keimanan mereka dan mereka tidak diberi penangguhan." ^sajdah29
 
 > [!As-Sajdah Ayat 30]
 > فَأَعْرِضْ عَنْهُمْ وَانْتَظِرْ إِنَّهُم مُّنتَظِرُونَ ۝٣٠
