@@ -24,7 +24,7 @@ Lanjutan pembahasan tentang hati dalam [[Kaidah Mengenal Hati]] dan [[Ciri-ciri 
 
 Ibnul Qayyim menjelaskan bahwa hati yang sakit memiliki dua unsur sekaligus: unsur kehidupan dan unsur kebinasaan. Keduanya saling tarik-menarik. Kadang sisi iman dan kebaikannya lebih kuat, kadang dorongan yang merusak lebih dominan. Karena itu, perilakunya dapat berubah mengikuti hal yang paling dekat dengannya. Berada bersama orang saleh dapat mendorongnya ke masjid dan ketaatan, sedangkan pergaulan yang buruk dapat menariknya ke arah maksiat.
 
-Pemateri merangkum pembahasan hati Ibnul Qayyim yang tersebar di beberapa kitab, di antaranya *Ad-Da' wa ad-Dawa'*, *Ighatsat al-Lahfan*, *Madarij as-Salikin*, *Zad al-Ma'ad*, dan *Al-Wabil ash-Shayyib*.
+Ustadz Ubaidillah merangkum pembahasan hati Ibnul Qayyim yang tersebar di beberapa kitab, di antaranya *Ad-Da' wa ad-Dawa'*, *Ighatsat al-Lahfan*, *Madarij as-Salikin*, *Zad al-Ma'ad*, dan *Al-Wabil ash-Shayyib*.
 
 Al-Qur'an menyebut hati yang berpenyakit dan hati yang keras dalam rangkaian ayat tentang godaan setan. Ayat berikutnya menyebut orang berilmu yang beriman dan hati yang tunduk kepada kebenaran Al-Qur'an.
 
@@ -38,7 +38,7 @@ Rangkaian ini menunjukkan hati yang terkena penyakit, hati yang keras, dan hati 
 
 ### Syubhat mengaburkan kebenaran
 
-Kata *syubhat* berkaitan dengan sesuatu yang samar dan menyerupai kebenaran. Pemateri menukil penjelasan Al-Fayyumi tentang akar kata *syin-ba-ha* yang bermakna samar; menurut penjelasan Ibnul Qayyim, syubhat membuat yang salah tampak benar dan yang benar tampak salah. Pemateri mencontohkan kemunafikan sebagai salah satu bentuk penyakit syubhat: seseorang memakai pembenaran atau tipu daya untuk menyamarkan sikap batinnya.
+Kata *syubhat* berkaitan dengan sesuatu yang samar dan menyerupai kebenaran. Al-Fayyumi menjelaskan tentang akar kata *syin-ba-ha* yang bermakna samar; menurut penjelasan Ibnul Qayyim, syubhat membuat yang salah tampak benar dan yang benar tampak salah. Kemunafikan sebagai salah satu bentuk penyakit syubhat: seseorang memakai pembenaran atau tipu daya untuk menyamarkan sikap batinnya.
 
 Syubhat diobati dengan ilmu yang melahirkan keyakinan. Pemateri mengaitkan prinsip ini dengan penjelasan Ibnul Qayyim dan Ibn Taimiyah: ilmu diperlukan untuk mengenali kebenaran, sementara keyakinan meneguhkan hati di atasnya. Kepemimpinan dalam agama diperoleh dengan sabar dan yakin:
 
