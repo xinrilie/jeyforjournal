@@ -66,7 +66,7 @@ Penyakit syubhat dan syahwat dapat saling berkaitan. Pembenaran agama yang kelir
 
 ### Syahwat yang berlebihan menghalangi jalan ke surga
 
-Neraka dikelilingi syahwat, sedangkan surga dikelilingi perkara yang tidak disukai jiwa. Hadis ini diriwayatkan Bukhari dan Muslim; nukilan Muslim yang cocok sudah tersedia di vault:
+Neraka dikelilingi syahwat, sedangkan surga dikelilingi perkara yang tidak disukai jiwa:
 
 ![[HR. Muslim no. 2822#^muslim2822]]
 
@@ -86,11 +86,11 @@ QS. Al-Baqarah: 10 menggambarkan penyakit yang bertambah di dalam hati:
 > [!quote] QS. At-Taubah: 77 #draft
 > Pengingkaran janji kepada Allah dikaitkan dengan kemunafikan yang ditanamkan di dalam hati.
 
-Hadis tentang noda hitam akibat dosa dan istilah *ar-ran* sudah dicatat di vault:
+Dosa yang berulang meninggalkan noda hitam pada hati:
 
 ![[HR. Tirmidzi no. 3334#^tirmidzi3334]]
 
-Hadis Hudzaifah tentang fitnah yang datang bertahap kepada hati juga sudah dicatat di vault:
+Fitnah yang datang bertahap juga menggores hati:
 
 ![[HR. Muslim no. 144#^muslim144]]
 
@@ -105,7 +105,7 @@ Ibnul Qayyim mengumpamakan keadaan hati dengan tubuh yang sakit. Perumpamaan ini
 3. **Mati rasa terhadap keburukan.** Seperti luka yang tidak lagi terasa pada tubuh yang kehilangan rasa, hati yang mengeras dapat melihat keburukan tanpa merasa bahwa itu buruk. Peribahasa Arab menyebut, “Luka tidak terasa bagi orang yang sudah mati.”
 4. **Menghindari pengobatan.** Hati yang sakit dapat menjauh dari obatnya, termasuk bacaan Al-Qur'an dan nasihat, karena terasa berat atau tidak disukai.
 
-Tertawa adalah perkara mubah, tetapi jika berlebihan dapat mematikan hati. Hadis yang dinisbatkan kepada Ibnu Majah ini disebut sahih oleh Al-Albani dan Al-Bushiri; teks dan nomor riwayat belum dicatat di vault.
+Tertawa adalah perkara mubah, tetapi jika berlebihan dapat mematikan hati. Hadis ini dinisbatkan kepada Ibnu Majah dan dinilai sahih oleh Al-Albani serta Al-Bushiri.
 
 > [!quote] Hadis tentang banyak tertawa #draft
 > “Jangan terlalu banyak tertawa, karena banyak tertawa mematikan hati.” (Dinukil sebagai riwayat Ibnu Majah; dinilai sahih oleh Al-Albani dan Al-Bushiri.)
@@ -171,12 +171,6 @@ Hati yang sakit berada di antara kehidupan iman dan kecenderungan menuju kebinas
 - Apakah ada keinginan yang terus kupelihara dengan alasan pembenaran yang keliru?
 - Pintu mana yang perlu kujaga hari ini: pandangan, lintasan pikiran, ucapan, atau langkah?
 - Dosa apa yang perlu segera kutinggalkan dan ditaubati, termasuk hak orang lain yang perlu kupulihkan?
-
-## 📚 Rujukan Dalil
-
-Ayat dan hadis yang sudah memiliki catatan cocok di vault di-embed pada bagian terkait. Rujukan yang disebut dalam kajian tetapi belum memiliki catatan khusus tetap ditandai `#draft`: QS. As-Sajdah: 24, Ali 'Imran: 14, Maryam: 59, Al-Ahzab: 32, Al-Ma'idah: 13, At-Taubah: 77, Yunus: 57, hadis tentang banyak tertawa, hadis tentang meninggalkan shalat Jumat, dan hadis tentang menjauhi fitnah.
-
-Sumber materi: situs aunasiden.com, “Hati yang Sakit dan Cara Mengobatinya”.
 
 ## 🔗 Catatan Terkait
 
