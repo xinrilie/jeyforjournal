@@ -94,7 +94,7 @@ Hadis Hudzaifah tentang fitnah yang datang bertahap kepada hati juga sudah dicat
 
 ![[HR. Muslim no. 144#^muslim144]]
 
-Pemateri menghubungkannya dengan noda hitam akibat dosa: hati yang menerima fitnah menjadi semakin keruh, sedangkan hati yang menolaknya mendapat titik putih.
+Fitnah yang diterima hati menambah noda hitam, sedangkan fitnah yang ditolak meninggalkan titik putih.
 
 ## 4. Tanda-tanda hati yang sakit
 
@@ -102,7 +102,7 @@ Ibnul Qayyim mengumpamakan keadaan hati dengan tubuh yang sakit. Perumpamaan ini
 
 1. **Tanggapan terhadap kebenaran melemah atau terbalik.** Sebagian orang kehilangan kemampuan menerima petunjuk, seperti anggota tubuh yang tidak berfungsi. Sebagian lain masih dapat menangkapnya, tetapi lemah atau keliru: yang sesat terlihat benar dan yang benar terlihat sesat.
 2. **Selera berubah.** Orang sakit dapat menolak makanan yang baik dan menginginkan sesuatu yang memperburuk kondisinya. Hati yang sakit juga dapat menolak nasihat, Al-Qur'an, dan kebaikan, sementara merasa nyaman dengan hal yang merusaknya.
-3. **Mati rasa terhadap keburukan.** Seperti luka yang tidak lagi terasa pada tubuh yang kehilangan rasa, hati yang mengeras dapat melihat keburukan tanpa merasa bahwa itu buruk. Pemateri mengutip peribahasa Arab, “Luka tidak terasa bagi orang yang sudah mati.”
+3. **Mati rasa terhadap keburukan.** Seperti luka yang tidak lagi terasa pada tubuh yang kehilangan rasa, hati yang mengeras dapat melihat keburukan tanpa merasa bahwa itu buruk. Peribahasa Arab menyebut, “Luka tidak terasa bagi orang yang sudah mati.”
 4. **Menghindari pengobatan.** Hati yang sakit dapat menjauh dari obatnya, termasuk bacaan Al-Qur'an dan nasihat, karena terasa berat atau tidak disukai.
 
 Tertawa adalah perkara mubah, tetapi jika berlebihan dapat mematikan hati. Hadis yang dinisbatkan kepada Ibnu Majah ini disebut sahih oleh Al-Albani dan Al-Bushiri; teks dan nomor riwayat belum dicatat di vault.
