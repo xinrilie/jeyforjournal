@@ -34,10 +34,11 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-Qasas 7-13]] | Kisah bayi Musa dihanyutkan, diteguhkannya hati ibunya
 - [[As-Sajdah 12-22]] | Penyesalan pendosa di akhirat, ciri hamba yang benar-benar beriman
 - [[As-Sajdah 23-30]] | Taurat sebagai petunjuk, kepemimpinan dengan sabar dan yakin, tanda umat terdahulu, dan keputusan pada hari Kiamat
+- [[Az-Zukhruf 68-80]] | Kabar gembira bagi hamba yang bertakwa dan keadaan orang zalim pada hari Kiamat
+- [[Qaf 16-29]] | Pengawasan Allah, sakaratulmaut, tiupan sangkakala, dan perhitungan amal
 - [[Saba 28-45]] | Nabi diutus untuk semua manusia, keingkaran orang kafir & keadaan mereka di akhirat (kapan kiamat, dialog di neraka, penyembahan jin, tuduhan sihir, nasib umat terdahulu)
 - [[Ash-Shaffat 83-113]] | Kisah Ibrahim: hati yang suci, menghancurkan berhala, diselamatkan dari api, ujian menyembelih Ismail, keberkahan atas Ibrahim & Ishaq
 - [[Az-Zumar 10-41]] | Perintah ikhlas & takwa, kabar gembira bagi penjauh thaghut, perumpamaan hujan & hati yang lembut vs membatu, azab pendusta, pembawa kebenaran vs pendusta atas nama Allah, cukupnya Allah, Al-Qur'an untuk seluruh manusia
-- [[Az-Zumar; 36-40]] | Cukupnya Allah sebagai pelindung, tidak perlu takut ancaman selain-Nya (versi lama, sudah tercakup di Az-Zumar 10-41)
 - [[Muhammad 7-19]] | Perintah menolong agama Allah, balasan bagi kufur, sikap munafik, tanda kiamat & perintah tauhid-istighfar
 - [[Al-Hujarat 1-5]] | Adab kepada Rasulullah, larangan mendahului & meninggikan suara di hadapan beliau
 - [[Al-Hujarat 6-18]] | Tabayyun berita, ishlah antar mukmin, larangan ghibah/mengolok, kemuliaan karena takwa

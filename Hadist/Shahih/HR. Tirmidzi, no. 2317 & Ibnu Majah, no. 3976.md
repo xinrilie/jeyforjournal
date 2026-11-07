@@ -9,6 +9,6 @@ Sumber:
 - [Hadits Tirmidzi No. 2317 - Hadits.id](https://www.hadits.id/hadits/tirmidzi/2317)
 - [Dorar.net - Al-Mawsu'ah Al-Hadithiyyah, takhrij dan penilaian](https://dorar.net/hadith/sharh/147242)
 
-Konteks: hadits pokok tentang meninggalkan hal yang tidak bermanfaat, juga dikenal sebagai Hadits Arbain An-Nawawi ke-12. Lihat [[Meninggalkan Hal yang Tidak Bermanfaat]].
+Konteks: hadits pokok tentang meninggalkan hal yang tidak bermanfaat, juga dikenal sebagai Hadis Arbain An-Nawawi ke-12.
 
 #hadits #akhlak #arbain #lisan

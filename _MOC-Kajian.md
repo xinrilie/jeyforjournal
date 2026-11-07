@@ -1,6 +1,6 @@
 # MOC — Kajian Ilmu Syar'i
 
-Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan link catatan baru di kategori yang sesuai. Lihat [[Vault]] untuk peta skema kategori terbaru.
+Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan tautan catatan baru di kategori yang sesuai. Peta skema kategori berada di vault Brain.
 
 ## Aqidah
 - [[-- Sifat Istiwa’ Allah di Atas ‘Arsy]]
@@ -8,6 +8,7 @@ Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan link catatan ba
 - [[Kaidah Mengenal Hati]]
 - [[Ciri-ciri Hati yang Hidup]]
 - [[Hati yang Sakit dan Cara Mengobatinya]]
+- [[Empat Perlindungan dalam Doa - Fitnah Hidup, Mati, Dosa, dan Utang]]
 - [[Keutamaan Hari Jumat]]
 - [[Urgensi Menuntut Ilmu Syar'i]]
 
@@ -49,11 +50,12 @@ Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan link catatan ba
 *(indeks kerja: [[Daftar Isi Hadist]])*
 
 ## Ayah (Tafsir & Tadabbur)
+- [[_MOC-Ayat]] | Indeks seluruh catatan ayat
 - [[Al Mu'minun; 57-61]]
 - [[Al-A'la]]
 - [[Al-Baqarah 21-22]]
 - [[Al-Furqan 21-34]]
-- [[Al-Hajj 1-10]]
+- [[Al-Hajj 1-25]]
 - [[Al-Hajj 42-48]]
 - [[Al-Hujarat 1-5]]
 - [[Al-Hujarat 6-18]]
@@ -61,22 +63,25 @@ Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan link catatan ba
 - [[Al-Muddatstsir 1-10]]
 - [[Al-Mukminun; 60-61]]
 - [[Al-Qasas 7-13]]
-- [[Ali-Imran; 169-175]]
-- [[Ali-Imran; 8]]
+- [[Ali-Imran 169-175]]
+- [[Ali-Imran 8]]
 - [[An-Nahl 90-100]]
 - [[An-Nazi'at 34-46]]
-- [[An-Nisa; 44-57]]
+- [[An-Nisa 44-57]]
 - [[An-Nur 11-26]]
-- [[Az-Zumar; 36-40]]
+- [[Az-Zumar 10-41]]
 - [[Ibrahim; 35-41]]
 - [[Maryam 66-87]]
-- [[Muhammad 19]]
-- [[Saba 28]]
+- [[Muhammad 7-19]]
+- [[Saba 28-45]]
 - [[As-Sajdah 12-22]]
 - [[As-Sajdah 23-30]]
-- [[Taha 5]]
+- [[Taha 1-8]]
+- [[Az-Zukhruf 68-80]]
+- [[Qaf 16-29]]
 
 ## Doa
+- [[_MOC-Doa]] | Indeks doa dan dzikir
 - [[DOA MEMINTA AMPUN DARI SEGALA DOSA]]
 - [[Doa Meminta Istiqamah]]
 - [[Doa meminta semua kebaikan dan cinta Allah]]
@@ -101,11 +106,12 @@ Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan link catatan ba
 - [[Seni Membalas Kebaikan dan Kejahatan]]
 - [[TAKUT NERAKA TAPI TIDUR]]
 - [[Terlalu Kenyang Bikin Malas Ibadah]]
-- [[Untitled]] `[PERLU VERIFIKASI: judul belum diisi]`
-- [[Untitled 1]] `[PERLU VERIFIKASI: judul belum diisi]`
+- Catatan belum berjudul (2 berkas) masih perlu diverifikasi.
 
 ## Tokoh
 - [[Kisah Hatim Al-Asham]]
+- [[Kisah Abdurrahman bin Auf]]
+- [[Kisah Abu Ubaidah bin Al-Jarrah]]
 
 ## Knowledge (Nasehat/Faedah Umum)
 - [[12 Hal yang Seharusnya Ditakuti Setiap umat muslim]]

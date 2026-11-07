@@ -11,6 +11,7 @@ Index doa & dzikir, dikelompokkan per tema. Lihat [[_MOC-Kajian]] untuk peta kaj
 
 ## Kebaikan & Cinta Allah
 - [[Doa meminta semua kebaikan dan cinta Allah]] | doa mencakup permintaan kebaikan, cinta Allah, dan cinta orang-orang shalih
+- [[Doa Ketika Dipuji]] | doa agar pujian tidak membuat diri terlena dan Allah mengampuni kekurangan yang tidak diketahui orang lain
 
 ## Perlindungan dari Keburukan & Dosa
 - [[Doa Perlindungan dari 8 Keburukan]] | perlindungan dari lemah, malas, pengecut, pikun, kikir, siksa kubur, fitnah hidup-mati

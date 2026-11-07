@@ -9,4 +9,4 @@ Artinya:
 _“Kemudian Dia berada di atas ‘Arsy (singgasana).”_
 
 Dan dalam Surat Thaha: 5 dengan lafazh:
-![[t#^taha5]]
+![[Taha 1-8#^taha5]]
