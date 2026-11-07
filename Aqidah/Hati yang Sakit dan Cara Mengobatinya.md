@@ -24,6 +24,8 @@ Lanjutan pembahasan tentang hati dalam [[Kaidah Mengenal Hati]] dan [[Ciri-ciri 
 
 Ibnul Qayyim menjelaskan bahwa hati yang sakit memiliki dua unsur sekaligus: unsur kehidupan dan unsur kebinasaan. Keduanya saling tarik-menarik. Kadang sisi iman dan kebaikannya lebih kuat, kadang dorongan yang merusak lebih dominan. Karena itu, perilakunya dapat berubah mengikuti hal yang paling dekat dengannya. Berada bersama orang saleh dapat mendorongnya ke masjid dan ketaatan, sedangkan pergaulan yang buruk dapat menariknya ke arah maksiat.
 
+Pemateri merangkum pembahasan hati Ibnul Qayyim yang tersebar di beberapa kitab, di antaranya *Ad-Da' wa ad-Dawa'*, *Ighatsat al-Lahfan*, *Madarij as-Salikin*, *Zad al-Ma'ad*, dan *Al-Wabil ash-Shayyib*.
+
 Al-Qur'an menyebut hati yang berpenyakit dan hati yang keras dalam rangkaian ayat tentang godaan setan. Ayat berikutnya menyebut orang berilmu yang beriman dan hati yang tunduk kepada kebenaran Al-Qur'an.
 
 ![[Al-Hajj 49-57#^hajj53]]
@@ -36,18 +38,18 @@ Rangkaian ini menunjukkan hati yang terkena penyakit, hati yang keras, dan hati 
 
 ### Syubhat mengaburkan kebenaran
 
-Kata *syubhat* berkaitan dengan sesuatu yang samar dan menyerupai kebenaran. Dalam penyakit ini, yang salah tampak benar dan yang benar tampak salah. Pemateri mencontohkan kemunafikan sebagai salah satu bentuk penyakit syubhat: seseorang memakai pembenaran atau tipu daya untuk menyamarkan sikap batinnya.
+Kata *syubhat* berkaitan dengan sesuatu yang samar dan menyerupai kebenaran. Pemateri menukil penjelasan Al-Fayyumi tentang akar kata *syin-ba-ha* yang bermakna samar; menurut penjelasan Ibnul Qayyim, syubhat membuat yang salah tampak benar dan yang benar tampak salah. Pemateri mencontohkan kemunafikan sebagai salah satu bentuk penyakit syubhat: seseorang memakai pembenaran atau tipu daya untuk menyamarkan sikap batinnya.
 
-Syubhat diobati dengan ilmu yang melahirkan keyakinan. Orang perlu belajar agar dapat membedakan yang benar dari yang keliru, lalu teguh di atas kebenaran yang telah jelas baginya. Pemateri mengutip prinsip bahwa kepemimpinan dalam agama diperoleh dengan sabar dan yakin:
+Syubhat diobati dengan ilmu yang melahirkan keyakinan. Pemateri mengaitkan prinsip ini dengan penjelasan Ibnul Qayyim dan Ibn Taimiyah: ilmu diperlukan untuk mengenali kebenaran, sementara keyakinan meneguhkan hati di atasnya. Kepemimpinan dalam agama diperoleh dengan sabar dan yakin:
 
 > [!quote] QS. As-Sajdah: 24 #draft
 > “Kami jadikan di antara mereka itu pemimpin-pemimpin yang memberi petunjuk dengan perintah Kami ketika mereka sabar. Mereka meyakini ayat-ayat Kami.”
 
 ### Syahwat menarik jiwa kepada yang diinginkan
 
-Syahwat adalah kecenderungan jiwa kepada sesuatu yang disukai. Pemateri membedakan kebutuhan yang halal dari keinginan yang haram: makan dan hubungan dengan pasangan yang halal merupakan kebutuhan, sedangkan dosa seperti zina bukan kebutuhan tubuh. Seseorang dapat merasa menginginkannya, tetapi hal itu tidak menjadikannya kebutuhan yang harus dipenuhi.
+Syahwat adalah kecenderungan jiwa kepada sesuatu yang disukai. Pemateri menukil definisi ini dari Ar-Raghib Al-Ashfahani, dan menyebut pembahasan An-Nawawi tentang syahwat yang halal maupun haram. Ia membedakan kebutuhan yang halal dari keinginan yang haram: makan dan hubungan dengan pasangan yang halal merupakan kebutuhan, sedangkan dosa seperti zina bukan kebutuhan tubuh. Seseorang dapat merasa menginginkannya, tetapi hal itu tidak menjadikannya kebutuhan yang harus dipenuhi.
 
-Ayat yang disebut pemateri menggambarkan kecintaan manusia kepada sejumlah keinginan duniawi, sedangkan ayat lain mencela generasi yang menyia-nyiakan shalat dan mengikuti syahwat:
+Ayat yang disebut pemateri menggambarkan kecintaan manusia kepada sejumlah keinginan duniawi. Ia juga menyampaikan penjelasan Syekh Fadhil As-Samarra'i bahwa penyebutan laki-laki yang menginginkan perempuan berhubungan dengan tabiat keturunan, termasuk keinginan perempuan untuk memiliki anak. Ayat lain mencela generasi yang menyia-nyiakan shalat dan mengikuti syahwat:
 
 > [!quote] QS. Ali 'Imran: 14 #draft
 > Pemateri merujuk ayat tentang kecintaan kepada berbagai hal yang diinginkan, di antaranya perempuan dan anak-anak.
@@ -60,11 +62,11 @@ Syahwat dilawan dengan sabar. Mengetahui bahwa zina haram belum cukup ketika dor
 > [!quote] QS. Al-Ahzab: 32 #draft
 > Pemateri mengutip larangan kepada istri-istri Nabi agar tidak melembut-lembutkan suara sehingga orang yang di dalam hatinya ada penyakit menjadi ingin.
 
-Penyakit syubhat dan syahwat dapat saling berkaitan. Seseorang dapat menggunakan pemikiran yang keliru untuk membenarkan keinginan yang sudah ia ikuti. Karena itu, merasa aman dari salah satu penyakit tidak berarti aman dari penyakit yang lain.
+Penyakit syubhat dan syahwat dapat saling berkaitan. Pemateri mengingatkan adanya orang yang memakai pembenaran agama yang keliru untuk melegalkan keinginan seksualnya, misalnya mengklaim pernikahan tanpa wali dan saksi. Ia menegaskan agar umat tidak menutupi tindakan zalim hanya karena pelakunya tokoh agama; Islam berlepas diri dari perbuatan seperti itu dan korban harus dibela. Karena itu, merasa aman dari salah satu penyakit tidak berarti aman dari penyakit yang lain.
 
 ### Syahwat yang berlebihan menghalangi jalan ke surga
 
-Pemateri mengingatkan bahwa neraka dikelilingi syahwat, sedangkan surga dikelilingi perkara yang tidak disukai jiwa. Hadis yang dikutip dalam kajian sudah tersedia di vault:
+Pemateri mengingatkan bahwa neraka dikelilingi syahwat, sedangkan surga dikelilingi perkara yang tidak disukai jiwa. Ia menyebut riwayat hadis ini terdapat dalam Bukhari dan Muslim; catatan Muslim yang cocok dengan nukilan sudah tersedia di vault:
 
 ![[HR. Muslim no. 2822#^muslim2822]]
 
@@ -100,7 +102,7 @@ Ibnul Qayyim mengumpamakan keadaan hati dengan tubuh yang sakit. Pemateri menyeb
 
 1. **Tanggapan terhadap kebenaran melemah atau terbalik.** Sebagian orang kehilangan kemampuan menerima petunjuk, seperti anggota tubuh yang tidak berfungsi. Sebagian lain masih dapat menangkapnya, tetapi lemah atau keliru: yang sesat terlihat benar dan yang benar terlihat sesat.
 2. **Selera berubah.** Orang sakit dapat menolak makanan yang baik dan menginginkan sesuatu yang memperburuk kondisinya. Hati yang sakit juga dapat menolak nasihat, Al-Qur'an, dan kebaikan, sementara merasa nyaman dengan hal yang merusaknya.
-3. **Mati rasa terhadap keburukan.** Seperti luka yang tidak lagi terasa pada tubuh yang kehilangan rasa, hati yang mengeras dapat melihat keburukan tanpa merasa bahwa itu buruk.
+3. **Mati rasa terhadap keburukan.** Seperti luka yang tidak lagi terasa pada tubuh yang kehilangan rasa, hati yang mengeras dapat melihat keburukan tanpa merasa bahwa itu buruk. Pemateri mengutip peribahasa Arab, “Luka tidak terasa bagi orang yang sudah mati.”
 4. **Menghindari pengobatan.** Hati yang sakit dapat menjauh dari obatnya, termasuk bacaan Al-Qur'an dan nasihat, karena terasa berat atau tidak disukai.
 
 Pemateri mencontohkan tertawa berlebihan sebagai perkara mubah yang dapat mematikan hati apabila dilakukan terus-menerus. Hadis yang ia bawakan dinisbatkan kepada Ibnu Majah dan disebut dinilai sahih oleh Al-Albani dan Al-Bushiri; teks dan nomor riwayat belum dicatat di vault.
@@ -108,18 +110,18 @@ Pemateri mencontohkan tertawa berlebihan sebagai perkara mubah yang dapat memati
 > [!quote] Hadis tentang banyak tertawa #draft
 > “Jangan terlalu banyak tertawa, karena banyak tertawa mematikan hati.” (Pemateri menyebut riwayat Ibnu Majah dan penilaian sahih dari Al-Albani serta Al-Bushiri.)
 
-Pemateri juga menyebut ancaman bagi orang yang terus-menerus meninggalkan shalat Jumat karena meremehkannya: hatinya dapat ditutup dan ia menjadi lalai. Rujukan yang disebut ialah Muslim, Abu Dawud, dan Tirmidzi; redaksi lengkap dan nomor riwayat belum tercatat.
+Pemateri juga menyebut ancaman bagi orang yang meninggalkan shalat Jumat tiga kali karena meremehkannya: hatinya dapat ditutup dan ia menjadi lalai. Rujukan yang disebut ialah Muslim, Abu Dawud, dan Tirmidzi, dengan penilaian sahih dari Al-Albani. Pemateri menjelaskan bahwa khutbah Jumat menjadi pengingat dan pelajaran agama wajib mingguan. Orang yang sengaja terus absen kehilangan siraman itu; majelis ilmu lainnya tetap penting, tetapi tidak menggantikan kewajiban Jumat. Redaksi lengkap dan nomor riwayat belum tercatat.
 
 > [!quote] Hadis tentang meninggalkan shalat Jumat #draft
 > Pemateri menyebut bahwa orang yang meninggalkan shalat Jumat tiga kali karena meremehkannya akan ditutup hatinya.
 
 ## 5. Tiga cara mengobati hati
 
-Pemateri meminjam gambaran pengobatan klasik: memberi asupan, mengeluarkan racun, dan menjalani pantangan. Ketiganya diterapkan pada perawatan hati.
+Pemateri meminjam gambaran pengobatan klasik: memberi asupan, mengeluarkan racun, dan menjalani pantangan. Ia menyebut contoh cara pengobatan fisik lama seperti memuntahkan sesuatu, mengeluarkan darah melalui bekam atau *fasd*, dan mengeluarkan nanah. Itu menjadi perumpamaan bagi tiga langkah perawatan hati, bukan anjuran melakukan tindakan medis tersebut.
 
 ### Memberi asupan: iman dan amal saleh
 
-Gizi hati berporos pada iman dan amal saleh. Hati diciptakan untuk mengenal, mencintai, dan kembali kepada Allah. Ketika cinta kepada selain Allah melampaui batas yang semestinya, hati menjauh dari tujuan itu.
+Gizi hati berporos pada iman dan amal saleh. Hati diciptakan untuk mengenal, mencintai, dan kembali kepada Allah. Ketika cinta kepada selain Allah melampaui batas yang semestinya, hati menjauh dari tujuan itu. Pemateri mengaitkannya dengan ujian Nabi Ibrahim untuk menyembelih putranya: ujian itu memperlihatkan apakah cintanya kepada Allah tetap di atas cintanya kepada anak.
 
 Al-Qur'an adalah obat bagi penyakit di dalam dada. Pemateri menegaskan bahwa hati yang jauh dari Al-Qur'an kehilangan asupan: membaca, memahami makna, dan mempelajarinya perlu menjadi bagian dari perawatannya.
 
@@ -145,7 +147,12 @@ Pemateri menguraikan empat pintu menuju maksiat yang dinisbatkan kepada Ibnul Qa
 3. **Ucapan** (*lafazat*): jaga lisan dari perkataan sia-sia dan terutama ucapan yang membawa dosa.
 4. **Langkah** (*khutuwat*): jangan mendatangi tempat atau keadaan yang menjadi jalan menuju maksiat.
 
-Menutup pintu sejak awal membantu seseorang menghadapi fitnah sebelum dorongannya membesar. Jika tidak ada kebutuhan untuk membuka jalan itu, menjauhinya lebih selamat.
+Menutup pintu sejak awal membantu seseorang menghadapi fitnah sebelum dorongannya membesar. Pemateri juga menyebut urutan sikap terhadap fitnah yang dinisbatkan kepada Rasulullah ﷺ:
+
+> [!quote] Hadis tentang menjauhi fitnah #draft
+> Orang yang duduk lebih selamat daripada yang berdiri, yang berdiri lebih selamat daripada yang berjalan, dan yang berjalan lebih selamat daripada yang berlari. (Redaksi dan rujukan lengkap tidak tercatat dalam transkrip.)
+
+Jika tidak ada kebutuhan untuk membuka jalan menuju maksiat, menjauhinya lebih selamat.
 
 ## 💎 Kata Mutiara & Hikmah
 
@@ -167,7 +174,9 @@ Hati yang sakit berada di antara kehidupan iman dan kecenderungan menuju kebinas
 
 ## 📚 Rujukan Dalil
 
-Ayat dan hadis yang sudah memiliki catatan cocok di vault di-embed pada bagian terkait. Rujukan yang disebut dalam kajian tetapi belum memiliki catatan khusus tetap ditandai `#draft`: QS. As-Sajdah: 24, Ali 'Imran: 14, Maryam: 59, Al-Ahzab: 32, Al-Ma'idah: 13, At-Taubah: 77, Yunus: 57, hadis tentang banyak tertawa, dan hadis tentang meninggalkan shalat Jumat.
+Ayat dan hadis yang sudah memiliki catatan cocok di vault di-embed pada bagian terkait. Rujukan yang disebut dalam kajian tetapi belum memiliki catatan khusus tetap ditandai `#draft`: QS. As-Sajdah: 24, Ali 'Imran: 14, Maryam: 59, Al-Ahzab: 32, Al-Ma'idah: 13, At-Taubah: 77, Yunus: 57, hadis tentang banyak tertawa, hadis tentang meninggalkan shalat Jumat, dan hadis tentang menjauhi fitnah.
+
+Sumber materi yang disebut pemateri: situs aunasiden.com, materi berjudul “Hati yang Sakit dan Cara Mengobatinya”.
 
 ## 🔗 Catatan Terkait
 
