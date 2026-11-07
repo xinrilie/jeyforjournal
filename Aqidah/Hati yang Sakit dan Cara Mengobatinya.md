@@ -40,33 +40,33 @@ Rangkaian ini menunjukkan hati yang terkena penyakit, hati yang keras, dan hati 
 
 Kata *syubhat* berkaitan dengan sesuatu yang samar dan menyerupai kebenaran. Al-Fayyumi menjelaskan tentang akar kata *syin-ba-ha* yang bermakna samar; menurut penjelasan Ibnul Qayyim, syubhat membuat yang salah tampak benar dan yang benar tampak salah. Kemunafikan sebagai salah satu bentuk penyakit syubhat: seseorang memakai pembenaran atau tipu daya untuk menyamarkan sikap batinnya.
 
-Syubhat diobati dengan ilmu yang melahirkan keyakinan. Pemateri mengaitkan prinsip ini dengan penjelasan Ibnul Qayyim dan Ibn Taimiyah: ilmu diperlukan untuk mengenali kebenaran, sementara keyakinan meneguhkan hati di atasnya. Kepemimpinan dalam agama diperoleh dengan sabar dan yakin:
+Syubhat diobati dengan ilmu yang melahirkan keyakinan. Ibnul Qayyim dan Ibn Taimiyah menjelaskan bahwa ilmu membantu mengenali kebenaran, sedangkan keyakinan meneguhkan hati di atasnya. Kepemimpinan dalam agama diperoleh dengan sabar dan yakin:
 
 > [!quote] QS. As-Sajdah: 24 #draft
 > “Kami jadikan di antara mereka itu pemimpin-pemimpin yang memberi petunjuk dengan perintah Kami ketika mereka sabar. Mereka meyakini ayat-ayat Kami.”
 
 ### Syahwat menarik jiwa kepada yang diinginkan
 
-Syahwat adalah kecenderungan jiwa kepada sesuatu yang disukai. Pemateri menukil definisi ini dari Ar-Raghib Al-Ashfahani, dan menyebut pembahasan An-Nawawi tentang syahwat yang halal maupun haram. Ia membedakan kebutuhan yang halal dari keinginan yang haram: makan dan hubungan dengan pasangan yang halal merupakan kebutuhan, sedangkan dosa seperti zina bukan kebutuhan tubuh. Seseorang dapat merasa menginginkannya, tetapi hal itu tidak menjadikannya kebutuhan yang harus dipenuhi.
+Syahwat adalah kecenderungan jiwa kepada sesuatu yang disukai, sebagaimana definisi Ar-Raghib Al-Ashfahani. An-Nawawi juga membahas syahwat yang halal dan haram. Makan dan hubungan dengan pasangan yang halal merupakan kebutuhan, sedangkan dosa seperti zina bukan kebutuhan tubuh. Seseorang dapat menginginkannya, tetapi keinginan itu tidak menjadikannya kebutuhan yang harus dipenuhi.
 
-Ayat yang disebut pemateri menggambarkan kecintaan manusia kepada sejumlah keinginan duniawi. Ia juga menyampaikan penjelasan Syekh Fadhil As-Samarra'i bahwa penyebutan laki-laki yang menginginkan perempuan berhubungan dengan tabiat keturunan, termasuk keinginan perempuan untuk memiliki anak. Ayat lain mencela generasi yang menyia-nyiakan shalat dan mengikuti syahwat:
+QS. Ali 'Imran: 14 menggambarkan kecintaan manusia kepada sejumlah keinginan duniawi. Menurut penjelasan Syekh Fadhil As-Samarra'i yang disampaikan dalam kajian, penyebutan laki-laki yang menginginkan perempuan berkaitan dengan tabiat keturunan, termasuk keinginan perempuan untuk memiliki anak. QS. Maryam: 59 mencela generasi yang menyia-nyiakan shalat dan mengikuti syahwat:
 
 > [!quote] QS. Ali 'Imran: 14 #draft
-> Pemateri merujuk ayat tentang kecintaan kepada berbagai hal yang diinginkan, di antaranya perempuan dan anak-anak.
+> Allah menyebut kecintaan manusia kepada berbagai hal yang diinginkan, di antaranya perempuan dan anak-anak.
 
 > [!quote] QS. Maryam: 59 #draft
-> Pemateri merujuk ayat tentang generasi setelah para nabi yang menyia-nyiakan shalat dan mengikuti syahwat.
+> Generasi setelah para nabi menyia-nyiakan shalat dan mengikuti syahwat.
 
 Syahwat dilawan dengan sabar. Mengetahui bahwa zina haram belum cukup ketika dorongan itu memuncak; seseorang juga perlu menahan diri dan menjauhi jalan yang membawanya ke sana.
 
 > [!quote] QS. Al-Ahzab: 32 #draft
-> Pemateri mengutip larangan kepada istri-istri Nabi agar tidak melembut-lembutkan suara sehingga orang yang di dalam hatinya ada penyakit menjadi ingin.
+> Istri-istri Nabi dilarang melembut-lembutkan suara sehingga orang yang di dalam hatinya ada penyakit menjadi ingin.
 
-Penyakit syubhat dan syahwat dapat saling berkaitan. Pemateri mengingatkan adanya orang yang memakai pembenaran agama yang keliru untuk melegalkan keinginan seksualnya, misalnya mengklaim pernikahan tanpa wali dan saksi. Ia menegaskan agar umat tidak menutupi tindakan zalim hanya karena pelakunya tokoh agama; Islam berlepas diri dari perbuatan seperti itu dan korban harus dibela. Karena itu, merasa aman dari salah satu penyakit tidak berarti aman dari penyakit yang lain.
+Penyakit syubhat dan syahwat dapat saling berkaitan. Pembenaran agama yang keliru bisa dipakai untuk melegalkan keinginan seksual, misalnya dengan mengklaim pernikahan tanpa wali dan saksi. Tindakan zalim tidak boleh ditutupi hanya karena pelakunya tokoh agama; Islam berlepas diri dari perbuatan itu dan korban harus dibela. Karena itu, merasa aman dari salah satu penyakit tidak berarti aman dari penyakit yang lain.
 
 ### Syahwat yang berlebihan menghalangi jalan ke surga
 
-Pemateri mengingatkan bahwa neraka dikelilingi syahwat, sedangkan surga dikelilingi perkara yang tidak disukai jiwa. Ia menyebut riwayat hadis ini terdapat dalam Bukhari dan Muslim; catatan Muslim yang cocok dengan nukilan sudah tersedia di vault:
+Neraka dikelilingi syahwat, sedangkan surga dikelilingi perkara yang tidak disukai jiwa. Hadis ini diriwayatkan Bukhari dan Muslim; nukilan Muslim yang cocok sudah tersedia di vault:
 
 ![[HR. Muslim no. 2822#^muslim2822]]
 
@@ -74,17 +74,17 @@ Mengikuti semua keinginan hawa nafsu membuat seseorang mendekati jalan ke neraka
 
 ## 3. Dari mana penyakit hati berasal?
 
-Pemateri merangkum dua sumber utama: dosa memulai kerusakan, lalu dosa yang terus berulang menumpuk hingga hati mengeras. Dosa dapat melahirkan penyakit syubhat maupun syahwat. Ketika seseorang mengingkari aturan dan perjanjian dengan Allah, akibatnya dapat tampak sebagai kemunafikan atau kerasnya hati.
+Dosa menjadi sumber kerusakan hati. Jika terus berulang, dosa menumpuk hingga hati mengeras dan dapat melahirkan penyakit syubhat maupun syahwat. Mengingkari aturan dan perjanjian dengan Allah dapat berujung pada kemunafikan atau kerasnya hati.
 
-Pemateri menyebut QS. Al-Baqarah: 10 sebagai contoh penyakit yang bertambah di dalam hati:
+QS. Al-Baqarah: 10 menggambarkan penyakit yang bertambah di dalam hati:
 
 ![[Al-Baqarah 1-20#^baqarah10]]
 
 > [!quote] QS. Al-Ma'idah: 13 #draft
-> Pemateri mengaitkan pelanggaran perjanjian Bani Israil dengan kerasnya hati mereka.
+> Pelanggaran perjanjian Bani Israil diikuti kerasnya hati mereka.
 
 > [!quote] QS. At-Taubah: 77 #draft
-> Pemateri mengaitkan pengingkaran janji kepada Allah dengan kemunafikan yang ditanamkan di dalam hati.
+> Pengingkaran janji kepada Allah dikaitkan dengan kemunafikan yang ditanamkan di dalam hati.
 
 Hadis tentang noda hitam akibat dosa dan istilah *ar-ran* sudah dicatat di vault:
 
@@ -98,39 +98,39 @@ Pemateri menghubungkannya dengan noda hitam akibat dosa: hati yang menerima fitn
 
 ## 4. Tanda-tanda hati yang sakit
 
-Ibnul Qayyim mengumpamakan keadaan hati dengan tubuh yang sakit. Pemateri menyebut empat gambaran:
+Ibnul Qayyim mengumpamakan keadaan hati dengan tubuh yang sakit. Perumpamaan ini menunjukkan empat tanda:
 
 1. **Tanggapan terhadap kebenaran melemah atau terbalik.** Sebagian orang kehilangan kemampuan menerima petunjuk, seperti anggota tubuh yang tidak berfungsi. Sebagian lain masih dapat menangkapnya, tetapi lemah atau keliru: yang sesat terlihat benar dan yang benar terlihat sesat.
 2. **Selera berubah.** Orang sakit dapat menolak makanan yang baik dan menginginkan sesuatu yang memperburuk kondisinya. Hati yang sakit juga dapat menolak nasihat, Al-Qur'an, dan kebaikan, sementara merasa nyaman dengan hal yang merusaknya.
 3. **Mati rasa terhadap keburukan.** Seperti luka yang tidak lagi terasa pada tubuh yang kehilangan rasa, hati yang mengeras dapat melihat keburukan tanpa merasa bahwa itu buruk. Pemateri mengutip peribahasa Arab, “Luka tidak terasa bagi orang yang sudah mati.”
 4. **Menghindari pengobatan.** Hati yang sakit dapat menjauh dari obatnya, termasuk bacaan Al-Qur'an dan nasihat, karena terasa berat atau tidak disukai.
 
-Pemateri mencontohkan tertawa berlebihan sebagai perkara mubah yang dapat mematikan hati apabila dilakukan terus-menerus. Hadis yang ia bawakan dinisbatkan kepada Ibnu Majah dan disebut dinilai sahih oleh Al-Albani dan Al-Bushiri; teks dan nomor riwayat belum dicatat di vault.
+Tertawa adalah perkara mubah, tetapi jika berlebihan dapat mematikan hati. Hadis yang dinisbatkan kepada Ibnu Majah ini disebut sahih oleh Al-Albani dan Al-Bushiri; teks dan nomor riwayat belum dicatat di vault.
 
 > [!quote] Hadis tentang banyak tertawa #draft
-> “Jangan terlalu banyak tertawa, karena banyak tertawa mematikan hati.” (Pemateri menyebut riwayat Ibnu Majah dan penilaian sahih dari Al-Albani serta Al-Bushiri.)
+> “Jangan terlalu banyak tertawa, karena banyak tertawa mematikan hati.” (Dinukil sebagai riwayat Ibnu Majah; dinilai sahih oleh Al-Albani dan Al-Bushiri.)
 
-Pemateri juga menyebut ancaman bagi orang yang meninggalkan shalat Jumat tiga kali karena meremehkannya: hatinya dapat ditutup dan ia menjadi lalai. Rujukan yang disebut ialah Muslim, Abu Dawud, dan Tirmidzi, dengan penilaian sahih dari Al-Albani. Pemateri menjelaskan bahwa khutbah Jumat menjadi pengingat dan pelajaran agama wajib mingguan. Orang yang sengaja terus absen kehilangan siraman itu; majelis ilmu lainnya tetap penting, tetapi tidak menggantikan kewajiban Jumat. Redaksi lengkap dan nomor riwayat belum tercatat.
+Orang yang meninggalkan shalat Jumat tiga kali karena meremehkannya diancam hatinya akan ditutup dan ia menjadi lalai. Riwayat ini disebut terdapat dalam Muslim, Abu Dawud, dan Tirmidzi serta dinilai sahih oleh Al-Albani. Khutbah Jumat menjadi pengingat dan pelajaran agama wajib mingguan. Orang yang sengaja terus absen kehilangan siraman itu; majelis ilmu lainnya tetap penting, tetapi tidak menggantikan kewajiban Jumat. Redaksi lengkap dan nomor riwayat belum tercatat.
 
 > [!quote] Hadis tentang meninggalkan shalat Jumat #draft
-> Pemateri menyebut bahwa orang yang meninggalkan shalat Jumat tiga kali karena meremehkannya akan ditutup hatinya.
+> Orang yang meninggalkan shalat Jumat tiga kali karena meremehkannya akan ditutup hatinya.
 
 ## 5. Tiga cara mengobati hati
 
-Pemateri meminjam gambaran pengobatan klasik: memberi asupan, mengeluarkan racun, dan menjalani pantangan. Ia menyebut contoh cara pengobatan fisik lama seperti memuntahkan sesuatu, mengeluarkan darah melalui bekam atau *fasd*, dan mengeluarkan nanah. Itu menjadi perumpamaan bagi tiga langkah perawatan hati, bukan anjuran melakukan tindakan medis tersebut.
+Pengobatan klasik memakai tiga cara: memberi asupan, mengeluarkan racun, dan menjalani pantangan. Contoh cara pengobatan fisik lama yang disebut ialah memuntahkan sesuatu, mengeluarkan darah melalui bekam atau *fasd*, dan mengeluarkan nanah. Ini menjadi perumpamaan bagi tiga langkah perawatan hati.
 
 ### Memberi asupan: iman dan amal saleh
 
-Gizi hati berporos pada iman dan amal saleh. Hati diciptakan untuk mengenal, mencintai, dan kembali kepada Allah. Ketika cinta kepada selain Allah melampaui batas yang semestinya, hati menjauh dari tujuan itu. Pemateri mengaitkannya dengan ujian Nabi Ibrahim untuk menyembelih putranya: ujian itu memperlihatkan apakah cintanya kepada Allah tetap di atas cintanya kepada anak.
+Gizi hati berporos pada iman dan amal saleh. Hati diciptakan untuk mengenal, mencintai, dan kembali kepada Allah. Ketika cinta kepada selain Allah melampaui batas yang semestinya, hati menjauh dari tujuan itu. Ujian Nabi Ibrahim untuk menyembelih putranya menguji apakah cintanya kepada Allah tetap di atas cintanya kepada anak.
 
-Al-Qur'an adalah obat bagi penyakit di dalam dada. Pemateri menegaskan bahwa hati yang jauh dari Al-Qur'an kehilangan asupan: membaca, memahami makna, dan mempelajarinya perlu menjadi bagian dari perawatannya.
+Al-Qur'an adalah obat bagi penyakit di dalam dada. Hati yang jauh dari Al-Qur'an kehilangan asupan; membaca, memahami makna, dan mempelajarinya perlu menjadi bagian dari perawatannya.
 
 > [!quote] QS. Yunus: 57 #draft
-> Pemateri mengutip bahwa telah datang kepada manusia pelajaran, penyembuh bagi penyakit yang ada di dalam dada, petunjuk, dan rahmat bagi orang-orang beriman.
+> Telah datang kepada manusia pelajaran, penyembuh bagi penyakit yang ada di dalam dada, petunjuk, dan rahmat bagi orang-orang beriman.
 
 ### Mengeluarkan racun: bertaubat
 
-Taubat membersihkan hati dari dosa. Pemateri menyebut tiga syarat taubat untuk dosa antara hamba dan Allah:
+Taubat membersihkan hati dari dosa. Syarat taubat untuk dosa antara hamba dan Allah ada tiga:
 
 1. **Menyesal** telah melakukan dosa.
 2. **Berhenti** dari dosa tersebut.
@@ -140,14 +140,14 @@ Jika dosa berkaitan dengan hak orang lain, perlu ditambahkan pemulihan hak atau 
 
 ### Menjaga pantangan: menutup jalan menuju dosa
 
-Pemateri menguraikan empat pintu menuju maksiat yang dinisbatkan kepada Ibnul Qayyim:
+Ibnul Qayyim menguraikan empat pintu menuju maksiat:
 
 1. **Pandangan** (*lahazat*): apa yang terus dilihat dapat menyalakan keinginan. Jika media sosial menjadi pintu fitnah, batasi atau tinggalkan pemakaiannya di luar kebutuhan.
 2. **Lintasan pikiran** (*khatarat*): gagasan yang dibiarkan berkembang dapat menjadi niat dan tindakan.
 3. **Ucapan** (*lafazat*): jaga lisan dari perkataan sia-sia dan terutama ucapan yang membawa dosa.
 4. **Langkah** (*khutuwat*): jangan mendatangi tempat atau keadaan yang menjadi jalan menuju maksiat.
 
-Menutup pintu sejak awal membantu seseorang menghadapi fitnah sebelum dorongannya membesar. Pemateri juga menyebut urutan sikap terhadap fitnah yang dinisbatkan kepada Rasulullah ﷺ:
+Menutup pintu sejak awal membantu seseorang menghadapi fitnah sebelum dorongannya membesar. Dalam menyikapi fitnah, dinukil urutan berikut dari Rasulullah ﷺ:
 
 > [!quote] Hadis tentang menjauhi fitnah #draft
 > Orang yang duduk lebih selamat daripada yang berdiri, yang berdiri lebih selamat daripada yang berjalan, dan yang berjalan lebih selamat daripada yang berlari. (Redaksi dan rujukan lengkap tidak tercatat dalam transkrip.)
@@ -163,7 +163,7 @@ Jika tidak ada kebutuhan untuk membuka jalan menuju maksiat, menjauhinya lebih s
 
 ## 📝 Kesimpulan
 
-Hati yang sakit berada di antara kehidupan iman dan kecenderungan menuju kebinasaan. Penyakit utamanya berupa syubhat yang mengaburkan kebenaran dan syahwat yang menarik jiwa kepada keinginan. Dosa menjadi sumber kerusakan dan dapat menumpuk sampai hati mengeras. Tanda-tandanya tampak pada lemahnya penerimaan terhadap nasihat, berubahnya selera, hilangnya kepekaan terhadap keburukan, dan keengganan menjalani pengobatan. Pemateri merangkum perawatannya dalam tiga langkah: memberi hati asupan iman dan amal saleh, membersihkannya dengan taubat, serta menjauhkannya dari pintu dosa.
+Hati yang sakit berada di antara kehidupan iman dan kecenderungan menuju kebinasaan. Penyakit utamanya berupa syubhat yang mengaburkan kebenaran dan syahwat yang menarik jiwa kepada keinginan. Dosa menjadi sumber kerusakan dan dapat menumpuk sampai hati mengeras. Tanda-tandanya tampak pada lemahnya penerimaan terhadap nasihat, berubahnya selera, hilangnya kepekaan terhadap keburukan, dan keengganan menjalani pengobatan. Perawatannya meliputi asupan iman dan amal saleh, taubat, serta menjauhi pintu-pintu dosa.
 
 ## 🤲 Nasihat untuk Diri Sendiri
 
@@ -176,7 +176,7 @@ Hati yang sakit berada di antara kehidupan iman dan kecenderungan menuju kebinas
 
 Ayat dan hadis yang sudah memiliki catatan cocok di vault di-embed pada bagian terkait. Rujukan yang disebut dalam kajian tetapi belum memiliki catatan khusus tetap ditandai `#draft`: QS. As-Sajdah: 24, Ali 'Imran: 14, Maryam: 59, Al-Ahzab: 32, Al-Ma'idah: 13, At-Taubah: 77, Yunus: 57, hadis tentang banyak tertawa, hadis tentang meninggalkan shalat Jumat, dan hadis tentang menjauhi fitnah.
 
-Sumber materi yang disebut pemateri: situs aunasiden.com, materi berjudul “Hati yang Sakit dan Cara Mengobatinya”.
+Sumber materi: situs aunasiden.com, “Hati yang Sakit dan Cara Mengobatinya”.
 
 ## 🔗 Catatan Terkait
 
