@@ -6,6 +6,8 @@ Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan link catatan ba
 - [[-- Sifat Istiwa’ Allah di Atas ‘Arsy]]
 - [[Hari Perhitungan (Hisab)]]
 - [[Kaidah Mengenal Hati]]
+- [[Ciri-ciri Hati yang Hidup]]
+- [[Hati yang Sakit dan Cara Mengobatinya]]
 - [[Keutamaan Hari Jumat]]
 - [[Urgensi Menuntut Ilmu Syar'i]]
 
