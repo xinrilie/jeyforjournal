@@ -165,13 +165,6 @@ Jika tidak ada kebutuhan untuk membuka jalan menuju maksiat, menjauhinya lebih s
 
 Hati yang sakit berada di antara kehidupan iman dan kecenderungan menuju kebinasaan. Penyakit utamanya berupa syubhat yang mengaburkan kebenaran dan syahwat yang menarik jiwa kepada keinginan. Dosa menjadi sumber kerusakan dan dapat menumpuk sampai hati mengeras. Tanda-tandanya tampak pada lemahnya penerimaan terhadap nasihat, berubahnya selera, hilangnya kepekaan terhadap keburukan, dan keengganan menjalani pengobatan. Perawatannya meliputi asupan iman dan amal saleh, taubat, serta menjauhi pintu-pintu dosa.
 
-## 🤲 Nasihat untuk Diri Sendiri
-
-- Saat nasihat terasa mengganggu, apakah aku memeriksa diriku atau langsung menolaknya?
-- Apakah ada keinginan yang terus kupelihara dengan alasan pembenaran yang keliru?
-- Pintu mana yang perlu kujaga hari ini: pandangan, lintasan pikiran, ucapan, atau langkah?
-- Dosa apa yang perlu segera kutinggalkan dan ditaubati, termasuk hak orang lain yang perlu kupulihkan?
-
 ## 🔗 Catatan Terkait
 
 - [[Kaidah Mengenal Hati]]
