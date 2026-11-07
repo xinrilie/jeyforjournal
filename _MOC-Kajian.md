@@ -73,6 +73,7 @@ Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan link catatan ba
 - [[Muhammad 19]]
 - [[Saba 28]]
 - [[As-Sajdah 12-22]]
+- [[As-Sajdah 23-30]]
 - [[Taha 5]]
 
 ## Doa

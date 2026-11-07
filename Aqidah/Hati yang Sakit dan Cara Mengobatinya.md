@@ -42,8 +42,7 @@ Kata *syubhat* berkaitan dengan sesuatu yang samar dan menyerupai kebenaran. Al-
 
 Syubhat diobati dengan ilmu yang melahirkan keyakinan. Ibnul Qayyim dan Ibn Taimiyah menjelaskan bahwa ilmu membantu mengenali kebenaran, sedangkan keyakinan meneguhkan hati di atasnya. Kepemimpinan dalam agama diperoleh dengan sabar dan yakin:
 
-> [!quote] QS. As-Sajdah: 24 #draft
-> “Kami jadikan di antara mereka itu pemimpin-pemimpin yang memberi petunjuk dengan perintah Kami ketika mereka sabar. Mereka meyakini ayat-ayat Kami.”
+![[As-Sajdah 23-30#^sajdah24]]
 
 ### Syahwat menarik jiwa kepada yang diinginkan
 

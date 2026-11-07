@@ -33,6 +33,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Asy-Syu'ara 69-104]] | Kisah Ibrahim berdialog dengan kaumnya soal berhala, doa Ibrahim (qalbun salim), penyesalan penyembah berhala di neraka
 - [[Al-Qasas 7-13]] | Kisah bayi Musa dihanyutkan, diteguhkannya hati ibunya
 - [[As-Sajdah 12-22]] | Penyesalan pendosa di akhirat, ciri hamba yang benar-benar beriman
+- [[As-Sajdah 23-30]] | Taurat sebagai petunjuk, kepemimpinan dengan sabar dan yakin, tanda umat terdahulu, dan keputusan pada hari Kiamat
 - [[Saba 28-45]] | Nabi diutus untuk semua manusia, keingkaran orang kafir & keadaan mereka di akhirat (kapan kiamat, dialog di neraka, penyembahan jin, tuduhan sihir, nasib umat terdahulu)
 - [[Ash-Shaffat 83-113]] | Kisah Ibrahim: hati yang suci, menghancurkan berhala, diselamatkan dari api, ujian menyembelih Ismail, keberkahan atas Ibrahim & Ishaq
 - [[Az-Zumar 10-41]] | Perintah ikhlas & takwa, kabar gembira bagi penjauh thaghut, perumpamaan hujan & hati yang lembut vs membatu, azab pendusta, pembawa kebenaran vs pendusta atas nama Allah, cukupnya Allah, Al-Qur'an untuk seluruh manusia
