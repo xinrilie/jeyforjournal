@@ -80,7 +80,7 @@ QS. Al-Baqarah: 10 menggambarkan penyakit yang bertambah di dalam hati:
 
 ![[Al-Ma'idah 12-19#^maidah13]]
 
-![[At-Taubah 73-96^7]]
+![[At-Taubah 73-96#^attaubah77]]
 
 Dosa yang berulang meninggalkan noda hitam pada hati:
 
