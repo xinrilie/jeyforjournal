@@ -24,6 +24,7 @@ Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan tautan catatan 
 ## Hadits
 **Shahih**
 - [[Bersedekahlah Walaupun Setengah Biji Kurma]]
+- [[HR. Bukhari no. 7082 & Muslim no. 2886 - Fitnah]]
 - [[HR. Bukhari no. 2449]]
 - [[HR. Bukhari no. 3158]]
 - [[HR. Bukhari no. 52 & HR. Muslim 1599]]
@@ -131,4 +132,6 @@ Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan tautan catatan 
 
 ---
 > **Catatan untuk AI:** Kalau ada topik besar yang berkembang jadi banyak catatan, boleh dibuatkan sub-MOC sendiri (misal `_MOC-Manhaj.md` di dalam folder `Manhaj/`) dan di-link dari sini.
+
+
 

@@ -22,6 +22,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 
 ## Shahih
 - [[Bersedekahlah Walaupun Setengah Biji Kurma]]
+- [[HR. Bukhari no. 7082 & Muslim no. 2886 - Fitnah]]
 - [[HR. Abu Dawud no. 1052, Tirmidzi no. 500, Nasa-i no. 1369 & Ibnu Majah no. 1125]]
 - [[HR. Abu Dawud no. 1643 & HR. Ahmad, 5(281)]]
 - [[HR. Abu Dawud, no. 1629]]
@@ -75,7 +76,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Muslim no. 2654]]
 - [[HR. Muslim no. 2664]]
 - [[HR. Muslim no. 2699]]
-- [[HR. Muslim no. 2722]]
+- [[HR. Muslim no. 2722, HR. An-Nasa'i no. 5458 & HR. Ahmad, no. 19308]]
 - [[HR. Muslim no. 2822]]
 - [[HR. Muslim no. 2965]]
 - [[HR. Muslim no. 2999]]
@@ -98,5 +99,6 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 
 ## Catatan lain
 - [[Hadist Tentang Menjaga Ucapan]]
+
 
 

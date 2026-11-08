@@ -140,10 +140,9 @@ Ibnul Qayyim menguraikan empat pintu menuju maksiat:
 3. **Ucapan** (*lafazat*): jaga lisan dari perkataan sia-sia dan terutama ucapan yang membawa dosa.
 4. **Langkah** (*khutuwat*): jangan mendatangi tempat atau keadaan yang menjadi jalan menuju maksiat.
 
-Menutup pintu sejak awal membantu seseorang menghadapi fitnah sebelum dorongannya membesar. Dalam menyikapi fitnah, dinukil urutan berikut dari Rasulullah ﷺ:
+Menutup pintu sejak awal membantu seseorang menghadapi fitnah sebelum dorongannya membesar. Rasulullah ﷺ mengingatkan agar tidak mendekati fitnah:
 
-> [!quote] Hadis tentang menjauhi fitnah #draft
-> Orang yang duduk lebih selamat daripada yang berdiri, yang berdiri lebih selamat daripada yang berjalan, dan yang berjalan lebih selamat daripada yang berlari. (Redaksi dan rujukan lengkap tidak tercatat dalam transkrip.)
+![[HR. Bukhari no. 7082 & Muslim no. 2886 - Fitnah#^bukhari7082]]
 
 Jika tidak ada kebutuhan untuk membuka jalan menuju maksiat, menjauhinya lebih selamat.
 

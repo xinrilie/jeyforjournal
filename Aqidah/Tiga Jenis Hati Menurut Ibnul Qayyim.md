@@ -107,10 +107,10 @@ Ringkasan tiga keadaan hati:
 
 **1. Berdoa agar diberi hati yang bersih.**
 
-> [!quote] Doa yang diajarkan Rasulullah ﷺ #draft
+> [!Hadist] Doa yang diajarkan Rasulullah ﷺ 
 > اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا أَنْتَ وَلِيُّهَا وَمَوْلَاهَا
 >
-> Ya Allah berilah sifat takwa kepada jiwaku dan bersihkanlah ia, Engkaulah sebaik-baiknya jiwa yang menyucikan, Engkaulah pelindung dan penguasanya.
+> Ya Allah berilah sifat takwa kepada jiwaku dan bersihkanlah ia, Engkaulah sebaik-baiknya jiwa yang menyucikan, Engkaulah pelindung dan penguasanya. ([[HR. Muslim no. 2722, HR. An-Nasa'i no. 5458 & HR. Ahmad, no. 19308]])
 
 **2. Belajar kepada ulama**, karena pemahaman mereka terhadap Al-Qur'an dan hadits lebih baik daripada orang awam.
 

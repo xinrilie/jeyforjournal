@@ -131,4 +131,4 @@ Menariknya, doa ini menghubungkan urusan dunia (semangat, harta, keberanian) den
 | 9   | Pembeda 'ajz dan kasal                   | Imam An-Nawawi rahimahullah                                                                       |
 
 [[Penyakit Malas|Catatan lain penyebab penyakit malas]]
-[[HR. Muslim no. 2722|Doa lain ada di hadist Muslim no. 2722]]
+[[HR. Muslim no. 2722, HR. An-Nasa'i no. 5458 & HR. Ahmad, no. 19308|Doa lain ada di hadist Muslim no. 2722]]
