@@ -64,7 +64,7 @@ Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan tautan catatan 
 - [[Al-Mukminun; 60-61]]
 - [[Al-Qasas 7-13]]
 - [[Ali-Imran 169-175]]
-- [[Ali-Imran 8]]
+- [[Ali-Imran 1-32]]
 - [[An-Nahl 90-100]]
 - [[An-Nazi'at 34-46]]
 - [[An-Nisa 44-57]]
@@ -106,7 +106,7 @@ Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan tautan catatan 
 - [[Seni Membalas Kebaikan dan Kejahatan]]
 - [[TAKUT NERAKA TAPI TIDUR]]
 - [[Terlalu Kenyang Bikin Malas Ibadah]]
-- Catatan belum berjudul (2 berkas) masih perlu diverifikasi.
+- Dua tautan placeholder lama (`Untitled` dan `Untitled 1`) belum teridentifikasi.
 
 ## Tokoh
 - [[Kisah Hatim Al-Asham]]

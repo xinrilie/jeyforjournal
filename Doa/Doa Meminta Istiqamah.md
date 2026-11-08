@@ -10,7 +10,7 @@ Doa ini termasuk yang paling sering dipanjatkan Rasulullah ﷺ, sebagaimana diki
 
 Setelah mengabarkan hadits ini, Mu'adz bin Mu'adz (perawi hadits) membacakan ayat berikut:
 
-![[Ali-Imran 8#^342a13]]
+![[Ali-Imran 1-32#^aliimran8]]
 
 Hanya Allah yang memberi taufik dan hidayah untuk terus berada di atas ketaatan.
 

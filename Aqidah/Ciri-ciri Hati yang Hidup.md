@@ -127,12 +127,5 @@ Lanjutan kajian ini memperkuat kaidah bahwa hati sangat mudah berbalik arah lewa
 
 ---
 
-## 🤲 Nasihat untuk Diri Sendiri
-
-- Kalau lagi diuji dengan kenikmatan (kaya, enak, sehat), apakah ibadahku tetap sama semangatnya dibanding saat susah?
-- Apakah aku termasuk yang hatinya masih bergetar saat nama Allah disebut, atau sudah jadi "corong" yang nasihat lewat begitu saja?
-- Kisah Bal'am bin Baura mengingatkan: ilmu dan doa yang mustajab pun bisa jadi sia-sia kalau diniatkan untuk dunia, bukan untuk Allah.
-
 #aqidah #hati #tauhid #dzikir
 
----

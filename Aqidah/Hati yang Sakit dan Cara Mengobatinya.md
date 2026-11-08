@@ -48,10 +48,11 @@ Syubhat diobati dengan ilmu yang melahirkan keyakinan. Ibnul Qayyim dan Ibn Taim
 
 Syahwat adalah kecenderungan jiwa kepada sesuatu yang disukai, sebagaimana definisi Ar-Raghib Al-Ashfahani. An-Nawawi juga membahas syahwat yang halal dan haram. Makan dan hubungan dengan pasangan yang halal merupakan kebutuhan, sedangkan dosa seperti zina bukan kebutuhan tubuh. Seseorang dapat menginginkannya, tetapi keinginan itu tidak menjadikannya kebutuhan yang harus dipenuhi.
 
-QS. Ali 'Imran: 14 menggambarkan kecintaan manusia kepada sejumlah keinginan duniawi. Menurut penjelasan Syekh Fadhil As-Samarra'i yang disampaikan dalam kajian, penyebutan laki-laki yang menginginkan perempuan berkaitan dengan tabiat keturunan, termasuk keinginan perempuan untuk memiliki anak. QS. Maryam: 59 mencela generasi yang menyia-nyiakan shalat dan mengikuti syahwat:
+QS. Ali 'Imran: 14 menggambarkan kecintaan manusia kepada sejumlah keinginan duniawi. Menurut penjelasan Syekh Fadhil As-Samarra'i yang disampaikan dalam kajian, penyebutan laki-laki yang menginginkan perempuan berkaitan dengan tabiat keturunan, termasuk keinginan perempuan untuk memiliki anak. 
 
-> [!quote] QS. Ali 'Imran: 14 #draft
-> Allah menyebut kecintaan manusia kepada berbagai hal yang diinginkan, di antaranya perempuan dan anak-anak.
+![[Ali-Imran 1-32#^aliimran14]]
+
+QS. Maryam: 59 mencela generasi yang menyia-nyiakan shalat dan mengikuti syahwat:
 
 > [!quote] QS. Maryam: 59 #draft
 > Generasi setelah para nabi menyia-nyiakan shalat dan mengikuti syahwat.

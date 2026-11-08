@@ -27,7 +27,7 @@
 
 Setelah itu, Mu'adz bin Mu'adz (perawi hadits ini) membacakan ayat berikut.
 
-![[Ali-Imran 8#^342a13]]
+![[Ali-Imran 1-32#^aliimran8]]
 
 ---
 Dinukil dari catatan [[Doa Meminta Istiqamah]].

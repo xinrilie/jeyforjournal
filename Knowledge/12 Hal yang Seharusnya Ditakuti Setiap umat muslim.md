@@ -53,7 +53,7 @@ Ali bin Abi Thalib RA. berkata:
 >  #takut #amal 
 
 # 5. Takut Hati Menyimpang Setelah Mendapat Hidayah
-![[Ali-Imran 8#^342a13]]
+![[Ali-Imran 1-32#^aliimran8]]
 
 > Ummu Salamah pernah bertanya pada Rasulullah shallallahu ‘alaihi wa sallam,
 > *“Wahai Rasulullah kenapa engkau lebih sering berdo’a dengan do’a, ’Ya muqollibal quluub tsabbit qolbii ‘ala diinik?"*
