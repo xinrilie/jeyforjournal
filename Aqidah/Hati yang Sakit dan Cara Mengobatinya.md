@@ -80,8 +80,7 @@ QS. Al-Baqarah: 10 menggambarkan penyakit yang bertambah di dalam hati:
 
 ![[Al-Ma'idah 12-19#^maidah13]]
 
-> [!quote] QS. At-Taubah: 77 #draft
-> Pengingkaran janji kepada Allah dikaitkan dengan kemunafikan yang ditanamkan di dalam hati.
+![[At-Taubah 73-96^7]]
 
 Dosa yang berulang meninggalkan noda hitam pada hati:
 

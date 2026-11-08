@@ -46,6 +46,11 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-Hadid 1-29]] | Surah lengkap: sifat Allah (Awal-Akhir-Zahir-Batin), iman & infak, cahaya mukmin vs munafik, hati khusyuk, hakikat dunia, takdir musibah, besi & neraca keadilan, rahbaniah
 - [[Al-Ahzab 28-34]] | Pilihan kehidupan dunia atau akhirat, balasan amal, adab ucapan, ibadah, dan mengingat ayat Allah
 - [[Al-Ma'idah 12-19]] | Perjanjian Bani Israil, akibat melupakan peringatan, petunjuk melalui Kitab, dan kekuasaan Allah
+- [[At-Taubah 38-59]] | Berangkat di jalan Allah, kemunafikan, tawakal, dan adab terhadap sedekah
+- [[At-Taubah 60-72]] | Golongan penerima zakat, sifat munafik, ciri mukmin, dan keridaan Allah
+- [[At-Taubah 73-96]] | Kemunafikan, pengingkaran janji, dan uzur untuk tidak ikut
+- [[At-Taubah 97-110]] | Orang Badui, taubat, sedekah, dan Masjid Dirar
+- [[At-Taubah 111-129]] | Janji surga, taubat, keteguhan, dan kasih sayang Rasul
 - [[Al-Muthaffifin 10-17]] | Pendustaan hari pembalasan, hati tertutup oleh dosa, terhalang dari rahmat Allah, dan azab
 - [[Al-Ma'arij 1-18]] | Kepastian azab hari Kiamat, gambaran dahsyatnya neraka
 - [[Al-Muddatstsir 1-10]] | Perintah dakwah, ikhlas, dan sabar bagi Nabi
