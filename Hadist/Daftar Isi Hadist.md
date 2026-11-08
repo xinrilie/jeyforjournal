@@ -44,6 +44,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Bukhari no. 3812]]
 - [[HR. Bukhari no. 41 & HR. An-Nasa'i no. 4998]]
 - [[HR. Bukhari no. 4372 & HR. Muslim no. 1764]]
+- [[HR. Bukhari no. 4388 & Muslim no. 52]]
 - [[HR. Bukhari no. 52 & HR. Muslim 1599]]
 - [[HR. Bukhari no. 6018 & HR. Muslim no. 47]]
 - [[HR. Bukhari no. 6062]]
@@ -99,6 +100,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 
 ## Catatan lain
 - [[Hadist Tentang Menjaga Ucapan]]
+
 
 
 

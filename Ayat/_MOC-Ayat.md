@@ -19,7 +19,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Yunus 54-60]] | Penyesalan saat azab terlihat, janji Allah, Al-Qur'an sebagai pelajaran dan penyembuh, serta larangan mengada-adakan halal-haram
 - [[Ibrahim; 35-41]] | Doa Nabi Ibrahim minta dijauhkan dari penyembahan berhala
 - [[Ibrahim 21-23]] | Dialog para pengikut dan pemimpin di akhirat, setan berlepas diri dari pengikutnya, dan balasan orang beriman
-- [[An-Nahl 36-50]] | Rasul di setiap umat & hidayah di tangan Allah, bantahan pengingkaran kebangkitan, balasan orang berhijrah-sabar-tawakal, peringatan bagi pembuat tipu daya, segala makhluk bersujud kepada Allah
+- [[An-Nahl 36-50]] | Seruan tauhid, kebangkitan, wahyu dan tugas Rasul, peringatan bagi pembuat makar, serta ketundukan makhluk kepada Allah
 - [[An-Nahl 90-100]] | Pokok-pokok akhlak baik, adil, ihsan, tepati janji, setan tak berdaya atas orang bertawakal
 - [[Al-Kahfi 27-31]] | Perintah berpegang pada Al-Qur'an, bersabar bersama ahli dzikir pagi-petang, jangan ikuti yang lalai & menuruti hawa nafsu, pilihan iman-kufur, balasan neraka bagi zalim & surga 'Adn bagi mukmin
 - [[Maryam 51-65]] | Keteladanan para nabi, menjaga shalat, taubat, janji surga, dan keteguhan beribadah

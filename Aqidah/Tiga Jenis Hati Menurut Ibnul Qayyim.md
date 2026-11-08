@@ -107,33 +107,21 @@ Ringkasan tiga keadaan hati:
 
 **1. Berdoa agar diberi hati yang bersih.**
 
-> [!Hadist] Doa yang diajarkan Rasulullah ﷺ 
-> اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا أَنْتَ وَلِيُّهَا وَمَوْلَاهَا
->
-> Ya Allah berilah sifat takwa kepada jiwaku dan bersihkanlah ia, Engkaulah sebaik-baiknya jiwa yang menyucikan, Engkaulah pelindung dan penguasanya. ([[HR. Muslim no. 2722, HR. An-Nasa'i no. 5458 & HR. Ahmad, no. 19308]])
+![[HR. Muslim no. 2722, HR. An-Nasa'i no. 5458 & HR. Ahmad, no. 19308#^muslim2722]]
 
 **2. Belajar kepada ulama**, karena pemahaman mereka terhadap Al-Qur'an dan hadits lebih baik daripada orang awam.
 
-> [!quote] QS. An-Nahl 43 #draft
-> bertanyalah pada ulama (ahl al-dzikr) jika kamu tidak mengetahui
-
-Artikelnya hanya mengutip sebagian ayat ini, tanpa teks Arab.
+![[An-Nahl 36-50#^annahl43]]
 
 **3. Bergaul dengan komunitas yang mengantar pada kebaikan**, karena kebaikan menular.
 
-> [!quote] Malik bin Dinar rahimahullah
-> صاحب خيار الناس تنجو مسلما وصاحب شرار الناس يوما فتندما
->
-> Bergaulah dengan orang-orang baik, niscaya engkau akan menjadi seorang yang selamat, (namun) cobalah sehari saja engkau bergaul dengan orang-orang yang buruk (hatinya), maka niscaya engkau akan menyesal selamanya
+![[Bersahabat dengan Orang Baik#^malikbin-dinar-sahabat]]
 
-**4. Memperdalam tazkiyatun nafs** lewat dua hal: mensucikan jiwa dari sifat buruk (_takhalli_) dan menghiasinya dengan sifat baik dan terpuji (_tahalli_).
+**4. Memperdalam tazkiyatun nafs** lewat dua hal: mensucikan jiwa dari sifat buruk (*takhalli*) dan menghiasinya dengan sifat baik dan terpuji (_tahalli_).
 
 **5. Menyibukkan diri dalam ketaatan** dan tidak melakukan hal yang sia-sia.
 
-> [!quote] HR. At-Tirmidzi #draft
-> من حسن إسلام المرء تركه ما لا يعنيه
->
-> Di antara tanda kebaikan keislaman seseorang yaitu meninggalkan hal yang tidak bermanfaat padanya
+![[HR. Tirmidzi, no. 2317 & Ibnu Majah, no. 3976#^tirmidzi2317]]
 
 ## 💎 Kata Mutiara & Hikmah
 
@@ -146,20 +134,12 @@ Artikelnya hanya mengutip sebagian ayat ini, tanpa teks Arab.
 
 Hati terbagi tiga. Salim selamat dari syirik, syahwat, dan syubhat, hanya menghamba dan berhakim kepada Allah dan Rasul-Nya. Mayyit kosong dari kehidupan dan dikuasai hawa nafsu. Maridh hidup tapi ditarik dua arah, dan nasibnya ditentukan seruan mana yang ia turuti, dengan pertolongan Allah. Ukuran hati yang selamat ada dua: ikhlas dan mutaba'ah.
 
-## 🤲 Nasihat untuk Diri Sendiri
-
-- Kalau lagi beramal, apakah aku sempat bertanya "kenapa" dan "bagaimana", atau jalan terus karena kebiasaan?
-- Dari dua penyeru itu, seruan mana yang lebih sering kuturuti belakangan ini?
-- Lingkar pertemanan dan kebiasaan sehari-hariku lebih mendekatkan ke hati yang salim, atau pelan-pelan menggerus jadi sakit?
-
-## 📚 Daftar Rujukan Dalil
-
-Semua dalil di catatan ini masih `#draft` (teksnya diambil dari artikel sumber, belum dibuatkan catatan di `Ayat/` dan `Hadist/`): Asy-Syu'ara 88-89, Al-Kahf 28, Al-Baqarah 10, Al-Hajj 52-54, An-Nahl 43, HR. Muslim no. 2564, HR. Tirmidzi (tanpa nomor, artikel tidak menyebutkan), dan doa takwa (tanpa perawi, artikel tidak menyebutkan). Al-Hujurat 1 sudah ada di [[Al-Hujarat 1-5]].
-
 ## 🔗 Catatan Terkait
 
 - [[Kaidah Mengenal Hati]]
 - [[Ciri-ciri Hati yang Hidup]]
+- [[Hati yang Sakit dan Cara Mengobatinya]]
+- [[Mengapa Hati Sulit Istiqamah]]
 
 ---
 Sumber:

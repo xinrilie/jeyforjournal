@@ -8,6 +8,8 @@ Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan tautan catatan 
 - [[Kaidah Mengenal Hati]]
 - [[Ciri-ciri Hati yang Hidup]]
 - [[Hati yang Sakit dan Cara Mengobatinya]]
+- [[Tiga Jenis Hati Menurut Ibnul Qayyim]]
+- [[Mengapa Hati Sulit Istiqamah]]
 - [[Empat Perlindungan dalam Doa - Fitnah Hidup, Mati, Dosa, dan Utang]]
 - [[Keutamaan Hari Jumat]]
 - [[Urgensi Menuntut Ilmu Syar'i]]
@@ -66,6 +68,7 @@ Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan tautan catatan 
 - [[Al-Qasas 7-13]]
 - [[Ali-Imran 169-175]]
 - [[Ali-Imran 1-32]]
+- [[An-Nahl 36-50]]
 - [[An-Nahl 90-100]]
 - [[An-Nazi'at 34-46]]
 - [[An-Nisa 44-57]]
@@ -106,6 +109,7 @@ Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan tautan catatan 
 - [[Kisah Abu Umamah Gundah karena Hutang]]
 
 ## Akhlak
+- [[Bersahabat dengan Orang Baik]]
 - [[Akhlak Para Salaf dalam Berbicara]]
 - [[Berita Bohong dan Bahayanya]]
 - [[Dampak Banyak Bergaul]]

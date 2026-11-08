@@ -127,5 +127,12 @@ Lanjutan kajian ini memperkuat kaidah bahwa hati sangat mudah berbalik arah lewa
 
 ---
 
+## 🔗 Catatan Terkait
+
+- [[Kaidah Mengenal Hati]]
+- [[Tiga Jenis Hati Menurut Ibnul Qayyim]]
+- [[Hati yang Sakit dan Cara Mengobatinya]]
+- [[Mengapa Hati Sulit Istiqamah]]
+
 #aqidah #hati #tauhid #dzikir
 

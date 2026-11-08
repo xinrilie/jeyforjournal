@@ -263,13 +263,6 @@ Istiqamah datang hanya dari Allah subhanahu wa ta'ala, bahkan bagi Nabi Muhammad
 
 Hati sulit istiqamah karena enam sebab: tabiat yang cepat berubah, lintasan yang tiada henti, penyakit hati yang banyak, kecenderungan mengikuti syahwat, dosa yang pertama kali menyerang hati, dan fitnah yang datang satu demi satu. Lima perusak hati memperburuknya: bergantung kepada makhluk, terlalu banyak interaksi, terlalu banyak tidur dan malas, angan-angan, dan lisan. Obatnya doa, menjauhi fitnah sejak awal, membaca dan mentadabburi Al-Qur'an, shalat malam dan i'tikaf, serta istighfar. Dan semua itu pada akhirnya hanya bisa terlaksana dengan taufik dari Allah.
 
-## 🤲 Nasihat untuk Diri Sendiri
-
-- Dari lintasan yang datang hari ini, mana yang langsung kutepis dan mana yang kubiarkan nongkrong di hati?
-- Apa ada maksiat yang dulu membuatku gemetar tapi sekarang terasa biasa saja?
-- Hatiku bergantung kepada Allah, atau diam-diam kepada manusia, jabatan, atau sesuatu yang kuanggap jimatku?
-- Kapan terakhir aku shalat malam atau membaca terjemahan dan tafsir ayat dengan tenang?
-
 ## 📚 Daftar Rujukan Dalil
 
 Sudah di-embed dari vault: [[HR. Ahmad no. 23816 & Al-Hakim no. 3142]], [[HR. Muslim no. 118]], [[HR. Ibnu Majah, no. 88]], [[HR. Muslim no. 2654]], [[HR. Bukhari no. 7391]], [[HR. Muslim no. 2822]], [[HR. Tirmidzi no. 3334]], [[HR. Tirmidzi no. 2305 & Ibnu Majah no. 4193]], [[HR. Al-Hakim & Ath-Thabarani - Iman Usang]], [[HR. Muslim no. 144]], [[Ibrahim 21-23]], [[Al-Muthaffifin 10-17]], [[Al-Hadid 1-29]] (ayat 16), [[Al-Furqan 21-34]] (ayat 30), [[An-Nur 11-26]] (ayat 21).
@@ -281,6 +274,7 @@ Sisanya masih `#draft`: atsar nyanyian (sumber asal belum dipastikan), hadits im
 - [[Kaidah Mengenal Hati]]
 - [[Ciri-ciri Hati yang Hidup]]
 - [[Tiga Jenis Hati Menurut Ibnul Qayyim]]
+- [[Hati yang Sakit dan Cara Mengobatinya]]
 - [[Doa Meminta Istiqamah]]
 - [[Perusak Hati Menurut Ulama Salaf]]
 - [[Dampak Banyak Bergaul]]
