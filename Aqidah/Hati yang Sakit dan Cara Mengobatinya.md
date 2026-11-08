@@ -78,8 +78,7 @@ QS. Al-Baqarah: 10 menggambarkan penyakit yang bertambah di dalam hati:
 
 ![[Al-Baqarah 1-20#^baqarah10]]
 
-> [!quote] QS. Al-Ma'idah: 13 #draft
-> Pelanggaran perjanjian Bani Israil diikuti kerasnya hati mereka.
+![[Al-Ma'idah 12-19#^maidah13]]
 
 > [!quote] QS. At-Taubah: 77 #draft
 > Pengingkaran janji kepada Allah dikaitkan dengan kemunafikan yang ditanamkan di dalam hati.
