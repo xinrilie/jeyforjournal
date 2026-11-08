@@ -71,6 +71,7 @@ Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan tautan catatan 
 - [[An-Nur 11-26]]
 - [[Az-Zumar 10-41]]
 - [[Ibrahim; 35-41]]
+- [[Maryam 51-65]]
 - [[Maryam 66-87]]
 - [[Muhammad 7-19]]
 - [[Saba 28-45]]

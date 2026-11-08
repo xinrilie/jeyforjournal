@@ -21,6 +21,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[An-Nahl 36-50]] | Rasul di setiap umat & hidayah di tangan Allah, bantahan pengingkaran kebangkitan, balasan orang berhijrah-sabar-tawakal, peringatan bagi pembuat tipu daya, segala makhluk bersujud kepada Allah
 - [[An-Nahl 90-100]] | Pokok-pokok akhlak baik, adil, ihsan, tepati janji, setan tak berdaya atas orang bertawakal
 - [[Al-Kahfi 27-31]] | Perintah berpegang pada Al-Qur'an, bersabar bersama ahli dzikir pagi-petang, jangan ikuti yang lalai & menuruti hawa nafsu, pilihan iman-kufur, balasan neraka bagi zalim & surga 'Adn bagi mukmin
+- [[Maryam 51-65]] | Keteladanan para nabi, menjaga shalat, taubat, janji surga, dan keteguhan beribadah
 - [[Maryam 66-87]] | Setiap manusia pasti melewati neraka, orang bertakwa diselamatkan
 - [[Taha 1-8]] | Keagungan & sifat Allah (termasuk istiwa) sebelum kisah Musa
 - [[Taha 70-76]] | Penyihir Fir'aun bersujud & beriman, ancaman Fir'aun, keteguhan iman penyihir, balasan Jahannam vs surga
