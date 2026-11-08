@@ -22,6 +22,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 
 ## Shahih
 - [[Bersedekahlah Walaupun Setengah Biji Kurma]]
+- [[HR. Abu Dawud no. 1052, Tirmidzi no. 500, Nasa-i no. 1369 & Ibnu Majah no. 1125]]
 - [[HR. Abu Dawud no. 1643 & HR. Ahmad, 5(281)]]
 - [[HR. Abu Dawud, no. 1629]]
 - [[HR. Abu Dawud, no. 4703 dan Ahmad, 1-158]]
@@ -97,4 +98,5 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 
 ## Catatan lain
 - [[Hadist Tentang Menjaga Ucapan]]
+
 

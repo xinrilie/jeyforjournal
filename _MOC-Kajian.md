@@ -131,3 +131,4 @@ Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan tautan catatan 
 
 ---
 > **Catatan untuk AI:** Kalau ada topik besar yang berkembang jadi banyak catatan, boleh dibuatkan sub-MOC sendiri (misal `_MOC-Manhaj.md` di dalam folder `Manhaj/`) dan di-link dari sini.
+

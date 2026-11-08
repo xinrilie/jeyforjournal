@@ -105,10 +105,9 @@ Tertawa adalah perkara mubah, tetapi jika berlebihan dapat mematikan hati.
 
 ![[HR. Tirmidzi no. 2305 & Ibnu Majah no. 4193#^ibnumajah4193]]
 
-Orang yang meninggalkan shalat Jumat tiga kali karena meremehkannya diancam hatinya akan ditutup dan ia menjadi lalai. Riwayat ini disebut terdapat dalam Muslim, Abu Dawud, dan Tirmidzi serta dinilai sahih oleh Al-Albani. Khutbah Jumat menjadi pengingat dan pelajaran agama wajib mingguan. Orang yang sengaja terus absen kehilangan siraman itu; majelis ilmu lainnya tetap penting, tetapi tidak menggantikan kewajiban Jumat. Redaksi lengkap dan nomor riwayat belum tercatat.
+Meninggalkan shalat Jumat tiga kali karena meremehkannya mendapat ancaman hati dikunci Allah:
 
-> [!quote] Hadis tentang meninggalkan shalat Jumat #draft
-> Orang yang meninggalkan shalat Jumat tiga kali karena meremehkannya akan ditutup hatinya.
+![[HR. Abu Dawud no. 1052, Tirmidzi no. 500, Nasa-i no. 1369 & Ibnu Majah no. 1125#^abudawud1052]]
 
 ## 5. Tiga cara mengobati hati
 
