@@ -88,7 +88,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Muslim, no. 2670]]
 - [[HR. Muslim, no. 2759]]
 - [[HR. Muslim, no. 400]]
-- [[HR. Tirmidzi 2-50]]
+- [[HR. Tirmidzi no. 2305 & Ibnu Majah no. 4193]]
 - [[HR. Tirmidzi no. 2458]]
 - [[HR. Tirmidzi no. 3795 & Ahmad no. 9062]]
 - [[HR. Tirmidzi, no. 2317 & Ibnu Majah, no. 3976]]

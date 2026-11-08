@@ -101,10 +101,9 @@ Ibnul Qayyim mengumpamakan keadaan hati dengan tubuh yang sakit. Perumpamaan ini
 3. **Mati rasa terhadap keburukan.** Seperti luka yang tidak lagi terasa pada tubuh yang kehilangan rasa, hati yang mengeras dapat melihat keburukan tanpa merasa bahwa itu buruk. Peribahasa Arab menyebut, “Luka tidak terasa bagi orang yang sudah mati.”
 4. **Menghindari pengobatan.** Hati yang sakit dapat menjauh dari obatnya, termasuk bacaan Al-Qur'an dan nasihat, karena terasa berat atau tidak disukai.
 
-Tertawa adalah perkara mubah, tetapi jika berlebihan dapat mematikan hati. Hadis ini dinisbatkan kepada Ibnu Majah dan dinilai sahih oleh Al-Albani serta Al-Bushiri.
+Tertawa adalah perkara mubah, tetapi jika berlebihan dapat mematikan hati.
 
-> [!quote] Hadis tentang banyak tertawa #draft
-> “Jangan terlalu banyak tertawa, karena banyak tertawa mematikan hati.” (Dinukil sebagai riwayat Ibnu Majah; dinilai sahih oleh Al-Albani dan Al-Bushiri.)
+![[HR. Tirmidzi no. 2305 & Ibnu Majah no. 4193#^ibnumajah4193]]
 
 Orang yang meninggalkan shalat Jumat tiga kali karena meremehkannya diancam hatinya akan ditutup dan ia menjadi lalai. Riwayat ini disebut terdapat dalam Muslim, Abu Dawud, dan Tirmidzi serta dinilai sahih oleh Al-Albani. Khutbah Jumat menjadi pengingat dan pelajaran agama wajib mingguan. Orang yang sengaja terus absen kehilangan siraman itu; majelis ilmu lainnya tetap penting, tetapi tidak menggantikan kewajiban Jumat. Redaksi lengkap dan nomor riwayat belum tercatat.
 
@@ -121,8 +120,7 @@ Gizi hati berporos pada iman dan amal saleh. Hati diciptakan untuk mengenal, men
 
 Al-Qur'an adalah obat bagi penyakit di dalam dada. Hati yang jauh dari Al-Qur'an kehilangan asupan; membaca, memahami makna, dan mempelajarinya perlu menjadi bagian dari perawatannya.
 
-> [!quote] QS. Yunus: 57 #draft
-> Telah datang kepada manusia pelajaran, penyembuh bagi penyakit yang ada di dalam dada, petunjuk, dan rahmat bagi orang-orang beriman.
+![[Yunus 54-60#^yunus57]]
 
 ### Mengeluarkan racun: bertaubat
 

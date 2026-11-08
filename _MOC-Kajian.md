@@ -85,6 +85,7 @@ Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan tautan catatan 
 - [[As-Sajdah 12-22]]
 - [[As-Sajdah 23-30]]
 - [[Taha 1-8]]
+- [[Yunus 54-60]]
 - [[Az-Zukhruf 68-80]]
 - [[Qaf 16-29]]
 

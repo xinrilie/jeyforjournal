@@ -97,7 +97,7 @@ Sebagian orang menyangka maksiat aman: korupsi tapi bisa umrah dan haji, riba ta
 
 Hal lain yang memengaruhi hati:
 
-![[HR. Tirmidzi 2-50#^tirmidzi250]]
+![[HR. Tirmidzi no. 2305 & Ibnu Majah no. 4193#^tirmidzi2305]]
 
 Hati yang dibiarkan tanpa murajaah dan tanpa siraman rohani menjadi usang dan kaku.
 
@@ -272,7 +272,7 @@ Hati sulit istiqamah karena enam sebab: tabiat yang cepat berubah, lintasan yang
 
 ## 📚 Daftar Rujukan Dalil
 
-Sudah di-embed dari vault: [[HR. Ahmad no. 23816 & Al-Hakim no. 3142]], [[HR. Muslim no. 118]], [[HR. Ibnu Majah, no. 88]], [[HR. Muslim no. 2654]], [[HR. Bukhari no. 7391]], [[HR. Muslim no. 2822]], [[HR. Tirmidzi no. 3334]], [[HR. Tirmidzi 2-50]], [[HR. Al-Hakim & Ath-Thabarani - Iman Usang]], [[HR. Muslim no. 144]], [[Ibrahim 21-23]], [[Al-Muthaffifin 10-17]], [[Al-Hadid 1-29]] (ayat 16), [[Al-Furqan 21-34]] (ayat 30), [[An-Nur 11-26]] (ayat 21).
+Sudah di-embed dari vault: [[HR. Ahmad no. 23816 & Al-Hakim no. 3142]], [[HR. Muslim no. 118]], [[HR. Ibnu Majah, no. 88]], [[HR. Muslim no. 2654]], [[HR. Bukhari no. 7391]], [[HR. Muslim no. 2822]], [[HR. Tirmidzi no. 3334]], [[HR. Tirmidzi no. 2305 & Ibnu Majah no. 4193]], [[HR. Al-Hakim & Ath-Thabarani - Iman Usang]], [[HR. Muslim no. 144]], [[Ibrahim 21-23]], [[Al-Muthaffifin 10-17]], [[Al-Hadid 1-29]] (ayat 16), [[Al-Furqan 21-34]] (ayat 30), [[An-Nur 11-26]] (ayat 21).
 
 Sisanya masih `#draft`: atsar nyanyian (sumber asal belum dipastikan), hadits iman yang lusuh (HadeethEnc memberi label sahih tetapi tidak menyebut penilai), hadits menggantungkan sesuatu, jimat, ruqa/tama'im/tiwalah, istighfar 70 kali, ayat daun jatuh, Yusuf, Al-Muzzammil, tadabbur, Al-Isra, dan doa musharrif.
 
