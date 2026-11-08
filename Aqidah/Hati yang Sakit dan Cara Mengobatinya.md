@@ -54,13 +54,11 @@ QS. Ali 'Imran: 14 menggambarkan kecintaan manusia kepada sejumlah keinginan dun
 
 QS. Maryam: 59 mencela generasi yang menyia-nyiakan shalat dan mengikuti syahwat:
 
-> [!quote] QS. Maryam: 59 #draft
-> Generasi setelah para nabi menyia-nyiakan shalat dan mengikuti syahwat.
+![[Maryam 51-65#^maryam59]]
 
 Syahwat dilawan dengan sabar. Mengetahui bahwa zina haram belum cukup ketika dorongan itu memuncak; seseorang juga perlu menahan diri dan menjauhi jalan yang membawanya ke sana.
 
-> [!quote] QS. Al-Ahzab: 32 #draft
-> Istri-istri Nabi dilarang melembut-lembutkan suara sehingga orang yang di dalam hatinya ada penyakit menjadi ingin.
+![[Al-Ahzab 28-34#^alahzab32]]
 
 Penyakit syubhat dan syahwat dapat saling berkaitan. Pembenaran agama yang keliru bisa dipakai untuk melegalkan keinginan seksual, misalnya dengan mengklaim pernikahan tanpa wali dan saksi. Tindakan zalim tidak boleh ditutupi hanya karena pelakunya tokoh agama; Islam berlepas diri dari perbuatan itu dan korban harus dibela. Karena itu, merasa aman dari salah satu penyakit tidak berarti aman dari penyakit yang lain.
 

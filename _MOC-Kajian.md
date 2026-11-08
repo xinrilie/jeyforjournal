@@ -73,6 +73,7 @@ Index seluruh catatan kajian, dikelompokkan per topik. Tambahkan tautan catatan 
 - [[Ibrahim; 35-41]]
 - [[Maryam 51-65]]
 - [[Maryam 66-87]]
+- [[Al-Ahzab 28-34]]
 - [[Muhammad 7-19]]
 - [[Saba 28-45]]
 - [[As-Sajdah 12-22]]

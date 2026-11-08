@@ -44,6 +44,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-Hujarat 1-5]] | Adab kepada Rasulullah, larangan mendahului & meninggikan suara di hadapan beliau
 - [[Al-Hujarat 6-18]] | Tabayyun berita, ishlah antar mukmin, larangan ghibah/mengolok, kemuliaan karena takwa
 - [[Al-Hadid 1-29]] | Surah lengkap: sifat Allah (Awal-Akhir-Zahir-Batin), iman & infak, cahaya mukmin vs munafik, hati khusyuk, hakikat dunia, takdir musibah, besi & neraca keadilan, rahbaniah
+- [[Al-Ahzab 28-34]] | Pilihan kehidupan dunia atau akhirat, balasan amal, adab ucapan, ibadah, dan mengingat ayat Allah
 - [[Al-Muthaffifin 10-17]] | Pendustaan hari pembalasan, hati tertutup oleh dosa, terhalang dari rahmat Allah, dan azab
 - [[Al-Ma'arij 1-18]] | Kepastian azab hari Kiamat, gambaran dahsyatnya neraka
 - [[Al-Muddatstsir 1-10]] | Perintah dakwah, ikhlas, dan sabar bagi Nabi
