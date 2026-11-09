@@ -3,6 +3,8 @@
 Indeks nukilan perkataan sahabat dan ulama yang dicatat di vault.
 
 ## Hati dan Penyucian Jiwa
+- [[Berhenti pada Keajaiban Al Quran]] | Nasihat Ibnu Mas'ud agar berhenti pada keajaiban Al-Qur'an, menggerakkan hati, dan tidak sekadar mengejar akhir surah
+- [[Syubhat Menyambar Hati Lemah]] | Ucapan tentang cepatnya syubhat menyambar dan lemahnya hati
 - [[Zikir Obat Mengingat Manusia Penyakit]] | Ucapan Umar bin Khattab tentang zikir dan banyak membicarakan manusia
 - [[Hati Raja Anggota Tubuh]] | Perumpamaan hati sebagai raja anggota tubuh dalam nukilan Ibnu Rajab dan atsar Abu Hurairah
 - [[Syair Pandangan dan Percikan Api - Dinukil Ibnul Qayyim]] | Syair tentang bahaya pandangan yang dikutip Ibnul Qayyim

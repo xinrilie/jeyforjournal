@@ -186,8 +186,7 @@ Syahwat itu hitungan detik atau menit. Kalau sudah di puncaknya, kita tidak bisa
 
 Begitu juga syubhat. Jangan coba-coba mendengar syubhat meski merasa sudah nyaman dalam iman dan akidah sudah benar. Para salaf takut kepadanya.
 
-> [!quote] Perkataan salaf yang disebut pemateri
-> Syubhat itu menyambar-nyambar, sedangkan hati itu lemah.
+![[Syubhat Menyambar Hati Lemah#^adz-dzahabi-syubhat]]
 
 Kalau sudah punya dalil dari Al-Qur'an, sunnah, dan perkataan salaf, ngapain mendengar takwil sana-sini. Coba-coba mendengar adalah kufur nikmat, Allah sudah beri nikmat iman. Pemikiran liberal biarlah ustadz yang ahlinya yang membaca, bukan kita yang bukan bidangnya, karena nanti kita mulai berkata "benar juga ya" lalu tenggelam.
 
@@ -195,10 +194,11 @@ Kalau sudah punya dalil dari Al-Qur'an, sunnah, dan perkataan salaf, ngapain men
 
 ![[Al-Furqan 21-34#^furqan30]]
 
-Kita kurang membaca dan kurang mempelajari isi Al-Qur'an. Ubah cara membaca, jangan sekadar asal baca. Allah memerintahkan tadabbur, "afala yatadabbarunal Qur'an" #draft. Baca ayat, baca terjemahannya, kalau ada klik tafsirnya dan dengarkan sedikit-sedikit, misalnya satu halaman atau tiga ayat sehari. Belajar tafsir dari awal itu luar biasa indah, mengikat kita langsung dengan firman Allah. Orang Arab membaca langsung paham, kita tidak, jadi bacalah terjemahannya.
+Kita kurang membaca dan kurang mempelajari isi Al-Qur'an. Ubah cara membaca, jangan sekadar asal baca. Allah memerintahkan tadabbur,
+![[Muhammad 20-38#^muhammad24]]
+Baca ayat, baca terjemahannya, kalau ada klik tafsirnya dan dengarkan sedikit-sedikit, misalnya satu halaman atau tiga ayat sehari. Belajar tafsir dari awal itu luar biasa indah, mengikat kita langsung dengan firman Allah. Orang Arab membaca langsung paham, kita tidak, jadi bacalah terjemahannya.
 
-> [!quote] Ibnu Mas'ud radhiyallahu 'anhu
-> Berhentilah pada keajaiban-keajaiban (ayat) dan goyangkan hati.
+![[Berhenti pada Keajaiban Al Quran#^ibn-masud-tadabbur-quran]]
 
 Maksudnya, gerakkan hati untuk memahami maksud ayat, tidak usah buru-buru. Kaitkan juga dengan ayat sebelum dan sesudahnya, dan para ulama sudah membahasnya.
 
