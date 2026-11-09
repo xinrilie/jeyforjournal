@@ -3,6 +3,9 @@
 Indeks nukilan perkataan sahabat dan ulama yang dicatat di vault.
 
 ## Hati dan Penyucian Jiwa
+- [[Hasan al-Bashri tentang Takut Kemunafikan]] | Ucapan singkat dan riwayat lengkap Hasan al-Bashri tentang takut terhadap kemunafikan
+- [[Ibnu Abi Mulaikah tentang Takut Kemunafikan]] | Ucapan Ibnu Abi Mulaikah tentang kekhawatiran para sahabat terhadap kemunafikan
+- [[Ibrahim at-Taimi tentang Ucapan dan Amal]] | Ucapan Ibrahim at-Taimi tentang menyelaraskan ucapan dan perbuatan
 - [[Berhenti pada Keajaiban Al Quran]] | Nasihat Ibnu Mas'ud agar berhenti pada keajaiban Al-Qur'an, menggerakkan hati, dan tidak sekadar mengejar akhir surah
 - [[Syubhat Menyambar Hati Lemah]] | Ucapan tentang cepatnya syubhat menyambar dan lemahnya hati
 - [[Zikir Obat Mengingat Manusia Penyakit]] | Ucapan Umar bin Khattab tentang zikir dan banyak membicarakan manusia
