@@ -3,6 +3,7 @@
 Indeks nukilan perkataan sahabat dan ulama yang dicatat di vault.
 
 ## Hati dan Penyucian Jiwa
+- [[Ibrahim at-Taimi tentang Takut Syirik]] | Ucapan Ibrahim at-Taimi tentang rasa takut terhadap syirik setelah doa Nabi Ibrahim
 - [[Hasan al-Bashri tentang Takut Kemunafikan]] | Ucapan singkat dan riwayat lengkap Hasan al-Bashri tentang takut terhadap kemunafikan
 - [[Ibnu Abi Mulaikah tentang Takut Kemunafikan]] | Ucapan Ibnu Abi Mulaikah tentang kekhawatiran para sahabat terhadap kemunafikan
 - [[Ibrahim at-Taimi tentang Ucapan dan Amal]] | Ucapan Ibrahim at-Taimi tentang menyelaraskan ucapan dan perbuatan
@@ -17,6 +18,9 @@ Indeks nukilan perkataan sahabat dan ulama yang dicatat di vault.
 - [[Rahasia Hati Terlihat pada Wajah dan Lisan - Utsman bin Affan]] | Atsar yang dinisbatkan kepada Utsman bin Affan tentang rahasia batin yang tampak pada wajah dan lisan
 
 ## Ulama
+- [[Ibnul Qayyim tentang Mendahulukan Pendapat atas Sunnah]] | Peringatan Ibnul Qayyim tentang mengutamakan pendapat manusia di atas ajaran Nabi ﷺ
+- [[Ibnu Utsaimin tentang Takut Syirik dan Nifak]] | Nasihat Ibnu Utsaimin agar tidak merasa aman dari syirik dan kemunafikan
+- [[Shalih Alu Syaikh tentang Takut Syirik]] | Penjelasan tentang rasa takut Ibrahim terhadap fitnah syirik
 - [[Tafsir Ibnu Katsir tentang Ihsan dan Rasa Takut]] | Penjelasan Ibnu Katsir tentang ihsan yang disertai rasa takut kepada Allah
 - [[Pikiran dan Kehendak - Ibnu Taimiyah]] | Keterangan Ibnu Taimiyah tentang pangkal berpikir dan kehendak
 - [[Jawaban Imam Malik tentang Istiwa]] | Perkataan Imam Malik tentang makna istiwa dan kaifiatnya

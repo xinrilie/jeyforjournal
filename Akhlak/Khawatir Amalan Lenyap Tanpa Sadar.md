@@ -15,7 +15,7 @@ Sebagai orang yang biasa memberikan nasihat kepada orang lain, beliau menyadari 
 
 Allah _ta’ala_ berfirman:
 
-> “Amat besar kemurkaan di sisi Allah, ketika kalian mengucapkan apa-apa yang kalian sendiri tidak lakukan.” (QS. ash-Shaff: 3)
+![[As-Saff 1-14#^assaff3]]
 
 Oleh karena itu, beliau khawatir termasuk golongan pendusta atau menyerupai perilaku mereka (lihat _Fath al-Bari_, 1/136–137).
 
@@ -49,22 +49,15 @@ Demikianlah keadaan orang-orang yang tauhidnya lurus. Mereka khawatir diri merek
 
 ![[Ibrahim; 35-41#^7db5bc]]
 
-Ibrahim at-Taimi pun berkomentar, _“Lantas, siapakah yang bisa merasa aman dari musibah (syirik) setelah Ibrahim?”_ (lihat _Fath al-Majid Syarh Kitab at-Tauhid_, hlm. 72, cet. Dar al-Hadits).
+![[Ibrahim at-Taimi tentang Takut Syirik#^ibrahim-attaymi-takut-syirik]]
 
-Syaikh Muhammad bin Shalih al-Utsaimin _rahimahullah_ berkata, _“Ibrahim ‘alaihis salam bahkan mengkhawatirkan syirik menimpa dirinya, padahal beliau adalah kekasih ar-Rahman dan imam orang-orang yang hanif (bertauhid). Lalu bagaimana menurutmu dengan orang-orang seperti kita ini? Maka janganlah kamu merasa aman dari bahaya syirik. Jangan merasa dirimu terbebas dari kemunafikan. Sebab, tidaklah merasa aman dari kemunafikan kecuali orang munafik, dan tidaklah merasa takut dari kemunafikan kecuali orang mukmin.”_ (lihat _al-Qaul al-Mufid ‘ala Kitab at-Tauhid_, 1/72, cet. Maktabah al-’Ilmu)
+![[Ibnu Utsaimin tentang Takut Syirik dan Nifak#^utsaimin-takut-syirik-nifak]]
 
-Syaikh Shalih bin Abdul Aziz alu Syaikh _hafizhahullah_ berkata, _“Ibrahim ‘alaihis salam telah merealisasikan tauhid dengan benar, mendapat pujian Allah, dan menghancurkan berhala-berhala dengan tangannya. Meskipun demikian, beliau sangat takut terhadap bencana syirik. Lantas, siapakah orang sesudah beliau yang bisa merasa aman dari bencana itu?!”_ (lihat _at-Tamhid li Syarh Kitab at-Tauhid_, hlm. 50)
+![[Shalih Alu Syaikh tentang Takut Syirik#^shalih-alu-syaikh-takut-syirik]]
 
 ## Kisah Tsabit bin Qais
-Dari Anas bin Malik _radhiyallahu’anhu_, beliau mengisahkan: Tatkala turun ayat ini:
 ![[Al-Hujarat 1-5#^08713a]]
 
-> Tsabit bin Qais duduk di rumahnya dan berkata, “Aku termasuk penghuni neraka.” Ia menutup diri dan tidak mau berjumpa dengan Nabi _shallallahu ‘alaihi wa sallam_. Nabi bertanya kepada Sa’ad bin Mu’adz, “Wahai Abu ‘Amr, ada apa dengan Tsabit? Apakah dia sedang sakit?”
->
-> Sa’ad menjawab, “Sesungguhnya dia adalah tetanggaku. Sepengetahuanku, dia tidak sakit.” Anas berkata, “Sa’ad bin Mu’adz pun mendatanginya lalu menyampaikan perkataan Rasulullah _shallallahu ‘alaihi wa sallam_ tersebut.”
->
-> Tsabit menjawab, “Telah turun ayat ini. Kalian mengetahui bahwa suaraku paling tinggi di antara kalian di hadapan Rasulullah _shallallahu ‘alaihi wa sallam_. Kalau begitu, aku termasuk penghuni neraka.” Sa’ad menceritakan hal itu kepada Nabi. Rasulullah _shallallahu ‘alaihi wa sallam_ bersabda, “Bahkan, dia termasuk penghuni surga.” (HR. Muslim, *Kitab al-Iman*, no. 119)
+![[HR. Muslim no. 119#^muslim119-tsabit]]
 
-Imam Ibnul Qayyim _rahimahullah_ berkata:
-
-> “Apabila dengan mengangkat suara mereka lebih tinggi daripada suara beliau itu menjadi sebab terhapusnya amalan mereka, maka bagaimana lagi dengan orang yang lebih mendahulukan pendapat mereka, akal mereka, perasaan mereka, politik mereka, atau pengetahuan mereka daripada ajaran yang beliau bawa dan mengangkat itu semua di atas sabda-sabda beliau? Bukankah itu semua lebih pantas lagi untuk menjadi sebab terhapusnya amal-amal mereka?” (lihat _adh-Dhau’ al-Munir ‘ala at-Tafsir_, 5/407)
+![[Ibnul Qayyim tentang Mendahulukan Pendapat atas Sunnah#^ibnulqayyim-mendahulukan-pendapat]]
