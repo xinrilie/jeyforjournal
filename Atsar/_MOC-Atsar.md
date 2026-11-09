@@ -17,6 +17,7 @@ Indeks nukilan perkataan sahabat dan ulama yang dicatat di vault.
 - [[Rahasia Hati Terlihat pada Wajah dan Lisan - Utsman bin Affan]] | Atsar yang dinisbatkan kepada Utsman bin Affan tentang rahasia batin yang tampak pada wajah dan lisan
 
 ## Ulama
+- [[Tafsir Ibnu Katsir tentang Ihsan dan Rasa Takut]] | Penjelasan Ibnu Katsir tentang ihsan yang disertai rasa takut kepada Allah
 - [[Pikiran dan Kehendak - Ibnu Taimiyah]] | Keterangan Ibnu Taimiyah tentang pangkal berpikir dan kehendak
 - [[Jawaban Imam Malik tentang Istiwa]] | Perkataan Imam Malik tentang makna istiwa dan kaifiatnya
 

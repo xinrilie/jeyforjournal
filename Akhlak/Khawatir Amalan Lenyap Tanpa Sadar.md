@@ -30,20 +30,20 @@ Perasaan itu muncul dalam diri mereka karena seorang mukmin terkadang amalannya 
 ## Ucapan Hasan al-Bashri
 
 
+![[Hasan al-Bashri tentang Takut Kemunafikan#^hasan-takut-nifak]]
+
 ![[Hasan al-Bashri tentang Takut Kemunafikan#^hasan-riwayat-lengkap]]
 
 ## Demikianlah Karakter Mereka
 
 Allah _ta’ala_ berfirman:
-![[Al Mu'minun; 57-61]]
+![[Al Mu'minun; 57-61#^6caa3c]]
 
-Imam Ibnu Katsir _rahimahullah_ berkata:
+![[Tafsir Ibnu Katsir tentang Ihsan dan Rasa Takut#^ibnukatsir-ihsan-takut]]
 
-> “Bersama dengan kebaikan, keimanan, dan amal saleh yang ada pada diri mereka, mereka senantiasa merasa takut dan khawatir akan hukuman Allah serta makar-Nya kepada mereka. Sebagaimana yang dikatakan oleh Hasan al-Bashri, ‘Seorang mukmin memadukan antara berbuat ihsan (kebaikan) dengan rasa takut. Adapun orang kafir memadukan antara berbuat jelek (dosa) dan rasa aman.’” (lihat _Tafsir al-Qur’an al-’Azhim_, 5/350, cet. Maktabah at-Taufiqiyah)
+Riwayat Aisyah radhiyallahu ‘anha menjelaskan bahwa ayat ini berbicara tentang orang yang beramal saleh, tetapi tetap takut amalnya tidak diterima:
 
-Isma’il bin Ishaq menyebutkan riwayat dengan sanadnya, dari ‘Aisyah _radhiyallahu’anha_, bahwa suatu ketika dia bertanya kepada Rasulullah _shallallahu ‘alaihi wa sallam_ tentang orang-orang yang dimaksud oleh ayat (yang artinya),
-
-> Maka Nabi menjawab, “Mereka itu adalah orang-orang yang rajin menunaikan salat, berpuasa, dan bersedekah. Meskipun demikian, mereka merasa takut apabila amal-amal mereka tidak diterima di sisi-Nya.” (lihat _Syarh Shahih al-Bukhari_ karya Ibnu Baththal, 1/110)
+![[HR. Tirmidzi no. 3175, Ibnu Majah no. 4198 & Ahmad no. 25263 - Amal dan Rasa Takut#^aisyah-amal-takut-diterima]]
 
 Demikianlah keadaan orang-orang yang tauhidnya lurus. Mereka khawatir diri mereka terjerumus dalam hal-hal yang merusak keimanan tanpa mereka sadari. Ibrahim _‘alaihis salam_, seorang Nabi Allah, Ulul Azmi, bapak para Nabi, pemimpin orang-orang yang bertauhid, dan kekasih ar-Rahman, pun menyimpan rasa takut yang sangat besar terhadap kemusyrikan. Allah _ta’ala_ mengisahkan doa yang beliau panjatkan:
 
