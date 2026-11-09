@@ -18,11 +18,7 @@ Ungkapan ini menempatkan tinggal di rumah sebagai cara menjaga diri dari cela ya
 ---
 ## Bergaul itu Sesuai Hajat
 
-Ibnul Qayyim _rahimahullah_ berkata,
-
-> فُضُوْلُ المخَالَطَةِ فِيْهِ خَسَرَاةُ الدُّنْيَا وَالآخِرَةِ وَإِنَّمَا لِلْعَبْدِ أَنْ يَأْخُذَ مِنَ المخَالَطَةِ بِمِقْدَارِ الحَاجَةِ
-> 
-> “Banyak bergaul itu dapat mendatangkan kerugian di dunia dan akhirat. Selaku hamba seharusnya bergaul sesuai kadar hajat saja.” (_Badaai’ Al-Fawaid_, 2:821)
+![[Bergaul Sesuai Kadar Kebutuhan Ibnul Qayyim#^ibnulqayyim-kadar-pergaulan]]
 
 Adapun bergaul ada beberapa bentuk menurut Ibnul Qayyim _rahimahullah_ yaitu:
 
@@ -36,17 +32,9 @@ Adapun bergaul ada beberapa bentuk menurut Ibnul Qayyim _rahimahullah_ yaitu:
 
 Jika memang bisa memberikan manfaat pada orang lain seperti orang berilmu, maka bergaul seperti itulah lebih baik.
 
-Dari Ibnu ‘Umar _radhiyallahu ‘anhuma_, Nabi _shallallahu ‘alaihi wa sallam_ bersabda,
+![[HR. Ibnu Majah no. 4032, Ahmad no. 5022 & Tirmidzi no. 2507#^mukmin-bergaul-sabar]]
 
-> الْمُؤْمِنُ الَّذِى يُخَالِطُ النَّاسَ وَيَصْبِرُ عَلَى أَذَاهُمْ أَعْظَمُ أَجْرًا مِنَ الْمُؤْمِنِ الَّذِى لاَ يُخَالِطُ النَّاسَ وَلاَ يَصْبِرُ عَلَى أَذَاهُمْ
-> 
-> “_Seorang mukmin yang bergaul di tengah masyarakat dan bersabar terhadap gangguan mereka, itu lebih baik dari pada seorang mukmin yang tidak bergaul di tengah masyarakat dan tidak bersabar terhadap gangguan mereka._” (HR. Tirmidzi, no. 2507. Al-Hafizh Abu Thahir mengatakan bahwa hadits ini sahih).
-
-Wahb bin Munabbih _rahimahullah_ berkata,
-
-> الْمُؤْمِنُ يُخَالِطُ لِيَعْلَمَ، وَيَسْكُتُ لِيَسْلَمَ، وَيَتَكَلَّمُ لِيَفْهَمَ، وَيَخْلُو لِيَغْنَمَ
-> 
-> “Orang yang beriman itu bergaul untuk menambah ilmu, memilih untuk diam agar selamat dari dosa, berbicara untuk mendapat pemahaman, dan menyendiri agar mendapat keberuntungan.” (Disebutkan oleh Ibnu Abi Ad-Dunya dalam Al-‘Uzlah dan Al-Infirad)
+![[Bergaul untuk Belajar dan Menyendiri agar Beruntung#^wahb-pergaulan-diam-menyendiri]]
 
 ### Keadaan tiap orang dalam bergaul ada dua
 

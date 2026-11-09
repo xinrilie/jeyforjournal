@@ -19,8 +19,9 @@ Indeks nukilan perkataan sahabat dan ulama yang dicatat di vault.
 
 ## Akhlak dan Persahabatan
 - [[Bahaya Bergaul Menurut Al Fudhail]] | Peringatan Al-Fudhail bin Iyyadh tentang risiko bergaul dalam kebatilan atau membiarkan kemungkaran
+- [[Bergaul untuk Belajar dan Menyendiri agar Beruntung]] | Ucapan Wahb bin Munabbih tentang tujuan bergaul, diam, berbicara, dan menyendiri
 - [[Pergaulan dan Maksiat Menurut Al Ghazali]] | Nukilan Al-Ghazali tentang maksiat yang bertambah karena pergaulan
-- [[Bergaul Sesuai Kadar Kebutuhan - Ibnul Qayyim]] | Nasihat Ibnul Qayyim agar pergaulan tidak melampaui kebutuhan
+- [[Bergaul Sesuai Kadar Kebutuhan Ibnul Qayyim]] | Nasihat Ibnul Qayyim agar pergaulan tidak melampaui kebutuhan
 - [[Thalhah tentang Duduk di Rumah]] | Ucapan Thalhah tentang duduk di rumah sebagai cela yang paling ringan
 - [[Bersahabat dengan Orang Baik]] | Ucapan Malik bin Dinar tentang pengaruh pergaulan
 
