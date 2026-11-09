@@ -1,17 +1,3 @@
----
-title: Ciri-ciri Hati yang Hidup (Lanjutan Kaidah Mengenal Hati)
-tags:
-  - kajian
-  - catatan-kajian
-  - aqidah
-date: 2026-10-02
-pemateri: Ustadz Ahmad Ubaidillah Nasiden
-lokasi: Masjid Al-Amin
-kitab_rujukan: "-"
-seri: Kaidah-Kaidah Mengenal Hati
-bagian_ke: 2
-status: draft
----
 # Catatan Kajian: Ciri-ciri Hati yang Hidup
 
 Lanjutan dari [[Kaidah Mengenal Hati]] (Bagian I-III: lokasi hati, hati sumber perbuatan, hati mudah terbolak-balik).

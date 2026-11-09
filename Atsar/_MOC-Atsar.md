@@ -18,6 +18,8 @@ Indeks nukilan perkataan sahabat dan ulama yang dicatat di vault.
 - [[Jawaban Imam Malik tentang Istiwa]] | Perkataan Imam Malik tentang makna istiwa dan kaifiatnya
 
 ## Akhlak dan Persahabatan
+- [[Bahaya Bergaul Menurut Al Fudhail]] | Peringatan Al-Fudhail bin Iyyadh tentang risiko bergaul dalam kebatilan atau membiarkan kemungkaran
+- [[Thalhah tentang Duduk di Rumah]] | Ucapan Thalhah tentang duduk di rumah sebagai cela yang paling ringan
 - [[Bersahabat dengan Orang Baik]] | Ucapan Malik bin Dinar tentang pengaruh pergaulan
 
 ---

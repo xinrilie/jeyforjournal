@@ -1,18 +1,3 @@
----
-title: Hati yang Sakit dan Cara Mengobatinya
-tags:
-  - kajian
-  - catatan-kajian
-  - aqidah
-  - hati
-date: ""
-pemateri: Ustadz Ahmad Ubaidillah Nasiden
-lokasi: ""
-kitab_rujukan: Ibnul Qayyim, dirangkum dari beberapa kitab
-seri: Kaidah-Kaidah Mengenal Hati
-status: draft
----
-
 # Catatan Kajian: Hati yang Sakit dan Cara Mengobatinya
 
 Lanjutan pembahasan tentang hati dalam [[Kaidah Mengenal Hati]] dan [[Ciri-ciri Hati yang Hidup]]. Kajian kali ini berfokus pada hati yang sakit (*qalbun marid*), dua sumber penyakitnya, tanda-tandanya, dan cara mengobatinya. 

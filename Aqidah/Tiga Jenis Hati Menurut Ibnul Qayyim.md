@@ -1,13 +1,3 @@
----
-title: "Tiga Jenis Hati Menurut Ibnul Qayyim"
-tags: [aqidah, hati, tazkiyatun-nufus]
-date: 2026-10-08
-pemateri: ""
-lokasi: ""
-kitab_rujukan: "Ighatsatul Lahfan min Mashayidis Syaithan, Ibnul Qayyim"
-seri: ""
-status: draft
----
 
 # Tiga Jenis Hati Menurut Ibnul Qayyim
 

@@ -1,25 +1,17 @@
+# Dampak Banyak Bergaul
+
 ## Banyak Bergaul Membuat Hati Mati
 
-Al-Fudhail bin Iyyadh rahimahullah berkata:
-
-ﻣَﻦْ ﺧَﺎﻟَﻂَ ﺍﻟﻨَّﺎﺱَ ﻟَﻢْ ﻳَﺴْﻠَﻢْ ﻭَﻟَﻢْ ﻳَﻨْﺞُ ﻣِﻦْ ﺇِﺣْﺪَﻯ ﺍﺛْﻨَﺘَﻴْﻦِ: ﺇِﻣَّﺎ ﺃَﻥْ ﻳَﺨُﻮﺽَ ﻣَﻌَﻬُﻢْ ﺇِﺫَﺍ ﺧَﺎﺿُﻮﺍ ﻓِﻲ ﺑَﺎﻃِﻞٍ، ﻭَﺇِﻣَّﺎ ﺃَﻥْ ﻳَﺴْﻜُﺖَ ﺇِﺫَﺍ ﺭَﺃَﻯ ﻣُﻨْﻜَﺮًﺍ ﺃَﻭْ ﺳَﻤِﻌَﻪُ ﻣِﻦْ ﺟُﻠَﺴَﺎﺋِﻪِ ﻓَﻼ ﻳُﻐَﻴِّﺮَ ﻓَﻴَﺄْﺛَﻢَ ﻭَﻳُﺸْﺮِﻛَﻬُﻢْ ﻓِﻴﻪِ.
-
-“Siapa saja yang bergaul dengan orang lain (secara berlebihan) maka dia tidak akan selamat dari dua hal; bisa jadi dia akan ikut membicarakan kebathilan bersama mereka, atau dia akan diam saja jika melihat sebuah kemungkaran atau mendengarnya dari teman-teman duduknya, lalu dia tidak berusaha mengubahnya sehingga dia pun ikut berdosa bersama mereka.”
-
-Az-Zuhd karya al-Baihaqy, 130, dan al-Uzlah karya al-Khaththaby, 41
+![[Bahaya Bergaul Menurut Al Fudhail#^alfudhail-bahaya-bergaul]]
 
 [[Perusak Hati Menurut Ulama Salaf|Catatan lain penyebab hati mati]]
 
 ---
 ## Banyak Bergaul, Semakin Banyak Dosa
 
-Thalhah bin ‘Ubaidillah _radhiyallahu ‘anhu_ berkata,
+![[Thalhah tentang Duduk di Rumah#^thalhah-duduk-rumah]]
 
-> إِنَّ أَقَلَّ الْعَيْبِ عَلَى امْرِئٍ أَنْ يَجْلِسَ فِي بَيْتِهِ
-> 
-> “Semakin sering seseorang tinggal di rumahnya (meminimalisir pergaulan), semakin sedikit aibnya.” (Disebutkan oleh Ibnu Abi Ad-Dunya dalam _Al-‘Uzlah wa Al-Infirad_)[1]
-
-Bahasa lainnya, meminimalisir pergaulan akan mengurangi dosa. Artinya, makin sering bergaul, potensi melakukan dosa makin banyak.
+Ungkapan ini menempatkan tinggal di rumah sebagai cara menjaga diri dari cela yang dapat muncul melalui pergaulan.
 
 Imam Al-Ghazali _rahimahullah_ pernah berkata,
 
@@ -60,8 +52,19 @@ Wahb bin Munabbih _rahimahullah_ berkata,
 > 
 > “Orang yang beriman itu bergaul untuk menambah ilmu, memilih untuk diam agar selamat dari dosa, berbicara untuk mendapat pemahaman, dan menyendiri agar mendapat keberuntungan.” (Disebutkan oleh Ibnu Abi Ad-Dunya dalam Al-‘Uzlah dan Al-Infirad)
 
-### **Keadaan tiap orang dalam bergaul ada dua:**
+### Keadaan tiap orang dalam bergaul ada dua
 
 1. Yang bisa memberikan manfaat ukhrawi dan duniawi, silakan ia bergaul karena sebaik-baik manusia adalah yang memberi manfaat pada orang lain.
 2. Yang tidak bisa memberikan manfaat ukhrawi dan duniawi, hendaklah ia bergaul dengan teman yang sifatnya bisa memberikan kebaikan ibaratnya seperti membutuhkan makanan yang jadi kebutuhan darurat, atau membutuhkan obat yang diperlukan jika ada hajat.
+
+---
+
+## Catatan Terkait
+
+- [[Perusak Hati Menurut Ulama Salaf]]: berlebihan dalam bergaul sebagai salah satu perusak hati.
+- [[Penyakit Malas]]: berlebihan dalam makan, tidur, dan bergaul sebagai bentuk *fudhul*.
+- [[Mengapa Hati Sulit Istiqamah]]: dampak terlalu banyak interaksi terhadap hati.
+- [[Tiga Jenis Hati Menurut Ibnul Qayyim]]: pengaruh lingkungan dan teman terhadap keadaan hati.
+- [[Hati yang Sakit dan Cara Mengobatinya]]: pengaruh pergaulan baik dan buruk pada hati.
+- [[Bersahabat dengan Orang Baik]]: pengaruh teman yang baik sebagai sisi positif pergaulan.
 
