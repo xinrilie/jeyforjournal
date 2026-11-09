@@ -5,3 +5,5 @@
 > ^muslim2654
 
 #hati #istiqamah #doa
+
+Doa setema: [[Doa Meminta Istiqamah]] · [[HR. Tirmidzi no. 3522 & HR. Ibnu Majah, no. 3834]]

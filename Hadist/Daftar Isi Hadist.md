@@ -9,10 +9,12 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[Hadits Arba'in ke 5 - Peringatan Bahaya Bid'ah]]
 
 ## Hasan
+- [[HR. Tirmidzi no. 2072 & Ahmad no. 18783]]
+- [[HR. Ahmad no. 13048]]
 - [[Hadist dari Ibrahim At Taimiy]]
 - [[HR. Ibnu Majah no. 3733]]
 - [[HR. Tirmidzi no. 3334]]
-- [[HR. Tirmidzi no. 3522]]
+- [[HR. Tirmidzi no. 3522 & HR. Ibnu Majah, no. 3834]]
 - [[HR. Tirmidzi, no. 2464]]
 - [[HR. Tirmidzi, no. 2616 & Ibnu Majah, no. 3973]]
 - [[Sunan Tirmidzi 2234]]
@@ -21,6 +23,9 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[Nikmat untuk Orang Shalih]]
 
 ## Shahih
+- [[HR. Abu Dawud, no. 3883 & Ibnu Majah, no. 3530 & Ahmad, no. 3615]]
+- [[HR. Ahmad no. 17458]]
+- [[HR. Bukhari no. 6016 & Muslim no. 46]]
 - [[Bersedekahlah Walaupun Setengah Biji Kurma]]
 - [[HR. Bukhari no. 7082 & Muslim no. 2886 - Fitnah]]
 - [[HR. Abu Dawud no. 1052, Tirmidzi no. 500, Nasa-i no. 1369 & Ibnu Majah no. 1125]]
@@ -36,6 +41,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Bukhari no. 1473 & Muslim no. 1035]]
 - [[HR. Bukhari no. 1476 & Muslim no. 1039a]]
 - [[HR. Bukhari no. 2449]]
+- [[HR. Bukhari no. 2486 & Muslim no. 2500]]
 - [[HR. Bukhari no. 2662 & HR. Muslim no. 3000]]
 - [[HR. Bukhari no. 2663 & HR. Muslim no. 3001]]
 - [[HR. Bukhari no. 2808]]
@@ -100,6 +106,8 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 
 ## Catatan lain
 - [[Hadist Tentang Menjaga Ucapan]]
+
+
 
 
 

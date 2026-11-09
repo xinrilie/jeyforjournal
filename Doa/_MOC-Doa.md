@@ -3,7 +3,7 @@
 Index doa & dzikir, dikelompokkan per tema. Lihat [[_MOC-Kajian]] untuk peta kajian lainnya.
 
 ## Ketenangan Hati & Istiqamah
-- [[Doa Meminta Istiqamah]] | doa "ya muqallibal qulub", memohon hati teguh di atas agama, dari kisah Ummu Salamah
+- [[Doa Meminta Istiqamah]] | doa "ya muqallibal qulub" dan doa agar hati diarahkan kepada ketaatan
 - [[Dzikir dan Doa dengan Ya Hayyu Ya Qayyum]] | kumpulan dzikir dengan nama Al-Hayyu Al-Qayyum, termasuk saat dirundung duka
 
 ## Ampunan & Taubat

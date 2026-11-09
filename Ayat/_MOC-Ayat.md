@@ -11,6 +11,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[An-Nisa 44-57]] | Sikap Ahli Kitab yang menyimpang, ancaman bagi pelaku syirik
 - [[An-Nisa 58-70]] | Amanah, ketaatan pada Allah-Rasul-ulil amri, sikap terhadap kemunafikan
 - [[An-Nisa 110-115]] | Istighfar setelah berbuat dosa, dosa ditanggung pelakunya, menuduh orang tak bersalah, karunia Allah kepada Nabi, pembicaraan rahasia yang berpahala (sedekah-ma'ruf-ishlah), ancaman bagi penentang Rasul & pengikut selain jalan mukmin
+- [[Al-An'am 50-73]] | Wahyu, peringatan dan rahmat Allah, ilmu-Nya yang meliputi segala sesuatu, serta ajakan bertauhid dan bertakwa
 - [[Al-An'am 111-129]] | Mukjizat tak membuat beriman kecuali Allah menghendaki, setan manusia & jin musuh nabi, Al-Qur'an sebagai hakim, sembelihan nama Allah, cahaya iman vs gelap, hidayah melapangkan dada
 - [[Al-A'raf 103-171]] | Kisah Musa vs Fir'aun (sihir, tulah, laut terbelah), permintaan berhala, Taurat di Tur, patung anak sapi, nabi akhir zaman dalam Taurat-Injil, pelanggaran hari Sabtu
 - [[Al-Anfal 2-4]] | Sifat mukmin sejati: hati gemetar saat disebut nama Allah, iman bertambah dengan ayat, tawakal, shalat & infak, serta balasannya
@@ -19,6 +20,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Yunus 54-60]] | Penyesalan saat azab terlihat, janji Allah, Al-Qur'an sebagai pelajaran dan penyembuh, serta larangan mengada-adakan halal-haram
 - [[Ibrahim; 35-41]] | Doa Nabi Ibrahim minta dijauhkan dari penyembahan berhala
 - [[Ibrahim 21-23]] | Dialog para pengikut dan pemimpin di akhirat, setan berlepas diri dari pengikutnya, dan balasan orang beriman
+- [[Al-Hijr 1-15]] | Pembukaan surah, penolakan orang kafir terhadap wahyu, penjagaan Al-Qur’an, dan sikap hati orang berdosa
 - [[An-Nahl 36-50]] | Seruan tauhid, kebangkitan, wahyu dan tugas Rasul, peringatan bagi pembuat makar, serta ketundukan makhluk kepada Allah
 - [[An-Nahl 90-100]] | Pokok-pokok akhlak baik, adil, ihsan, tepati janji, setan tak berdaya atas orang bertawakal
 - [[Al-Kahfi 27-31]] | Perintah berpegang pada Al-Qur'an, bersabar bersama ahli dzikir pagi-petang, jangan ikuti yang lalai & menuruti hawa nafsu, pilihan iman-kufur, balasan neraka bagi zalim & surga 'Adn bagi mukmin
@@ -42,6 +44,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Ash-Shaffat 83-113]] | Kisah Ibrahim: hati yang suci, menghancurkan berhala, diselamatkan dari api, ujian menyembelih Ismail, keberkahan atas Ibrahim & Ishaq
 - [[Az-Zumar 10-41]] | Perintah ikhlas & takwa, kabar gembira bagi penjauh thaghut, perumpamaan hujan & hati yang lembut vs membatu, azab pendusta, pembawa kebenaran vs pendusta atas nama Allah, cukupnya Allah, Al-Qur'an untuk seluruh manusia
 - [[Muhammad 7-19]] | Perintah menolong agama Allah, balasan bagi kufur, sikap munafik, tanda kiamat & perintah tauhid-istighfar
+- [[Muhammad 20-38]] | Sikap terhadap perintah, hati yang terkunci, ujian, ketaatan, kehidupan dunia, dan seruan berinfak
 - [[Al-Hujarat 1-5]] | Adab kepada Rasulullah, larangan mendahului & meninggikan suara di hadapan beliau
 - [[Al-Hujarat 6-18]] | Tabayyun berita, ishlah antar mukmin, larangan ghibah/mengolok, kemuliaan karena takwa
 - [[Al-Hadid 1-29]] | Surah lengkap: sifat Allah (Awal-Akhir-Zahir-Batin), iman & infak, cahaya mukmin vs munafik, hati khusyuk, hakikat dunia, takdir musibah, besi & neraca keadilan, rahbaniah
@@ -54,6 +57,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[At-Taubah 111-129]] | Janji surga, taubat, keteguhan, dan kasih sayang Rasul
 - [[Al-Muthaffifin 10-17]] | Pendustaan hari pembalasan, hati tertutup oleh dosa, terhalang dari rahmat Allah, dan azab
 - [[Al-Ma'arij 1-18]] | Kepastian azab hari Kiamat, gambaran dahsyatnya neraka
+- [[Al-Isra 78-85]] | Waktu shalat, tahajud, datangnya kebenaran, Al-Qur'an sebagai penawar, dan pertanyaan tentang roh
 - [[Al-Muddatstsir 1-10]] | Perintah dakwah, ikhlas, dan sabar bagi Nabi
 - [[An-Nazi'at 34-46]] | Balasan bagi yang melampaui batas vs yang menahan hawa nafsu
 - [[Al-A'la]] | Penyucian nama Allah, penciptaan, perbandingan dunia-akhirat

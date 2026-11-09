@@ -1,14 +1,3 @@
----
-title: "Mengapa Hati Sulit Istiqamah di Atas Ketaatan"
-tags: [kajian, catatan-kajian, aqidah, hati, istiqamah]
-date: ""
-pemateri: ""
-lokasi: ""
-kitab_rujukan: ""
-seri: ""
-status: draft
----
-
 # Mengapa Hati Sulit Istiqamah di Atas Ketaatan
 
 > [!quote] Inti Kajian
@@ -18,7 +7,7 @@ status: draft
 
 Setiap hari hati kita dihinggapi fitnah, dan itu yang membuat hati sangat sulit istiqamah kecuali yang diberi taufik oleh Allah. Kajian ini menjawab satu pertanyaan: kenapa hati sulit istiqamah di atas ketaatan? Pemateri menyebut enam sebab, lalu lima perusak hati, lalu cara mengontrol hati supaya mudah istiqamah.
 
-Pemateri dan lokasi belum tercatat di rekaman. Nyambung dengan [[Kaidah Mengenal Hati]] dan [[Ciri-ciri Hati yang Hidup]].
+Catatan ini nyambung dengan [[Kaidah Mengenal Hati]] dan [[Ciri-ciri Hati yang Hidup]].
 
 ## Bagian I: Sebab Hati Sulit Istiqamah
 
@@ -38,13 +27,13 @@ Pemateri memberi contoh zaman sekarang. Seorang pemuda duduk di internet, membuk
 
 Para ulama besar mengakui hal ini.
 
-> [!quote] Sufyan Ats-Tsauri rahimahullah
-> Tidak ada yang lebih berat bagiku untuk diperbaiki daripada niatku, karena niatku suka berubah-ubah. 
-> (Kitab _Jami’ Al ‘Ulum Wa Al Hikam_ I/34. Lihat juga kitab _Tadzkirah As Sami’_ karya Al-Kittani hal. 681).
+![[Niat Sulit Diperbaiki - Sufyan Ats-Tsauri#^sufyan-niat]]
 
 Ada juga seorang salaf yang berkata, terkadang menyampaikan satu hadits saja butuh beberapa kali niat, karena di tengah penyampaian hati bisa berubah, terpukau dengan audiens atau ingin sanjungan.
 
 Doa yang sering dibaca Nabi karena hati mudah berbalik adalah "Ya muqallibal qulub", lihat [[Doa Meminta Istiqamah]].
+
+![[HR. Tirmidzi no. 3522 & HR. Ibnu Majah, no. 3834#^tirmidzi3522]]
 
 ![[HR. Muslim no. 2654#^muslim2654]]
 
@@ -74,8 +63,7 @@ Hasad (sedih melihat orang lebih cantik, lebih kaya, mobilnya lebih bagus), deng
 
 Kalau seseorang terjerumus dalam satu syahwat, hati tertawan oleh syahwat itu. Nafsu yang dimanjakan akan menjalar ke yang lain.
 
-> [!quote] Atsar Abdullah bin Mas'ud #draft
-> “Nyanyian itu bisa membangkitkan kemunafikan sebagaimana air menumbuhkan tanaman.” (Dikutip dalam [Hukum Nyanyian](https://almanhaj.or.id/39803-hukum-nyanyian.html); sumber asal atsar belum dipastikan.)
+![[Nyanyian Menumbuhkan Kemunafikan di Hati - Abdullah bin Masud#^ibn-masud-nyanyian]]
 
 Maksudnya, nafsu yang dimanja menjalar. Kalau kita sering menekan nafsu, hati yang menguasai jiwa. Kalau terbiasa memanjakan, hati yang dikuasai nafsu. Itu sebabnya puasa disunnahkan. Dengan puasa yang benar, bukan hanya menahan makan dan minum tapi juga menundukkan pandangan dan menahan diri dari maksiat, nafsu terlatih untuk dikalahkan hati.
 
@@ -119,13 +107,11 @@ Contohnya orang tidak langsung berzina. Mulanya main mata, nonton, telepon, ngob
 
 Cara menolak fitnah adalah menolaknya sejak awal. Nasihat Ibnul Qayyim rahimahullah:
 
-> [!quote] Ibnul Qayyim rahimahullah
-> Asal muasal dari ilmu teori maupun amal perbuatan yang dilakukan dengan pilihan adalah lintasan-lintasan dan pikiran-pikiran.
+![[Lintasan dan Pikiran sebagai Awal Amal - Ibnul Qayyim#^ibnulqayyim-awal-amal]]
 
 Tahapannya, kalau lintasan itu ditongkrongkan di hati: lintasan, lalu pemikiran, lalu gambaran, lalu keinginan, lalu tekad, lalu perbuatan, lalu kalau berulang menjadi kebiasaan. Maka lintasan harus langsung dibuang dengan istiadzah, jangan dibiarkan jadi pemikiran.
 
-> [!quote] Seorang penyair berkata
-> Seluruh malapetaka dimulai dari pandangan, dan api yang besar dimulai dari percikan api.
+![[Syair Pandangan dan Percikan Api - Dinukil Ibnul Qayyim#^syair-pandangan-percikan-api]]
 
 Kalau melihat lawan jenis langsung tunduk, selesai. Kalau diulang-ulang dilihat, muncul gambaran, penilaian, lalu syahwat bercokol di hati, dan dampaknya bisa puluhan tahun. Pertarungannya sebenarnya cuma di awal: tinggal tundukkan pandangan, istighfar. Di HP pun sama, begitu ada yang lewat jangan dikembalikan atau di-zoom. Pemikiran juga demikian. Kalau ada syubhat lewat, berlindung dari setan dan jangan dipikirkan, karena yang ditongkrongi lama-lama menjadi syubhat, bisa sampai ragu Allah ada atau tidak.
 
@@ -135,23 +121,19 @@ Kalau melihat lawan jenis langsung tunduk, selesai. Kalau diulang-ulang dilihat,
 
 Hati terikat kuat pada makhluk, misalnya cinta buta (bucin), kecanduan, atau bergantung kepada bos ("kalau tidak ada bos saya celaka").
 
-> [!quote] Hadits menggantungkan sesuatu #draft
-> Siapa yang menggantungkan sesuatu, ia akan dibuat bertawakal kepada sesuatu itu.
+![[HR. Tirmidzi no. 2072 & Ahmad no. 18783#^tirmidzi2072]]
 
 Pemateri mengaitkannya dengan jimat.
 
-> [!quote] Hadits tentang jimat #draft
-> Siapa yang menggunakan sesuatu sebagai jimat, maka ia telah berbuat syirik.
+![[HR. Ahmad no. 17458#^ahmad17458]]
 
-> [!quote] Hadits jampi-jampi, jimat, dan pelet #draft
-> Sesungguhnya jampi-jampi, mantra-mantra, jimat-jimat, dan pelet adalah kesyirikan.
+![[HR. Abu Dawud, no. 3883 & Ibnu Majah, no. 3530 & Ahmad, no. 3615#^881e26]]
 
 Dampaknya, orang yang memakai jimat hanya percaya diri kalau jimatnya ada. Contohnya orang berjudi yang merasa kalah karena tidak membawa jimat. Ia merasa yang menjaganya jimat, sehingga lupa kepada Allah. Apalagi kalau menggantungkan hati kepada orang lain: "saya tidak bisa hidup tanpa dia" itu menggantungkan hati pada makhluk. Jadilah hati yang merdeka, hanya bergantung kepada Allah, maka mudah istiqamah.
 
 Pemateri juga menyinggung orang yang meminta-minta ke kuburan, yang hatinya bergantung kepada penghuni kubur. Ada yang beralasan, "kalau minta langsung ke Allah, Allah tidak kenal kamu, harus lewat ring satu, wali fulan." Pemateri memisalkannya dengan ingin bertemu presiden tapi hatinya malah tertuju kepada tangan kanannya. Bantahannya mudah, apakah wali itu kenal kamu? Langsung saja minta kepada Allah.
 
-> [!quote] Firman Allah tentang ilmu-Nya (nomor surah dan ayat tidak disebutkan) #draft
-> Tidak ada satu daun pun yang jatuh, di hutan belantara mana pun, Allah tahu.
+![[Al-An'am 50-73#^al-anam59]]
 
 Apalagi manusia, Allah tahu bahkan lintasan hati.
 
@@ -161,8 +143,7 @@ Terlalu banyak yang dilihat dan didengar membuat hati tidak fokus, karena apa ya
 
 Kurangi interaksi yang terlalu banyak, termasuk dengan teman, kecuali ada urusan dakwah atau maslahat. Teman dekat pun tidak perlu bertemu tiap hari, kalau tidak ada faedahnya hanya buang waktu ngobrol ngalor-ngidul dan hati jadi kacau.
 
-> [!quote] Perkataan yang disebut pemateri
-> Dzikir kepada Allah adalah obat, ingat manusia adalah penyakit.
+![[Zikir Obat Mengingat Manusia Penyakit#^umar-zikir]]
 
 Perbanyak berkhalwat dengan Allah: baca Al-Qur'an, baca buku, baca tafsir, shalat dhuha, shalat malam, dengar kajian lalu dicatat. Istiqamah hati ada di tangan Allah, bukan di tangan fulan.
 
@@ -186,8 +167,7 @@ Pemilik hati kita adalah Allah, bukan kita. Betapa sulit kita mengontrol hati. I
 
 Doa yang sering dibaca Nabi: "Ya muqallibal qulub tsabbit qalbi 'ala dinik" (wahai pembolak-balik hati, teguhkan hatiku di atas agama-Mu). Lihat [[Doa Meminta Istiqamah]].
 
-> [!quote] Doa musharrif (nomor tidak disebutkan) #draft
-> Wahai yang memalingkan hati, palingkan hatiku kepada ketaatan.
+![[HR. Muslim no. 2654#^muslim2654]]
 
 Menurut para ulama, maksudnya dari satu ketaatan ke ketaatan yang lain. Karena kita punya sifat bosan, kita ingin hati berpindah dari satu ketaatan ke ketaatan lain. Hari ini memikirkan tafsir, besok silaturahmi, besok mengurus anak, menyenangkan orang tua, dakwah, urusan masjid, membantu saudara kita di Gaza. Kalau tidak, hati berputar dari satu kelalaian ke kelalaian lain, dari satu perbuatan sia-sia ke yang lain.
 
@@ -265,9 +245,9 @@ Hati sulit istiqamah karena enam sebab: tabiat yang cepat berubah, lintasan yang
 
 ## 📚 Daftar Rujukan Dalil
 
-Sudah di-embed dari vault: [[HR. Ahmad no. 23816 & Al-Hakim no. 3142]], [[HR. Muslim no. 118]], [[HR. Ibnu Majah, no. 88]], [[HR. Muslim no. 2654]], [[HR. Bukhari no. 7391]], [[HR. Muslim no. 2822]], [[HR. Tirmidzi no. 3334]], [[HR. Tirmidzi no. 2305 & Ibnu Majah no. 4193]], [[HR. Al-Hakim & Ath-Thabarani - Iman Usang]], [[HR. Muslim no. 144]], [[Ibrahim 21-23]], [[Al-Muthaffifin 10-17]], [[Al-Hadid 1-29]] (ayat 16), [[Al-Furqan 21-34]] (ayat 30), [[An-Nur 11-26]] (ayat 21).
+Sudah di-embed dari vault: [[HR. Ahmad no. 23816 & Al-Hakim no. 3142]], [[HR. Muslim no. 118]], [[HR. Ibnu Majah, no. 88]], [[HR. Muslim no. 2654]], [[HR. Bukhari no. 7391]], [[HR. Muslim no. 2822]], [[HR. Tirmidzi no. 3334]], [[HR. Tirmidzi no. 2305 & Ibnu Majah no. 4193]], [[HR. Al-Hakim & Ath-Thabarani - Iman Usang]], [[HR. Muslim no. 144]], [[HR. Tirmidzi no. 2072 & Ahmad no. 18783]], [[HR. Ahmad no. 17458]], [[Ibrahim 21-23]], [[Al-Muthaffifin 10-17]], [[Al-Hadid 1-29]] (ayat 16), [[Al-Furqan 21-34]] (ayat 30), [[An-Nur 11-26]] (ayat 21).
 
-Sisanya masih `#draft`: atsar nyanyian (sumber asal belum dipastikan), hadits iman yang lusuh (HadeethEnc memberi label sahih tetapi tidak menyebut penilai), hadits menggantungkan sesuatu, jimat, ruqa/tama'im/tiwalah, istighfar 70 kali, ayat daun jatuh, Yusuf, Al-Muzzammil, tadabbur, Al-Isra, dan doa musharrif.
+Sisanya masih `#draft`: hadits iman yang lusuh (HadeethEnc memberi label sahih tetapi tidak menyebut penilai), istighfar 70 kali, ayat daun jatuh, Yusuf, Al-Muzzammil, tadabbur, Al-Isra, dan doa musharrif.
 
 ## 🔗 Catatan Terkait
 

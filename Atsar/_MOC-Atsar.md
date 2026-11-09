@@ -1,0 +1,22 @@
+# MOC — Atsar
+
+Indeks nukilan perkataan sahabat dan ulama yang dicatat di vault.
+
+## Hati dan Penyucian Jiwa
+- [[Zikir Obat Mengingat Manusia Penyakit]] | Ucapan Umar bin Khattab tentang zikir dan banyak membicarakan manusia
+- [[Hati Raja Anggota Tubuh]] | Perumpamaan hati sebagai raja anggota tubuh dalam nukilan Ibnu Rajab dan atsar Abu Hurairah
+- [[Syair Pandangan dan Percikan Api - Dinukil Ibnul Qayyim]] | Syair tentang bahaya pandangan yang dikutip Ibnul Qayyim
+- [[Lintasan dan Pikiran sebagai Awal Amal - Ibnul Qayyim]] | Perkataan Ibnul Qayyim tentang lintasan dan pikiran sebagai awal ilmu dan amal
+- [[Nyanyian Menumbuhkan Kemunafikan di Hati - Abdullah bin Masud]] | Atsar Abdullah bin Mas’ud tentang pengaruh nyanyian pada hati
+- [[Niat Sulit Diperbaiki - Sufyan Ats-Tsauri]] | Ucapan Sufyan Ats-Tsauri tentang beratnya memperbaiki niat
+- [[Rahasia Hati Terlihat pada Wajah dan Lisan - Utsman bin Affan]] | Atsar yang dinisbatkan kepada Utsman bin Affan tentang rahasia batin yang tampak pada wajah dan lisan
+
+## Ulama
+- [[Pikiran dan Kehendak - Ibnu Taimiyah]] | Keterangan Ibnu Taimiyah tentang pangkal berpikir dan kehendak
+- [[Jawaban Imam Malik tentang Istiwa]] | Perkataan Imam Malik tentang makna istiwa dan kaifiatnya
+
+## Akhlak dan Persahabatan
+- [[Bersahabat dengan Orang Baik]] | Ucapan Malik bin Dinar tentang pengaruh pergaulan
+
+---
+Lihat juga: [[_MOC-Kajian]]
