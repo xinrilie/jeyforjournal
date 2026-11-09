@@ -13,11 +13,7 @@
 
 Ungkapan ini menempatkan tinggal di rumah sebagai cara menjaga diri dari cela yang dapat muncul melalui pergaulan.
 
-Imam Al-Ghazali _rahimahullah_ pernah berkata,
-
-> وَكُلُّ مَنْ خَالَطَ النَّاسَ كَثُرَتْ مَعَاصِيْهِ وَإِنْ كَانَ تَقِيًّا
-> 
-> “Siapa saja yang bergaul dengan manusia, maka akan banyak maksiatnya, walaupun ia termasuk orang bertakwa.” (Dinukil dari _As-Siraaj Al-Muniir Syarh Al-Jaami’ Ash-Shaghiir fii Hadits Al-Basyir An-Nadziir_) 
+![[Pergaulan dan Maksiat Menurut Al Ghazali#^ghazali-pergaulan-maksiat]]
 
 ---
 ## Bergaul itu Sesuai Hajat
