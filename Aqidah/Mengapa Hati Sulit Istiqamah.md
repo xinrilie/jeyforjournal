@@ -206,8 +206,8 @@ Maksudnya, gerakkan hati untuk memahami maksud ayat, tidak usah buru-buru. Kaitk
 
 Shalat malam termasuk yang paling kuat.
 
-> [!quote] QS. Al-Muzzammil (nomor ayat tidak disebutkan) #draft
-> Wahai orang yang berselimut, bangunlah kalian shalat malam.
+![[Al-Muzzammil 1-20#^almuzzammil1]]
+![[Al-Muzzammil 1-20#^almuzzammil2]]
 
 Sebagian ulama menamai surat ini _zadud da'iyah_, bekal seorang dai, karena dai butuh men-charge imannya di malam hari. Besok ia akan menghadapi berbagai fitnah: fitnah dakwah, popularitas, dunia, wanita. Kalau tidak mengisi iman, ia akan terjatuh. Kita pun, dari bangun pagi sampai beraktivitas, banyak fitnah datang dari arah yang tidak kita duga. Cukup bangun malam meski tiga rakaat witir lalu berdoa.
 
@@ -217,15 +217,14 @@ Kalau datang waktunya i'tikaf, usahakan sehari atau dua hari, demi maintenance h
 
 Hadits noda hitam di atas sudah menyebutkan kalau seseorang meninggalkan maksiat dan beristighfar, hatinya putih lagi.
 
-> [!quote] Hadits istighfar Nabi ﷺ #draft
-> Sesungguhnya ada sesuatu yang tidak nyaman di hatiku, dan sungguh aku beristighfar kepada Allah dalam sehari tujuh puluh kali.
+![[HR. Muslim no. 2702, Abu Dawud no. 1515 & Bukhari no. 6307#^muslim2702]]
+![[HR. Muslim no. 2702, Abu Dawud no. 1515 & Bukhari no. 6307#^bukhari6307]]
 
 Kalau hati tiba-tiba terasa tidak nyaman atau menginginkan sesuatu yang tidak jelas dan tidak benar, ucapkan astaghfirullah agar yang tidak baik hilang dari hati.
 
 ### 6. Istiqamah hanya dari Allah
 
-> [!quote] QS. Al-Isra (nomor ayat tidak disebutkan) #draft
-> Kalau bukan karena Kami yang mengokohkan hatimu (wahai Muhammad), tentu kamu telah condong kepada mereka dengan kecondongan yang sedikit.
+![[Al-Isra 73-75#^alisra74]]
 
 Istiqamah datang hanya dari Allah subhanahu wa ta'ala, bahkan bagi Nabi Muhammad ﷺ.
 
@@ -244,9 +243,9 @@ Hati sulit istiqamah karena enam sebab: tabiat yang cepat berubah, lintasan yang
 
 ## 📚 Daftar Rujukan Dalil
 
-Sudah di-embed dari vault: [[HR. Ahmad no. 23816 & Al-Hakim no. 3142]], [[HR. Muslim no. 118]], [[HR. Ibnu Majah, no. 88]], [[HR. Muslim no. 2654]], [[HR. Bukhari no. 7391]], [[HR. Muslim no. 2822]], [[HR. Tirmidzi no. 3334]], [[HR. Tirmidzi no. 2305 & Ibnu Majah no. 4193]], [[HR. Al-Hakim & Ath-Thabarani - Iman Usang]], [[HR. Muslim no. 144]], [[HR. Tirmidzi no. 2072 & Ahmad no. 18783]], [[HR. Ahmad no. 17458]], [[Ibrahim 21-23]], [[Al-Muthaffifin 10-17]], [[Al-Hadid 1-29]] (ayat 16), [[Al-Furqan 21-34]] (ayat 30), [[An-Nur 11-26]] (ayat 21).
+Sudah di-embed dari vault: [[HR. Ahmad no. 23816 & Al-Hakim no. 3142]], [[HR. Muslim no. 118]], [[HR. Ibnu Majah, no. 88]], [[HR. Muslim no. 2654]], [[HR. Bukhari no. 7391]], [[HR. Muslim no. 2822]], [[HR. Tirmidzi no. 3334]], [[HR. Tirmidzi no. 2305 & Ibnu Majah no. 4193]], [[HR. Al-Hakim & Ath-Thabarani - Iman Usang]], [[HR. Muslim no. 144]], [[HR. Tirmidzi no. 2072 & Ahmad no. 18783]], [[HR. Ahmad no. 17458]], [[HR. Muslim no. 2702, Abu Dawud no. 1515 & Bukhari no. 6307]], [[Ibrahim 21-23]], [[Al-Muthaffifin 10-17]], [[Al-Hadid 1-29]] (ayat 16), [[Al-Furqan 21-34]] (ayat 30), [[An-Nur 11-26]] (ayat 21), [[Al-Muzzammil 1-20]] (ayat 1-2), [[Al-Isra 73-75]] (ayat 74).
 
-Sisanya masih `#draft`: hadits iman yang lusuh (HadeethEnc memberi label sahih tetapi tidak menyebut penilai), istighfar 70 kali, ayat daun jatuh, Yusuf, Al-Muzzammil, tadabbur, Al-Isra, dan doa musharrif.
+Sisanya masih `#draft`: hadits iman yang lusuh (HadeethEnc memberi label sahih tetapi tidak menyebut penilai), ayat daun jatuh, Yusuf, tadabbur, dan doa musharrif.
 
 ## 🔗 Catatan Terkait
 

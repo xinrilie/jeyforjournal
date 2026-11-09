@@ -83,6 +83,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Muslim no. 2654]]
 - [[HR. Muslim no. 2664]]
 - [[HR. Muslim no. 2699]]
+- [[HR. Muslim no. 2702, Abu Dawud no. 1515 & Bukhari no. 6307]]
 - [[HR. Muslim no. 2722, HR. An-Nasa'i no. 5458 & HR. Ahmad, no. 19308]]
 - [[HR. Muslim no. 2822]]
 - [[HR. Muslim no. 2965]]

@@ -59,7 +59,9 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[At-Taubah 111-129]] | Janji surga, taubat, keteguhan, dan kasih sayang Rasul
 - [[Al-Muthaffifin 10-17]] | Pendustaan hari pembalasan, hati tertutup oleh dosa, terhalang dari rahmat Allah, dan azab
 - [[Al-Ma'arij 1-18]] | Kepastian azab hari Kiamat, gambaran dahsyatnya neraka
+- [[Al-Isra 73-75]] | Upaya memalingkan Nabi dari wahyu, peneguhan Allah, dan ancaman jika beliau condong
 - [[Al-Isra 78-85]] | Waktu shalat, tahajud, datangnya kebenaran, Al-Qur'an sebagai penawar, dan pertanyaan tentang roh
+- [[Al-Muzzammil 1-20]] | Surah lengkap: qiyamullail dan tilawah, kesabaran, peringatan akhirat, serta keringanan dalam ibadah
 - [[Al-Muddatstsir 1-10]] | Perintah dakwah, ikhlas, dan sabar bagi Nabi
 - [[An-Nazi'at 34-46]] | Balasan bagi yang melampaui batas vs yang menahan hawa nafsu
 - [[Al-A'la]] | Penyucian nama Allah, penciptaan, perbandingan dunia-akhirat
