@@ -17,6 +17,8 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-Anfal 2-4]] | Sifat mukmin sejati: hati gemetar saat disebut nama Allah, iman bertambah dengan ayat, tawakal, shalat & infak, serta balasannya
 - [[Hud 12-24]] | Tuduhan Al-Qur'an dibuat-buat, ancaman bagi pendusta atas nama Allah, kontras penghuni surga
 - [[Hud 100-123]] | Pelajaran dari negeri yang dibinasakan karena zalim, nasihat istiqamah-shalat-sabar
+- [[Yusuf 23-29]] | Godaan terhadap Yusuf, perlindungan Allah, dan terbukanya kebenaran melalui bukti baju gamis
+- [[Yusuf 30-35]] | Gosip dan jamuan istri Al-Aziz, keteguhan Yusuf, doanya, dan keputusan memenjarakannya
 - [[Yunus 54-60]] | Penyesalan saat azab terlihat, janji Allah, Al-Qur'an sebagai pelajaran dan penyembuh, serta larangan mengada-adakan halal-haram
 - [[Ibrahim; 35-41]] | Doa Nabi Ibrahim minta dijauhkan dari penyembahan berhala
 - [[Ibrahim 21-23]] | Dialog para pengikut dan pemimpin di akhirat, setan berlepas diri dari pengikutnya, dan balasan orang beriman

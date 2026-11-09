@@ -175,15 +175,14 @@ Menurut para ulama, maksudnya dari satu ketaatan ke ketaatan yang lain. Karena k
 
 Pertarungan kita cuma klik atau tidak. Kalau tidak mampu menahan jari, jangan lihat. Jangan coba-coba mengobrol dengan lawan jenis sambil tertawa, karena kita lemah.
 
-> [!quote] Kisah Nabi Yusuf alaihis salam (nomor surah dan ayat tidak disebutkan) #draft
-> Allah berfirman, "walaqod hammat bih wa hamma biha", sebagian ulama menafsirkan sang wanita (konon Zulaikha) sudah sangat ingin dan Yusuf pun sudah bergejolak, wajar karena ia seorang lelaki yang melihat wanita cantik jelita. Lalu Allah berfirman, "wastabaqal baba", mereka berlomba menuju pintu, Yusuf ingin lari dari maksiat dan wanita itu ingin menariknya, hingga dipegang baju bagian belakangnya.
+![[Yusuf 23-29#^yusuf24]]
+![[Yusuf 23-29#^yusuf25]]
 
 Yusuf kabur karena ia tahu tidak ada jaminan hati bisa bertahan selamanya. Jangan merasa iman saya kuat, lalu lewat tempat lokalisasi: hari pertama kuat, hari kedua mulai goyang, hari ketiga dan keempat masuk dan tidak keluar-keluar. Mintalah keselamatan (_'afiyah_), kalau bisa jangan sampai kecipratan.
 
 Syahwat itu hitungan detik atau menit. Kalau sudah di puncaknya, kita tidak bisa mengendalikan diri.
 
-> [!quote] Kisah para wanita yang melihat Yusuf (nomor surah dan ayat tidak disebutkan) #draft
-> Mereka sampai memotong tangan mereka sendiri dan tidak sadar, karena syahwat sudah bergejolak.
+![[Yusuf 30-35#^yusuf31]]
 
 Begitu juga syubhat. Jangan coba-coba mendengar syubhat meski merasa sudah nyaman dalam iman dan akidah sudah benar. Para salaf takut kepadanya.
 
