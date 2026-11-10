@@ -9,6 +9,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[Hadits Arba'in ke 5 - Peringatan Bahaya Bid'ah]]
 
 ## Hasan
+- [[HR. Abu Dawud no. 4358 & An-Nasa'i no. 4069 - Abdullah bin Abi Sarh]]
 - [[HR. Tirmidzi no. 2640 & 2641]]
 - [[HR. Ibnu Majah no. 1853]]
 - [[HR. Abu Dawud no. 4833 & Tirmidzi no. 2378]]
@@ -32,6 +33,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Abu Dawud, no. 1289]]
 
 ## Shahih
+- [[HR. Abu Dawud no. 2683 & An-Nasa'i no. 4067 - Baiat Abdullah bin Abi Sarh]]
 - [[HR. Bukhari no. 6452]]
 - [[HR. Tirmidzi, no. 2380]]
 - [[HR. Abu Dawud no. 1398]]

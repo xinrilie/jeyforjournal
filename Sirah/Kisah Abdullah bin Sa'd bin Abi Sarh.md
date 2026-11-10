@@ -1,5 +1,3 @@
-# Kisah Abdullah bin Sa'd bin Abi Sarh
-
 ## Latar Belakang
 
 Nama lengkapnya Abdullah bin Sa'd bin Abi Sarh bin al-Harits, dari Bani 'Amir, bukan Bani Umayyah. Ia saudara sepersusuan Utsman bin Affan radhiyallahu 'anhu. Abdullah masuk Islam cukup awal, ikut hijrah ke Madinah, dan menjadi salah seorang penulis wahyu bagi Nabi ﷺ.
@@ -8,13 +6,13 @@ Nama lengkapnya Abdullah bin Sa'd bin Abi Sarh bin al-Harits, dari Bani 'Amir, b
 
 Abdullah kemudian murtad dan meninggalkan Madinah menuju Makkah, lalu bergabung dengan kaum musyrik. Pada hari Fathu Makkah, Nabi ﷺ memerintahkan agar ia dibunuh. Utsman bin Affan radhiyallahu 'anhu menyembunyikannya di rumah dan kemudian membawanya untuk berbaiat kepada Rasulullah ﷺ.
 
-> [!quote] HR. An-Nasa'i no. 4067 & Abu Dawud no. 2683 #draft
-> Dari Sa'd bin Abi Waqqash: Pada hari Fathu Makkah, Rasulullah ﷺ memberi jaminan keamanan kepada semua orang kecuali empat orang, termasuk Ibnu Abi Sarh. Ia bersembunyi di rumah Utsman bin Affan. Ketika Rasulullah ﷺ mengajak orang-orang berbaiat, Utsman membawanya dan mendudukkannya di hadapan beliau, lalu berkata, “Wahai Nabi Allah, terimalah baiat Abdullah.” Beliau mengangkat kepala dan menatapnya tiga kali. Setelah tiga kali menolak, beliau menerima baiatnya. Kemudian beliau berpaling kepada para sahabat dan bersabda, “Tidakkah ada di antara kalian orang cerdas yang, ketika melihatku tidak kunjung menerima baiatnya, bangkit dan membunuhnya?” Mereka menjawab, “Wahai Rasulullah, kami tidak tahu apa yang ada di benak Anda. Mengapa Anda tidak memberi isyarat dengan mata?” Beliau bersabda, “Tidak pantas bagi seorang nabi memiliki mata yang berkhianat.” (HR. An-Nasa'i no. 4067 dan Abu Dawud no. 2683; dinilai sahih oleh Al-Albani dalam *Shahih An-Nasa'i*.)
-> ^nasai4067
+Riwayat ini menceritakan Utsman bin Affan membawa Abdullah untuk berbaiat setelah ia bersembunyi di rumahnya:
 
-> [!quote] HR. An-Nasa'i no. 4069 & Abu Dawud no. 4358 #draft
-> Dari Ibnu Abbas: Abdullah bin Sa'd bin Abi Sarh dahulu menulis wahyu untuk Rasulullah ﷺ. Setan membuatnya tergelincir hingga ia bergabung dengan orang-orang kafir. Rasulullah ﷺ memerintahkan agar ia dibunuh pada hari penaklukan Makkah, tetapi Utsman bin Affan meminta perlindungan untuknya, lalu Rasulullah ﷺ memberinya perlindungan. (HR. An-Nasa'i no. 4069 dan Abu Dawud no. 4358; dinilai hasan oleh Al-Albani dalam *Shahih An-Nasa'i*.)
-> ^nasai4069
+![[HR. Abu Dawud no. 2683 & An-Nasa'i no. 4067 - Baiat Abdullah bin Abi Sarh#^nasai4067]]
+
+Riwayat Ibnu Abbas menyebut Abdullah pernah menulis untuk Rasulullah ﷺ, kemudian kembali mendapat perlindungan pada hari Fathu Makkah:
+
+![[HR. Abu Dawud no. 4358 & An-Nasa'i no. 4069 - Abdullah bin Abi Sarh#^nasai4069]]
 
 Setelah Abdullah kembali kepada Islam, Rasulullah ﷺ menerima baiatnya. Dalam riwayat dari Amr bin al-Ash, beliau menerangkan bahwa Islam menghapus dosa yang telah lalu:
 
