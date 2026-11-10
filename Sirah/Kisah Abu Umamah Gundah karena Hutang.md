@@ -14,10 +14,9 @@ Riwayat Anas bin Malik juga memuat permohonan perlindungan dari lilitan utang da
 
 *Al-hamm* berkaitan dengan kegundahan terhadap sesuatu yang belum terjadi, sedangkan *al-hazan* adalah kesedihan atas sesuatu yang telah berlalu. Doa ini mengajarkan seorang Muslim untuk memohon perlindungan Allah dari keduanya, sekaligus mensyukuri nikmat yang dimiliki saat ini.
 
-> [!quote] HR. Ahmad, 3:117 #draft
-> عَجِبْتُ لِلْمُؤْمِنِ، إِنَّ اللَّهَ لَا يَقْضِي لِلْمُؤْمِنِ قَضَاءً إِلَّا كَانَ خَيْرًا لَهُ
->
-> “Aku takjub terhadap keadaan seorang mukmin. Allah tidak menetapkan suatu ketetapan baginya melainkan itu baik baginya.”
+Anas bin Malik meriwayatkan bahwa Rasulullah ﷺ takjub terhadap kebaikan yang ada dalam ketetapan Allah bagi seorang mukmin:
+
+![[HR. Ahmad no. 12906 - Kebaikan dalam Ketetapan Allah bagi Mukmin#^ahmad12906]]
 
 > [!quote] HR. At-Tirmidzi #draft
 > مَنْ أَصْبَحَ مِنْكُمْ آمِنًا فِي سِرْبِهِ، مُعَافًى فِي جَسَدِهِ، عِنْدَهُ قُوتُ يَوْمِهِ، فَكَأَنَّمَا حِيزَتْ لَهُ الدُّنْيَا

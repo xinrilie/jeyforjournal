@@ -34,6 +34,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Abu Dawud, no. 1289]]
 
 ## Shahih
+- [[HR. Ahmad no. 12906 - Kebaikan dalam Ketetapan Allah bagi Mukmin]]
 - [[HR. Abu Dawud no. 2683 & An-Nasa'i no. 4067 - Baiat Abdullah bin Abi Sarh]]
 - [[HR. Bukhari no. 6452]]
 - [[HR. Tirmidzi, no. 2380]]
