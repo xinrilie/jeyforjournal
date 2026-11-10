@@ -25,6 +25,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Ibrahim 21-23]] | Dialog para pengikut dan pemimpin di akhirat, setan berlepas diri dari pengikutnya, dan balasan orang beriman
 - [[Al-Hijr 1-15]] | Pembukaan surah, penolakan orang kafir terhadap wahyu, penjagaan Al-Qur’an, dan sikap hati orang berdosa
 - [[An-Nahl 36-50]] | Seruan tauhid, kebangkitan, wahyu dan tugas Rasul, peringatan bagi pembuat makar, serta ketundukan makhluk kepada Allah
+- [[An-Nahl 65-81]] | Tanda kekuasaan Allah pada hujan, susu, buah, lebah, kehidupan dan kematian; rezeki, perumpamaan tauhid, hari kiamat, serta nikmat tempat tinggal dan perlindungan
 - [[An-Nahl 90-100]] | Pokok-pokok akhlak baik, adil, ihsan, tepati janji, setan tak berdaya atas orang bertawakal
 - [[Al-Kahfi 27-31]] | Perintah berpegang pada Al-Qur'an, bersabar bersama ahli dzikir pagi-petang, jangan ikuti yang lalai & menuruti hawa nafsu, pilihan iman-kufur, balasan neraka bagi zalim & surga 'Adn bagi mukmin
 - [[Maryam 51-65]] | Keteladanan para nabi, menjaga shalat, taubat, janji surga, dan keteguhan beribadah

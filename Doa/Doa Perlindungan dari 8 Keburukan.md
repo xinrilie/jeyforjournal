@@ -1,27 +1,17 @@
-# Doa Perlindungan dari 8 Keburukan
-
 > *"Allahumma inni a'udzu bika minal 'ajzi, wal kasali, wal jubni, wal harami, wal bukhli, wa a'udzu bika min 'adzabil qabri, wa a'udzu bika min fitnatil mahya wal mamat."*
-
 
 ## Redaksi Doa dan Sumber
 
 
-> [!NOTE]
-> اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْعَجْزِ، وَالْكَسَلِ، وَالْجُبْنِ، وَالْهَرَمِ، وَالْبُخْلِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ
-> 
-> **Allahumma inni a'udzu bika minal 'ajzi, wal kasali, wal jubni, wal harami, wal bukhli, wa a'udzu bika min 'adzabil qabri, wa a'udzu bika min fitnatil mahya wal mamat.**
-> 
-> *"Ya Allah, aku berlindung kepada-Mu dari kelemahan, sifat malas, sifat pengecut, kepikunan di usia senja, dan kekikiran. Aku juga berlindung kepada-Mu dari siksa kubur, serta dari fitnah kehidupan dan kematian."* 
-> 
-> **Tambahan dalam riwayat lain:**
-> 
-> وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ
-> 
-> *"...dan dari lilitan utang serta tekanan/penindasan orang lain."* ^71f52a
+Rasulullah ﷺ memohon perlindungan dari kelemahan, kemalasan, sifat buruk, azab kubur, dan fitnah kehidupan serta kematian:
+
+![[HR. Bukhari no. 6367 & Muslim no. 2706#^muslim2706a]]
+
+**Bacaan latin:** *Allahumma inni a'udzu bika minal 'ajzi, wal kasali, wal jubni, wal harami, wal bukhli, wa a'udzu bika min 'adzabil qabri, wa a'udzu bika min fitnatil mahya wal mamat.*
 
 **Sumber:**
 - **Riyadhus Shalihin**, karya Imam An-Nawawi rahimahullah, Kitab Ad-Da'awat (Kitab 16: Kumpulan Doa), **Bab 250** (Keutamaan Doa), **Hadits no. 1474**.
-- **Muttafaqun 'alaih**: HR. **Bukhari no. 6367** dan **Muslim no. 2706**, dari Anas bin Malik radhiyallahu 'anhu.
+- Riwayat dari Anas bin Malik radhiyallahu 'anhu: HR. **Bukhari no. 6367** dan **Muslim no. 2706a**. Lafaznya berbeda pada sebagian redaksi; lihat masing-masing matan pada catatan hadis.
 - Riwayat pendukung tentang seringnya Rasulullah ﷺ membaca doa ini: **HR. Bukhari no. 6363**.
 
 ### Perlindungan dari Kegelisahan dan Beban Utang
@@ -112,7 +102,7 @@ Menariknya, doa ini menghubungkan urusan dunia (semangat, harta, keberanian) den
 | No. | Item                                     | Sumber                                                                                            |
 | --- | ---------------------------------------- | ------------------------------------------------------------------------------------------------- |
 | 1   | Teks & sanad doa                         | Riyadhus Shalihin, Kitab Ad-Da'awat, Bab 250, Hadits no. 1474                                     |
-| 2   | Status hadits                            | Muttafaqun 'alaih: HR. Bukhari no. 6367, Muslim no. 2706, dari Anas bin Malik radhiyallahu 'anhu |
+| 2   | Redaksi dan riwayat                      | HR. Bukhari no. 6367 dan Muslim no. 2706a, dari Anas bin Malik radhiyallahu 'anhu; lafaz dicatat terpisah sesuai redaksinya |
 | 3   | Keseringan Nabi ﷺ membaca doa ini        | HR. Bukhari no. 6363                                                                              |
 | 4   | Dalil celaan atas sifat 'ajz             | QS. An-Nahl [16]: 75                                                                              |
 | 5   | Dalil celaan atas sifat kasal (malas)    | QS. At-Taubah [9]: 54                                                                             |
