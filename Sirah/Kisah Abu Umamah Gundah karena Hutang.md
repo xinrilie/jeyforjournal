@@ -6,7 +6,7 @@ Abu Sa'id al-Khudri radhiyallahu 'anhu meriwayatkan bahwa Rasulullah ﷺ melihat
 
 Riwayat Anas bin Malik juga memuat permohonan perlindungan dari lilitan utang dan tekanan manusia:
 
-![[Doa Perlindungan dari 8 Keburukan#^71f52a]]
+![[HR. Bukhari no. 6369#^bukhari6369]]
 
 ## Kandungan Doa
 

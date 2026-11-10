@@ -24,15 +24,11 @@ Dalam riwayat lain dari Anas bin Malik, Nabi ﷺ juga berlindung dari rasa gelis
 
 **_Al-‘ajz_**: kelemahan di mana seorang hamba tidak bisa melakukan kebaikan karena ketidakmampuan dan tidak adanya kekuatan. Nabi shallallahu ‘alaihi wa sallam meminta perlindungan dari hal ini karena sifat _‘ajz_ akan menghalangi seseorang dalam menunaikan kewajiban agama atau perkara dunia. Allah _Ta’ala_ telah mencela orang yang _‘aajiz_ (lemah) dalam kitabnya,
 
-> ضَرَبَ اللَّهُ مَثَلًا عَبْدًا مَمْلُوكًا لَا يَقْدِرُ عَلَىٰ شَيْء
-> 
-> “_Allah membuat perumpamaan dengan seorang hamba sahaya yang dimiliki yang tidak dapat bertindak terhadap sesuatu pun_.” (QS. An-Nahl: 75)
+![[An-Nahl 65-81#^annahl75]]
 
 **_Al-kasl_**: kemalasan di mana seorang hamba tidak bisa melakukan kebaikan padahal dalam keadaan punya kemampuan. Sifat ini adalah sifat tercela karena menjadikannya berat pada sesuatu yang seharusnya tidak sulit ia kerjakan, akhirnya ia tidak punya semangat melakukan kebaikan. Dari sifat al-kasl, seseorang akhirnya melalaikan hal-hal yang bermanfaat terkait dunia dan akhiratnya. Allah _Ta’ala_ telah mencela orang-orang munafik dengan sifat malasnya,
 
-> وَلَا يَأْتُونَ الصَّلَاةَ إِلَّا وَهُمْ كُسَالَىٰ
-> 
-> “_Dan mereka tidak mengerjakan shalat, melainkan dengan malas_.” (QS. At-Taubah: 54)
+![[At-Taubah 38-59#^attaubah54]]
 
 **_Al-bukhl_**: pelit, di mana menghalangi seseorang dari berinfak terkait dengan kewajiban harta, seperti zakat, nafkah untuk keluarga, sampai pada melayani tamu. Ada juga terkait dengan kewajiban berupa ucapan seperti perintah bershalawat kepada Nabi _shallallahu ‘alaihi wa sallam_ dan perintah menjawab salam.
 
