@@ -1,31 +1,39 @@
-Kisah ini bermula ketika Aisyah menyertai Rasulullah dalam ==perang Muraisi’==, namun kehilangan kalungnya saat perjalanan menuju Madinah pasca peperangan.
+## Aisyah tertinggal dari rombongan di Muraisi‘
 
-Dalam perjalanan pulang itu, mereka beristirahat di sebuah tempat. Saat itu ‘Aisyah Radhiyallahu anha keluar dari sekedupnya (semacam tandu yang berada di atas punggung unta) untuk suatu keperluan. Ketika kembali ke sekedupnya, beliau kehilangan kalung, akhirnya beliau Radhiyallahu anha keluar lagi untuk mencarinya. Saat kembali untuk yang kedua kali inilah, beliau kehilangan rombongan, karena Rasûlullâh Shallallahu ‘alaihi wa sallam telah memerintahkan pasukan beliau berangkat. Para sahabat yang menaikkan sekedup itu ke punggung unta tidak menyadari bahwa ‘Aisyah Radhiyallahu anha tidak ada di dalamnya karena dia masih ringan.
+Dalam perjalanan pulang dari perang Muraisi‘, rombongan Rasulullah ﷺ berhenti untuk beristirahat. Aisyah radhiyallahu ‘anha keluar dari sekedupnya untuk suatu keperluan. Saat kembali, ia menyadari kalungnya hilang lalu pergi mencarinya.
 
-Beliau Radhiyallahu anha tentu gelisah karena ditinggal rombongan, namun beliau tidak kehilangan akal. Beliau tetap menunggu di tempat semula, dengan harapan rombongan Rasûlullâh Shallallahu ‘alaihi wa sallam segera menyadari ketiadaannya dan kembali mencarinya di tempat mereka istirahat. Akan tetapi yang ditunggu tidak kunjung datang, sampai akhirnya salah sahabat Rasûlullâh Shallallahu ‘alaihi wa sallam yang bernama ==Shafwân bin al-Mu’atthal as-Sulami== lewat di tempat itu dan mengenali ‘Aisyah Radhiyallahu anha , karena Shafwân z pernah melihat beliau Radhiyallahu anha saat sebelum hijab diwajibkan. Shafwân kemudian membantu beliau Radhiyallahu anha . Shafwân menidurkan untanya agar ‘Aisyah Radhiyallahu anha bisa naik unta sementara Shafwân menuntunnya sampai ke Madinah. Sejak bertemu dan selama perjalanan, Shafwân z tidak pernah mengucapkan kalimat apapun kepada ‘Aisyah Radhiyallahu anha , selain ucapan _Innalillah wa Inna Ilaihi Raji’un_ karena kaget saat mengetahui ‘Aisyah Radhiyallahu anha tertinggal.
+Ketika Aisyah kembali, rombongan sudah berangkat. Para sahabat yang mengangkat sekedup ke atas unta tidak menyadari bahwa Aisyah tidak ada di dalamnya karena tubuhnya ringan. Ia menunggu di tempat rombongan beristirahat, berharap mereka menyadari kepergiannya dan kembali.
 
-Peristiwa ini dimanfaatkan oleh kaum munafik. Mereka membubuhi kisah ini dengan berbagai cerita bohong. Diantara yang sangat berantusias menyebarkan cerita bohong dan keji itu adalah ==Abdullah bin Ubay Ibnu Salul==. Cerita bohong itu menyebar dengan cepat, dari mulut ke mulut, sehingga ada beberapa sahabat yang terfitnah dan tanpa disadari ikut andil dalam menyebarkan berita ini. Mereka adalah ==Misthah bin Utsâtsah (sepupu Abu Bakr ash-Shiddiq Radhiyallahu anhu ), Hassân bin Tsâbit dan Hamnah bintu Jahsy Radhiyallahu anhum.==
+Shafwan bin al-Mu‘aththal as-Sulami radhiyallahu ‘anhu kemudian melewati tempat itu dan mengenali Aisyah karena pernah melihatnya sebelum hijab diwajibkan. Ia mendudukkan untanya agar Aisyah dapat naik, lalu menuntun unta itu hingga menyusul rombongan. Selama perjalanan, Shafwan tidak berbicara selain mengucapkan, “Inna lillahi wa inna ilaihi raji‘un,” ketika melihat Aisyah.
 
-Rasûlullâh Shallallahu ‘alaihi wa sallam sedih dengan berita yang tersebar, bukan karena meragukan kesetiaan istri beliau. Beliau percaya Aisyah Radhiyallahu anhu dan Shafwân Radhiyallahu anhu tidak seperti yang digunjingkan. Berita yang sangat menyakiti hati Rasûlullâh Shallallahu ‘alaihi wa sallam ini memantik kemarahan para sahabat dan hampir saja menyulut pertikaian diantara kaum Muslimin.
+## Berita bohong menyebar
 
-Sebagai respon dari berita buruk ini, ==Sa’ad bin Mu’âdz== Radhiyallahu anhu menyatakan kesiapannya untuk membunuh kaum Aus yang terlibat dalam penyebaran berita dusta ini, sementara Sa’ad bin Ubâdah Radhiyallahu anhu tidak setuju dengan sikap Sa’ad bin Mu’adz ini, karena diantara yang tertuduh terlibat dalam penyebaran berita ini berasal dari kaum Sa’ad bin Ubâdah Radhiyallahu anhu . Hampir saja kekacauan yang diinginkan kaum munafik menjadi nyata, namun dengan petunjuk dari Allâh Azza wa Jalla , Rasûlullâh Shallallahu ‘alaihi wa sallam tampil menyelesaikan permasalahan ini dan berhasil meredam api kemarahan. Sehingga kaum munafik harus menelan pil pahit kegagalan untuk kesekian kalinya.
+Kaum munafik memanfaatkan peristiwa itu untuk menyebarkan tuduhan dusta. Abdullah bin Ubay bin Salul termasuk orang yang paling bersemangat menyebarkannya. Berita tersebut menyebar dari mulut ke mulut, dan beberapa sahabat ikut terlibat: Misthah bin Utsatsah, sepupu Abu Bakar ash-Shiddiq radhiyallahu ‘anhu; Hassan bin Tsabit; dan Hamnah binti Jahsy radhiyallahu ‘anhum.
 
-# Aisyah Radhiyallahu anha Sakit
+Rasulullah ﷺ bersedih mendengar berita itu, tetapi tidak meragukan kesetiaan Aisyah dan Shafwan. Para sahabat marah, dan keadaan hampir memicu pertikaian di antara kaum Muslimin.
 
-Awalnya, Aisyah Radhiyallahu anha tidak tahu kalau banyak orang yang sedang menggunjing beliau. Beliau menyadari hal itu, ketika jatuh sakit dan meminta ijin kepada Rasûlullâh Shallallahu ‘alaihi wa sallam untuk tinggal sementara waktu di rumah orang tua beliau yaitu Abu Bakar Radhiyallahu anhu. Betapa sakit hati beliau Radhiyallahu anha mendengarnya. Sejak saat itu, beliau susah bahkan tidak bisa tidur. Beliau berharap dan memohon agar Allâh Azza wa Jalla memberitahukan kepada nabi-Nya melalui mimpi prihal permasalahan yang sedang dipergunjingkan halayak ramai. Beliau merasa tidak pantas menjadi penyebab turunnya wahyu. Oleh karenanya beliau berharap ada pemberitahuan lewat mimpi kepada nabi-Nya.
+Sa‘d bin Mu‘adz radhiyallahu ‘anhu menyatakan kesiapannya untuk membunuh orang-orang Aus yang terlibat dalam penyebaran berita itu. Sa‘d bin Ubadah radhiyallahu ‘anhu tidak menyetujui sikap tersebut karena sebagian orang yang tertuduh berasal dari kaumnya. Rasulullah ﷺ kemudian menenangkan mereka hingga pertikaian mereda dan rencana kaum munafik gagal.
 
-# Peringatan dari Atas Langit
-Sebulan penuh, ‘Aisyah Radhiyallahu anha merasakan kepedihan dan juga Rasûlullâh Shallallahu ‘alaihi wa sallam akibat ulah orang-orang munafik ini. Sampai akhirnya, Allâh Azza wa Jalla menurunkan sepuluh ayat al- Quran prihal berita dusta ini. Allâh Subhanahu wa Ta’ala berfirman :
+## Aisyah jatuh sakit
+
+Awalnya Aisyah radhiyallahu ‘anha tidak mengetahui bahwa banyak orang membicarakannya. Ia baru menyadarinya saat jatuh sakit dan meminta izin kepada Rasulullah ﷺ untuk tinggal sementara di rumah orang tuanya, Abu Bakar radhiyallahu ‘anhu.
+
+Berita itu sangat menyakitkan. Aisyah sulit tidur dan berharap Allah memberi tahu Nabi ﷺ melalui mimpi. Ia merasa tidak pantas menjadi sebab turunnya wahyu.
+
+## Turunnya ayat pembebasan Aisyah
+
+Selama sebulan, Aisyah dan Rasulullah ﷺ merasakan kepedihan akibat berita dusta itu. Allah kemudian menurunkan ayat-ayat tentang peristiwa tersebut:
+
 ![[An-Nur 11-26#Berita bohong dan tuduhan terhadap Ummul Mukminin]]
 
-Dengan turunnya ayat ini, maka permasalahan ini pun menjadi jelas. Rasûlullâh Shallallahu ‘alaihi wa sallam dan Ummul Mukminin ‘Aisyah Radhiyallahu anha merasa lega. Begitu juga yang dirasakan oleh kaum Muslimin, namun mereka merasa berang dengan orang-orang yang ikut andil dalam mencoreng nama baik ummul Mukminin. Abu Bakar as-shiddiq Radhiyallahu anhu tersulut emosinya ketika tahu bahwa ==Misthah bin Utsâtsah==, sepupu beliau Radhiyallahu anhu yang selama ini dibantu ekonominya ternyata ikut andil dalam menyebarkan berita yang telah melukai hati Rasûlullâh Shallallahu ‘alaihi wa sallam dan seluruh kaum Muslimin ini. Bahkan sampai beliau Radhiyallahu anhu bersumpah untuk tidak akan membantunya lagi.  
+Dengan turunnya ayat-ayat itu, perkara menjadi jelas dan Aisyah serta kaum Muslimin merasa lega. Abu Bakar ash-Shiddiq radhiyallahu ‘anhu marah ketika mengetahui Misthah bin Utsatsah, sepupunya yang selama ini ia bantu secara ekonomi, ikut menyebarkan berita tersebut. Abu Bakar bersumpah tidak akan membantunya lagi. Kemudian turun firman Allah:
 
-Lalu turunlah firman Allâh Azza wa Jalla :
 ![[An-Nur 11-26#^nur22]]
-Akhirnya Abu Bakar Radhiyallahu anhu membantu Misthah kembali karena mengharap ampunan dari Allâh Azza wa Jalla.
 
-Dalam ayat-ayat di atas, Allâh Azza wa Jalla mencela mereka yang terperangkap dalam jebakan orang-orang munafik dan memuji kaum Mukminin yang tidak termakan isu ini dan menyikapinya dengan bijak sembari menyakini kedustaan berita ini. Diantara yang tersanjung dengan ayat ini adalah ==Abu Ayyub al-Anshari== Radhiyallahu anhu . Imam Bukhari rahimahullah meriwayatkan sebuah hadits yang memberitakan bahwa salah shahabat Rasûlullâh dari kaum Anshar saat mendengar berita ini, beliau Radhiyallahu anhu mengatakan:
+Abu Bakar kembali membantu Misthah karena mengharap ampunan Allah.
+
+Ayat-ayat tersebut mencela orang yang termakan berita bohong dan memuji kaum mukminin yang berbaik sangka serta menolak tuduhan itu. Di antara mereka adalah Abu Ayyub al-Anshari radhiyallahu ‘anhu. Ketika mendengar berita tersebut, seorang sahabat Anshar berkata:
+
 ![[HR. Bukhari no. 7370#^1af747]]
-Ibnu Hajar rahimahullah menjelaskan bahwa orang ini adalah Abu Ayyub Radhiyallahu anhu .
 
-Setelah perkara ini menjadi jelas, Rasûlullâh Shallallahu ‘alaihi wa sallam kemudian menuntaskannya dengan memberikan sanksi kepada mereka yang terlibat.
+Ibnu Hajar rahimahullah menjelaskan bahwa sahabat yang dimaksud adalah Abu Ayyub al-Anshari. Setelah perkara itu jelas, Rasulullah ﷺ menjatuhkan sanksi kepada orang-orang yang terlibat.

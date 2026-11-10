@@ -61,6 +61,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[At-Taubah 111-129]] | Janji surga, taubat, keteguhan, dan kasih sayang Rasul
 - [[Al-Muthaffifin 10-17]] | Pendustaan hari pembalasan, hati tertutup oleh dosa, terhalang dari rahmat Allah, dan azab
 - [[Al-Infithar 1-19]] | Surah lengkap: peristiwa hari pembalasan, pencatatan amal, dan balasan bagi orang berbakti serta durhaka
+- [[At-Takwir 1-29]] | Surah lengkap: tanda-tanda Kiamat, catatan amal, kemuliaan Jibril, dan Al-Qur'an sebagai peringatan
 - [[An-Naba 1-40]] | Surah lengkap: tanda kekuasaan Allah, hari Keputusan, balasan neraka dan kenikmatan bagi orang bertakwa
 - [[Al-Ma'arij 1-18]] | Kepastian azab hari Kiamat, gambaran dahsyatnya neraka
 - [[Al-Isra 23-41]] | Perintah tauhid dan berbakti kepada orang tua, hak kerabat, anak yatim, keadilan, serta larangan zina, pembunuhan, boros, dan sombong

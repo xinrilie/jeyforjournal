@@ -30,10 +30,7 @@ Pemahaman ini juga dipegang oleh para sahabat dan tabi'in, seperti dialog beriku
 
 Imam Al-Muzani menjelaskan, penduduk surga tetap beramal dengan kehendak mereka sendiri, tapi kehendak itu tidak keluar dari masyiah (kehendak) Allah yang sudah terlaksana, yaitu kehendak kauniyyah dan syar'iyyah. Maksudnya, itu sudah jadi ketetapan Allah dan Allah cintai ketika mereka masuk surga. Masuk surga tadi atas kuasa dan kehendak Allah, sebagaimana disebutkan dalam ayat:
 
-> [!quote] QS. At-Takwir 81:29
-> وَمَا تَشَاۤءُوْنَ اِلَّآ اَنْ يَّشَاۤءَ اللّٰهُ رَبُّ الْعٰلَمِيْنَ
->
-> "Dan kamu tidak dapat menghendaki (menempuh jalan itu) kecuali apabila dikehendaki Allah, Tuhan seluruh alam."
+![[At-Takwir 1-29#^attakwir29]]
 
 Syaikh Muhammad bin 'Umar Salim Bazmul hafizhahullah, mengomentari ucapan Imam Al-Muzani di atas, menjelaskan: adapun penduduk surga, merekalah yang beramal dengan ketaatan kepada Allah. Yang dimaksud Imam Al-Muzani, amalan penduduk surga dilakukan atas kehendak mereka sendiri. Namun kehendak mereka tidak keluar dari kehendak Allah, tidak keluar pula dari ilmu Allah, tidak keluar pula dari catatan takdir pada Lauhul Mahfuzh, tidak keluar pula dari kitab yang telah Allah catat lima puluh ribu tahun sebelum penciptaan makhluk (Iidhah Syarh As-Sunnah li Al-Muzani, hlm. 51).
 
