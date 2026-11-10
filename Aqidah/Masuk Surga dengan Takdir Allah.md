@@ -1,20 +1,14 @@
-# Masuk Surga dengan Takdir Allah
-
 Catatan dari artikel Rumaysho.com, membahas penjelasan Imam Al-Muzani dalam kitab Syarhus Sunnah tentang kaitan takdir dengan masuknya seseorang ke surga atau neraka.
 
-> [!quote] Imam Al-Muzani rahimahullah (Syarhus Sunnah)
-> ثُمَّ خَلَقَ لِلْجَنَّةِ مِنْ ذُرِّيَّتِهِ أَهْلًا فَهُمْ بِأَعْمَالِهَا بِمَشِيْئَتِهِ عَامِلُوْنَ وَبِقُدْرَتِهِ وَبِإِرَادَتِهِ يَنْفُذُوْنَ
->
-> "Kemudian Allah menciptakan penghuni surga dari keturunan Adam. Orang-orang tersebut adalah para pelaku amalan-amalan mereka sesuai kehendak-Nya. Mereka melaksanakan sesuai dengan kekuasaan dan kehendak-Nya."
+Imam Al-Muzani menjelaskan bahwa penghuni surga beramal atas kehendak dan kuasa Allah:
+
+![[Al-Muzani tentang Penghuni Surga dan Takdir#^al-muzanitakdir]]
 
 ## 1. Yang Menjadi Penduduk Surga Sudah Ditetapkan
 
 Allah telah menetapkan dari keturunan Adam, siapa yang menjadi penduduk surga dan siapa yang menjadi penduduk neraka. Ini berkaitan dengan ayat perjanjian primordial anak Adam:
 
-> [!quote] QS. Al-A'raf 7:172 #draft
-> وَإِذْ أَخَذَ رَبُّكَ مِنْ بَنِي آدَمَ مِنْ ظُهُورِهِمْ ذُرِّيَّتَهُمْ وَأَشْهَدَهُمْ عَلَىٰ أَنْفُسِهِمْ أَلَسْتُ بِرَبِّكُمْ ۖ قَالُوا بَلَىٰ ۛ شَهِدْنَا ۛ أَنْ تَقُولُوا يَوْمَ الْقِيَامَةِ إِنَّا كُنَّا عَنْ هَٰذَا غَافِلِينَ
->
-> "Dan (ingatlah), ketika Rabbmu mengeluarkan keturunan anak-anak Adam dari sulbi mereka dan Allah mengambil kesaksian terhadap jiwa mereka (seraya berfirman), 'Bukankah Aku ini Rabbmu?' Mereka menjawab, 'Betul (Engkau Rabb kami), kami menjadi saksi.' (Kami lakukan yang demikian itu) agar di hari kiamat kamu tidak mengatakan, 'Sesungguhnya kami (bani Adam) adalah orang-orang yang lengah terhadap ini (keesaan Allah).'" Teks Arab dan terjemahan di sini dikutip dari artikel Rumaysho, belum dicek silang ke quran.kemenag.go.id.
+![[Al-A'raf 172-202#^araf172]]
 
 Dari Muslim bin Yasar Al-Juhani, Umar bin Al-Khaththab radhiyallahu 'anhu pernah ditanya mengenai ayat ini, lalu ia mengabarkan jawaban Rasulullah shallallahu 'alaihi wa sallam:
 

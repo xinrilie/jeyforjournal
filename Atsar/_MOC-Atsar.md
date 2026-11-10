@@ -29,6 +29,7 @@ Indeks nukilan perkataan sahabat dan ulama yang dicatat di vault.
 - [[Tafsir Ibnu Katsir tentang Ihsan dan Rasa Takut]] | Penjelasan Ibnu Katsir tentang ihsan yang disertai rasa takut kepada Allah
 - [[Pikiran dan Kehendak - Ibnu Taimiyah]] | Keterangan Ibnu Taimiyah tentang pangkal berpikir dan kehendak
 - [[Jawaban Imam Malik tentang Istiwa]] | Perkataan Imam Malik tentang makna istiwa dan kaifiatnya
+- [[Al-Muzani tentang Penghuni Surga dan Takdir]] | Ucapan Al-Muzani tentang amal penghuni surga yang berjalan atas kehendak dan kuasa Allah
 
 ## Akhlak dan Persahabatan
 - [[Asy Syafii tentang Menghindari Kenyang]] | Ucapan Imam Asy-Syafi‘i tentang dampak kekenyangan terhadap badan, hati, kecerdasan, tidur, dan ibadah

@@ -67,7 +67,6 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 ## Ilmu dan Faedah Umum
 
 - [[12 Hal yang Seharusnya Ditakuti Setiap umat muslim]]
-- [[15 Cara agar Tetap Istiqamah]]
 
 ## Belum Diproses
 
