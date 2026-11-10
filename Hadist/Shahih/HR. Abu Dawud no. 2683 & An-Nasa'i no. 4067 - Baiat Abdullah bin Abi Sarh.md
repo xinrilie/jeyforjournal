@@ -3,8 +3,8 @@
 >
 > Dari Sa'd bin Abi Waqqash, pada hari Fathu Makkah Rasulullah ﷺ memberi jaminan keamanan kepada orang-orang kecuali empat laki-laki dan dua perempuan. Abdullah bin Abi Sarh termasuk di antara mereka. Ia bersembunyi di rumah Utsman bin Affan. Ketika Rasulullah ﷺ mengajak orang-orang berbaiat, Utsman membawanya dan mendudukkannya di hadapan beliau. Utsman berkata, “Wahai Nabi Allah, terimalah baiat Abdullah.” Rasulullah ﷺ mengangkat kepala dan menatapnya tiga kali, tetapi setiap kali itu pula beliau menolak. Setelah tiga kali, beliau menerima baiatnya. Beliau lalu bersabda kepada para sahabat, “Tidakkah ada di antara kalian orang yang cerdas, yang bangkit membunuhnya ketika melihatku menahan tanganku dari menerima baiatnya?” Mereka menjawab, “Kami tidak tahu apa yang ada dalam hatimu, wahai Rasulullah. Mengapa engkau tidak memberi isyarat dengan mata?” Beliau bersabda, “Tidak pantas bagi seorang nabi memiliki mata yang berkhianat.” ^nasai4067
 
-Derajat: Sahih menurut Al-Albani dalam Shahih Abi Dawud. Riwayat An-Nasa'i no. 4067 dinilai Hasan dalam edisi Darussalam.
+**Derajat:** Sahih menurut Al-Albani dalam *Shahih Abi Dawud*. Riwayat An-Nasa'i no. 4067 dinilai Hasan dalam edisi Darussalam.
 
-Sumber: Sunan Abu Dawud no. 2683https://sunnah.com/abudawud:2683, Sunan An-Nasa'i no. 4067https://sunnah.com/nasai:4067.
+Sumber: [Sunan Abu Dawud no. 2683](https://sunnah.com/abudawud:2683), [Sunan An-Nasa'i no. 4067](https://sunnah.com/nasai:4067).
 
 #hadits #sirah #fathu-makkah
