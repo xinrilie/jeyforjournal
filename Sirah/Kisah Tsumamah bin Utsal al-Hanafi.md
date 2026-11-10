@@ -1,30 +1,44 @@
 ## Latar Belakang
-Tahun ke-6 hijriyah, Nabi ﷺ berniat memperluas dakwahnya dan mengirim delapan surat kepada raja-raja Arab dan Ajam, salah satunya untuk Tsumamah bin Utsal al-Hanafi, pemimpin Bani Hanifah dan salah satu raja Yamamah yang disegani di masa jahiliyah. Tsumamah menerima surat itu dengan sikap angkuh dan melecehkan, bahkan setan membujuknya sampai ia berniat membunuh Nabi ﷺ. Niat jahat itu nyaris terlaksana, namun gagal karena dicegah pamannya di saat-saat terakhir. Karena tidak bisa membunuh Nabi ﷺ, ia melampiaskan kebenciannya dengan menangkap dan membunuh beberapa orang sahabat, sehingga Nabi ﷺ menghalalkan darahnya dan mengumumkannya di hadapan para sahabat.
 
-## Penangkapan dan Perlakuan Nabi ﷺ
-Tidak lama setelah itu, Tsumamah berangkat dari Yamamah menuju Makkah untuk umrah secara jahiliyah (menyembah berhala). Dalam perjalanan di sekitar Madinah, ia dicegat pasukan patroli Nabi ﷺ yang tidak mengenali identitasnya, lalu dibawa dan diikat di salah satu tiang masjid.
+Pada tahun keenam Hijriah, Rasulullah ﷺ mengirim delapan surat kepada para pemimpin Arab dan non-Arab untuk mengajak mereka kepada Islam. Salah satu penerimanya adalah Tsumamah bin Utsal al-Hanafi, pemimpin Bani Hanifah dan tokoh yang disegani di Yamamah.
 
-Ketika Nabi ﷺ hendak masuk masjid dan melihatnya, beliau bertanya kepada para sahabat, "Apakah kalian tahu siapa dia?" Mereka menjawab tidak tahu. Nabi ﷺ lalu menjelaskan, "Ini Tsumamah bin Utsal al-Hanafi, tawanlah dia dengan baik." Beliau pun pulang dan memerintahkan keluarganya menyiapkan makanan terbaik untuk Tsumamah, serta memerintahkan unta beliau diperah pagi dan sore agar susunya disuguhkan kepadanya — semua ini dilakukan sebelum Nabi ﷺ sendiri berbicara dengannya.
+Tsumamah menyambut surat itu dengan angkuh. Ia sempat berniat membunuh Rasulullah ﷺ, tetapi pamannya mencegahnya. Setelah itu, ia menangkap dan membunuh beberapa sahabat. Rasulullah ﷺ lalu menghalalkan darahnya dan mengumumkan hal tersebut kepada para sahabat.
 
-Dialog tiga hari berturut-turut antara Nabi ﷺ dan Tsumamah, sampai akhirnya ia dibebaskan tanpa tebusan dan masuk Islam, tercatat lengkap di hadits:
+## Penangkapan dan Perlakuan Rasulullah ﷺ
+
+Tidak lama kemudian, Tsumamah berangkat dari Yamamah menuju Makkah untuk menunaikan umrah menurut tata cara jahiliah. Dalam perjalanan dekat Madinah, pasukan patroli Rasulullah ﷺ menangkapnya tanpa mengenali identitasnya. Ia dibawa ke Madinah dan diikat pada salah satu tiang masjid.
+
+Saat melihatnya, Rasulullah ﷺ bertanya kepada para sahabat apakah mereka mengenalinya. Setelah mengetahui bahwa itu Tsumamah bin Utsal, beliau memerintahkan agar ia diperlakukan dengan baik. Beliau meminta keluarganya menyiapkan makanan untuk Tsumamah dan memerintahkan agar susu unta beliau disuguhkan kepadanya. Perlakuan itu diberikan sebelum beliau berbicara langsung dengannya.
+
+Riwayat Abu Hurairah memuat penahanan Tsumamah, percakapan selama tiga hari, pembebasannya, keislamannya, dan perintah untuk meneruskan umrah:
 
 ![[HR. Bukhari no. 4372 & HR. Muslim no. 1764#^tsumamah-bukhari4372]]
 
-## Setelah Masuk Islam
-Setelah bersyahadat, Tsumamah menemui Nabi ﷺ dan bertanya soal dosa membunuh beberapa sahabat sebelum ia masuk Islam. Nabi ﷺ menjawab bahwa Islam menghapus dosa sebelumnya. Mendengar itu, wajah Tsumamah berbinar dan ia bersumpah: ia akan memperjuangkan Islam jauh lebih keras daripada dulu ia memusuhinya, meletakkan pedang, jiwa, dan orang-orangnya untuk membela Nabi ﷺ dan agamanya.
+## Masuk Islam dan Umrah
 
-Ia lalu bertanya bagaimana dengan niat umrahnya yang tertunda karena ditawan. Nabi ﷺ menjawab, "Teruskan umrahmu, namun di atas syariat Allah dan Rasul-Nya," lalu mengajarkan manasik umrah kepadanya.
+Tsumamah lalu pergi ke kebun kurma dekat masjid dan mandi. Setelah kembali ke masjid, ia mengucapkan syahadat. Ia menyampaikan bahwa Rasulullah ﷺ, agama Islam, dan Madinah yang dahulu paling ia benci kini menjadi yang paling ia cintai.
 
-Tsumamah melanjutkan perjalanan dan menjadi muslim pertama yang memasuki Makkah sambil bertalbiyah dengan lantang di hadapan orang-orang Quraisy. Mendengar talbiyah itu, orang-orang Quraisy marah dan sebagian pemuda hendak menyerangnya, namun para pemuka mereka mencegah dan menjelaskan bahwa dia adalah raja Yamamah, dan kalau dicelakai, kaumnya bisa memutus pasokan gandum dan membuat Quraisy kelaparan. Mereka lalu mendekatinya dan bertanya apakah ia telah murtad (berpindah agama leluhur). Tsumamah menjawab bahwa ia bukan murtad, melainkan mengikuti agama terbaik bersama Muhammad ﷺ, dan bersumpah tidak akan ada lagi gandum dari Yamamah untuk Quraisy sampai mereka mengikuti Nabi ﷺ.
+Menurut kisah yang dinukil KisahMuslim.com, Tsumamah bertanya tentang dosa karena telah membunuh beberapa sahabat sebelum masuk Islam. Rasulullah ﷺ menjawab bahwa Islam menghapus dosa yang telah lalu. Tsumamah berjanji akan menghadapi kaum musyrik dengan lebih keras daripada sebelumnya ia memusuhi para sahabat, serta mengerahkan diri dan kaumnya untuk membela Islam.
 
-Setelah menunaikan umrah, Tsumamah pulang ke Yamamah dan benar-benar memerintahkan kaumnya menghentikan pengiriman gandum ke Makkah. Embargo ini membuat harga makanan melambung dan kelaparan menyebar di Quraisy, hingga mereka menulis surat memohon kepada Nabi ﷺ agar embargo dicabut. Nabi ﷺ pun menulis surat kepada Tsumamah memintanya mengirim kembali gandum, dan ia menaatinya.
+Ia juga bertanya apakah harus melanjutkan umrah yang tertunda karena ditangkap. Rasulullah ﷺ menyuruhnya meneruskan umrah sesuai syariat Allah dan Rasul-Nya, lalu mengajarkan manasiknya.
 
-## Keteguhan Setelah Nabi ﷺ Wafat
-Ketika Nabi ﷺ wafat dan banyak kabilah Arab murtad, Musailamah Al-Kadzdzab (nabi palsu) bangkit di tengah Bani Hanifah menyerukan kaumnya agar mengikutinya. Tsumamah tetap teguh, memperingatkan kaumnya agar menjauhi perkara gelap tanpa cahaya itu, menegaskan tidak mungkin dua nabi hidup dalam satu zaman dan Muhammad ﷺ adalah penutup para nabi. Ia lalu membacakan ayat pembuka Surah Ghafir (1-3) tentang keagungan Al-Qur'an yang diturunkan dari Allah, dan membandingkannya dengan ucapan Musailamah yang tidak bermakna. Ia kemudian menyingkir bersama kaum muslimin yang tersisa dan berjuang melawan kaumnya sendiri yang murtad, demi menegakkan jihad di jalan Allah.
+Dalam perjalanan ke Makkah, Tsumamah mengeraskan talbiyah. Orang-orang Quraisy marah dan beberapa pemuda hendak menyerangnya. Para pemuka Quraisy mencegah mereka karena mengenali Tsumamah sebagai pemimpin Yamamah dan khawatir kaumnya akan menghentikan pasokan gandum ke Makkah. Ketika ditanya apakah ia telah meninggalkan agama leluhurnya, Tsumamah menjawab bahwa ia mengikuti agama Muhammad ﷺ. Ia bersumpah tidak akan mengirim gandum dari Yamamah kepada Quraisy sebelum mereka mengikuti Nabi ﷺ.
+
+Tsumamah menunaikan umrah dan menyembelih kurban untuk Allah, bukan untuk berhala. Ia kemudian pulang ke Yamamah dan memerintahkan kaumnya menghentikan pengiriman gandum ke Makkah.
+
+## Embargo Gandum
+
+Persediaan menipis, harga makanan naik, dan kelaparan mulai melanda Quraisy. Mereka mengirim surat kepada Rasulullah ﷺ, mengingatkan beliau tentang hubungan kekerabatan dan meminta agar pengiriman gandum dibuka kembali. Rasulullah ﷺ mengirim pesan kepada Tsumamah agar gandum dikirim lagi, dan Tsumamah menaatinya.
+
+## Keteguhan Setelah Rasulullah ﷺ Wafat
+
+Setelah Rasulullah ﷺ wafat, Musailamah al-Kadzdzab menyeru Bani Hanifah agar mengikutinya. Tsumamah memperingatkan kaumnya agar menjauhi seruan yang ia gambarkan sebagai perkara gelap tanpa cahaya. Ia menegaskan bahwa Muhammad ﷺ adalah penutup para nabi dan tidak ada dua nabi pada masa yang sama.
+
+Tsumamah membacakan ayat-ayat pembuka Surah Ghafir (1-3), lalu membandingkannya dengan ucapan Musailamah yang tidak bermakna. Ia kemudian menyingkir bersama kaum Muslimin yang masih teguh dan berjuang menghadapi orang-orang yang murtad dari kaumnya.
 
 ---
-Diringkas dari: [kisahmuslim.com](https://kisahmuslim.com/2779-perjalanan-sahabat-tsumamah-bin-utsal-merengkuh-nikmatnya-islam.html) (sumber asli: *Mereka Adalah Para Sahabat*, Dr. Abdurrahman Ra'fat Basya). Rujukan lanjutan menurut artikel: Al-Ishabah (I/203), Al-Isti'ab, As-Sirah an-Nabawiyah (Ibnu Hisyam), Al-A'lam (az-Zirikli), Usudul Ghabah (I/246).
+Sumber kisah: [KisahMuslim.com, Perjalanan Sahabat Tsumamah bin Utsal Merengkuh Nikmatnya Islam](https://kisahmuslim.com/2779-perjalanan-sahabat-tsumamah-bin-utsal-merengkuh-nikmatnya-islam.html), disalin dari *Mereka Adalah Para Sahabat* karya Dr. Abdurrahman Ra'fat Basya.
 
-Dalil utama: [[HR. Bukhari no. 4372 & HR. Muslim no. 1764]]
+Rujukan lanjutan yang dicantumkan artikel: *Al-Ishabah* (1/203), *Al-Isti'ab*, *As-Sirah an-Nabawiyah* karya Ibnu Hisyam, *Al-A'lam* karya az-Zirikli, dan *Usud al-Ghabah* (1/246).
 
 #kisah #sahabat #masuk-islam #akhlak #dakwah #keteguhan-iman

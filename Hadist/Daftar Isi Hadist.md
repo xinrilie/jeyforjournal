@@ -26,6 +26,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[Sunan Tirmidzi 2312]]
 
 ## Dhaif
+- [[HR. Abu Dawud no. 1330 - Doa Abu Umamah saat Gundah dan Berutang]]
 - [[Hadis Kami Tidak Makan sampai Lapar]]
 
 ## Qudsi
