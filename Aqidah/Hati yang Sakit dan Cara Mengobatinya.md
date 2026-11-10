@@ -127,7 +127,7 @@ Ibnul Qayyim menguraikan empat pintu menuju maksiat:
 
 Menutup pintu sejak awal membantu seseorang menghadapi fitnah sebelum dorongannya membesar. Rasulullah ﷺ mengingatkan agar tidak mendekati fitnah:
 
-![[HR. Bukhari no. 7082 & Muslim no. 2886 - Fitnah#^bukhari7082]]
+![[HR. Bukhari no. 7082 & Muslim no. 2886#^bukhari7082]]
 
 Jika tidak ada kebutuhan untuk membuka jalan menuju maksiat, menjauhinya lebih selamat.
 

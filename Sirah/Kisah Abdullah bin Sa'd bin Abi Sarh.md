@@ -8,11 +8,11 @@ Abdullah kemudian murtad dan meninggalkan Madinah menuju Makkah, lalu bergabung 
 
 Riwayat ini menceritakan Utsman bin Affan membawa Abdullah untuk berbaiat setelah ia bersembunyi di rumahnya:
 
-![[HR. Abu Dawud no. 2683 & An-Nasa'i no. 4067 - Baiat Abdullah bin Abi Sarh#^nasai4067]]
+![[HR. Abu Dawud no. 2683 & An-Nasa'i no. 4067#^nasai4067]]
 
 Riwayat Ibnu Abbas menyebut Abdullah pernah menulis untuk Rasulullah ﷺ, kemudian kembali mendapat perlindungan pada hari Fathu Makkah:
 
-![[HR. Abu Dawud no. 4358 & An-Nasa'i no. 4069 - Abdullah bin Abi Sarh#^nasai4069]]
+![[HR. Abu Dawud no. 4358 & An-Nasa'i no. 4069#^nasai4069]]
 
 Setelah Abdullah kembali kepada Islam, Rasulullah ﷺ menerima baiatnya. Dalam riwayat dari Amr bin al-Ash, beliau menerangkan bahwa Islam menghapus dosa yang telah lalu:
 

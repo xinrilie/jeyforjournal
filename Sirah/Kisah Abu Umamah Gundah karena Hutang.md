@@ -2,7 +2,7 @@
 
 Abu Sa'id al-Khudri radhiyallahu 'anhu meriwayatkan bahwa Rasulullah ﷺ melihat Abu Umamah duduk di masjid di luar waktu salat. Saat ditanya, Abu Umamah menjawab bahwa kegundahan dan utang membebaninya. Rasulullah ﷺ kemudian mengajarkannya doa untuk dibaca pada pagi dan petang:
 
-![[HR. Abu Dawud no. 1330 - Doa Abu Umamah saat Gundah dan Berutang#^abudawud1330]]
+![[HR. Abu Dawud no. 1330#^abudawud1330]]
 
 Riwayat Anas bin Malik juga memuat permohonan perlindungan dari lilitan utang dan tekanan manusia:
 
@@ -16,12 +16,11 @@ Riwayat Anas bin Malik juga memuat permohonan perlindungan dari lilitan utang da
 
 Anas bin Malik meriwayatkan bahwa Rasulullah ﷺ takjub terhadap kebaikan yang ada dalam ketetapan Allah bagi seorang mukmin:
 
-![[HR. Ahmad no. 12906 - Kebaikan dalam Ketetapan Allah bagi Mukmin#^ahmad12906]]
+![[HR. Ahmad no. 12906#^ahmad12906]]
 
-> [!quote] HR. At-Tirmidzi #draft
-> مَنْ أَصْبَحَ مِنْكُمْ آمِنًا فِي سِرْبِهِ، مُعَافًى فِي جَسَدِهِ، عِنْدَهُ قُوتُ يَوْمِهِ، فَكَأَنَّمَا حِيزَتْ لَهُ الدُّنْيَا
->
-> “Barang siapa bangun pagi dalam keadaan aman di tempat tinggalnya, sehat badannya, dan memiliki makanan untuk hari itu, seakan-akan dunia telah dikumpulkan untuknya.”
+Rasulullah ﷺ juga menyebut rasa aman, kesehatan, dan kecukupan makanan sebagai nikmat besar:
+
+![[HR. Tirmidzi no. 2346#^tirmidzi2346]]
 
 Hadis-hadis ini mengingatkan pentingnya mensyukuri rasa aman, kesehatan, dan kecukupan yang ada.
 
@@ -37,10 +36,9 @@ Hadis ini mendorong seorang mukmin untuk berusaha meraih hal yang bermanfaat, me
 
 Sifat pengecut dapat menghalangi seseorang dari keberanian dalam kebaikan, sedangkan sifat kikir menahan seseorang dari menunaikan hak dan berbagi.
 
-> [!quote] HR. Ahmad, 13:385, no. 8010 #draft
-> شَرُّ مَا فِي رَجُلٍ شُحٌّ هَالِعٌ وَجُبْنٌ خَالِعٌ
->
-> “Sifat terburuk pada seseorang adalah kekikiran yang berlebihan dan sifat pengecut.”
+Hadis ini menyebut kekikiran yang berlebihan dan sifat pengecut sebagai dua sifat buruk yang berlindung darinya:
+
+![[HR. Abu Dawud no. 2512#^abudawud2512]]
 
 ### Berlindung dari lilitan utang dan tekanan orang lain
 

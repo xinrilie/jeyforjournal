@@ -9,7 +9,8 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[Hadits Arba'in ke 5 - Peringatan Bahaya Bid'ah]]
 
 ## Hasan
-- [[HR. Abu Dawud no. 4358 & An-Nasa'i no. 4069 - Abdullah bin Abi Sarh]]
+- [[HR. Tirmidzi no. 2346]]
+- [[HR. Abu Dawud no. 4358 & An-Nasa'i no. 4069]]
 - [[HR. Tirmidzi no. 2640 & 2641]]
 - [[HR. Ibnu Majah no. 1853]]
 - [[HR. Abu Dawud no. 4833 & Tirmidzi no. 2378]]
@@ -26,7 +27,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[Sunan Tirmidzi 2312]]
 
 ## Dhaif
-- [[HR. Abu Dawud no. 1330 - Doa Abu Umamah saat Gundah dan Berutang]]
+- [[HR. Abu Dawud no. 1330]]
 - [[Hadis Kami Tidak Makan sampai Lapar]]
 
 ## Qudsi
@@ -34,8 +35,9 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Abu Dawud, no. 1289]]
 
 ## Shahih
-- [[HR. Ahmad no. 12906 - Kebaikan dalam Ketetapan Allah bagi Mukmin]]
-- [[HR. Abu Dawud no. 2683 & An-Nasa'i no. 4067 - Baiat Abdullah bin Abi Sarh]]
+- [[HR. Abu Dawud no. 2512]]
+- [[HR. Ahmad no. 12906]]
+- [[HR. Abu Dawud no. 2683 & An-Nasa'i no. 4067]]
 - [[HR. Bukhari no. 6452]]
 - [[HR. Tirmidzi, no. 2380]]
 - [[HR. Abu Dawud no. 1398]]
@@ -46,13 +48,13 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Ahmad no. 17458]]
 - [[HR. Bukhari no. 6016 & Muslim no. 46]]
 - [[Bersedekahlah Walaupun Setengah Biji Kurma]]
-- [[HR. Bukhari no. 7082 & Muslim no. 2886 - Fitnah]]
+- [[HR. Bukhari no. 7082 & Muslim no. 2886]]
 - [[HR. Abu Dawud no. 1052, Tirmidzi no. 500, Nasa-i no. 1369 & Ibnu Majah no. 1125]]
 - [[HR. Abu Dawud no. 1643 & HR. Ahmad, 5(281)]]
 - [[HR. Abu Dawud, no. 1629]]
 - [[HR. Abu Dawud, no. 4703 dan Ahmad, 1-158]]
 - [[HR. Ahmad no. 23816 & Al-Hakim no. 3142]]
-- [[HR. Al-Hakim & Ath-Thabarani - Iman Usang]]
+- [[HR. Al-Hakim & Ath-Thabarani]]
 - [[HR. Bukhari no. 1 & HR. Muslim no. 1907]]
 - [[HR. Bukhari no. 10 & HR. Muslim no. 40]]
 - [[HR. Bukhari no. 1436, 2220, 2538, 5992 & HR. Muslim 123]]
