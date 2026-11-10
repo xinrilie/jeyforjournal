@@ -10,6 +10,14 @@
 > Diriwayatkan bahwa Mu’adz bin Jabal berkata: “Aku bersama Rasulullah ﷺ dalam sebuah perjalanan. Suatu pagi aku mendekatinya ketika kami sedang dalam perjalanan dan berkata: ‘Wahai Rasulullah, beritahu aku tentang suatu amalan yang akan membawaku masuk surga dan menjauhkan aku dari neraka.’ Beliau bersabda: ‘Sungguh, kamu telah meminta sesuatu yang besar, tetapi itu mudah bagi orang yang Allah mudahkan. Ibadahlah kepada Allah dan janganlah kamu mempersekutukan-Nya dengan sesuatu apapun, dirikanlah shalat, bayarlah zakat, berpuasalah di bulan Ramadan, dan lakukanlah haji ke Baitullah.’ Kemudian beliau berkata: ‘Maukah aku tunjukkan kepadamu pintu-pintu kebaikan? Puasa adalah perisai, dan sedekah memadamkan dosa sebagaimana air memadamkan api, dan shalat seorang laki-laki di tengah malam.’ Kemudian beliau membaca: “Sebagian dari mereka menjauhkan diri dari tempat tidur mereka” hingga beliau mencapai: “Sebagai balasan atas apa yang mereka kerjakan.” 32:16-17 Kemudian beliau berkata: ‘Maukah aku beritahu kamu tentang pokok perkara, tiangnya, dan puncaknya? (Yaitu) jihad.’ Kemudian beliau berkata: ‘Maukah aku beritahu kamu tentang kunci semua itu?’ Aku berkata: ‘Ya.’ Beliau memegang lidahnya kemudian berkata: ‘Tahan ini.’ Aku berkata: ‘Wahai Nabi Allah, apakah kami akan dimintai pertanggungjawaban atas apa yang kami katakan?’ Beliau berkata: ‘Semoga ibumu kehilanganmu, wahai Mu’adz! Apakah manusia dijatuhkan ke wajah mereka di neraka karena sesuatu selain hasil dari lidah mereka?’ (HR. Ibnu Majah, no. 3973, dari Mu'adz bin Jabal radhiyallahu 'anhu, hasan menurut penilaian Darussalam yang ditampilkan Hadits.id)
 > ^ibnumajah3973
 
+### Kutipan tentang Hasil Lisan
+
+> [!Hadits] HR. Tirmidzi, no. 2616
+> ثَكِلَتْكَ أُمُّكَ يَا مُعَاذُ، وَهَلْ يَكُبُّ النَّاسَ فِي النَّارِ عَلَى وُجُوهِهِمْ أَوْ عَلَى مَنَاخِرِهِمْ إِلَّا حَصَائِدُ أَلْسِنَتِهِمْ
+>
+> “Semoga ibumu kehilanganmu, wahai Mu’adz! Apakah yang menyebabkan manusia tersungkur di atas wajah atau hidung mereka ke dalam neraka selain hasil lisan mereka?” (Dinilai sahih oleh Al-Albani dalam *Shahih Al-Jami’*, no. 5136.)
+> ^tirmidzi2616-hasil-lisan
+
 Sumber:
 - [Sunan At-Tirmidzi no. 2616 - Hadits.site](https://hadits.site/hadits/133)
 - [Hadits Ibnu Majah No. 3973 - Hadits.id](https://www.hadits.id/hadits/ibnmajah/3973)

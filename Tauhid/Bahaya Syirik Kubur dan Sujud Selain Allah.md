@@ -20,12 +20,6 @@ Allah Azza wa Jalla berfirman,
 ![[Muhammad 7-19#^muhammad19]]
 
 # Kisah Muadz bin Jabal Selamat karena Ilmu
-Muadz bin jabal RA. pernah pergi ke negeri Syams dan melihat penduduknya bersujud kepada ulama mereka sebagai bentuk penghormatan. Ketika kembali, Beliau ingin membungkukkan badannya kepada Nabi SAW. Nabi lalu menegur keras:
+Ketika Mu‘adz kembali dari Syam, ia mendapati penduduknya bersujud kepada para uskup dan pemuka mereka. Ia lalu sujud kepada Nabi ﷺ karena menganggap beliau lebih layak dihormati. Nabi ﷺ melarangnya.
 
-> _"Mah yaa Mu'adz, maadzaa taf'al?"_
-> "Hentikan wahai Muadz, Apa yang kamu lakukan"
-> Muadz berkata: 
-> "Mereka sujud kepada ulama mereka, dan engkau lebih layak dihormati"
-> Nabi SAW menjawab: 
-> _"Law kuntu aamirun ahadan ay yasjuda li ahadin, la amartu al-mar'ata an tasjuda li zawjihaa"_
-> _"Seandainya aku boleh menyuruh seorang sujud kepada seseorang, maka aku akan perintahkan seorang wanita sujud kepada suaminya"_
+![[HR. Ibnu Majah no. 1853#^ibnumajah1853]]

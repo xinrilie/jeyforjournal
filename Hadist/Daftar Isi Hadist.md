@@ -9,6 +9,11 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[Hadits Arba'in ke 5 - Peringatan Bahaya Bid'ah]]
 
 ## Hasan
+- [[HR. Tirmidzi no. 2640 & 2641]]
+- [[HR. Ibnu Majah no. 1853]]
+- [[HR. Abu Dawud no. 4833 & Tirmidzi no. 2378]]
+- [[HR. Tirmidzi no. 2018]]
+- [[HR. Tirmidzi, no. 2601]]
 - [[HR. Tirmidzi no. 2072 & Ahmad no. 18783]]
 - [[HR. Ahmad no. 13048]]
 - [[Hadist dari Ibrahim At Taimiy]]
@@ -17,12 +22,22 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Tirmidzi no. 3522 & HR. Ibnu Majah, no. 3834]]
 - [[HR. Tirmidzi, no. 2464]]
 - [[HR. Tirmidzi, no. 2616 & Ibnu Majah, no. 3973]]
-- [[Sunan Tirmidzi 2234]]
+- [[Sunan Tirmidzi 2312]]
+
+## Dhaif
+- [[Hadis Kami Tidak Makan sampai Lapar]]
 
 ## Qudsi
 - [[Nikmat untuk Orang Shalih]]
+- [[HR. Abu Dawud, no. 1289]]
 
 ## Shahih
+- [[HR. Bukhari no. 6452]]
+- [[HR. Tirmidzi, no. 2380]]
+- [[HR. Abu Dawud no. 1398]]
+- [[HR. Bukhari no. 5362 & HR. Muslim no. 2727]]
+- [[HR. Bukhari no. 1142 & HR. Muslim no. 776]]
+- [[HR. Bukhari no. 6369]]
 - [[HR. Abu Dawud, no. 3883 & Ibnu Majah, no. 3530 & Ahmad, no. 3615]]
 - [[HR. Ahmad no. 17458]]
 - [[HR. Bukhari no. 6016 & Muslim no. 46]]

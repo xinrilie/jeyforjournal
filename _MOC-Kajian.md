@@ -1,9 +1,17 @@
-# MOC — Kajian Ilmu Syar'i
+# MOC Kajian Ilmu Syar‘i
 
-Pintu masuk untuk catatan kajian tematik. Indeks khusus Ayat, Hadis, Atsar, dan Doa dikelola di MOC masing-masing agar daftar sumber tidak berulang di sini.
+Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersendiri agar rujukan sumber tidak berulang di sini.
+
+## Indeks Sumber
+
+- [[_MOC-Ayat]] | Indeks ayat dan tafsir berdasarkan surah
+- [[Daftar Isi Hadist]] | Indeks hadis berdasarkan kategori
+- [[_MOC-Atsar]] | Indeks nukilan sahabat dan ulama
+- [[_MOC-Doa]] | Indeks doa dan zikir
 
 ## Aqidah
-- [[-- Sifat Istiwa’ Allah di Atas ‘Arsy]]
+
+- [[Sifat Istiwa’ Allah di Atas ‘Arsy]]
 - [[Hari Perhitungan (Hisab)]]
 - [[Kaidah Mengenal Hati]]
 - [[Ciri-ciri Hati yang Hidup]]
@@ -11,30 +19,32 @@ Pintu masuk untuk catatan kajian tematik. Indeks khusus Ayat, Hadis, Atsar, dan 
 - [[Tiga Jenis Hati Menurut Ibnul Qayyim]]
 - [[Mengapa Hati Sulit Istiqamah]]
 - [[Empat Perlindungan dalam Doa - Fitnah Hidup, Mati, Dosa, dan Utang]]
-- [[Keutamaan Hari Jumat]]
-- [[Urgensi Menuntut Ilmu Syar'i]]
+- [[Masuk Surga dengan Takdir Allah]]
 
 ## Tauhid
-- [[Tauhid Perintah Pertama]]
+
+- [[Bahaya Syirik Kubur dan Sujud Selain Allah]]
+- [[Makna Syahadat Muhammadur Rasulullah dan Bahaya Bidah]]
 
 ## Manhaj
-- *(folder baru dibuat, belum ada catatan)*
 
-## Fiqih
-- *(folder ada, belum ada catatan)*
+- [[Tidak Berlebihan dalam Ketaatan (Ghuluw)]]
+- [[Dampak Buruk Bid'ah]]
 
-## Indeks Koleksi
-- [[_MOC-Ayat]] | Indeks ayat dan tafsir, diurutkan sesuai surah
-- [[Daftar Isi Hadist]] | Indeks hadis berdasarkan kategori
-- [[_MOC-Atsar]] | Indeks nukilan perkataan sahabat dan ulama
-- [[_MOC-Doa]] | Indeks doa dan dzikir
+## Ibadah dan Keutamaan Amal
+
+- [[Keutamaan Hari Jumat]]
 
 ## Sirah
+
 - [[Fitnah Terhadap Ummul Mukminin]]
 - [[Kisah Abu Umamah Gundah karena Hutang]]
+- [[Kisah Tsumamah bin Utsal al-Hanafi]]
+- [[Kisah Penulis Wahyu yang Murtad, Jenazah Ditolak Bumi]]
+- [[Kisah Abdullah bin Sa'd bin Abi Sarh]]
 
 ## Akhlak
-- [[Bersahabat dengan Orang Baik]]
+
 - [[Akhlak Para Salaf dalam Berbicara]]
 - [[Berita Bohong dan Bahayanya]]
 - [[Dampak Banyak Bergaul]]
@@ -45,24 +55,23 @@ Pintu masuk untuk catatan kajian tematik. Indeks khusus Ayat, Hadis, Atsar, dan 
 - [[Seni Membalas Kebaikan dan Kejahatan]]
 - [[TAKUT NERAKA TAPI TIDUR]]
 - [[Terlalu Kenyang Bikin Malas Ibadah]]
-- Dua tautan placeholder lama (`Untitled` dan `Untitled 1`) belum teridentifikasi.
 
 ## Tokoh
+
 - [[Kisah Hatim Al-Asham]]
 - [[Kisah Abdurrahman bin Auf]]
 - [[Kisah Abu Ubaidah bin Al-Jarrah]]
+- [[Kisah Tragis Abdullah Al-Qasimi]]
+- [[Amr bin Tsabit (Al-Ushairim) - Masuk Surga Tanpa Pernah Shalat]]
 
-## Knowledge (Nasehat/Faedah Umum)
+## Ilmu dan Faedah Umum
+
 - [[12 Hal yang Seharusnya Ditakuti Setiap umat muslim]]
 - [[15 Cara agar Tetap Istiqamah]]
 
 ## Belum Diproses
-- [[Ilmu dari berbagai sumber]] — kumpulan link mentah, belum dirapikan jadi catatan terstruktur per kategori di atas
+
+- [[Ilmu dari berbagai sumber]] | Kumpulan tautan mentah yang belum disusun menjadi catatan tematik
 
 ---
-> **Catatan untuk AI:** Kalau ada topik besar yang berkembang jadi banyak catatan, boleh dibuatkan sub-MOC sendiri (misal `_MOC-Manhaj.md` di dalam folder `Manhaj/`) dan di-link dari sini.
-
-
-
-
-
+Jika satu tema berkembang menjadi banyak catatan, buat sub-MOC di folder tema tersebut dan tautkan dari sini.

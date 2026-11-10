@@ -1,5 +1,7 @@
 > [!quote] Sufyan Ats-Tsauri rahimahullah
 >
+> مَا عَالَجْتُ شَيْئًا أَشَدَّ عَلَيَّ مِنْ نِيَّتِي، إِنَّهَا تَتَقَلَّبُ عَلَيَّ
+>
 > Tidak ada yang lebih berat bagiku untuk diperbaiki daripada niatku, karena niatku suka berubah-ubah.
 > ^sufyan-niat
 

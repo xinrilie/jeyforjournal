@@ -26,6 +26,12 @@
 - **Muttafaqun 'alaih**: HR. **Bukhari no. 6367** dan **Muslim no. 2706**, dari Anas bin Malik radhiyallahu 'anhu.
 - Riwayat pendukung tentang seringnya Rasulullah ﷺ membaca doa ini: **HR. Bukhari no. 6363**.
 
+### Redaksi Perlindungan dari Kegelisahan dan Beban Utang
+
+Dalam riwayat lain dari Anas bin Malik, Nabi ﷺ juga berlindung dari rasa gelisah dan sedih, serta beratnya utang dan tekanan orang lain:
+
+![[HR. Bukhari no. 6369#^bukhari6369]]
+
 ---
 
 ## Bagian II — Rincian Makna Setiap Kata

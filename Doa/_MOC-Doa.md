@@ -19,6 +19,7 @@ Index doa & dzikir, dikelompokkan per tema. Lihat [[_MOC-Kajian]] untuk peta kaj
 
 ## Waktu & Momen Khusus
 - [[Doa Terbangun di Malam Hari]] | dzikir tahlil-tahmid-takbir saat terbangun tengah malam
+- [[Doa Muadz saat Tahajud]] | doa Mu‘adz bin Jabal ketika bertahajud, memohon pertolongan dalam mencari surga dan menjauhi neraka
 - [[Doa Mustajab]] | dua doa dengan nama Allah yang paling agung (Al-Ahad Ash-Shamad & Al-Mannan Badi'us Samawati)
 
 ---

@@ -11,6 +11,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[An-Nisa 44-57]] | Sikap Ahli Kitab yang menyimpang, ancaman bagi pelaku syirik
 - [[An-Nisa 58-70]] | Amanah, ketaatan pada Allah-Rasul-ulil amri, sikap terhadap kemunafikan
 - [[An-Nisa 110-115]] | Istighfar setelah berbuat dosa, dosa ditanggung pelakunya, menuduh orang tak bersalah, karunia Allah kepada Nabi, pembicaraan rahasia yang berpahala (sedekah-ma'ruf-ishlah), ancaman bagi penentang Rasul & pengikut selain jalan mukmin
+- [[An-Nisa 140-147]] | Larangan duduk di majelis yang memperolok ayat Allah, ciri dan ancaman bagi orang munafik, serta jalan taubat
 - [[Al-An'am 50-73]] | Wahyu, peringatan dan rahmat Allah, ilmu-Nya yang meliputi segala sesuatu, serta ajakan bertauhid dan bertakwa
 - [[Al-An'am 111-129]] | Mukjizat tak membuat beriman kecuali Allah menghendaki, setan manusia & jin musuh nabi, Al-Qur'an sebagai hakim, sembelihan nama Allah, cahaya iman vs gelap, hidayah melapangkan dada
 - [[Al-A'raf 103-171]] | Kisah Musa vs Fir'aun (sihir, tulah, laut terbelah), permintaan berhala, Taurat di Tur, patung anak sapi, nabi akhir zaman dalam Taurat-Injil, pelanggaran hari Sabtu
@@ -59,7 +60,10 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[At-Taubah 97-110]] | Orang Badui, taubat, sedekah, dan Masjid Dirar
 - [[At-Taubah 111-129]] | Janji surga, taubat, keteguhan, dan kasih sayang Rasul
 - [[Al-Muthaffifin 10-17]] | Pendustaan hari pembalasan, hati tertutup oleh dosa, terhalang dari rahmat Allah, dan azab
+- [[Al-Infithar 1-19]] | Surah lengkap: peristiwa hari pembalasan, pencatatan amal, dan balasan bagi orang berbakti serta durhaka
+- [[An-Naba 1-40]] | Surah lengkap: tanda kekuasaan Allah, hari Keputusan, balasan neraka dan kenikmatan bagi orang bertakwa
 - [[Al-Ma'arij 1-18]] | Kepastian azab hari Kiamat, gambaran dahsyatnya neraka
+- [[Al-Isra 23-41]] | Perintah tauhid dan berbakti kepada orang tua, hak kerabat, anak yatim, keadilan, serta larangan zina, pembunuhan, boros, dan sombong
 - [[Al-Isra 73-77]] | Upaya memalingkan Nabi dari wahyu dan mengusir beliau, peneguhan Allah, serta ketetapan-Nya bagi para rasul
 - [[Al-Isra 78-85]] | Waktu shalat, tahajud, datangnya kebenaran, Al-Qur'an sebagai penawar, dan pertanyaan tentang roh
 - [[Al-Muzzammil 1-20]] | Surah lengkap: qiyamullail dan tilawah, kesabaran, peringatan akhirat, serta keringanan dalam ibadah

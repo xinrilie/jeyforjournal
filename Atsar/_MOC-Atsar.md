@@ -16,8 +16,13 @@ Indeks nukilan perkataan sahabat dan ulama yang dicatat di vault.
 - [[Nyanyian Menumbuhkan Kemunafikan di Hati - Abdullah bin Masud]] | Atsar Abdullah bin Mas’ud tentang pengaruh nyanyian pada hati
 - [[Niat Sulit Diperbaiki - Sufyan Ats-Tsauri]] | Ucapan Sufyan Ats-Tsauri tentang beratnya memperbaiki niat
 - [[Rahasia Hati Terlihat pada Wajah dan Lisan - Utsman bin Affan]] | Atsar yang dinisbatkan kepada Utsman bin Affan tentang rahasia batin yang tampak pada wajah dan lisan
+- [[Zikir sebagai Sarapan Hati - Ibnu Taimiyah]] | Kisah Ibnu Taimiyah tentang zikir pagi sebagai kekuatan untuk menjalani hari
+- [[Empat Perusak Hati - Ibnu Rajab]] | Ucapan Ibnu Rajab tentang empat kebiasaan yang paling merusak hati
+- [[Mata Terbiasa Tidur dan Berjaga]] | Ucapan Sulaiman bin Tharkhan tentang kebiasaan tidur dan berjaga malam
 
 ## Ulama
+- [[Ibnu Daqiqil Id tentang Menjaga Lisan]] | Penjelasan Ibnu Daqiqil ‘Id tentang iman yang mendorong seseorang berkata baik dan menjaga anggota tubuh
+- [[Ibnu Hajar tentang Cakupan Lisan dan Tangan]] | Penjelasan Ibnu Hajar tentang luasnya pengaruh lisan dan tulisan
 - [[Ibnul Qayyim tentang Mendahulukan Pendapat atas Sunnah]] | Peringatan Ibnul Qayyim tentang mengutamakan pendapat manusia di atas ajaran Nabi ﷺ
 - [[Ibnu Utsaimin tentang Takut Syirik dan Nifak]] | Nasihat Ibnu Utsaimin agar tidak merasa aman dari syirik dan kemunafikan
 - [[Shalih Alu Syaikh tentang Takut Syirik]] | Penjelasan tentang rasa takut Ibrahim terhadap fitnah syirik
@@ -26,6 +31,12 @@ Indeks nukilan perkataan sahabat dan ulama yang dicatat di vault.
 - [[Jawaban Imam Malik tentang Istiwa]] | Perkataan Imam Malik tentang makna istiwa dan kaifiatnya
 
 ## Akhlak dan Persahabatan
+- [[Asy Syafii tentang Menghindari Kenyang]] | Ucapan Imam Asy-Syafi‘i tentang dampak kekenyangan terhadap badan, hati, kecerdasan, tidur, dan ibadah
+- [[Syair tentang Catatan Tulisan]] | Syair tentang pertanggungjawaban atas tulisan yang ditinggalkan
+- [[Ibnu Hibban tentang Menjaga Lisan]] | Nasihat Abu Hatim Ibnu Hibban tentang menahan lisan dan menghindari penyesalan
+- [[Kertas untuk Malaikat Pencatat Amal]] | Perkataan sebagian ulama tentang menjaga ucapan
+- [[Asy Syafii tentang Berpikir Sebelum Bicara]] | Nasihat Asy-Syafi‘i untuk menimbang maslahat sebelum berbicara
+- [[Syair tentang Tergelincir Lisan]] | Syair tentang bahaya tergelincir lisan dan akibat ucapannya
 - [[Bahaya Bergaul Menurut Al Fudhail]] | Peringatan Al-Fudhail bin Iyyadh tentang risiko bergaul dalam kebatilan atau membiarkan kemungkaran
 - [[Bergaul untuk Belajar dan Menyendiri agar Beruntung]] | Ucapan Wahb bin Munabbih tentang tujuan bergaul, diam, berbicara, dan menyendiri
 - [[Pergaulan dan Maksiat Menurut Al Ghazali]] | Nukilan Al-Ghazali tentang maksiat yang bertambah karena pergaulan
