@@ -9,6 +9,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[Hadits Arba'in ke 5 - Peringatan Bahaya Bid'ah]]
 
 ## Hasan
+- [[HR. Ibnu Majah no. 2410]]
 - [[HR. Tirmidzi no. 2346]]
 - [[HR. Abu Dawud no. 4358 & An-Nasa'i no. 4069]]
 - [[HR. Tirmidzi no. 2640 & 2641]]

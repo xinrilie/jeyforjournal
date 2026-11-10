@@ -44,9 +44,8 @@ Hadis ini menyebut kekikiran yang berlebihan dan sifat pengecut sebagai dua sifa
 
 Utang dapat menjadi beban yang mengusik ketenangan. Doa ini juga memohon perlindungan dari tekanan orang lain yang merendahkan atau menguasai seseorang.
 
-> [!quote] HR. Ibnu Majah #draft
-> أَيُّمَا رَجُلٍ يَدِينُ دَيْنًا، وَهُوَ مُجْمِعٌ أَنْ لَا يُوَفِّيَهُ إِيَّاهُ، لَقِيَ اللَّهَ سَارِقًا
->
-> “Siapa yang berutang dengan niat tidak melunasinya, ia akan bertemu Allah sebagai pencuri.”
+Hadis ini memperingatkan bahwa sejak awal berniat tidak membayar utang adalah bentuk pengkhianatan terhadap hak orang lain:
+
+![[HR. Ibnu Majah no. 2410#^ibnumajah2410]]
 
 [[Penyakit Malas|Catatan terkait: penyebab dan bahaya malas]]

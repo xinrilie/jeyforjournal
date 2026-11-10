@@ -1,11 +1,9 @@
-# 🤲 Catatan Pendalaman: Doa Perlindungan dari Kelemahan, Malas, Pengecut, Pikun & Kikir
+# Doa Perlindungan dari 8 Keburukan
 
 > *"Allahumma inni a'udzu bika minal 'ajzi, wal kasali, wal jubni, wal harami, wal bukhli, wa a'udzu bika min 'adzabil qabri, wa a'udzu bika min fitnatil mahya wal mamat."*
 
 
----
-
-## Bagian I — Teks Lengkap Doa & Sumbernya
+## Redaksi Doa dan Sumber
 
 
 > [!NOTE]
@@ -26,17 +24,15 @@
 - **Muttafaqun 'alaih**: HR. **Bukhari no. 6367** dan **Muslim no. 2706**, dari Anas bin Malik radhiyallahu 'anhu.
 - Riwayat pendukung tentang seringnya Rasulullah ﷺ membaca doa ini: **HR. Bukhari no. 6363**.
 
-### Redaksi Perlindungan dari Kegelisahan dan Beban Utang
+### Perlindungan dari Kegelisahan dan Beban Utang
 
 Dalam riwayat lain dari Anas bin Malik, Nabi ﷺ juga berlindung dari rasa gelisah dan sedih, serta beratnya utang dan tekanan orang lain:
 
 ![[HR. Bukhari no. 6369#^bukhari6369]]
 
----
+## Makna Setiap Kata
 
-## Bagian II — Rincian Makna Setiap Kata
-
-**_Al-‘ajz_**: kelemahan di mana seorang hamba tidak bisa melakukan kebaikan karena ketidakmampuan dan tidak adanya kekuatan. Nabi shallallahu ‘alaihi wa sallam meminta perlindungan dari hal ini dikarena sifat _‘ajz_ akan menghalangi seseorang dalam menunaikan kewajiban agama atau perkara dunia. Allah _Ta’ala_ telah mencela orang yang _‘aajiz_ (lemah) dalam kitabnya,
+**_Al-‘ajz_**: kelemahan di mana seorang hamba tidak bisa melakukan kebaikan karena ketidakmampuan dan tidak adanya kekuatan. Nabi shallallahu ‘alaihi wa sallam meminta perlindungan dari hal ini karena sifat _‘ajz_ akan menghalangi seseorang dalam menunaikan kewajiban agama atau perkara dunia. Allah _Ta’ala_ telah mencela orang yang _‘aajiz_ (lemah) dalam kitabnya,
 
 > ضَرَبَ اللَّهُ مَثَلًا عَبْدًا مَمْلُوكًا لَا يَقْدِرُ عَلَىٰ شَيْء
 > 
@@ -57,7 +53,7 @@ Syaikh Salim bin ‘Ied Al-Hilaly _hafizhahullah_ dalam _Bahjah An-Nazhirin_�
 **_Al-harom_**: usia senja yang kembali lagi pada _ardzalil ‘umur_ (usia yang hina). Keadaan ketika usia senja itu kekuatan sudah menurun, berpikir sudah semakin sulit (pikun), dan keadaan fisik lainnya yang semuanya membuat berat untuk beraktivitas. Keadaan **_al-harom_** ini kembali lagi seperti bocah ketika masih berada dalam gendongan. Semoga kita terlindung dari keadaan tua yang seperti ini.
 
 **Fitnah hidup dan mati**:
-Ibnu Daqi Al-‘Ied mengatakan, “Fitnah kehidupan adalah fitnah yang dihadapi manusia semasa ia hidup yaitu berupa fitnah-fitnah dunia (harta), fitnah syahwat, kebodohan dan yang paling besar dari itu semua –semoga Allah melindungi kita darinya- yaitu cobaan di ujung akhir menjelang kematian. Sedangkan fitnah kematian  yang dimaksud adalah fitnah ketika mati. Fitnah kehidupan bisa kita maksudkan pada segala fitnah yang ada sebelum kematian. Boleh jadi fitnah kematian juga bermakna fitnah (cobaan) di kubur.” Lihat ‘_Aun Al-Ma’bud_, 3:95.
+Ibnu Daqi Al-‘Ied mengatakan, “Fitnah kehidupan adalah fitnah yang dihadapi manusia semasa ia hidup yaitu berupa fitnah-fitnah dunia (harta), fitnah syahwat, kebodohan dan yang paling besar dari itu semua, semoga Allah melindungi kita darinya, yaitu cobaan di ujung akhir menjelang kematian. Sedangkan fitnah kematian yang dimaksud adalah fitnah ketika mati. Fitnah kehidupan bisa kita maksudkan pada segala fitnah yang ada sebelum kematian. Boleh jadi fitnah kematian juga bermakna fitnah (cobaan) di kubur.” Lihat ‘_Aun Al-Ma’bud_, 3:95.
 
 **_Dhola’id dain_**: sulitnya utang.
 
@@ -69,9 +65,7 @@ Ibnu Daqi Al-‘Ied mengatakan, “Fitnah kehidupan adalah fitnah yang dihadapi 
 
 Menariknya, ada hubungan sebab-akibat antara keduanya: **kasal yang dibiarkan bisa berujung menjadi 'ajz**. Seseorang yang terus-menerus malas mengerjakan sesuatu padahal mampu, lambat laun kehilangan keinginannya sama sekali hingga akhirnya benar-benar kehilangan kemampuan untuk melakukannya.
 
----
-
-## Bagian III — Bantahan terhadap Paham yang Mengingkari Siksa Kubur
+## Bantahan terhadap Paham yang Mengingkari Siksa Kubur
 
 Permintaan perlindungan dari siksa kubur dalam doa ini menjadi dalil tegas atas **penetapan adanya azab kubur**. Sebagaimana ditegaskan Ibnu Hajar Al-Makki:
 
@@ -79,41 +73,33 @@ Permintaan perlindungan dari siksa kubur dalam doa ini menjadi dalil tegas atas 
 
 Logikanya sederhana: mustahil Rasulullah ﷺ memohon perlindungan dari sesuatu yang **tidak ada**.
 
----
-
-## Bagian IV — Tambahan dalam Riwayat Lain: Dhala'id Dain & Ghalabatir Rijal
+## Tambahan dalam Riwayat Lain: Dhala'id Dain dan Ghalabatir Rijal
 
 - **Dhala'id dain** (ضَلَعِ الدَّيْنِ): beratnya lilitan utang.
-- **Ghalabatir rijal** (غَلَبَةِ الرِّجَالِ): dikuasai, ditindas, dan dizalimi orang lain tanpa jalan yang benar — yang berdampak melemahkan semangat ibadah dan menumbuhkan kebencian dalam hati.
+- **Ghalabatir rijal** (غَلَبَةِ الرِّجَالِ): dikuasai, ditindas, dan dizalimi orang lain tanpa jalan yang benar, yang berdampak melemahkan semangat ibadah dan menumbuhkan kebencian dalam hati.
 
----
+## Faedah Hadis
 
-## Bagian V — Faedah-Faedah Hadits
-
-1. Doa ini termasuk yang **paling sering** dibaca Rasulullah ﷺ,  sampai-sampai Anas bin Malik, yang melayani beliau selama sepuluh tahun, menyaksikan sendiri keseringannya (HR. Bukhari no. 6363).
+1. Doa ini termasuk yang **paling sering** dibaca Rasulullah ﷺ, sampai-sampai Anas bin Malik, yang melayani beliau selama sepuluh tahun, menyaksikan sendiri keseringannya (HR. Bukhari no. 6363).
 2. Doa ini dianjurkan untuk **dibiasakan** dalam kehidupan sehari-hari, bukan sekadar dihafal.
 3. *Al-'ajz* bisa merupakan **hasil akhir** dari *al-kasal* yang dibiarkan berlarut-larut.
 4. Nabi ﷺ memohon perlindungan dari kemalasan dalam **dua ranah sekaligus**: malas terkait harta (*al-bukhl*) dan malas terkait fisik/badan (*al-kasal*).
 5. Doa ini menjadi penetapan (*itsbat*) atas adanya **azab kubur** sekaligus bantahan terhadap kelompok yang mengingkarinya.
 6. Permintaan perlindungan dari *ghalabatir rijal* mencakup dua bentuk penindasan: **menindas hak** (misalnya lewat lilitan utang) dan **menindas dengan kebatilan** (dizalimi secara sewenang-wenang).
-7. Doa ini bersifat komprehensif  mencakup permohonan keselamatan dari sifat buruk di dunia (lemah, malas, pengecut, pikun, kikir) **sekaligus** perlindungan dari ancaman di alam barzakh (siksa kubur, fitnah hidup dan mati).
+7. Doa ini bersifat komprehensif, mencakup permohonan keselamatan dari sifat buruk di dunia (lemah, malas, pengecut, pikun, kikir) **sekaligus** perlindungan dari ancaman di alam barzakh (siksa kubur, fitnah hidup dan mati).
 
----
-
-## 💎 Kata Mutiara & Hikmah
+## Kata Mutiara dan Hikmah
 
 - *"'Ajz itu tidak ada kemampuan sama sekali; kasal itu ada kemampuan namun tak ada kemauan."* - An-Nawawi
-- *"Al-jubn adalah enggan berbuat baik dengan badan; al-bukhl adalah enggan berbuat baik dengan harta."* — Salim Al-Hilali
+- *"Al-jubn adalah enggan berbuat baik dengan badan; al-bukhl adalah enggan berbuat baik dengan harta."* Salim Al-Hilali
 - *"Fitnah terbesar dalam hidup adalah cobaan di ujung akhir menjelang kematian."* - Ibnu Daqiq Al-'Ied
 - Doa pendek ini merangkum **hampir seluruh kelemahan manusia**, yakni jasmani (harom), ruhani (jubn), harta (bukhl), semangat (kasal & 'ajz), hingga akhirat (qabr, fitnah mahya-mamat) dalam satu tarikan napas.
 
----
-
-## 📝 Kesimpulan
+## Kesimpulan
 
 Doa *"Allahumma inni a'udzu bika minal 'ajzi wal kasali..."* bukan sekadar rangkaian kata perlindungan biasa, melainkan **peta lengkap kelemahan manusia** yang perlu disadari dan dimintakan perlindungan darinya:
 
-- **Dua kelemahan semangat**: 'ajz (tak mampu) dan kasal (tak mau) — keduanya saling terkait, di mana kasal yang dibiarkan bisa berkembang menjadi 'ajz.
+- **Dua kelemahan semangat**: 'ajz (tak mampu) dan kasal (tak mau), keduanya saling terkait, di mana kasal yang dibiarkan bisa berkembang menjadi 'ajz.
 - **Dua kelemahan sikap**: jubn (pengecut menghadapi kebenaran/perjuangan) dan bukhl (kikir dengan harta dan kebaikan lisan).
 - **Satu kelemahan alami**: harom (kepikunan yang tak terhindarkan di usia senja).
 - **Tiga ancaman akhirat**: 'adzabil qabri, fitnatil mahya, dan fitnatil mamat.
@@ -121,13 +107,12 @@ Doa *"Allahumma inni a'udzu bika minal 'ajzi wal kasali..."* bukan sekadar rangk
 
 Menariknya, doa ini menghubungkan urusan dunia (semangat, harta, keberanian) dengan urusan akhirat (kubur dan fitnah kematian) dalam satu rangkaian, menegaskan bahwa kelemahan di dunia dan kelalaian menghadapi akhirat sesungguhnya berakar dari sumber yang sama: lemahnya hati.
 
----
-## 📚 Referensi
+## Referensi
 
 | No. | Item                                     | Sumber                                                                                            |
 | --- | ---------------------------------------- | ------------------------------------------------------------------------------------------------- |
 | 1   | Teks & sanad doa                         | Riyadhus Shalihin, Kitab Ad-Da'awat, Bab 250, Hadits no. 1474                                     |
-| 2   | Status hadits                            | Muttafaqun 'alaih — HR. Bukhari no. 6367, Muslim no. 2706, dari Anas bin Malik radhiyallahu 'anhu |
+| 2   | Status hadits                            | Muttafaqun 'alaih: HR. Bukhari no. 6367, Muslim no. 2706, dari Anas bin Malik radhiyallahu 'anhu |
 | 3   | Keseringan Nabi ﷺ membaca doa ini        | HR. Bukhari no. 6363                                                                              |
 | 4   | Dalil celaan atas sifat 'ajz             | QS. An-Nahl [16]: 75                                                                              |
 | 5   | Dalil celaan atas sifat kasal (malas)    | QS. At-Taubah [9]: 54                                                                             |
