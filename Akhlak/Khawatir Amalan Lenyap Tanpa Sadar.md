@@ -37,7 +37,7 @@ Perasaan itu muncul dalam diri mereka karena seorang mukmin terkadang amalannya 
 ## Demikianlah Karakter Mereka
 
 Allah _ta’ala_ berfirman:
-![[Al Mu'minun; 57-61#^6caa3c]]
+![[Al-Mu'minun; 57-61#^6caa3c]]
 
 ![[Tafsir Ibnu Katsir tentang Ihsan dan Rasa Takut#^ibnukatsir-ihsan-takut]]
 

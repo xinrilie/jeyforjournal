@@ -12,7 +12,7 @@ Hatim al-Asham mengingatkan empat perkara yang hasilnya tidak diketahui manusia:
 
 Sahl bin Abdullah menyebut bahwa orang-orang yang benar-benar beriman takut akan akhir yang buruk setiap kali berhadapan dengan dosa dan gerak-gerik mereka sendiri. Gambaran itu terdapat pada orang-orang yang beramal dengan hati yang takut.
 
-![[Al Mu'minun; 57-61#^6caa3c]]
+![[Al-Mu'minun; 57-61#^6caa3c]]
 
 ‘Atha al-Khaffaf bercerita bahwa ia hampir selalu mendapati Sufyan ats-Tsauri menangis. Saat ditanya, Sufyan menjawab bahwa ia takut namanya tercatat sebagai orang yang celaka dalam ketetapan Allah.
 

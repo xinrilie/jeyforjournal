@@ -12,6 +12,8 @@ Di Perang Badar, Abu Ubaidah bertempur gagah berani hingga mayoritas pasukan mus
 
 Allah menurunkan ayat berkenaan dengan kejadian ini, QS. Al-Mujadilah: 22, tentang larangan berkasih sayang dengan orang yang menentang Allah dan Rasul-Nya, sekalipun ia bapak, anak, atau kerabat sendiri.
 
+![[Al-Mujadilah 1-22#^mujadilah22]]
+
 Dari sini bisa diambil pelajaran: wala' dan bara' seorang muslim hanya untuk Allah dan Rasul-Nya, bahkan ketika itu berarti berhadapan dengan orang tua sendiri yang memerangi Islam.
 
 ## Perang Uhud: Mencabut Cincin Besi dari Pipi Nabi ﷺ dengan Gigi
@@ -30,7 +32,11 @@ Abu Ubaidah juga termasuk salah satu dari tujuh sahabat yang disebut Nabi ﷺ se
 
 Ketika kaum Nasrani Najran datang menemui Nabi ﷺ dan berdebat soal Nabi Isa 'alaihissalam (sampai turun ayat QS. Ali Imran: 59 tentang penciptaan Isa seperti Adam), mereka menolak kebenaran dan hendak mubahalah (saling bersumpah laknat). Setelah berpikir ulang, mereka mengurungkan niat dan meminta Nabi ﷺ mengutus satu orang yang benar-benar amanah untuk mengurus perkara mereka.
 
-Nabi ﷺ lalu berdiri di hadapan para sahabat yang penasaran, memanggil, "Berdirilah, wahai Abu Ubaidah bin Jarrah," lalu bersabda bahwa dialah orang kepercayaan umat ini (HR. Bukhari, dari Hudzaifah). Dari Anas bin Malik, Nabi ﷺ juga bersabda secara umum bahwa setiap umat punya orang kepercayaan, dan orang kepercayaan umat ini adalah Abu Ubaidah bin Al-Jarrah (HR. Bukhari).
+![[Ali-Imran 45-68#^aliimran59]]
+
+Para sahabat berharap menjadi orang yang dimaksud. Nabi ﷺ lalu memanggil Abu Ubaidah dan menyebutnya orang kepercayaan umat ini. Dalam riwayat lain, Nabi ﷺ menyatakan bahwa setiap umat memiliki orang kepercayaan, dan orang kepercayaan umat ini adalah Abu Ubaidah bin Al-Jarrah.
+
+![[HR. Bukhari no. 4380, 4381 & 4382#^bukhari4381]]
 
 ## Ekspedisi Jaisyul Khabath: Ikan Raksasa di Tepi Laut
 
@@ -68,3 +74,5 @@ Saat jenazahnya dimakamkan, Mu'adz bin Jabal yang menggantikannya memimpin shala
 - [Kisah Abu Ubaidah bin Al-Jarrah (Bag. 1), Muslim.or.id](https://muslim.or.id/101248-kisah-abu-ubaidah-bin-al-jarrah-bag-1-mengambil-pelajaran-dari-jihad-abu-ubaidah-bin-jarrah.html)
 - [Kisah Abu Ubaidah bin Al-Jarrah (Bag. 2), Muslim.or.id](https://muslim.or.id/101250-kisah-abu-ubaidah-bin-al-jarrah-bag-2-orang-kepercayaan-amin-umat-ini.html)
 - [Abu Ubaidah bin al-Jarrah, Umat Muhammad yang Paling Amanah, KisahMuslim.com](https://kisahmuslim.com/6637-abu-ubaidah-bin-al-jarrah-umat-muhammad-yang-paling-amanah.html)
+
+

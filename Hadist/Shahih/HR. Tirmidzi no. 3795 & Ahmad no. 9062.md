@@ -1,7 +1,19 @@
-> [!Hadits] HR. Tirmidzi, no. 3795 & Ahmad, no. 9062
-> حَدَّثَنَا قُتَيْبَةُ حَدَّثَنَا عَبْدُ الْعَزِيزِ عَنْ سُهَيْلٍ عَنْ أَبِيهِ عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ عَلَى حِرَاءٍ هُوَ وَأَبُو بَكْرٍ وَعُمَرُ وَعُثْمَانُ وَعَلِىٌّ وَطَلْحَةُ وَالزُّبَيْرُ فَتَحَرَّكَتْ الصَّخْرَةُ فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: اهْدَأْ فَمَا عَلَيْكَ إِلَّا نَبِيٌّ أَوْ صِدِّيقٌ أَوْ شَهِيدٌ. وَإِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: نِعْمَ الرَّجُلُ أَبُو بَكْرٍ، نِعْمَ الرَّجُلُ عُمَرُ، نِعْمَ الرَّجُلُ أَبُو عُبَيْدَةَ بْنُ الْجَرَّاحِ، نِعْمَ الرَّجُلُ أُسَيْدُ بْنُ حُضَيْرٍ، نِعْمَ الرَّجُلُ ثَابِتُ بْنُ قَيْسِ بْنِ شَمَّاسٍ، نِعْمَ الرَّجُلُ مُعَاذُ بْنُ جَبَلٍ، نِعْمَ الرَّجُلُ مُعَاذُ بْنُ عَمْرِو بْنِ الْجَمُوحِ
-> 
-> Dari Abu Hurairah _radhiyallahu 'anhu_: Ketika Rasulullah ﷺ berada di gua Hira' bersama Abu Bakar, Umar, Utsman, Ali, Thalhah, dan Zubair, batu besar (yang mereka injak) bergetar. Rasulullah ﷺ bersabda, "Tenanglah, tidaklah ada di atasmu kecuali seorang Nabi, Ash-Shiddiq, atau syahid." Rasulullah ﷺ juga bersabda, "Sebaik-baik lelaki adalah Abu Bakar. Sebaik-baik lelaki adalah Umar. Sebaik-baik lelaki adalah Abu 'Ubaidah bin Al-Jarrah. Sebaik-baik lelaki adalah Usaid bin Hudhair. Sebaik-baik lelaki adalah Tsabit bin Qais bin Syammas. Sebaik-baik lelaki adalah Mu'adz bin Jabal. Sebaik-baik lelaki adalah Mu'adz bin 'Amr bin Al-Jamuh." (HR. Tirmidzi, no. 3795; juga diriwayatkan Ahmad, no. 9062; dinilai shahih oleh Syaikh Al-Albani dalam Silsilah Al-Ahadits Ash-Shahihah, no. 875)
-> ^tirmidzi3795
+> [!Hadits] HR. Tirmidzi no. 3795
+> عَنْ أَبِي هُرَيْرَةَ رضي الله عنه قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: «نِعْمَ الرَّجُلُ أَبُو بَكْرٍ، نِعْمَ الرَّجُلُ عُمَرُ، نِعْمَ الرَّجُلُ أَبُو عُبَيْدَةَ بْنُ الْجَرَّاحِ، نِعْمَ الرَّجُلُ أُسَيْدُ بْنُ حُضَيْرٍ، نِعْمَ الرَّجُلُ ثَابِتُ بْنُ قَيْسِ بْنِ شَمَّاسٍ، نِعْمَ الرَّجُلُ مُعَاذُ بْنُ جَبَلٍ، نِعْمَ الرَّجُلُ مُعَاذُ بْنُ عَمْرِو بْنِ الْجَمُوحِ».
+>
+> Dari Abu Hurairah radhiyallahu 'anhu, Rasulullah ﷺ bersabda, “Sebaik-baik lelaki adalah Abu Bakar, Umar, Abu Ubaidah bin Al-Jarrah, Usaid bin Hudhair, Tsabit bin Qais bin Syammas, Mu'adz bin Jabal, dan Mu'adz bin 'Amr bin Al-Jamuh.” ^tirmidzi3795
 
-#akhlak #pujian #sahabat
+**Derajat:** Hasan, menurut Imam At-Tirmidzi. Al-Albani menilai jalur lain untuk redaksi pujian ini sahih dalam *Silsilah al-Ahadits ash-Shahihah*, no. 875.
+
+Sumber: [Jami' At-Tirmidzi no. 3795](https://sunnah.com/tirmidhi:3795) · [Al-Albani, *Silsilah al-Ahadits ash-Shahihah*, no. 875](https://islamicurdubooks.com/hadith/book.php?bc_id=1722&page=15).
+
+> [!Hadits] HR. Ahmad no. 9062
+> عَنْ أَبِي هُرَيْرَةَ رضي الله عنه أَنَّ رَسُولَ اللَّهِ ﷺ كَانَ عَلَى حِرَاءٍ هُوَ وَأَبُو بَكْرٍ وَعُمَرُ وَعُثْمَانُ وَعَلِيٌّ وَطَلْحَةُ وَالزُّبَيْرُ، فَتَحَرَّكَتِ الصَّخْرَةُ، فَقَالَ رَسُولُ اللَّهِ ﷺ: «اهْدَأْ، فَمَا عَلَيْكَ إِلَّا نَبِيٌّ أَوْ صِدِّيقٌ أَوْ شَهِيدٌ». وَإِنَّ رَسُولَ اللَّهِ ﷺ قَالَ: «نِعْمَ الرَّجُلُ أَبُو بَكْرٍ، نِعْمَ الرَّجُلُ عُمَرُ، نِعْمَ الرَّجُلُ أَبُو عُبَيْدَةَ بْنُ الْجَرَّاحِ، نِعْمَ الرَّجُلُ أُسَيْدُ بْنُ حُضَيْرٍ، نِعْمَ الرَّجُلُ ثَابِتُ بْنُ قَيْسِ بْنِ شَمَّاسٍ، نِعْمَ الرَّجُلُ مُعَاذُ بْنُ جَبَلٍ، نِعْمَ الرَّجُلُ مُعَاذُ بْنِ عَمْرِو بْنِ الْجَمُوحِ».
+>
+> Dari Abu Hurairah radhiyallahu 'anhu: Ketika Rasulullah ﷺ berada di Gua Hira bersama Abu Bakar, Umar, Utsman, Ali, Thalhah, dan Az-Zubair, batu tempat mereka berada bergetar. Rasulullah ﷺ bersabda, “Tenanglah. Tidak ada di atasmu kecuali seorang nabi, orang yang sangat membenarkan, atau syahid.” Rasulullah ﷺ juga bersabda, “Sebaik-baik lelaki adalah Abu Bakar, Umar, Abu Ubaidah bin Al-Jarrah, Usaid bin Hudhair, Tsabit bin Qais bin Syammas, Mu'adz bin Jabal, dan Mu'adz bin 'Amr bin Al-Jamuh.” ^ahmad9062
+
+**Derajat:** Redaksi daftar pujian ini hasan menurut Imam At-Tirmidzi. Al-Albani menilai jalur lain dengan redaksi pujian serupa sahih dalam *Silsilah al-Ahadits ash-Shahihah*, no. 875.
+
+Sumber: [Musnad Ahmad no. 9062](https://islammu.umy.ac.id/haditsmu/8/9062/) · [Al-Albani, *Silsilah al-Ahadits ash-Shahihah*, no. 875](https://islamicurdubooks.com/hadith/book.php?bc_id=1722&page=15).
+
+#keutamaan-sahabat #abu-ubaidah #gua-hira

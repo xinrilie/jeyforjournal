@@ -39,7 +39,7 @@ Ali bin Abi Thalib RA. berkata:
 > *"Seorang hamba sangat membutuhkan doa diwafatkan di atas Islam hingga akhir hayatnya"*
 
 # 4. Takut Amal Tidak Diterima
-![[Al-Mukminun; 60-61]]
+![[Al-Mu'minun; 60-61]]
 
 > _Dari Aisyah radhiallahu’anha berkata,
 > Saya bertanya Rasulullah sallallahu’alaihi wa sallam tentang ayat ini; 

@@ -6,6 +6,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-Baqarah 21-22]] | Perintah beribadah hanya kepada Allah, larangan menyekutukan-Nya
 - [[Al-Baqarah 261-274]] | Adab infak & sedekah: pahala berlipat, ciri fakir yang berhak disedekahi, godaan setan vs janji Allah
 - [[Ali-Imran 1-32]] | Sifat Allah, wahyu, doa agar hati teguh, perhiasan dunia dan balasan takwa, Islam, kekuasaan Allah, serta ketaatan kepada Rasul
+- [[Ali-Imran 45-68]] | Kabar kelahiran Isa, mukjizatnya, penegasan tauhid, mubahalah, dan kedudukan Ibrahim
 - [[Ali-Imran 100-109]] | Waspada mengikuti orang yang mengembalikan pada kekufuran, takwa sebenar-benarnya, berpegang pada tali Allah, umat yang menyeru kebaikan, larangan berpecah, hari wajah putih & hitam
 - [[Ali-Imran 169-175]] | Kedudukan syuhada di sisi Allah, larangan takut kepada manusia selain Allah
 - [[An-Nisa 44-57]] | Sikap Ahli Kitab yang menyimpang, ancaman bagi pelaku syirik
@@ -35,7 +36,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-Hajj 1-25]] | Guncangan kiamat, org berdebat tanpa ilmu, dalil kebangkitan, iman goyah (ibadah di atas tepi), azab & surga, larangan halangi Masjidil Haram
 - [[Al-Hajj 42-48]] | Kisah kaum-kaum pendusta terdahulu, buta hati bukan buta mata
 - [[Al-Hajj 49-57]] | Nabi sebagai pemberi peringatan, balasan mukmin vs penentang ayat, godaan setan pada keinginan rasul-nabi & hikmahnya, keraguan orang kafir, keputusan Allah di hari Kiamat
-- [[Al-Mukminun; 60-61]] / [[Al Mu'minun; 57-61]] | Ciri orang beriman, beramal dengan hati takut & bersegera dalam kebaikan
+- [[Al-Mu'minun; 60-61]] / [[Al-Mu'minun; 57-61]] | Ciri orang beriman, beramal dengan hati takut & bersegera dalam kebaikan
 - [[An-Nur 11-26]] | Kisah haditsul ifki (fitnah terhadap Aisyah), larangan menuduh tanpa bukti
 - [[Al-Furqan 21-34]] | Penyesalan orang zalim di akhirat, bahaya salah memilih teman
 - [[Asy-Syu'ara 69-104]] | Kisah Ibrahim berdialog dengan kaumnya soal berhala, doa Ibrahim (qalbun salim), penyesalan penyembah berhala di neraka
@@ -55,6 +56,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-Hujarat 1-5]] | Adab kepada Rasulullah, larangan mendahului & meninggikan suara di hadapan beliau
 - [[Al-Hujarat 6-18]] | Tabayyun berita, ishlah antar mukmin, larangan ghibah/mengolok, kemuliaan karena takwa
 - [[Al-Hadid 1-29]] | Surah lengkap: sifat Allah (Awal-Akhir-Zahir-Batin), iman & infak, cahaya mukmin vs munafik, hati khusyuk, hakikat dunia, takdir musibah, besi & neraca keadilan, rahbaniah
+- [[Al-Mujadilah 1-22]] | Surah lengkap: zihar dan kafaratnya, pembicaraan rahasia, adab majelis, dan sikap terhadap pihak yang menentang Allah dan Rasul-Nya
 - [[Al-Ahzab 28-34]] | Pilihan kehidupan dunia atau akhirat, balasan amal, adab ucapan, ibadah, dan mengingat ayat Allah
 - [[Al-Ma'idah 12-19]] | Perjanjian Bani Israil, akibat melupakan peringatan, petunjuk melalui Kitab, dan kekuasaan Allah
 - [[At-Taubah 38-59]] | Berangkat di jalan Allah, kemunafikan, tawakal, dan adab terhadap sedekah
@@ -76,3 +78,4 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-A'la]] | Penyucian nama Allah, penciptaan, perbandingan dunia-akhirat
 
 *(indeks kerja teknis: lihat masing-masing file untuk teks Arab & footnote lengkap)*
+
