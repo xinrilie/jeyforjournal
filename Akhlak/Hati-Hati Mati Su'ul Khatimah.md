@@ -1,11 +1,8 @@
-# Hati-Hati Mati Su’ul Khatimah
-
 Su’ul khatimah, akhir hidup yang buruk, adalah perkara yang membuat orang saleh takut. Seseorang bisa lama beramal seperti penghuni surga, lalu mengakhiri hidup dengan amal penghuni neraka; demikian pula sebaliknya. Penutup amal menjadi ukuran, dan akhir seseorang berkaitan dengan amal-amal yang telah ia kerjakan serta ketetapan Allah.
 
-> [!quote] HR. Muslim #draft
-> “Ada orang yang sungguh-sungguh beramal dalam waktu yang lama dengan amalan ahli surga, kemudian menutup amalnya dengan amalan ahli neraka. Dan ada orang yang sungguh-sungguh melakukan amal ahli neraka dalam waktu yang lama, kemudian menutupnya dengan amalan ahli surga.”
+![[HR. Bukhari no. 6493 & 6607 & Muslim no. 2651#^muslim2651]]
 
-![[HR. Bukhari, no. 6493 & 6607#^bukhari6607]]
+![[HR. Bukhari no. 6493 & 6607 & Muslim no. 2651#^bukhari6607]]
 
 Ibnu Rajab menerangkan bahwa akhir amal merupakan buah dari amal sebelumnya dan telah tercatat dalam takdir. Karena itu, para salaf merasa khawatir terhadap su’ul khatimah, meskipun mereka bersungguh-sungguh dalam ketaatan.
 

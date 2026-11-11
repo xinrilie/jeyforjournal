@@ -31,9 +31,9 @@ Selain itu, orang kafir dan fasik tidak boleh menjadikan takdir sebagai alasan p
 
 Kelima, akhir hayat sebagai penentu nasib di akhirat. Hadits ini mengingatkan bahwa amalan terakhir di akhir hayat seseorang menjadi penentu nasibnya di akhirat. Ada hadits lain yang menjelaskan hal ini lebih gamblang, yaitu riwayat dari Sahl bin Sa'd As-Sa'idi radhiyallahu 'anhu:
 
-![[HR. Bukhari, no. 6493 & 6607#^bukhari6493]]
+![[HR. Bukhari no. 6493 & 6607 & Muslim no. 2651#^bukhari6493]]
 
-![[HR. Bukhari, no. 6493 & 6607#^bukhari6607]]
+![[HR. Bukhari no. 6493 & 6607 & Muslim no. 2651#^bukhari6607]]
 
 Sebagai perbandingan, ada pula kisah Ushairim dari kabilah 'Abdul Asyhal yang sebelumnya sangat memusuhi Islam, bahkan memusuhi dakwah Mush'ab bin Umair di Madinah dan tetap tidak beriman ketika Rasulullah ﷺ tiba di sana. Namun menjelang Perang Uhud, ia mendapat hidayah dan langsung ikut berjihad tanpa sempat shalat sekali pun. Setelah perang, ia ditemukan terluka parah dan ditanya para sahabat apa yang mendorongnya berjihad seperti itu, apakah membela kaumnya atau karena cintanya kepada Islam. Ia menjawab bahwa itu semata karena kecintaannya kepada Islam, lalu ia pun syahid dan masuk surga meski belum sempat beramal banyak selain jihad itu sendiri.
 

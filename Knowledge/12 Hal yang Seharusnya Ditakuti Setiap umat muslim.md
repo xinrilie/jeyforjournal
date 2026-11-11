@@ -23,7 +23,7 @@ Ali bin Abi Thalib RA. berkata:
 > “_Lepaskan gelang itu, karena sesungguhnya ia tidak akan menambah kecuali kelemahan pada dirimu, dan jika kamu mati sedangkan gelang ini masih ada pada tubuhmu, maka kamu tidak akan beruntung selama-lamanya._” (HR. Ahmad dengan sanad yang bisa diterima).
 
 # 3. Takut Su'ul Khatimah
-![[HR. Bukhari, no. 6607]]
+![[HR. Bukhari no. 6493 & 6607 & Muslim no. 2651#^bukhari6607]]
 
 > Nabi _shallallahu ‘alaihi wa sallam_ bersabda, 
 > “_Sungguh ada seorang hamba yang menurut pandangan orang banyak mengamalkan amalan penghuni surga, namun berakhir menjadi penghuni neraka. Sebaliknya ada seorang hamba yang menurut pandangan orang melakukan amalan-amalan penduduk neraka, namun berakhir dengan menjadi penghuni surga. Sungguh amalan itu dilihat dari akhirnya._” 

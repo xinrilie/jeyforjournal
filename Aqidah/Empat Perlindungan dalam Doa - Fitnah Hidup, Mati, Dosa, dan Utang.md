@@ -82,7 +82,7 @@ Karena itulah kita diajarkan berlindung dari su'ul khatimah, sebab semua kebaika
 > [!Hadits] HR. Bukhari, no. 6493 & 6607
 > إنما الأعمال بالخواتيم
 >
-> "Sesungguhnya amalan itu (tergantung) dengan penutupnya." ([[HR. Bukhari, no. 6493 & 6607]])
+> "Sesungguhnya amalan itu (tergantung) dengan penutupnya." ([[HR. Bukhari no. 6493 & 6607 & Muslim no. 2651]])
 
 Allah menyeru agar bertakwa sebenar-benarnya takwa dan istiqamah hingga ajal menjemput dalam keadaan Islam:
 
