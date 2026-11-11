@@ -20,10 +20,7 @@ Ibnul Mubarak menyebut empat hal yang membuat orang berakal tidak merasa aman: d
 
 Al-Hasan al-Bashri mengingatkan agar bersegera, sebab hidup hanyalah rangkaian napas. Ketika napas berhenti, terputuslah amal. Ia memuji orang yang mengoreksi diri dan menangisi dosa-dosanya, lalu mengingatkan bahwa Allah menghitung waktu bagi mereka yang menunda.
 
-> [!quote] Maryam 84 #draft
-> إِنَّمَا نَعُدُّ لَهُمْ عَدًّا
->
-> “Sesungguhnya Kami hanya menghitung datangnya (hari siksaan) untuk mereka dengan perhitungan yang teliti.” (QS. Maryam: 84)
+![[Maryam 66-87#^maryam84]]
 
 ## Ketakutan Orang Saleh Menjelang Wafat
 
@@ -31,10 +28,7 @@ Ali bin Abi Thalib mengunjungi Umar bin Khattab setelah ia ditikam. Umar menangi
 
 Seorang lelaki Madinah yang sedang sekarat panik. Ia menjelaskan bahwa jika utusan gubernur datang, ia akan merasa gentar; apalagi jika yang datang adalah utusan Rabb semesta alam. Sebagian orang lain menangis menjelang kematian karena takut menghadapi sesuatu yang tidak pernah mereka perkirakan dan tidak tahu apa yang akan terjadi pada hati mereka.
 
-> [!quote] Az-Zumar 47 #draft
-> وَبَدَا لَهُمْ مِنَ اللَّهِ مَا لَمْ يَكُونُوا يَحْتَسِبُونَ
->
-> “Dan jelaslah bagi mereka azab dari Allah yang belum pernah mereka perkirakan.” (QS. Az-Zumar: 47)
+![[Az-Zumar 42-52#^zumar47]]
 
 Ada pula yang berharap bisa mati dalam keadaan Islam jika syahadat berada di pintu rumah, sebab ia tidak tahu perubahan apa yang mungkin terjadi pada hatinya dalam perjalanan dari pintu kamar ke pintu rumah.
 
@@ -55,10 +49,11 @@ Kebiasaan berbuat dosa membuat seseorang semakin sulit meninggalkannya. Ia menun
 
 Ibnu Rajab menjelaskan bahwa orang yang masih berharap hidup kerap terus menggantungkan diri pada kenikmatan dunia dan menunda tobat. Ketika kematian datang dan harapan hidup terputus, barulah ia menyesali kelalaiannya dan ingin kembali untuk bertobat serta beramal saleh. Kesempatan itu sudah tidak ada. Karena itu, Allah memerintahkan manusia untuk bertobat dan mengikuti wahyu sebelum azab datang tiba-tiba.
 
-> [!quote] Az-Zumar 54–58 #draft
-> وَأَنِيبُوا إِلَى رَبِّكُمْ وَأَسْلِمُوا لَهُ مِنْ قَبْلِ أَنْ يَأْتِيَكُمُ الْعَذَابُ ثُمَّ لَا تُنْصَرُونَ * وَاتَّبِعُوا أَحْسَنَ مَا أُنْزِلَ إِلَيْكُمْ مِنْ رَبِّكُمْ مِنْ قَبْلِ أَنْ يَأْتِيَكُمُ الْعَذَابُ بَغْتَةً وَأَنْتُمْ لَا تَشْعُرُونَ * أَنْ تَقُولَ نَفْسٌ يَا حَسْرَتَا عَلَى مَا فَرَّطْتُ فِي جَنْبِ اللَّهِ وَإِنْ كُنْتُ لَمِنَ السَّاخِرِينَ * أَوْ تَقُولَ لَوْ أَنَّ اللَّهَ هَدَانِي لَكُنْتُ مِنَ الْمُتَّقِينَ * أَوْ تَقُولَ حِينَ تَرَى الْعَذَابَ لَوْ أَنَّ لِي كَرَّةً فَأَكُونَ مِنَ الْمُحْسِنِينَ
->
-> “Dan kembalilah kamu kepada Tuhanmu dan berserah dirilah kepada-Nya sebelum datang azab kepadamu kemudian kamu tidak dapat ditolong (lagi). Dan ikutilah sebaik-baik apa yang telah diturunkan kepadamu dari Tuhanmu sebelum datang azab kepadamu dengan tiba-tiba, sedang kamu tidak menyadarinya. Supaya jangan ada orang yang mengatakan, ‘Amat besar penyesalanku atas kelalaianku dalam (menunaikan kewajiban) terhadap Allah, sedang aku sesungguhnya termasuk orang-orang yang memperolok-olokkan (agama Allah).’ Atau supaya jangan ada yang berkata, ‘Kalau sekiranya Allah memberi petunjuk kepadaku tentulah aku termasuk orang-orang yang bertakwa.’ Atau supaya jangan ada yang berkata ketika ia melihat azab, ‘Kalau sekiranya aku dapat kembali (ke dunia), niscaya aku akan termasuk orang-orang berbuat baik.’” (QS. Az-Zumar: 54–58)
+![[Az-Zumar 53-63#^zumar54]]
+![[Az-Zumar 53-63#^zumar55]]
+![[Az-Zumar 53-63#^zumar56]]
+![[Az-Zumar 53-63#^zumar57]]
+![[Az-Zumar 53-63#^zumar58]]
 
 Ibnu Rajab menyebut bahwa sebagian salaf, termasuk Umar bin Abdul Aziz, memahami firman Allah tentang terhalangnya manusia dari apa yang mereka inginkan sebagai keadaan ketika mereka baru meminta tobat setelah terpisah dari syahwat.
 

@@ -29,7 +29,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[An-Nahl 90-100]] | Pokok-pokok akhlak baik, adil, ihsan, tepati janji, setan tak berdaya atas orang bertawakal
 - [[Al-Kahfi 27-31]] | Perintah berpegang pada Al-Qur'an, bersabar bersama ahli dzikir pagi-petang, jangan ikuti yang lalai & menuruti hawa nafsu, pilihan iman-kufur, balasan neraka bagi zalim & surga 'Adn bagi mukmin
 - [[Maryam 51-65]] | Keteladanan para nabi, menjaga shalat, taubat, janji surga, dan keteguhan beribadah
-- [[Maryam 66-87]] | Setiap manusia pasti melewati neraka, orang bertakwa diselamatkan
+- [[Maryam 66-87]] | Penolakan kebangkitan, balasan neraka, ukuran kemuliaan, kesia-siaan berhala, dan pengumpulan manusia pada hari Kiamat
 - [[Taha 1-8]] | Keagungan & sifat Allah (termasuk istiwa) sebelum kisah Musa
 - [[Taha 70-76]] | Penyihir Fir'aun bersujud & beriman, ancaman Fir'aun, keteguhan iman penyihir, balasan Jahannam vs surga
 - [[Al-Hajj 1-25]] | Guncangan kiamat, org berdebat tanpa ilmu, dalil kebangkitan, iman goyah (ibadah di atas tepi), azab & surga, larangan halangi Masjidil Haram
@@ -48,6 +48,8 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Ash-Shaffat 83-113]] | Kisah Ibrahim: hati yang suci, menghancurkan berhala, diselamatkan dari api, ujian menyembelih Ismail, keberkahan atas Ibrahim & Ishaq
 - [[As-Saff 1-14]] | Larangan mengatakan hal yang tidak dilakukan, keteguhan dalam barisan, dan seruan menolong agama Allah
 - [[Az-Zumar 10-41]] | Perintah ikhlas & takwa, kabar gembira bagi penjauh thaghut, perumpamaan hujan & hati yang lembut vs membatu, azab pendusta, pembawa kebenaran vs pendusta atas nama Allah, cukupnya Allah, Al-Qur'an untuk seluruh manusia
+- [[Az-Zumar 42-52]] | Jiwa saat tidur dan mati, syafaat hanya milik Allah, penyesalan para pendusta, ujian nikmat, dan ketetapan rezeki
+- [[Az-Zumar 53-63]] | Seruan bertobat sebelum azab, penyesalan di akhirat, balasan bagi pendusta, keselamatan orang bertakwa, dan kekuasaan Allah
 - [[Muhammad 7-19]] | Perintah menolong agama Allah, balasan bagi kufur, sikap munafik, tanda kiamat & perintah tauhid-istighfar
 - [[Muhammad 20-38]] | Sikap terhadap perintah, hati yang terkunci, ujian, ketaatan, kehidupan dunia, dan seruan berinfak
 - [[Al-Hujarat 1-5]] | Adab kepada Rasulullah, larangan mendahului & meninggikan suara di hadapan beliau
