@@ -1,114 +1,96 @@
-Dosa dan kesalahan adalah hal yang tidak terpisahkan dari kehidupan manusia. Berbuat dosa menjadi hal yang niscaya bagi setiap insan. Namun, tidak berhenti di situ, meski manusia tak luput dari kesalahan, ia tetap memiliki kewajiban untuk terus memperbaiki diri dengan tobat. Sebagaimana sabda Rasulullah _shallallahu ‘alaihi wasallam,_
+Dosa dan kekeliruan perlu diikuti dengan tobat. Rasulullah ﷺ bersabda:
 
-> كُلُّ ابْنِ آدَمَ خَطَّاءٌ وَخَيْرُ الْخَطَّائِيْنَ التَّوَّابُوْنَ.
-> 
-> “_Setiap anak Adam melakukan kesalahan dan sebaik-baiknya orang yang melakukan kesalahan adalah mereka yang mau bertobat._” 
+![[HR. Tirmidzi no. 2499 & Ibnu Majah no. 4251#^tirmidzi2499]]
 
-Setiap tindakan yang kita lakukan dapat membawa dampak baik atau buruk, tergantung pada niat dan bagaimana kita melakukannya. Tindakan tersebut didorong oleh keinginan hati dan dorongan nafsu. Tetapi, ia tidak akan menjadi nyata, kecuali dibenarkan oleh sedikitnya 3 (tiga) hal, yaitu: tubuh, pendengaran, dan penglihatan.
+Tindakan lahir melalui anggota tubuh, pendengaran, dan penglihatan, sementara niat dan dorongannya berawal dari hati. Karena itu, menjaga anggota tubuh dari dosa termasuk bagian dari menjaga iman.
 
-Maka, menjaga tubuh, pendengaran, dan penglihatan dari dosa adalah salah satu ikhtiar penting untuk mendekatkan diri kepada Allah _Ta’ala_ dan menjaga keimanan kita, juga menjaga agar ketiganya tidak rusak karena menanggung konsekuensi dari dosa-dosa yang kita lakukan. 
+Rasulullah ﷺ mengajarkan doa memohon afiat pada tubuh, pendengaran, dan penglihatan:
 
-Rasulullah _shallallahu ‘alaihi wasallam_ telah mengajarkan kita doa yang sangat agung berkaitan dengan ini, yaitu:
+![[HR. Abu Dawud no. 5090, Ahmad no. 20430 & An-Nasa'i al-Kubra no. 9766#^abu-dawud5090]]
 
-> [!NOTE]
-> اللَّهمَّ عافِني في بَدَني، اللَّهمَّ عافِني في سَمْعي، اللَّهمَّ عافِني في بَصَري، لا إلهَ إلَّا أنتَ
-> 
-> “ALLAHUMMA ‘AFINI FI BADANI, ALLAHUMMA ‘AFINI FI SAM’I, ALLAHUMMA ‘AFINI FI BASHARI, LAILAHA ILLA ANTA.”
-> 
-> _(Artinya: Ya Allah, sehatkanlah aku dalam tubuhku. Ya Allah, sehatkanlah aku dalam pendengaranku. Ya Allah, sehatkanlah aku dalam penglihatanku. Tidak ada tuhan yang berhak disembah selain Engkau.)_
+## Menjaga Anggota Tubuh
 
-## **Urgensi menjaga anggota tubuh
+Setiap anggota tubuh akan dimintai pertanggungjawaban. Baik atau rusaknya perilaku seseorang berkaitan erat dengan keadaan hatinya:
 
-Islam mengajarkan bahwa setiap amalan kita akan dipertanggungjawabkan di akhirat. Oleh karenanya, penting bagi setiap muslim untuk menyadari dan menghindari dosa-dosa yang bersumber dari anggota tubuh yang digerakkan oleh hati.
+![[HR. Bukhari no. 52 & HR. Muslim 1599#^bukhari52]]
 
-> Nabi Muhammad _shallallahu ‘alaihi wasallam_ bersabda, 
-> “Sesungguhnya di dalam tubuh ada segumpal daging. Jika ia baik, maka baiklah seluruh tubuh. Dan jika ia rusak, maka rusaklah seluruh tubuh. Ketahuilah bahwa ia adalah hati.” (HR. Bukhari dan Muslim)
-
-Hati yang bersih akan mempengaruhi tindakan kita untuk selalu berbuat baik dan menjauhi perbuatan dosa. Maka dari itu, membersihkan hati dari niat-niat buruk adalah langkah awal yang sangat penting dalam menjaga tubuh kita dari dosa. Di antara ikhtiar dalam menjaga tubuh tersebut adalah doa dalam kalimat,
+Doa afiat tadi juga memohon keselamatan bagi tubuh:
 
 > اللَّهمَّ عافِني في بَدَني
-> 
-> “ALLAHUMMA ‘AFINI FI BADANI.” (“_Ya Allah, sehatkanlah aku dalam tubuhku_.”)
+>
+> *Ya Allah, berilah afiat pada tubuhku.*
 
-## **Dosa yang bersumber dari pendengaran**
+## Menjaga Pendengaran
 
-Pendengaran adalah salah satu nikmat yang diberikan Allah kepada manusia. Namun, pendengaran juga bisa menjadi sumber dosa jika tidak dijaga dengan baik. Mendengarkan gibah (gosip), fitnah, dan pembicaraan yang tidak bermanfaat adalah contoh dosa yang bersumber dari pendengaran.
-
-Allah _Ta’ala_ berfirman,
+Pendengaran dapat digunakan untuk hal bermanfaat, tetapi juga dapat menjadi jalan masuk gibah, fitnah, dan perkataan sia-sia. Surah Al-Hujurat mengingatkan agar menjauhi prasangka buruk, mencari-cari kesalahan, dan menggunjing:
 
 ![[Al-Hujarat 6-18#^53f0ee]]
 
-Untuk menghindari dosa dari pendengaran, kita mesti selektif dalam mendengarkan. Memilih untuk mendengarkan hal-hal yang bermanfaat, seperti ceramah agama, tilawah Al-Qur’an, dan bacaan hadis, serta nasihat baik akan membantu kita menjaga pendengaran dari hal-hal yang diharamkan.
+Pilihlah hal yang didengar: Al-Qur’an, ilmu, dan nasihat yang baik. Menjaga pendengaran berjalan bersama menjaga ucapan:
 
-Rasulullah _shallallahu ‘alaihi wasallam_ juga mengingatkan kita untuk menjaga pendengaran dengan bersabda,
+![[HR. Bukhari no. 6018 & HR. Muslim no. 47#^bukhari6018]]
 
-> مَنْ كَانَ يُؤْمِنُ بِاللهِ وَاليَوْمِ الآخِرِ فَلْيَقُلْ خَيْراً أَوْ لِيَصْمُتْ
-> 
-> “_Barangsiapa yang beriman kepada Allah dan hari Akhir, hendaklah ia berkata yang baik atau diam._” (HR. Bukhari dan Muslim, dari Abu Hurairah _radhiyallahu ‘anhu_)
+## Menjaga Penglihatan
 
-## **Dosa yang bersumber dari penglihatan**
+Pandangan yang dibiarkan dapat membuka jalan bagi syahwat dan merusak hati. Allah memerintahkan laki-laki beriman untuk menahan pandangan dan menjaga kemaluan:
 
-Penglihatan adalah pintu masuk utama ke dalam hati dan pikiran kita. Melihat hal-hal yang diharamkan oleh Allah _Ta’ala,_ seperti aurat wanita yang bukan mahram (begitu pula sebaliknya), tontonan yang tidak mendidik, atau hal-hal yang bisa menimbulkan syahwat adalah sumber dosa yang seringkali tidak disadari.
+![[An-Nur 1-64#^nuran30]]
 
-Allah _Ta’ala_ berfirman,
+Menjaga pandangan semakin menuntut perhatian ketika berbagai media mudah menyajikan hal yang tidak pantas. Memohon pertolongan Allah dan menghindari sumber fitnah membantu menjaga hati dan iman.
 
-قُل لِّلْمُؤْمِنِينَ يَغُضُّوا۟ مِنْ أَبْصَٰرِهِمْ وَيَحْفَظُوا۟ فُرُوجَهُمْ ۚ ذَٰلِكَ أَزْكَىٰ لَهُمْ ۗ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا يَصْنَعُونَ
+## Ikhtiar Menjaga Diri
 
-“_Katakanlah kepada orang laki-laki yang beriman, ‘Hendaklah mereka menahan pandangannya, dan memelihara kemaluannya.’ Yang demikian itu adalah lebih suci bagi mereka. Sesungguhnya Allah Maha Mengetahui apa yang mereka perbuat._” (QS. An-Nur: 30)
+### Memperbanyak Ibadah dan Zikir
 
-Sungguh, menjaga penglihatan, di zaman yang penuh fitnah ini, menjadi semakin berat dan butuh pertolongan Allah _Ta’ala_. Media sosial, televisi, dan internet penuh dengan konten yang tidak selalu baik untuk dilihat. Oleh karenanya, telah menjadi kewajiban pula bagi kita untuk selalu berusaha menjaga pandangan kita dan menghindari hal-hal yang bisa merusak hati dan keimanan kita.
-
-## **Bentuk ikhtiar**
-
-Menjaga tubuh, pendengaran, dan penglihatan dari dosa bukanlah hal yang mudah, namun bukan berarti tidak mungkin dilakukan. InsyaAllah, dengan senantiasa memohon pertolongan dan petunjuk dari Allah _Ta’ala_, kita menjadi hamba-Nya yang istikamah dalam ketakwaan. Berikut adalah beberapa langkah praktis yang bisa kita lakukan:
-
-### **Memperbanyak ibadah dan zikir**
-
-Ibadah dan zikir dapat menenangkan hati dan menjauhkan kita dari godaan untuk melakukan dosa. Dengan mendekatkan diri kepada Allah, kita akan lebih mudah mengendalikan diri dan menjaga anggota tubuh kita dari hal-hal yang diharamkan. Ingat pula bahwa ketika kita menyibukkan diri dengan _zikrullah_, celah setan untuk menggoda kita akan tertutup dengan izin Allah _Ta’ala_ sehingga segala tindak laku, sikap, perkataan dan perbuatan kita pun senantiasa sejalan dengan ketentuan syariat yang telah Allah _Ta’ala_ tetapkan.
-
-Allah _Ta’ala_ berfirman,
+Ibadah dan zikir menenangkan hati serta membantu mengendalikan diri. Allah menerangkan bahwa setan tidak berkuasa atas hamba yang beriman dan bertawakal kepada-Nya:
 
 ![[An-Nahl 90-100#^nahl99]]
 ![[An-Nahl 90-100#^nahl100]]
 
-Dari Abu Hurairah _radhiyallahu ‘anhu_, Rasulullah _shallallahu ‘alaihi wasallam_ bersabda,
+Hadis tentang ikatan setan ketika seseorang tidur mengingatkan manfaat bangun, berzikir, berwudu, dan salat:
 
-> يَعْقِدُ الشَّيْطَانُ عَلَى قَافِيَةِ رَأْسِ أَحَدِكُمْ ، إِذَا هُوَ نَامَ ، ثَلاَثَ عُقَدٍ ، يَضْرِبُ عَلَى كُلِّ عُقْدَةٍ : عَلَيْكَ لَيْلٌ طَويلٌ فَارْقُدْ، فَإِنِ اسْتَيقَظَ ، فَذَكَرَ اللهَ تَعَالَى اِنْحَلَّتْ عُقْدَةٌ ، فَإِنْ تَوَضَّأَ ، اِنْحَلَّتْ عُقْدَةٌ ، فَإِنْ صَلَّى ، اِنْحَلَّتْ عُقَدُهُ كُلُّهَا ، فَأصْبَحَ نَشِيْطاً طَيِّبَ النَّفْسِ ، وَإِلاََّ أَصْبَحَ خَبِيْثَ النَّفْسِ كَسْلاَنَ
-> 
-> “_Setan membuat ikatan pada ujung kepala salah seorang di antara kalian ketika ia tidur sebanyak tiga ikatan, yang ia pukul setiap ikatan dengan mengatakan, ‘Bagimu malam yang panjang, maka tidurlah.’ Jika orang tersebut bangun, lalu berzikir kepada Allah, terlepaslah satu ikatan. Lalu, jika ia berwudu, terlepaslah satu ikatan. Kemudian jika ia salat, terlepaslah seluruh ikatannya. Maka, ia memasuki waktu pagi dengan semangat dan jiwa yang baik. Dan jika tidak demikian, maka ia memasuki waktu pagi dengan jiwa yang jelek dan malas._” (_Muttafaqun ‘alaihi_)​​
+![[HR. Bukhari no. 1142 & HR. Muslim no. 776#^bukhari1142]]
 
-### **Menghindari lingkungan yang buruk**
+### Memilih Lingkungan yang Baik
 
-Lingkungan sangat mempengaruhi perilaku seseorang. Bergaullah dengan orang-orang yang saleh dan hindari lingkungan yang bisa mendorong kita untuk melakukan dosa karena lingkungan dapat menentukan baik buruknya agama kita.
+Teman dekat berpengaruh pada agama dan kebiasaan. Nabi ﷺ mengingatkan agar seseorang memperhatikan siapa yang dijadikan teman dekat:
 
-Rasulullah _shallallahu ‘alaihi wasallam_ bersabda,
+![[HR. Abu Dawud no. 4833 & Tirmidzi no. 2378#^abu-dawud4833-tirmidzi2378]]
 
-المرء على دين خليله فلينظر أحدكم من يخالل
+[[Dampak Banyak Bergaul|Catatan tentang pengaruh pergaulan]]
 
-“_Seseorang itu berada atas agama sahabat dekatnya, maka hendaklah kalian memperhatikan dengan siapa kalian berteman._”
+### Menggunakan Waktu Luang
 
-Sahabat dekat atau lingkungan kita memiliki pengaruh besar terhadap cara kita menjalani kehidupan beragama. Maka, bergaullah dengan orang-orang yang saleh dan hindari lingkungan yang bisa mendorong kita untuk melakukan dosa.
+Isi waktu dengan hal yang bermanfaat, seperti membaca Al-Qur’an, belajar agama, dan membantu orang lain. Kesehatan serta waktu luang adalah dua nikmat yang sering disia-siakan:
 
-[[Dampak Banyak Bergaul|Catatan lain tentang dampak bergaul]]
-
-### **Mengisi waktu dengan kegiatan positif**
-
-Waktu luang yang tidak dimanfaatkan dengan baik bisa menjadi celah bagi setan untuk menggoda kita. Oleh karena itu, isi waktu luang dengan kegiatan positif seperti membaca Al-Qur’an, belajar ilmu agama, atau melakukan kegiatan sosial yang bermanfaat.
-
-Rasulullah _shallallahu ‘alaihi wasallam_ bersabda,
-
+> [!Hadits] HR. Bukhari #draft
 > نِعْمَتَانِ مَغْبُونٌ فيهما كثيرٌ من الناس: الصحةُ، والفراغُ
-> 
-> “_Dua nikmat yang sering dilalaikan oleh banyak manusia adalah kesehatan dan waktu luang._” (HR. Bukhari)
+>
+> Ada dua nikmat yang banyak manusia tertipu dalam memanfaatkannya: kesehatan dan waktu luang.
 
-Oleh karena itu, isi waktu luang dengan kegiatan positif seperti membaca Al-Qur’an, belajar ilmu agama, atau melakukan kegiatan sosial yang bermanfaat.
+Ibnul Jauzi menjelaskan bahwa ketika sehat dan waktu luang berkumpul, seseorang masih dapat tertipu oleh rasa malas sehingga tidak menggunakannya untuk ketaatan. (Dinukil dalam *Fath al-Bari*, karya Ibnu Hajar, 18/219.)
 
-Ibnul Jauzi _rahimahullah_ berkata, “Terkadang manusia berada dalam kondisi sehat, namun ia tidak memiliki waktu luang karena sibuk dengan urusan dunianya. Dan terkadang pula seseorang memiliki waktu luang, namun ia dalam kondisi tidak sehat. Apabila terkumpul pada manusia waktu luang dan nikmat sehat, sungguh akan datang rasa malas dalam melakukan amalan ketaatan. Itulah manusia yang telah tertipu (terpedaya).”
+### Meluruskan Niat
 
-### **Menjaga niat dan hati**
+Perbaiki niat dan ingat bahwa Allah mengetahui setiap amal. Nabi ﷺ bersabda bahwa nilai amal bergantung pada niat:
 
-Segala perbuatan baik akan bermula dari niat yang baik. Bersihkan hati dari niat buruk dan selalu ingat bahwa Allah Maha Melihat apa yang kita lakukan. Segala perbuatan baik akan bermula dari niat yang baik. Niat merupakan dasar dari semua amal perbuatan.
-
-Rasulullah _shallallahu ‘alaihi wasallam_ bersabda,
 ![[HR. Bukhari no. 1 & HR. Muslim no. 1907#^bukhari1]]
+
+Niat yang ikhlas dapat mengangkat nilai amal kecil, sedangkan amal besar kehilangan nilainya bila dikerjakan tanpa ikhlas. Ibn Hazm menyebut niat sebagai rahasia dan ruh ibadah.
+
+## Penutup
+
+Jaga tubuh, pendengaran, dan penglihatan dengan tobat, zikir, teman yang baik, waktu yang terisi, dan niat yang lurus. Mohon kepada Allah agar diberi afiat dan kekuatan untuk menjauhi yang diharamkan.
+
+## Rujukan
+
+- Fauzan Hidayat, [“Doa untuk Menjaga Tubuh, Pendengaran, dan Penglihatan dari Perbuatan Dosa”](https://muslim.or.id/96874-doa-untuk-menjaga-tubuh-pendengaran-dan-penglihatan-dari-perbuatan-dosa.html), Muslim.or.id, 30 Agustus 2024.
+- Hadis tobat: At-Tirmidzi no. 2499, Ibnu Majah no. 4251, Ahmad 3:198, dan Al-Hakim 4:244; dinilai hasan oleh Al-Albani dalam *Shahih al-Jami’*, no. 4391.
+- Doa afiat dan doa perlindungan yang dibaca Abu Bakrah: Abu Dawud no. 5090; sanad dinilai hasan oleh Al-Albani dalam *Shahih Abi Dawud*.
+- Hadis dua nikmat: Bukhari; nomor riwayat belum dicatat.
+- Hadis tentang ikatan setan: Bukhari no. 1142 dan Muslim no. 776.
+- Hadis tentang teman dekat: Abu Dawud dan At-Tirmidzi; dinilai sahih oleh Al-Albani dalam *Silsilah al-Ahadits ash-Shahihah*, no. 927.
+- Penjelasan Ibnul Jauzi tentang kesehatan, waktu luang, dan kemalasan: *Fath al-Bari*, 18/219.
+
+#doa #zikir #tobat #menjaga-pandangan #menjaga-pendengaran
 

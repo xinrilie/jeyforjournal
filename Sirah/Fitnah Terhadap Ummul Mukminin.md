@@ -24,11 +24,11 @@ Berita itu sangat menyakitkan. Aisyah sulit tidur dan berharap Allah memberi tah
 
 Selama sebulan, Aisyah dan Rasulullah ﷺ merasakan kepedihan akibat berita dusta itu. Allah kemudian menurunkan ayat-ayat tentang peristiwa tersebut:
 
-![[An-Nur 11-26#Berita bohong dan tuduhan terhadap Ummul Mukminin]]
+![[An-Nur 1-64#Berita bohong dan tuduhan terhadap Ummul Mukminin]]
 
 Dengan turunnya ayat-ayat itu, perkara menjadi jelas dan Aisyah serta kaum Muslimin merasa lega. Abu Bakar ash-Shiddiq radhiyallahu ‘anhu marah ketika mengetahui Misthah bin Utsatsah, sepupunya yang selama ini ia bantu secara ekonomi, ikut menyebarkan berita tersebut. Abu Bakar bersumpah tidak akan membantunya lagi. Kemudian turun firman Allah:
 
-![[An-Nur 11-26#^nur22]]
+![[An-Nur 1-64#^nur22]]
 
 Abu Bakar kembali membantu Misthah karena mengharap ampunan Allah.
 
@@ -37,3 +37,4 @@ Ayat-ayat tersebut mencela orang yang termakan berita bohong dan memuji kaum muk
 ![[HR. Bukhari no. 7370#^1af747]]
 
 Ibnu Hajar rahimahullah menjelaskan bahwa sahabat yang dimaksud adalah Abu Ayyub al-Anshari. Setelah perkara itu jelas, Rasulullah ﷺ menjatuhkan sanksi kepada orang-orang yang terlibat.
+

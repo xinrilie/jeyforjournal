@@ -238,7 +238,7 @@ Kalau hati tiba-tiba terasa tidak nyaman atau menginginkan sesuatu yang tidak je
 
 Istiqamah datang hanya dari Allah subhanahu wa ta'ala, bahkan bagi Nabi Muhammad ﷺ.
 
-![[An-Nur 11-26#^nur21]]
+![[An-Nur 1-64#^nur21]]
 
 ## 💎 Kata Mutiara & Hikmah
 
@@ -253,7 +253,7 @@ Hati sulit istiqamah karena enam sebab: tabiat yang cepat berubah, lintasan yang
 
 ## 📚 Daftar Rujukan Dalil
 
-Sudah di-embed dari vault: [[HR. Ahmad no. 23816 & Al-Hakim no. 3142]], [[HR. Muslim no. 118]], [[HR. Ibnu Majah, no. 88]], [[HR. Muslim no. 2654]], [[HR. Bukhari no. 7391]], [[HR. Muslim no. 2822]], [[HR. Tirmidzi no. 3334]], [[HR. Tirmidzi no. 2305 & Ibnu Majah no. 4193]], [[HR. Al-Hakim & Ath-Thabarani]], [[HR. Muslim no. 144]], [[HR. Tirmidzi no. 2072 & Ahmad no. 18783]], [[HR. Ahmad no. 17458]], [[HR. Muslim no. 2702, Abu Dawud no. 1515 & Bukhari no. 6307]], [[Ibrahim 21-23]], [[Al-Muthaffifin 10-17]], [[Al-Hadid 1-29]] (ayat 16), [[Al-Furqan 21-34]] (ayat 30), [[An-Nur 11-26]] (ayat 21), [[Al-Muzzammil 1-20]] (ayat 1-2), [[Al-Isra 73-77]] (ayat 74).
+Sudah di-embed dari vault: [[HR. Ahmad no. 23816 & Al-Hakim no. 3142]], [[HR. Muslim no. 118]], [[HR. Ibnu Majah, no. 88]], [[HR. Muslim no. 2654]], [[HR. Bukhari no. 7391]], [[HR. Muslim no. 2822]], [[HR. Tirmidzi no. 3334]], [[HR. Tirmidzi no. 2305 & Ibnu Majah no. 4193]], [[HR. Al-Hakim & Ath-Thabarani]], [[HR. Muslim no. 144]], [[HR. Tirmidzi no. 2072 & Ahmad no. 18783]], [[HR. Ahmad no. 17458]], [[HR. Muslim no. 2702, Abu Dawud no. 1515 & Bukhari no. 6307]], [[Ibrahim 21-23]], [[Al-Muthaffifin 10-17]], [[Al-Hadid 1-29]] (ayat 16), [[Al-Furqan 21-34]] (ayat 30), [[An-Nur 1-64]] (ayat 21), [[Al-Muzzammil 1-20]] (ayat 1-2), [[Al-Isra 73-77]] (ayat 74).
 
 ## 🔗 Catatan Terkait
 
@@ -266,4 +266,5 @@ Sudah di-embed dari vault: [[HR. Ahmad no. 23816 & Al-Hakim no. 3142]], [[HR. Mu
 - [[Dampak Banyak Bergaul]]
 
 #aqidah #hati #istiqamah #fitnah
+
 

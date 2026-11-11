@@ -43,7 +43,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-Hajj 49-57]] | Nabi sebagai pemberi peringatan, balasan mukmin vs penentang ayat, godaan setan pada keinginan rasul-nabi & hikmahnya, keraguan orang kafir, keputusan Allah di hari Kiamat
 - [[Al-Mu'minun 1-22]] | Ciri orang mukmin yang beruntung, penciptaan manusia, dan nikmat alam serta hewan ternak
 - [[Al-Mu'minun; 60-61]] / [[Al-Mu'minun; 57-61]] | Ciri orang beriman, beramal dengan hati takut & bersegera dalam kebaikan
-- [[An-Nur 11-26]] | Kisah haditsul ifki (fitnah terhadap Aisyah), larangan menuduh tanpa bukti
+- [[An-Nur 1-64]] | Surah lengkap dengan subtema: hukum zina dan lian, fitnah terhadap Aisyah, adab menjaga kehormatan, cahaya Allah, ketaatan, dan adab sosial
 - [[Al-Furqan 21-34]] | Penyesalan orang zalim di akhirat, bahaya salah memilih teman
 - [[Asy-Syu'ara 69-104]] | Kisah Ibrahim berdialog dengan kaumnya soal berhala, doa Ibrahim (qalbun salim), penyesalan penyembah berhala di neraka
 - [[Al-Qasas 7-13]] | Kisah bayi Musa dihanyutkan, diteguhkannya hati ibunya
@@ -92,6 +92,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-A'la]] | Penyucian nama Allah, penciptaan, perbandingan dunia-akhirat
 
 *(indeks kerja teknis: lihat masing-masing file untuk teks Arab & footnote lengkap)*
+
 
 
 

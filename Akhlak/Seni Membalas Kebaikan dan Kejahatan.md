@@ -28,7 +28,7 @@ Kisah fitnah terhadap Aisyah radhiyallahu ‘anha, yang dituduh berselingkuh den
 
 Salah satu penyebar fitnah adalah **Misthah bin Utsatsah**, kerabat Abu Bakar yang selama ini dinafkahinya. Karena kecewa, Abu Bakar bersumpah tidak akan lagi memberi bantuan kepada Misthah. Allah lalu menegurnya melalui ayat ini:
 
-![[An-Nur 11-26#^nur22]]
+![[An-Nur 1-64#^nur22]]
 
 Abu Bakar pun kembali memberi nafkah kepada Misthah. Inilah bentuk memaafkan yang sempurna: bukan sekadar berhenti marah, tetapi **kembali memperlakukannya seperti semula**.
 
@@ -41,3 +41,4 @@ Hadis ini mengingatkan agar hak orang yang dizalimi diselesaikan sebelum hari ki
 1. **Zalim**: kejahatan dibalas dengan kejahatan yang lebih besar.
 2. **Muqtasid**: kejahatan dibalas setimpal. Ini dibolehkan sebagai bentuk keadilan.
 3. **Muhsin**: kejahatan dibalas dengan kebaikan yang lebih baik. Inilah tingkatan terbaik.
+
