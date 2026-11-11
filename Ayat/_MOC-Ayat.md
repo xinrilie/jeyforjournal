@@ -34,6 +34,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Maryam 66-87]] | Penolakan kebangkitan, balasan neraka, ukuran kemuliaan, kesia-siaan berhala, dan pengumpulan manusia pada hari Kiamat
 - [[Taha 1-8]] | Keagungan & sifat Allah (termasuk istiwa) sebelum kisah Musa
 - [[Taha 70-76]] | Penyihir Fir'aun bersujud & beriman, ancaman Fir'aun, keteguhan iman penyihir, balasan Jahannam vs surga
+- [[Al-Anbiya 21-47]] | Dalil tauhid, tanda kekuasaan Allah, ujian hidup dan mati, serta timbangan amal pada hari Kiamat
 - [[Al-Hajj 1-25]] | Guncangan kiamat, org berdebat tanpa ilmu, dalil kebangkitan, iman goyah (ibadah di atas tepi), azab & surga, larangan halangi Masjidil Haram
 - [[Al-Hajj 42-48]] | Kisah kaum-kaum pendusta terdahulu, buta hati bukan buta mata
 - [[Al-Hajj 49-57]] | Nabi sebagai pemberi peringatan, balasan mukmin vs penentang ayat, godaan setan pada keinginan rasul-nabi & hikmahnya, keraguan orang kafir, keputusan Allah di hari Kiamat
@@ -50,6 +51,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Fatir 5-7]] | Peringatan agar tidak tertipu dunia dan setan, serta balasan bagi orang kafir dan beriman
 - [[Qaf 16-29]] | Pengawasan Allah, sakaratulmaut, tiupan sangkakala, dan perhitungan amal
 - [[Saba 28-54]] | Rasul diutus untuk seluruh manusia, dialog para penentang di akhirat, penolakan wahyu, ajakan merenungkan kerasulan Nabi, dan penyesalan saat azab tiba
+- [[Asy-Syura 1-53]] | Surah lengkap: wahyu dan tauhid, ketetapan rezeki, balasan akhirat, sifat orang beriman, serta petunjuk Al-Qur'an
 - [[Ash-Shaffat 83-113]] | Kisah Ibrahim: hati yang suci, menghancurkan berhala, diselamatkan dari api, ujian menyembelih Ismail, keberkahan atas Ibrahim & Ishaq
 - [[As-Saff 1-14]] | Larangan mengatakan hal yang tidak dilakukan, keteguhan dalam barisan, dan seruan menolong agama Allah
 - [[Az-Zumar 10-41]] | Perintah ikhlas & takwa, kabar gembira bagi penjauh thaghut, perumpamaan hujan & hati yang lembut vs membatu, azab pendusta, pembawa kebenaran vs pendusta atas nama Allah, cukupnya Allah, Al-Qur'an untuk seluruh manusia
@@ -73,6 +75,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-Infithar 1-19]] | Surah lengkap: peristiwa hari pembalasan, pencatatan amal, dan balasan bagi orang berbakti serta durhaka
 - [[At-Takwir 1-29]] | Surah lengkap: tanda-tanda Kiamat, catatan amal, kemuliaan Jibril, dan Al-Qur'an sebagai peringatan
 - [[An-Naba 1-40]] | Surah lengkap: tanda kekuasaan Allah, hari Keputusan, balasan neraka dan kenikmatan bagi orang bertakwa
+- [[Al-Mulk 1-30]] | Surah lengkap: kekuasaan Allah, ujian hidup, ancaman neraka, pengetahuan-Nya atas isi hati, rezeki, dan kebangkitan
 - [[Al-Ma'arij 1-18]] | Kepastian azab hari Kiamat, gambaran dahsyatnya neraka
 - [[Al-Isra 23-41]] | Perintah tauhid dan berbakti kepada orang tua, hak kerabat, anak yatim, keadilan, serta larangan zina, pembunuhan, boros, dan sombong
 - [[Al-Isra 73-77]] | Upaya memalingkan Nabi dari wahyu dan mengusir beliau, peneguhan Allah, serta ketetapan-Nya bagi para rasul

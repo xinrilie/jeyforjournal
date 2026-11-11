@@ -14,22 +14,13 @@ Maksud fitnah kehidupan adalah segala ujian yang kita hadapi selama hidup di dun
 
 ![[Al-Ankabut 1-5#^ankabut3]]
 
-> [!quote] QS. Al-Mulk: 2 #draft
-> الذي خلق الموت والحياة ليبلوكم أيكم أحسن عملا وهو العزيز الغفور
->
-> "Yang menjadikan mati dan hidup, supaya Dia menguji kamu, siapa di antara kamu yang lebih baik amalnya. Dan Dia Maha Perkasa lagi Maha Pengampun."
+![[Al-Mulk 1-30#^mulk2]]
 
 Ujian ini ada untuk memisahkan siapa yang pantas masuk surga dan siapa yang pantas masuk neraka, karena Allah memang sudah menetapkan keduanya:
 
-> [!quote] QS. Asy-Syura: 7 #draft
-> فريق في الجنة وفريق في السعير
->
-> "Segolongan masuk surga dan segolongan masuk Jahannam."
+![[Asy-Syura 1-53#^syura7]]
 
-> [!quote] QS. Al-Anbiya': 35 #draft
-> كل نفس ذائقة الموت ۗ ونبلوكم بالشر والخير فتنة ۖ وإلينا ترجعون
->
-> "Tiap-tiap yang berjiwa akan merasakan mati. Kami akan menguji kamu dengan keburukan dan kebaikan sebagai cobaan (yang sebenar-benarnya). Dan hanya kepada Kamilah kamu dikembalikan."
+![[Al-Anbiya 21-47#^alanbiya35]]
 
 Jadi "fitnah kehidupan" mencakup semua jenis ujian: yang kita tidak sukai (kehilangan harta, berpisah dari orang tercinta) maupun yang justru diidam-idamkan banyak orang, seperti harta benda. Harta yang paling diburu orang justru hakikatnya adalah ujian:
 
