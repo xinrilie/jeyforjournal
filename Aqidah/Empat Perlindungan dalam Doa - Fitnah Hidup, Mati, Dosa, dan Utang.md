@@ -1,13 +1,13 @@
 ## Latar Belakang: Doa Ta'awwudz Empat Perkara
 
-Ini kelanjutan penjelasan hadits Aisyah _radhiyallahu 'anha_ (Bab 25 Kitab Al-Lu'lu wa Al-Marjan: "Hal-Hal yang Diminta Perlindungan darinya pada Saat Shalat") yang sebagian sudah dijelaskan di pembahasan sebelumnya. Doa yang dibahas:
+Doa ini memohon perlindungan dari empat perkara: fitnah kehidupan, fitnah kematian, dosa, dan utang. Pembahasan ini melanjutkan uraian hadis Aisyah _radhiyallahu 'anha_ dalam Bab 25 Kitab _Al-Lu'lu wa Al-Marjan_, “Hal-Hal yang Diminta Perlindungan darinya pada Saat Shalat”. Salah satu redaksi doa yang dibahas:
 
-> [!Hadits] Dari Aisyah radhiyallahu 'anha #draft
-> وأعوذ بك من فتنة المحيا
+> [!Hadits] Doa perlindungan dari fitnah kehidupan #draft
+> وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا
 >
-> "Dan aku memohon perlindungan padamu wahai Allah dari fitnah kehidupan." (nomor hadits & kitab takhrij belum disebutkan di sumber, cek ulang sebelum disampaikan ke orang lain)
+> “Aku berlindung kepada-Mu dari fitnah kehidupan.”
 
-Ustadz Muhammad Yusran Anshar menjelaskan doa ini empat bagian: fitnah al-mahya (kehidupan), fitnah al-mamat (kematian), fitnah al-ma'tsam (dosa), dan fitnah al-magram (utang).
+Doa ini mencakup empat bagian: fitnah al-mahya (kehidupan), fitnah al-mamat (kematian), fitnah al-ma'tsam (dosa), dan fitnah al-magram (utang).
 
 ## Fitnah Al-Mahya: Fitnah Kehidupan
 
@@ -55,7 +55,7 @@ Beliau merasa rasa syukurnya belum sebanding dengan nikmat yang didapat. Inilah 
 > [!quote] HR. Bukhari dan Muslim #draft
 > فوالله لا الفقر أخشى عليكم، ولكن أخشى عليكم أن تبسط عليكم الدنيا، كما بسطت على من كان قبلكم، فتنافسوها كما تنافسوها، وتهلككم كما أهلكتهم
 >
-> "Demi Allah, bukanlah kefakiran yang aku takutkan atas diri kalian. Namun yang aku takutkan atas diri kalian adalah akan dibentangkannya dunia pada kalian, sebagaimana telah dibentangkan kepada orang-orang sebelum kalian. Maka kalian akan berlomba-lomba sebagaimana mereka dulu telah berlomba-lomba (untuk mendapatkannya). Lalu kalian akan binasa sebagaimana mereka dulu telah binasa." (nomor hadits belum disebutkan di sumber)
+> "Demi Allah, bukanlah kefakiran yang aku takutkan atas diri kalian. Namun yang aku takutkan atas diri kalian adalah akan dibentangkannya dunia pada kalian, sebagaimana telah dibentangkan kepada orang-orang sebelum kalian. Maka kalian akan berlomba-lomba sebagaimana mereka dulu telah berlomba-lomba (untuk mendapatkannya). Lalu kalian akan binasa sebagaimana mereka dulu telah binasa." 
 
 Fitnah kehidupan juga termasuk ujian dari keluarga sendiri, karena terkadang istri dan anak justru jadi musuh:
 
@@ -72,52 +72,15 @@ Dalam hadits ini, kata "dunia" dipisah dari "wanita" meski secara umum wanita te
 
 Fitnah kematian adalah fitnah menjelang ajal. Ini yang paling dikhawatirkan, karena seseorang bisa saja sudah beribadah seumur hidup, lalu berubah drastis di penghujung usianya:
 
-> [!Hadits] HR. Bukhari, no. 3208 & Muslim, no. 2643
-> إن أحدكم ليعمل بعمل أهل الجنة حتى ما يكون بينه وبينها إلا ذراع فيسبق عليه الكتاب فيعمل بعمل أهل النار فيدخلها، وإن أحدكم ليعمل بعمل أهل النار حتى ما يكون بينه وبينها إلا ذراع فيسبق عليه الكتاب فيعمل بعمل أهل الجنة فيدخلها
->
-> "Sesungguhnya di antara kalian ada yang melakukan perbuatan ahli surga hingga jarak antara dirinya dan surga tinggal sehasta akan tetapi telah ditetapkan baginya ketentuan, dia melakukan perbuatan ahli neraka maka masuklah dia ke dalam neraka. Sesungguhnya di antara kalian ada yang melakukan perbuatan ahli neraka sampai jarak antara dirinya dan neraka tinggal sehasta akan tetapi telah ditetapkan baginya ketentuan, dia melakukan perbuatan ahli surga maka masuklah dia ke dalam surga." ([[HR. Bukhari, no. 3208 & Muslim, no. 2643]])
+![[HR. Bukhari, no. 3208 & Muslim, no. 2643#^bukhari3208]]
 
 Karena itulah kita diajarkan berlindung dari su'ul khatimah, sebab semua kebaikan bisa terhapus kalau ditutup dengan keburukan:
 
-> [!Hadits] HR. Bukhari, no. 6493 & 6607
-> إنما الأعمال بالخواتيم
->
-> "Sesungguhnya amalan itu (tergantung) dengan penutupnya." ([[HR. Bukhari no. 6493 & 6607 & Muslim no. 2651]])
+![[HR. Bukhari no. 6493 & 6607 & Muslim no. 2651#^bukhari6493]]
 
 Allah menyeru agar bertakwa sebenar-benarnya takwa dan istiqamah hingga ajal menjemput dalam keadaan Islam:
 
-> [!quote] QS. Ali 'Imran: 102 #draft
-> يا أيها الذين آمنوا اتقوا الله حق تقاته ولا تموتن إلا و أنتم مسلمون
->
-> "Hai orang-orang yang beriman, bertakwalah kepada Allah sebenar-benar takwa kepada-Nya; dan janganlah sekali-kali kamu mati melainkan dalam keadaan beragama Islam."
-
-> [!quote] QS. Fushilat: 30 #draft
-> إن الذين قالوا ربنا الله ثم استقاموا تتنزل عليهم الملائكة ألا تخافوا ولا تحزنوا وأبشروا بالجنة التي كنتم توعدون
->
-> "Sesungguhnya orang-orang yang mengatakan: 'Rabb kami ialah Allah', kemudian mereka meneguhkan pendirian mereka, maka malaikat akan turun kepada mereka, (dengan mengatakan): 'Janganlah kamu merasa takut, dan janganlah kamu merasa sedih; dan bergembiralah kamu dengan (memperoleh) surga, yang telah dijanjikan Allah kepadamu.'"
-
-Masa menjelang kematian memang berat, sampai-sampai Aisyah _radhiyallahu 'anha_ berkata bahwa sejak mendampingi wafatnya Nabi, terasa ringan baginya melihat orang lain kesulitan menghadapi sakaratul maut, karena manusia paling mulia saja tidak mudah menjalaninya. Nabi bersabda:
-
-> [!Hadits] HR. Al-Bukhari #draft
-> إن للموت سكرات
->
-> "Sungguh kematian itu disertai sekarat." (nomor hadits belum disebutkan di sumber)
-
-Nabi Isa _'alaihissalam_ bahkan sudah dijamin keselamatan sejak lahir, sebagaimana firman Allah mengisahkan perkataannya:
-
-> [!quote] QS. Maryam: 33 #draft
-> والسلام علي يوم ولدت ويوم أموت ويوم أبعث حيا
->
-> "Dan kesejahteraan semoga dilimpahkan kepadaku, pada hari aku dilahirkan, pada hari aku meninggal dan pada hari aku dibangkitkan hidup kembali."
-
-Tiga momen inilah (lahir, wafat, dan dibangkitkan) yang paling menakutkan bagi manusia pada umumnya, bahkan sahabat-sahabat besar seperti Bilal dan Abu Hurairah sangat takut menjelang wafat mereka, meski amal mereka sudah sangat banyak. Sebagian sahabat berkata:
-
-> [!quote] Atsar sahabat #draft
-> بعد المسافة وقلة الزاد
->
-> "Perjalanan yang panjang dan bekal yang sedikit." (perawi tidak disebutkan di sumber)
-
-Ketakutan ini wajar, karena perjalanan akhirat jauh lebih panjang dari umur dunia yang rata-rata 60 tahun, dari alam kubur sampai mahsyar, telaga, hingga mizan. Termasuk bagian fitnah al-mamat adalah fitnah pertanyaan Munkar dan Nakir di kubur. Ibnu Hajar Al-'Asqalani menukil dari Al-Hakim dan At-Tirmidzi dalam Nawadirul Ushul bahwa Sufyan Ats-Tsauri dan sejumlah ulama lain menyebutkan: saat ditanya tiga pertanyaan yang tampak ringan (siapa Rabmu, apa agamamu, siapa Nabimu), setan akan muncul mengaku, "Saya Tuhanmu." Orang yang tertipu akan salah menjawab. Dalam hadits-hadits shahih disebutkan, sebagian orang bahkan tidak bisa menjawab apa-apa, hanya berteriak menyesali kenapa dulu tidak sungguh-sungguh belajar dan beriman.
+![[Ali-Imran 100-109#^aliimran102]]
 
 ## Fitnah Al-Ma'tsam: Fitnah Dosa
 
@@ -130,7 +93,7 @@ Ada sahabat (sebagian riwayat menyebut Aisyah) yang bertanya kenapa Nabi sering 
 > [!Hadits] Dari Aisyah radhiyallahu 'anha #draft
 > إن الرجل إذا غرم حدث فكذب ووعد فأخلف
 >
-> "Karena seseorang jika ia sudah berutang, maka kalau dia berkata maka dia dusta dan kalau dia berjanji dia ingkari janjinya." (nomor hadits belum disebutkan di sumber, teks Arab disusun ulang dari terjemahan karena sumber hanya memuat terjemahan)
+> "Karena seseorang jika ia sudah berutang, maka kalau dia berkata maka dia dusta dan kalau dia berjanji dia ingkari janjinya." 
 > ^draft-fitnah-magram
 
 Padahal sepanjang hidupnya, Nabi hanya berutang satu kali, yaitu saat butuh makanan sampai menggadaikan baju besi beliau kepada orang Yahudi. Berutang berisiko menyeret pada dua dari tiga sifat munafik dalam hadits Abu Hurairah (dusta saat bicara, ingkar saat berjanji), karena orang yang gemar berutang kadang berdusta soal kebutuhannya dan mengingkari janji pelunasan.
@@ -142,21 +105,21 @@ Nabi bahkan pernah menolak menyalati jenazah orang yang masih punya utang (walau
 > [!Hadits] HR. Tirmidzi, dari Abu Hurairah radhiyallahu 'anhu #draft
 > نفس المؤمن معلقة بدينه حتى يقضى عنه
 >
-> "Jiwa seorang beriman tergantung dengan hutangnya, sampai dilunasi hutangnya." (nomor hadits belum disebutkan di sumber)
+> "Jiwa seorang beriman tergantung dengan hutangnya, sampai dilunasi hutangnya." 
 
 Karena itu, lebih baik hidup sederhana tanpa utang daripada terjebak anggapan "tidak ada kesuksesan tanpa utang". Kalaupun terpaksa berutang, perhitungkan kemampuan melunasinya dan jangan berniat menunda-nunda, karena menunda pembayaran utang termasuk kezaliman:
 
 > [!Hadits] HR. Bukhari dan Muslim #draft
 > إن دماءكم وأموالكم وأعراضكم عليكم حرام كحرمة يومكم هذا في شهركم هذا في بلدكم هذا
 >
-> "Sesungguhnya darah kalian, harta-harta kalian, dan kehormatan-kehormatan kalian itu haram (mulia, dilindungi) atas kalian seperti haramnya (mulianya, dilindunginya) hari kalian ini di bulan kalian ini di negeri kalian ini." (nomor hadits belum disebutkan di sumber)
+> "Sesungguhnya darah kalian, harta-harta kalian, dan kehormatan-kehormatan kalian itu haram (mulia, dilindungi) atas kalian seperti haramnya (mulianya, dilindunginya) hari kalian ini di bulan kalian ini di negeri kalian ini." 
 
 Namun ini bukan berarti kita jadi pelit meminjamkan kepada saudara yang benar-benar butuh, apalagi yang terlalu malu untuk meminta. Menunda pembayaran utang (padahal mampu) juga termasuk kezaliman:
 
 > [!Hadits] HR. Bukhari dan Muslim (disebutkan juga dalam riwayat jamaah) #draft
 > مطل الغني ظلم
 >
-> "Menunda pembayaran utang adalah termasuk bentuk kezaliman." (nomor hadits belum disebutkan di sumber, teks Arab disusun ulang dari terjemahan karena sumber hanya memuat terjemahan)
+> "Menunda pembayaran utang adalah termasuk bentuk kezaliman." 
 
 Allah berfirman soal memberi kelonggaran bagi yang kesulitan membayar:
 
@@ -172,10 +135,8 @@ Orang yang menangguhkan atau memaafkan utang saudaranya, menurut riwayat Imam Ti
 - *"Perjalanan yang panjang dan bekal yang sedikit."* | sebagian sahabat Nabi, menggambarkan rasa takut mereka menjelang kematian
 - *"Tidak ada artinya kebaikan jika ditutup dengan keburukan."* | poin inti pembahasan fitnah al-mamat
 
-## Renungan Pribadi
-Dari empat fitnah ini, yang paling sering luput dari kesadaran justru fitnah kelapangan hidup dan fitnah utang, dua hal yang kebanyakan orang malah mengejarnya. Apa selama ini aku benar-benar minta perlindungan dari keduanya, atau justru menganggap wajar dan normal saja?
-
 ---
 Sumber: [Penjelasan Hadits ke 344-346 Kitab al-Lu'lu wa al-Marjan (Bag. ke-2), Ustadz Muhammad Yusran Anshar, IAI STIBA Makassar](https://stiba.ac.id/2016/02/25/penjelasan-hadits-ke-344-346-kitab-al-lulu-wa-al-marjan-bag-ke-2/)
 
 #aqidah #qadar #ujian #husnulkhatimah #utang #fitnah
+

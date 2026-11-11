@@ -17,6 +17,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-An'am 111-129]] | Mukjizat tak membuat beriman kecuali Allah menghendaki, setan manusia & jin musuh nabi, Al-Qur'an sebagai hakim, sembelihan nama Allah, cahaya iman vs gelap, hidayah melapangkan dada
 - [[Al-A'raf 103-171]] | Kisah Musa vs Fir'aun (sihir, tulah, laut terbelah), permintaan berhala, Taurat di Tur, patung anak sapi, nabi akhir zaman dalam Taurat-Injil, pelanggaran hari Sabtu
 - [[Al-Anfal 2-4]] | Sifat mukmin sejati: hati gemetar saat disebut nama Allah, iman bertambah dengan ayat, tawakal, shalat & infak, serta balasannya
+- [[Hud 1-11]] | Wahyu yang terperinci, tauhid dan taubat, pengetahuan Allah atas rezeki dan isi hati, ujian amal, serta sikap manusia terhadap nikmat dan musibah
 - [[Hud 12-24]] | Tuduhan Al-Qur'an dibuat-buat, ancaman bagi pendusta atas nama Allah, kontras penghuni surga
 - [[Hud 100-123]] | Pelajaran dari negeri yang dibinasakan karena zalim, nasihat istiqamah-shalat-sabar
 - [[Yusuf 23-29]] | Godaan terhadap Yusuf, perlindungan Allah, dan terbukanya kebenaran melalui bukti baju gamis
@@ -43,7 +44,9 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-Qasas 7-13]] | Kisah bayi Musa dihanyutkan, diteguhkannya hati ibunya
 - [[As-Sajdah 12-22]] | Penyesalan pendosa di akhirat, ciri hamba yang benar-benar beriman
 - [[As-Sajdah 23-30]] | Taurat sebagai petunjuk, kepemimpinan dengan sabar dan yakin, tanda umat terdahulu, dan keputusan pada hari Kiamat
+- [[Az-Zukhruf 31-45]] | Keberatan terhadap wahyu, pembagian rezeki dan rahmat, akibat berpaling dari zikir, serta perintah berpegang pada wahyu
 - [[Az-Zukhruf 68-80]] | Kabar gembira bagi hamba yang bertakwa dan keadaan orang zalim pada hari Kiamat
+- [[Fatir 5-7]] | Peringatan agar tidak tertipu dunia dan setan, serta balasan bagi orang kafir dan beriman
 - [[Qaf 16-29]] | Pengawasan Allah, sakaratulmaut, tiupan sangkakala, dan perhitungan amal
 - [[Saba 28-54]] | Rasul diutus untuk seluruh manusia, dialog para penentang di akhirat, penolakan wahyu, ajakan merenungkan kerasulan Nabi, dan penyesalan saat azab tiba
 - [[Ash-Shaffat 83-113]] | Kisah Ibrahim: hati yang suci, menghancurkan berhala, diselamatkan dari api, ujian menyembelih Ismail, keberkahan atas Ibrahim & Ishaq
@@ -59,6 +62,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-Mujadilah 1-22]] | Surah lengkap: zihar dan kafaratnya, pembicaraan rahasia, adab majelis, dan sikap terhadap pihak yang menentang Allah dan Rasul-Nya
 - [[Al-Ahzab 28-34]] | Pilihan kehidupan dunia atau akhirat, balasan amal, adab ucapan, ibadah, dan mengingat ayat Allah
 - [[Al-Ma'idah 12-19]] | Perjanjian Bani Israil, akibat melupakan peringatan, petunjuk melalui Kitab, dan kekuasaan Allah
+- [[At-Thalaq 1-12]] | Hukum talak dan iddah, ketakwaan dan tawakal, nafkah, serta balasan bagi orang beriman
 - [[At-Taubah 38-59]] | Berangkat di jalan Allah, kemunafikan, tawakal, dan adab terhadap sedekah
 - [[At-Taubah 60-72]] | Golongan penerima zakat, sifat munafik, ciri mukmin, dan keridaan Allah
 - [[At-Taubah 73-96]] | Kemunafikan, pengingkaran janji, dan uzur untuk tidak ikut
@@ -78,4 +82,8 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-A'la]] | Penyucian nama Allah, penciptaan, perbandingan dunia-akhirat
 
 *(indeks kerja teknis: lihat masing-masing file untuk teks Arab & footnote lengkap)*
+
+
+
+
 
