@@ -1,27 +1,18 @@
 ## Latar Belakang: Doa Ta'awwudz Empat Perkara
 
-Doa ini memohon perlindungan dari empat perkara: fitnah kehidupan, fitnah kematian, dosa, dan utang. Pembahasan ini melanjutkan uraian hadis Aisyah _radhiyallahu 'anha_ dalam Bab 25 Kitab _Al-Lu'lu wa Al-Marjan_, “Hal-Hal yang Diminta Perlindungan darinya pada Saat Shalat”. Salah satu redaksi doa yang dibahas:
+Dalam doa yang dibaca Rasulullah ﷺ di dalam salat, Aisyah _radhiyallahu 'anha_ meriwayatkan permohonan perlindungan dari azab kubur, fitnah Dajjal, fitnah kehidupan dan kematian, dosa, serta utang. Riwayat lengkapnya:
 
-> [!Hadits] Doa perlindungan dari fitnah kehidupan #draft
-> وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا
->
-> “Aku berlindung kepada-Mu dari fitnah kehidupan.”
+![[HR. Bukhari no. 832 & Muslim no. 589#^bukhari832]]
 
-Doa ini mencakup empat bagian: fitnah al-mahya (kehidupan), fitnah al-mamat (kematian), fitnah al-ma'tsam (dosa), dan fitnah al-magram (utang).
+Empat bagian yang menjadi fokus pembahasan ini ialah fitnah al-mahya (kehidupan), fitnah al-mamat (kematian), al-ma'tham (dosa), dan al-maghram (utang). Riwayat ini tercantum sebagai hadis ke-345 dalam _Al-Lu'lu wa Al-Marjan_, pada Bab 25 tentang hal-hal yang diminta perlindungan darinya dalam salat.
 
 ## Fitnah Al-Mahya: Fitnah Kehidupan
 
 Maksud fitnah kehidupan adalah segala ujian yang kita hadapi selama hidup di dunia. Dunia ini pada dasarnya adalah ajang ujian, bukan tempat bersantai. Siapa saja yang mengaku sudah beriman, mesti siap diuji:
 
-> [!quote] QS. Al-Ankabut: 2 #draft
-> أحسب الناس أن يتركوا أن يقولوا آمنا وهم لا يفتنون
->
-> "Apakah manusia itu mengira, bahwa mereka dibiarkan (saja) mengatakan, 'Kami telah beriman', sedang mereka tidak diuji lagi?"
+![[Al-Ankabut 1-5#^ankabut2]]
 
-> [!quote] QS. Al-Ankabut: 3 #draft
-> ولقد فتنا الذين من قبلهم
->
-> "Sungguhnya telah kami uji orang-orang sebelum mereka..."
+![[Al-Ankabut 1-5#^ankabut3]]
 
 > [!quote] QS. Al-Mulk: 2 #draft
 > الذي خلق الموت والحياة ليبلوكم أيكم أحسن عملا وهو العزيز الغفور
@@ -52,10 +43,7 @@ Abdurrahman bin 'Auf _radhiyallahu 'anhu_, saudagar sukses yang banyak berinfak,
 
 Beliau merasa rasa syukurnya belum sebanding dengan nikmat yang didapat. Inilah kenapa Nabi _shallallahu 'alaihi wa sallam_ justru lebih khawatir umatnya diuji dengan kelapangan dunia daripada kefakiran:
 
-> [!quote] HR. Bukhari dan Muslim #draft
-> فوالله لا الفقر أخشى عليكم، ولكن أخشى عليكم أن تبسط عليكم الدنيا، كما بسطت على من كان قبلكم، فتنافسوها كما تنافسوها، وتهلككم كما أهلكتهم
->
-> "Demi Allah, bukanlah kefakiran yang aku takutkan atas diri kalian. Namun yang aku takutkan atas diri kalian adalah akan dibentangkannya dunia pada kalian, sebagaimana telah dibentangkan kepada orang-orang sebelum kalian. Maka kalian akan berlomba-lomba sebagaimana mereka dulu telah berlomba-lomba (untuk mendapatkannya). Lalu kalian akan binasa sebagaimana mereka dulu telah binasa." 
+![[HR. Bukhari no. 3158#^d59dc2]]
 
 Fitnah kehidupan juga termasuk ujian dari keluarga sendiri, karena terkadang istri dan anak justru jadi musuh:
 
@@ -90,11 +78,7 @@ Bagian ini paling singkat dijelaskan: fitnah al-ma'tsam artinya terjatuh dalam d
 
 Ada sahabat (sebagian riwayat menyebut Aisyah) yang bertanya kenapa Nabi sering sekali berlindung dari bahaya utang. Nabi menjawab:
 
-> [!Hadits] Dari Aisyah radhiyallahu 'anha #draft
-> إن الرجل إذا غرم حدث فكذب ووعد فأخلف
->
-> "Karena seseorang jika ia sudah berutang, maka kalau dia berkata maka dia dusta dan kalau dia berjanji dia ingkari janjinya." 
-> ^draft-fitnah-magram
+![[HR. Bukhari no. 832 & Muslim no. 589#^bukhari832]]
 
 Padahal sepanjang hidupnya, Nabi hanya berutang satu kali, yaitu saat butuh makanan sampai menggadaikan baju besi beliau kepada orang Yahudi. Berutang berisiko menyeret pada dua dari tiga sifat munafik dalam hadits Abu Hurairah (dusta saat bicara, ingkar saat berjanji), karena orang yang gemar berutang kadang berdusta soal kebutuhannya dan mengingkari janji pelunasan.
 
@@ -102,24 +86,15 @@ Urusan utang bukan perkara kecil dalam syariat. Ayat terpanjang dalam Al-Qur'an,
 
 Nabi bahkan pernah menolak menyalati jenazah orang yang masih punya utang (walau tetap mempersilakan sahabat lain menyalatinya) sebagai bentuk pelajaran keras, dan menyebut bahwa semua dosa orang yang mati syahid diampuni kecuali urusan utang, karena itu hak sesama manusia yang syarat taubatnya harus diselesaikan dulu dengan pemilik hak:
 
-> [!Hadits] HR. Tirmidzi, dari Abu Hurairah radhiyallahu 'anhu #draft
-> نفس المؤمن معلقة بدينه حتى يقضى عنه
->
-> "Jiwa seorang beriman tergantung dengan hutangnya, sampai dilunasi hutangnya." 
+![[HR. Tirmidzi no. 1078 & Ibnu Majah no. 2413#^tirmidzi1078]]
 
 Karena itu, lebih baik hidup sederhana tanpa utang daripada terjebak anggapan "tidak ada kesuksesan tanpa utang". Kalaupun terpaksa berutang, perhitungkan kemampuan melunasinya dan jangan berniat menunda-nunda, karena menunda pembayaran utang termasuk kezaliman:
 
-> [!Hadits] HR. Bukhari dan Muslim #draft
-> إن دماءكم وأموالكم وأعراضكم عليكم حرام كحرمة يومكم هذا في شهركم هذا في بلدكم هذا
->
-> "Sesungguhnya darah kalian, harta-harta kalian, dan kehormatan-kehormatan kalian itu haram (mulia, dilindungi) atas kalian seperti haramnya (mulianya, dilindunginya) hari kalian ini di bulan kalian ini di negeri kalian ini." 
+![[HR. Bukhari no. 67 & Muslim no. 1679#^bukhari67]]
 
 Namun ini bukan berarti kita jadi pelit meminjamkan kepada saudara yang benar-benar butuh, apalagi yang terlalu malu untuk meminta. Menunda pembayaran utang (padahal mampu) juga termasuk kezaliman:
 
-> [!Hadits] HR. Bukhari dan Muslim (disebutkan juga dalam riwayat jamaah) #draft
-> مطل الغني ظلم
->
-> "Menunda pembayaran utang adalah termasuk bentuk kezaliman." 
+![[HR. Bukhari no. 2400 & Muslim no. 1564#^bukhari2400]]
 
 Allah berfirman soal memberi kelonggaran bagi yang kesulitan membayar:
 
@@ -139,4 +114,6 @@ Orang yang menangguhkan atau memaafkan utang saudaranya, menurut riwayat Imam Ti
 Sumber: [Penjelasan Hadits ke 344-346 Kitab al-Lu'lu wa al-Marjan (Bag. ke-2), Ustadz Muhammad Yusran Anshar, IAI STIBA Makassar](https://stiba.ac.id/2016/02/25/penjelasan-hadits-ke-344-346-kitab-al-lulu-wa-al-marjan-bag-ke-2/)
 
 #aqidah #qadar #ujian #husnulkhatimah #utang #fitnah
+
+
 

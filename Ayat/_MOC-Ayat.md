@@ -42,6 +42,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-Furqan 21-34]] | Penyesalan orang zalim di akhirat, bahaya salah memilih teman
 - [[Asy-Syu'ara 69-104]] | Kisah Ibrahim berdialog dengan kaumnya soal berhala, doa Ibrahim (qalbun salim), penyesalan penyembah berhala di neraka
 - [[Al-Qasas 7-13]] | Kisah bayi Musa dihanyutkan, diteguhkannya hati ibunya
+- [[Al-Ankabut 1-5]] | Ujian sebagai bukti iman, kesudahan orang jujur dan dusta, serta kepastian pertemuan dengan Allah
 - [[As-Sajdah 12-22]] | Penyesalan pendosa di akhirat, ciri hamba yang benar-benar beriman
 - [[As-Sajdah 23-30]] | Taurat sebagai petunjuk, kepemimpinan dengan sabar dan yakin, tanda umat terdahulu, dan keputusan pada hari Kiamat
 - [[Az-Zukhruf 31-45]] | Keberatan terhadap wahyu, pembagian rezeki dan rahmat, akibat berpaling dari zikir, serta perintah berpegang pada wahyu
