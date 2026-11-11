@@ -1,6 +1,6 @@
 # Abu Ubaidah bin Al-Jarrah, Orang Paling Terpercaya di Umat Ini
 
-Namanya Amir bin Abdullah bin Al-Jarrah Al-Fihri Al-Qurasyi, lebih dikenal dengan kun-yah Abu Ubaidah. Berperawakan kurus dengan wajah cekung dan janggut tipis. Beliau termasuk salah satu orang yang pertama masuk Islam, lewat dakwah Abu Bakar Ash-Shiddiq _radhiyallahu 'anhu_ di masa-masa awal Islam.
+Namanya Amir bin Abdullah bin Al-Jarrah Al-Fihri Al-Qurasyi, lebih dikenal dengan kunyah Abu Ubaidah. Ia berperawakan kurus, berwajah cekung, dan berjanggut tipis. Abu Ubaidah termasuk orang-orang pertama yang masuk Islam melalui dakwah Abu Bakar Ash-Shiddiq _radhiyallahu 'anhu_.
 
 ## Hijrah ke Habasyah, Lalu ke Madinah
 
@@ -10,7 +10,7 @@ Abu Ubaidah termasuk rombongan sahabat yang berhijrah ke Habasyah. Saking rindun
 
 Di Perang Badar, Abu Ubaidah bertempur gagah berani hingga mayoritas pasukan musyrikin menjauhinya karena takut. Tapi ada satu prajurit musyrik yang terus mengincarnya dan tak mau menyerah walau terus dihindari. Abu Ubaidah akhirnya terpaksa membunuhnya, dan ternyata orang itu adalah ayahnya sendiri, Abdullah bin Al-Jarrah, yang saat itu masih kafir dan memerangi Islam.
 
-Allah menurunkan ayat berkenaan dengan kejadian ini, QS. Al-Mujadilah: 22, tentang larangan berkasih sayang dengan orang yang menentang Allah dan Rasul-Nya walau itu bapak, anak, atau kerabat sendiri. (Catatan: ayat ini belum ada file terpisah di vault, [PERLU DIBUATKAN FILE])
+Allah menurunkan ayat berkenaan dengan kejadian ini, QS. Al-Mujadilah: 22, tentang larangan berkasih sayang dengan orang yang menentang Allah dan Rasul-Nya, sekalipun ia bapak, anak, atau kerabat sendiri.
 
 Dari sini bisa diambil pelajaran: wala' dan bara' seorang muslim hanya untuk Allah dan Rasul-Nya, bahkan ketika itu berarti berhadapan dengan orang tua sendiri yang memerangi Islam.
 
@@ -34,9 +34,9 @@ Nabi ﷺ lalu berdiri di hadapan para sahabat yang penasaran, memanggil, "Berdir
 
 ## Ekspedisi Jaisyul Khabath: Ikan Raksasa di Tepi Laut
 
-Nabi ﷺ pernah mengirim 300 pasukan berkuda yang dipimpin Abu Ubaidah untuk mengawasi kafilah dagang Quraisy di tepi pantai. Mereka bermukim di sana selama setengah bulan dan kehabisan bekal sampai terpaksa makan daun-daunan (khabath) — makanya ekspedisi ini disebut Jaisyul Khabath (Pasukan Daun).
+Nabi ﷺ pernah mengirim 300 pasukan berkuda yang dipimpin Abu Ubaidah untuk mengawasi kafilah dagang Quraisy di tepi pantai. Mereka bermukim di sana selama setengah bulan dan kehabisan bekal sampai terpaksa makan daun-daunan (khabath). Karena itu, ekspedisi ini disebut Jaisyul Khabath (Pasukan Daun).
 
-Di tengah kelaparan itu, laut melemparkan bangkai seekor ikan raksasa (disebut 'anbar, diperkirakan paus) ke pantai. Pasukan memakan dagingnya selama setengah bulan sampai badan mereka pulih, bahkan salah satu tulang rusuknya saat didirikan cukup tinggi untuk dilewati orang menunggang unta di bawahnya. Sepulangnya ke Madinah, mereka melaporkan kejadian itu ke Nabi ﷺ, dan beliau mengizinkan mereka memakannya karena itu rezeki yang Allah keluarkan untuk mereka (HR. Bukhari, Kitab Al-Maghazi).
+Di tengah kelaparan itu, laut melemparkan bangkai seekor ikan raksasa, disebut 'anbar dan diperkirakan paus, ke pantai. Pasukan memakan dagingnya selama setengah bulan sampai badan mereka pulih. Salah satu tulang rusuknya bahkan cukup tinggi untuk dilewati orang yang menunggang unta. Sepulangnya ke Madinah, mereka melaporkan kejadian itu kepada Nabi ﷺ. Beliau mengizinkan mereka memakannya karena itu rezeki yang Allah keluarkan untuk mereka (HR. Bukhari, Kitab Al-Maghazi).
 
 ## Tidak Haus Kepemimpinan
 
@@ -60,11 +60,11 @@ Abu Ubaidah wafat pada usia 56 tahun karena wabah tha'un yang melanda Syam di ma
 
 Saat jenazahnya dimakamkan, Mu'adz bin Jabal yang menggantikannya memimpin shalat lalu berpidato di hadapan masyarakat yang berkumpul, memuji Abu Ubaidah sebagai orang yang paling sedikit kesalahannya, paling baik hatinya, paling jauh dari kejahatan, paling mencintai akhirat, dan paling menginginkan kebaikan untuk orang lain dibanding siapa pun yang pernah ia temui.
 
-## Renungan
-
-Abu Ubaidah dikenang bukan karena kefasihan bicara atau kecerdikan berdebat, tapi karena amanah dan zuhud: dipercaya menyampaikan ajaran agama ke Najran, dipercaya memimpin puluhan ribu pasukan menaklukkan Syam, dipercaya mengelola harta rampasan perang, tapi tetap hidup sederhana dan rela mengalah demi menghindari perselisihan sesama muslim.
-
 #sahabat #amanah #uhud #syahid #zuhud
 
 ---
-**Sumber:** [Kisah Abu Ubaidah bin Al-Jarrah (Bag. 1), Muslim.or.id](https://muslim.or.id/101248-kisah-abu-ubaidah-bin-al-jarrah-bag-1-mengambil-pelajaran-dari-jihad-abu-ubaidah-bin-jarrah.html) | [Kisah Abu Ubaidah bin Al-Jarrah (Bag. 2), Muslim.or.id](https://muslim.or.id/101250-kisah-abu-ubaidah-bin-al-jarrah-bag-2-orang-kepercayaan-amin-umat-ini.html) | [Abu Ubaidah bin al-Jarrah Umat Muhammad Yang Paling Amanah, KisahMuslim.com](https://kisahmuslim.com/6637-abu-ubaidah-bin-al-jarrah-umat-muhammad-yang-paling-amanah.html)
+**Sumber:**
+
+- [Kisah Abu Ubaidah bin Al-Jarrah (Bag. 1), Muslim.or.id](https://muslim.or.id/101248-kisah-abu-ubaidah-bin-al-jarrah-bag-1-mengambil-pelajaran-dari-jihad-abu-ubaidah-bin-jarrah.html)
+- [Kisah Abu Ubaidah bin Al-Jarrah (Bag. 2), Muslim.or.id](https://muslim.or.id/101250-kisah-abu-ubaidah-bin-al-jarrah-bag-2-orang-kepercayaan-amin-umat-ini.html)
+- [Abu Ubaidah bin al-Jarrah, Umat Muhammad yang Paling Amanah, KisahMuslim.com](https://kisahmuslim.com/6637-abu-ubaidah-bin-al-jarrah-umat-muhammad-yang-paling-amanah.html)

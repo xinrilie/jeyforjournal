@@ -8,9 +8,7 @@ Sebelum masuk Islam, namanya Abdul Ka'bah atau Abdu Amr. Rasulullah ﷺ kemudian
 
 Abdurrahman bin Auf menjual tanahnya seharga 40.000 dinar. Uang itu dibagikan kepada fakir miskin Bani Zuhrah, orang-orang yang membutuhkan, dan Ummahatul Mukminin. Al-Miswar mengantarkan sebagian dinar itu kepada Aisyah. Ketika tahu bahwa Abdurrahman yang mengirimkannya, Aisyah meriwayatkan sabda Rasulullah ﷺ lalu mendoakan Abdurrahman:
 
-![[HR. Tirmidzi no. 3749#^tirmidzi3749]]
 ![[HR. Tirmidzi no. 3749#^ahmadhakimauf]]
-
 ## Kekhawatiran Abdurrahman atas Imannya
 
 Suatu ketika Rasulullah ﷺ memberikan sesuatu kepada sekelompok sahabat, tetapi Abdurrahman bin Auf tidak mendapat bagian. Ia keluar sambil menangis dan bertemu Umar. Abdurrahman khawatir ada keburukan pada dirinya sehingga Rasulullah ﷺ tidak memberinya sesuatu. Umar kemudian menyampaikan kekhawatiran itu kepada Nabi ﷺ. Beliau bersabda:
@@ -35,12 +33,15 @@ Umar meminta pendapat kaum Muhajirin awal dan kaum Anshar. Pendapat mereka berbe
 
 Abu Ubaidah bertanya, “Apakah kita lari dari takdir Allah?” Umar menjawab, “Seandainya selainmu yang mengucapkan itu, wahai Abu Ubaidah. Ya, kita lari dari takdir Allah menuju takdir Allah yang lain.”
 
-Abdurrahman bin Auf kemudian datang dan menyampaikan bahwa ia mengetahui perkara tersebut. Ia mendengar Rasulullah ﷺ bersabda:
+Abdurrahman bin Auf kemudian datang dan menyampaikan hadis Rasulullah ﷺ tentang wabah:
 
-> [!quote] HR. Bukhari no. 5398 #draft
-> فَإِذَا سَمِعْتُمْ بِهِ بِأَرْضٍ فَلاَ تَقْدَمُوا عَلَيْهِ وَإِذَا وَقَعَ بِأَرْضٍ وَأَنْتُمْ بِهَا فَلاَ تَخْرُجُوْا فِرَارًا مِنْهُ
->
-> Jika kalian mendengar (ada wabah) di suatu negeri, maka janganlah kalian mendatanginya. Dan apabila wabah terjadi di suatu negeri dan kalian berada di dalamnya, maka janganlah kalian keluar/lari darinya.
+![[HR. Bukhari no. 5729 & Muslim no. 2219#^bukhari5729muslim2219]]
+
+Riwayat dari Usamah bin Zaid juga memuat larangan serupa, dengan redaksi tambahan tentang tha'un:
+
+![[HR. Bukhari no. 5729 & Muslim no. 2219#^bukhari5728]]
+
+![[HR. Bukhari no. 5729 & Muslim no. 2219#^muslim2218]]
 
 Riwayat Abdurrahman ini menguatkan keputusan Umar untuk kembali dan tidak memasuki wilayah wabah.
 

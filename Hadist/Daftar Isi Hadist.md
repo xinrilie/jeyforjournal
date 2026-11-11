@@ -38,6 +38,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Abu Dawud, no. 1289]]
 
 ## Shahih
+- [[HR. Bukhari no. 5729 & Muslim no. 2219]]
 - [[HR. Bukhari no. 6367 & Muslim no. 2706]]
 - [[HR. Abu Dawud no. 2512]]
 - [[HR. Ahmad no. 12906]]
