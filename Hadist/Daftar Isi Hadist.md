@@ -22,7 +22,8 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[Hadist dari Ibrahim At Taimiy]]
 - [[HR. Ibnu Majah no. 3733]]
 - [[HR. Tirmidzi no. 3334]]
-- [[HR. Tirmidzi no. 3522 & HR. Ibnu Majah, no. 3834]]
+- [[HR. Tirmidzi no. 2140 & Ibnu Majah no. 3834]]
+- [[HR. Tirmidzi no. 3522]]
 - [[HR. Tirmidzi, no. 2464]]
 - [[HR. Tirmidzi, no. 2616 & Ibnu Majah, no. 3973]]
 - [[Sunan Tirmidzi 2312]]
@@ -129,6 +130,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 
 ## Catatan lain
 - [[Hadist Tentang Menjaga Ucapan]]
+
 
 
 

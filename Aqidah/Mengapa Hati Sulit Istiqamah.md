@@ -31,9 +31,9 @@ Para ulama besar mengakui hal ini.
 
 Ada juga seorang salaf yang berkata, terkadang menyampaikan satu hadits saja butuh beberapa kali niat, karena di tengah penyampaian hati bisa berubah, terpukau dengan audiens atau ingin sanjungan.
 
-Doa yang sering dibaca Nabi karena hati mudah berbalik adalah "Ya muqallibal qulub", lihat [[Doa Meminta Istiqamah]].
+Doa yang sering dibaca Nabi karena hati mudah berbalik adalah “Ya muqallibal qulub”. Riwayat Ummu Salamah dan Anas bin Malik mencatat konteks dan redaksi yang berbeda.
 
-![[HR. Tirmidzi no. 3522 & HR. Ibnu Majah, no. 3834#^tirmidzi3522]]
+![[HR. Tirmidzi no. 3522#^tirmidzi3522]]
 
 ![[HR. Muslim no. 2654#^muslim2654]]
 
@@ -256,3 +256,4 @@ Sudah di-embed dari vault: [[HR. Ahmad no. 23816 & Al-Hakim no. 3142]], [[HR. Mu
 - [[Dampak Banyak Bergaul]]
 
 #aqidah #hati #istiqamah #fitnah
+

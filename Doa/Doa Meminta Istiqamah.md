@@ -1,23 +1,25 @@
-Nabi kita –_shallallahu 'alaihi wa sallam_– terus berdoa agar diteguhkan hati dalam ketaatan.
+Nabi ﷺ sering memohon agar hatinya diteguhkan di atas agama. Riwayat-riwayat berikut saling menguatkan dalam tema keteguhan hati, tetapi berasal dari sahabat dan konteks yang berbeda.
 
-> [!DOA] HR. Tirmidzi no. 3522
-> يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِى عَلَى دِينِكَ
-> 
-> _"Ya muqollibal quluub tsabbit qolbii 'alaa diinik"_
-> (Wahai Dzat yang Maha Membolak-balikkan hati, teguhkanlah hatiku di atas agama-Mu). ^a5623e
+## Riwayat Ummu Salamah
 
-Riwayat setema dari Anas bin Malik memuat doa “Allahumma thabbit qalbi ‘ala dinika” (HR. Ibnu Majah no. 3834), dengan redaksi berbeda. Keduanya dicatat terpisah di [[HR. Tirmidzi no. 3522 & HR. Ibnu Majah, no. 3834]].
+![[HR. Tirmidzi no. 3522#^tirmidzi3522]]
 
-Doa ini termasuk yang paling sering dipanjatkan Rasulullah ﷺ, sebagaimana dikisahkan Ummu Salamah _radhiyallahu 'anha_. Kisah dan sanad lengkapnya ada di [[HR. Tirmidzi no. 3522 & HR. Ibnu Majah, no. 3834]].
+Ummu Salamah menceritakan doa yang paling sering dibaca Nabi ﷺ ketika berada di rumahnya.
 
-Doa terkait agar hati diarahkan kepada ketaatan:
+## Riwayat Anas bin Malik
+
+![[HR. Tirmidzi no. 2140 & Ibnu Majah no. 3834#^tirmidzi2140]]
+
+![[HR. Tirmidzi no. 2140 & Ibnu Majah no. 3834#^ibnumajah3834]]
+
+Kedua redaksi ini berasal dari Anas dan mengisahkan doa Nabi ﷺ serta kekhawatiran beliau terhadap perubahan hati.
+
+## Doa agar hati diarahkan kepada ketaatan
 
 ![[HR. Muslim no. 2654#^muslim2654]]
 
-Setelah mengabarkan hadits ini, Mu'adz bin Mu'adz (perawi hadits) membacakan ayat berikut:
+Mu’adz bin Mu’adz membacakan ayat berikut setelah mendengar hadis riwayat Ummu Salamah:
 
 ![[Ali-Imran 1-32#^aliimran8]]
-
-Hanya Allah yang memberi taufik dan hidayah untuk terus berada di atas ketaatan.
 
 #istiqamah #hati #doa

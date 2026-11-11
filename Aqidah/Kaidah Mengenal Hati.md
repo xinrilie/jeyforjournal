@@ -117,7 +117,7 @@ Secara bahasa, kata *qalb* berasal dari *qalaba* yang berarti **membalik**. Kare
 
 Rasulullah ﷺ mengabarkan bahwa hati manusia berada dalam kekuasaan Allah dan berdoa agar hati diarahkan kepada ketaatan:
 
-![[HR. Muslim no. 2654]]
+![[HR. Muslim no. 2654#^muslim2654]]
 
 Riwayat lain dari Anas bin Malik radhiyallahu 'anhu menyebut doa yang sering dibaca Rasulullah ﷺ:
 
@@ -167,27 +167,27 @@ Ketiga kaidah ini saling menopang: karena hati adalah pusat kendali sekaligus ra
 
 ## 📚 Daftar Rujukan Dalil & Kitab
 
-| No. | Dalil/Nukilan | Sumber |
-|---|---|---|
-| 1 | QS. Al-Hajj [22]: 46 | Al-Qur'an |
-| 2 | Penjelasan qalb jasmani & rohani | Al-Ghazali, *Ihya' 'Ulumiddin* (Kitab Syarh 'Ajaibil Qalb) |
-| 3 | Qalb = fu'ad secara makna | Abu Hilal Al-'Askari, *Al-Furuq Al-Lughawiyyah* |
-| 4 | Akar kata fu'ad = menyala/bergejolak | Ibnu Faris, *Mu'jamu Maqayisil Lughah* (bab ف أ د) |
-| 5 | QS. Al-Qasas [28]: 10 | Al-Qur'an |
-| 6 | Hadis penduduk Yaman | HR. Bukhari no. 4388, juga diriwayatkan Muslim |
-| 7 | Hadis Al-Asy'ariyyun berbagi bekal | HR. Bukhari no. 2486, Muslim no. 2500 |
-| 8 | Pendapat lokasi akal (Nawawi, Abu Hanifah, Ibnu Taimiyah) | An-Nawawi; Ibnu Hajar, *Fathul Bari*; Ibnu Taimiyah, *Majmu' Fatawa* |
-| 9 | Hadis Arbain Nawawi no. 6 (halal-haram-syubuhat) | HR. Bukhari no. 52, Muslim no. 1599 |
-| 10 | Makna qalb = inti sesuatu; hati = raja anggota tubuh | Ibnu Rajab Al-Hanbali, *Jami'ul 'Ulum wal Hikam* |
-| 11 | Hadis 3 golongan pertama masuk neraka karena riya' | HR. Muslim no. 1905 |
-| 12 | QS. Al-Isra' [17]: 84 | Al-Qur'an |
-| 13 | QS. Muhammad [47]: 29–30 | Al-Qur'an |
-| 14 | Hadis lurusnya iman/hati/lisan | HR. Ahmad (Musnad), dinilai sahih oleh Al-Albani |
-| 15 | Hadis larangan mengganggu tetangga | HR. Bukhari no. 6016, Muslim no. 46 |
-| 16 | Hadis hati dibolak-balik & doa *mushorrifal qulub* | HR. Muslim no. 2654 |
-| 17 | Doa *Ya Muqallibal Qulub* | HR. At-Tirmidzi no. 2140, dihasankan/disahihkan Al-Albani |
-| 18 | Kisah pemuda murtad | Al-Baihaqi, *Syu'abul Iman* (sanad dinilai hasan) |
-| 19 | QS. Al-Hijr [15]: 2 | Al-Qur'an |
+| No. | Dalil/Nukilan                                             | Sumber                                                               |
+| --- | --------------------------------------------------------- | -------------------------------------------------------------------- |
+| 1   | QS. Al-Hajj [22]: 46                                      | Al-Qur'an                                                            |
+| 2   | Penjelasan qalb jasmani & rohani                          | Al-Ghazali, *Ihya' 'Ulumiddin* (Kitab Syarh 'Ajaibil Qalb)           |
+| 3   | Qalb = fu'ad secara makna                                 | Abu Hilal Al-'Askari, *Al-Furuq Al-Lughawiyyah*                      |
+| 4   | Akar kata fu'ad = menyala/bergejolak                      | Ibnu Faris, *Mu'jamu Maqayisil Lughah* (bab ف أ د)                   |
+| 5   | QS. Al-Qasas [28]: 10                                     | Al-Qur'an                                                            |
+| 6   | Hadis penduduk Yaman                                      | HR. Bukhari no. 4388, juga diriwayatkan Muslim                       |
+| 7   | Hadis Al-Asy'ariyyun berbagi bekal                        | HR. Bukhari no. 2486, Muslim no. 2500                                |
+| 8   | Pendapat lokasi akal (Nawawi, Abu Hanifah, Ibnu Taimiyah) | An-Nawawi; Ibnu Hajar, *Fathul Bari*; Ibnu Taimiyah, *Majmu' Fatawa* |
+| 9   | Hadis Arbain Nawawi no. 6 (halal-haram-syubuhat)          | HR. Bukhari no. 52, Muslim no. 1599                                  |
+| 10  | Makna qalb = inti sesuatu; hati = raja anggota tubuh      | Ibnu Rajab Al-Hanbali, *Jami'ul 'Ulum wal Hikam*                     |
+| 11  | Hadis 3 golongan pertama masuk neraka karena riya'        | HR. Muslim no. 1905                                                  |
+| 12  | QS. Al-Isra' [17]: 84                                     | Al-Qur'an                                                            |
+| 13  | QS. Muhammad [47]: 29–30                                  | Al-Qur'an                                                            |
+| 14  | Hadis lurusnya iman/hati/lisan                            | HR. Ahmad (Musnad), dinilai sahih oleh Al-Albani                     |
+| 15  | Hadis larangan mengganggu tetangga                        | HR. Bukhari no. 6016, Muslim no. 46                                  |
+| 16  | Hadis hati dibolak-balik & doa *mushorrifal qulub*        | HR. Muslim no. 2654                                                  |
+| 17  | Doa *Ya Muqallibal Qulub*                                 | HR. At-Tirmidzi no. 2140, dihasankan/disahihkan Al-Albani            |
+| 18  | Kisah pemuda murtad                                       | Al-Baihaqi, *Syu'abul Iman* (sanad dinilai hasan)                    |
+| 19  | QS. Al-Hijr [15]: 2                                       | Al-Qur'an                                                            |
 
 Nomor jilid dan halaman kitab klasik berbeda antar-cetakan; karena itu rujukan di atas mencantumkan nama kitab dan bab ketika nomor halaman belum tersedia.
 
