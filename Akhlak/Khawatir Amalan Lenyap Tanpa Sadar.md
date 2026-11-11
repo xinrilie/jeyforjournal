@@ -45,6 +45,34 @@ Riwayat Aisyah radhiyallahu ‘anha menjelaskan bahwa ayat ini berbicara tentang
 
 ![[HR. Tirmidzi no. 3175, Ibnu Majah no. 4198 & Ahmad no. 25263 - Amal dan Rasa Takut#^aisyah-amal-takut-diterima]]
 
+Rasa takut terhadap amal yang tidak diterima seharusnya mendorong seseorang untuk terus beramal, bukan membuatnya putus asa, terjebak dalam waswas, atau meninggalkan kebaikan. Takut dan berharap kepada Allah perlu berjalan seimbang.
+
+Allah tidak menzalimi siapa pun, bahkan kebaikan sekecil apa pun dibalas dan dilipatgandakan. 
+
+![[An-Nisa 36-42#^nisa40]]
+
+![[Al-Qashash 58-88#^qashash84]]
+
+![[Al-Kahfi 27-31#^kahfi30]]
+
+![[Al-Kahfi 27-31#^kahfi31]]
+
+![[Yusuf 1-111#^yusuf90]]
+Allah juga berfirman bahwa Dia tidak membutuhkan azab bagi hamba yang bersyukur dan beriman (QS. An-Nisa: 147). Syukur mencakup ketundukan hati, pujian lisan, ketaatan anggota tubuh, dan tidak menggunakan nikmat untuk bermaksiat.
+![[An-Nisa 140-147#^annisa147]]
+
+Rasa takut yang terpuji melahirkan kehati-hatian, wara’, takwa, kesungguhan beribadah, zikir, dan amal saleh. Jika rasa takut berlebihan hingga melemahkan seseorang atau membuatnya putus asa, rasa takut itu tidak lagi membantunya beramal. Sebaliknya, berharap tanpa rasa takut dapat membuat seseorang lalai. Karena itu, rasa takut dan harap perlu dijaga agar sama-sama mengarahkan hati kepada Allah.
+
+Allah juga menyebut orang yang menjaga silaturahim, takut kepada-Nya, dan mengkhawatirkan hisab yang buruk (QS. Ar-Ra‘d: 21). Al-Fudhail bin ‘Iyadh berkata, “Siapa yang takut kepada Allah, rasa takut itu akan membimbingnya kepada segala kebaikan.”
+
+Amal yang kecil dan ikhlas pun dapat menjadi sebab ampunan Allah. Rasulullah ﷺ mengabarkan tentang seseorang yang menyingkirkan ranting berduri dari jalan; Allah menghargai perbuatannya dan mengampuninya:
+
+![[HR. Muslim no. 1914#^muslim1914-ranting]]
+
+Sumber tambahan: [Almanhaj, “Takut Hilang Amal Salehnya di Hari Kiamat”](https://almanhaj.or.id/4222-takut-hilang-amal-salehnya-di-hari-kiamat.html). Penjelasan tentang syukur merujuk pada Tafsir As-Sa‘di atas QS. An-Nisa: 147.
+
+![[An-Nisa 140-147#^annisa147]]
+
 Demikianlah keadaan orang-orang yang tauhidnya lurus. Mereka khawatir diri mereka terjerumus dalam hal-hal yang merusak keimanan tanpa mereka sadari. Ibrahim _‘alaihis salam_, seorang Nabi Allah, Ulul Azmi, bapak para Nabi, pemimpin orang-orang yang bertauhid, dan kekasih ar-Rahman, pun menyimpan rasa takut yang sangat besar terhadap kemusyrikan. Allah _ta’ala_ mengisahkan doa yang beliau panjatkan:
 
 ![[Ibrahim; 35-41#^7db5bc]]

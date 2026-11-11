@@ -5,10 +5,12 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-Baqarah 1-20]] | Al-Qur'an petunjuk bagi orang bertakwa, orang kafir yang hatinya terkunci, sifat & perumpamaan orang munafik
 - [[Al-Baqarah 21-22]] | Perintah beribadah hanya kepada Allah, larangan menyekutukan-Nya
 - [[Al-Baqarah 261-274]] | Adab infak & sedekah: pahala berlipat, ciri fakir yang berhak disedekahi, godaan setan vs janji Allah
+- [[Al-Baqarah 275-286]] | Larangan riba, pahala sedekah, pencatatan utang, hisab, dan doa penutup surah
 - [[Ali-Imran 1-32]] | Sifat Allah, wahyu, doa agar hati teguh, perhiasan dunia dan balasan takwa, Islam, kekuasaan Allah, serta ketaatan kepada Rasul
 - [[Ali-Imran 45-68]] | Kabar kelahiran Isa, mukjizatnya, penegasan tauhid, mubahalah, dan kedudukan Ibrahim
 - [[Ali-Imran 100-109]] | Waspada mengikuti orang yang mengembalikan pada kekufuran, takwa sebenar-benarnya, berpegang pada tali Allah, umat yang menyeru kebaikan, larangan berpecah, hari wajah putih & hitam
 - [[Ali-Imran 169-175]] | Kedudukan syuhada di sisi Allah, larangan takut kepada manusia selain Allah
+- [[An-Nisa 36-42]] | Perintah tauhid dan ihsan kepada sesama, larangan kikir dan riya, keadilan Allah, serta kesaksian pada hari Kiamat
 - [[An-Nisa 44-57]] | Sikap Ahli Kitab yang menyimpang, ancaman bagi pelaku syirik
 - [[An-Nisa 58-70]] | Amanah, ketaatan pada Allah-Rasul-ulil amri, sikap terhadap kemunafikan
 - [[An-Nisa 110-115]] | Istighfar setelah berbuat dosa, dosa ditanggung pelakunya, menuduh orang tak bersalah, karunia Allah kepada Nabi, pembicaraan rahasia yang berpahala (sedekah-ma'ruf-ishlah), ancaman bagi penentang Rasul & pengikut selain jalan mukmin
@@ -16,13 +18,14 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-An'am 50-73]] | Wahyu, peringatan dan rahmat Allah, ilmu-Nya yang meliputi segala sesuatu, serta ajakan bertauhid dan bertakwa
 - [[Al-An'am 111-129]] | Mukjizat tak membuat beriman kecuali Allah menghendaki, setan manusia & jin musuh nabi, Al-Qur'an sebagai hakim, sembelihan nama Allah, cahaya iman vs gelap, hidayah melapangkan dada
 - [[Al-A'raf 103-171]] | Kisah Musa vs Fir'aun (sihir, tulah, laut terbelah), permintaan berhala, Taurat di Tur, patung anak sapi, nabi akhir zaman dalam Taurat-Injil, pelanggaran hari Sabtu
+- [[Al-A'raf 172-202]] | Perjanjian primordial, kisah orang yang berpaling dari ayat Allah, kelemahan berhala, dan adab dakwah
 - [[Al-Anfal 2-4]] | Sifat mukmin sejati: hati gemetar saat disebut nama Allah, iman bertambah dengan ayat, tawakal, shalat & infak, serta balasannya
 - [[Hud 1-11]] | Wahyu yang terperinci, tauhid dan taubat, pengetahuan Allah atas rezeki dan isi hati, ujian amal, serta sikap manusia terhadap nikmat dan musibah
 - [[Hud 12-24]] | Tuduhan Al-Qur'an dibuat-buat, ancaman bagi pendusta atas nama Allah, kontras penghuni surga
 - [[Hud 100-123]] | Pelajaran dari negeri yang dibinasakan karena zalim, nasihat istiqamah-shalat-sabar
-- [[Yusuf 23-29]] | Godaan terhadap Yusuf, perlindungan Allah, dan terbukanya kebenaran melalui bukti baju gamis
-- [[Yusuf 30-35]] | Gosip dan jamuan istri Al-Aziz, keteguhan Yusuf, doanya, dan keputusan memenjarakannya
+- [[Yusuf 1-111]] | Surah lengkap dengan subtema: mimpi Yusuf, ujian dan keteguhannya, kisah saudara-saudaranya, serta pelajaran tentang tauhid dan wahyu
 - [[Yunus 54-60]] | Penyesalan saat azab terlihat, janji Allah, Al-Qur'an sebagai pelajaran dan penyembuh, serta larangan mengada-adakan halal-haram
+- [[Ar-Rad 1-43]] | Surah lengkap: tanda kekuasaan Allah, ilmu dan pengaturan-Nya, zikir yang menenteramkan hati, serta balasan bagi orang beriman dan pendusta
 - [[Ibrahim; 35-41]] | Doa Nabi Ibrahim minta dijauhkan dari penyembahan berhala
 - [[Ibrahim 21-23]] | Dialog para pengikut dan pemimpin di akhirat, setan berlepas diri dari pengikutnya, dan balasan orang beriman
 - [[Al-Hijr 1-15]] | Pembukaan surah, penolakan orang kafir terhadap wahyu, penjagaan Al-Qur’an, dan sikap hati orang berdosa
@@ -38,11 +41,13 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-Hajj 1-25]] | Guncangan kiamat, org berdebat tanpa ilmu, dalil kebangkitan, iman goyah (ibadah di atas tepi), azab & surga, larangan halangi Masjidil Haram
 - [[Al-Hajj 42-48]] | Kisah kaum-kaum pendusta terdahulu, buta hati bukan buta mata
 - [[Al-Hajj 49-57]] | Nabi sebagai pemberi peringatan, balasan mukmin vs penentang ayat, godaan setan pada keinginan rasul-nabi & hikmahnya, keraguan orang kafir, keputusan Allah di hari Kiamat
+- [[Al-Mu'minun 1-22]] | Ciri orang mukmin yang beruntung, penciptaan manusia, dan nikmat alam serta hewan ternak
 - [[Al-Mu'minun; 60-61]] / [[Al-Mu'minun; 57-61]] | Ciri orang beriman, beramal dengan hati takut & bersegera dalam kebaikan
 - [[An-Nur 11-26]] | Kisah haditsul ifki (fitnah terhadap Aisyah), larangan menuduh tanpa bukti
 - [[Al-Furqan 21-34]] | Penyesalan orang zalim di akhirat, bahaya salah memilih teman
 - [[Asy-Syu'ara 69-104]] | Kisah Ibrahim berdialog dengan kaumnya soal berhala, doa Ibrahim (qalbun salim), penyesalan penyembah berhala di neraka
 - [[Al-Qasas 7-13]] | Kisah bayi Musa dihanyutkan, diteguhkannya hati ibunya
+- [[Al-Qashash 58-88]] | Kebinasaan negeri zalim, perbandingan dunia dan akhirat, kisah Qarun, dan kekuasaan Allah
 - [[Al-Ankabut 1-5]] | Ujian sebagai bukti iman, kesudahan orang jujur dan dusta, serta kepastian pertemuan dengan Allah
 - [[As-Sajdah 12-22]] | Penyesalan pendosa di akhirat, ciri hamba yang benar-benar beriman
 - [[As-Sajdah 23-30]] | Taurat sebagai petunjuk, kepemimpinan dengan sabar dan yakin, tanda umat terdahulu, dan keputusan pada hari Kiamat
@@ -75,6 +80,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-Infithar 1-19]] | Surah lengkap: peristiwa hari pembalasan, pencatatan amal, dan balasan bagi orang berbakti serta durhaka
 - [[At-Takwir 1-29]] | Surah lengkap: tanda-tanda Kiamat, catatan amal, kemuliaan Jibril, dan Al-Qur'an sebagai peringatan
 - [[An-Naba 1-40]] | Surah lengkap: tanda kekuasaan Allah, hari Keputusan, balasan neraka dan kenikmatan bagi orang bertakwa
+- [[At-Taghabun 1-18]] | Surah lengkap: iman dan kufur, hari pengumpulan, petunjuk hati saat musibah, keluarga sebagai ujian, dan infak
 - [[Al-Mulk 1-30]] | Surah lengkap: kekuasaan Allah, ujian hidup, ancaman neraka, pengetahuan-Nya atas isi hati, rezeki, dan kebangkitan
 - [[Al-Ma'arij 1-18]] | Kepastian azab hari Kiamat, gambaran dahsyatnya neraka
 - [[Al-Isra 23-41]] | Perintah tauhid dan berbakti kepada orang tua, hak kerabat, anak yatim, keadilan, serta larangan zina, pembunuhan, boros, dan sombong

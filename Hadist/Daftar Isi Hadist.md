@@ -28,6 +28,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Tirmidzi, no. 2464]]
 - [[HR. Tirmidzi, no. 2616 & Ibnu Majah, no. 3973]]
 - [[Sunan Tirmidzi 2312]]
+- [[HR. Tirmidzi no. 1078 & Ibnu Majah no. 2413]]
 
 ## Dhaif
 - [[HR. Abu Dawud no. 1330]]
@@ -125,18 +126,24 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Muslim, no. 2670]]
 - [[HR. Muslim, no. 2759]]
 - [[HR. Muslim, no. 400]]
+- [[HR. Muslim no. 1914]]
 - [[HR. Tirmidzi no. 2305 & Ibnu Majah no. 4193]]
 - [[HR. Tirmidzi no. 2458]]
 - [[HR. Tirmidzi no. 3795 & Ahmad no. 9062]]
 - [[HR. Tirmidzi, no. 2317 & Ibnu Majah, no. 3976]]
 - [[HR. Tirmidzi, no. 2325]]
 - [[HR. Tirmidzi, no. 681]]
+- [[HR. Bukhari no. 2400 & Muslim no. 1564]]
+- [[HR. Bukhari no. 6474]]
+- [[HR. Bukhari no. 67 & Muslim no. 1679]]
+- [[HR. Ibnu Majah no. 4032, Ahmad no. 5022 & Tirmidzi no. 2507]]
+- [[HR. Muslim no. 119]]
+- [[HR. Muslim no. 2581]]
+- [[HR. Tirmidzi no. 3175, Ibnu Majah no. 4198 & Ahmad no. 25263 - Amal dan Rasa Takut]]
 
 ## Catatan lain
 
 - [[HR. Ahmad, Fadhailush Shahabah no. 1248]]
-- [[HR. Ahmad, Fadhailush Shahabah hlm. 909]]
-- [[Hadist Tentang Menjaga Ucapan]]
 
 
 

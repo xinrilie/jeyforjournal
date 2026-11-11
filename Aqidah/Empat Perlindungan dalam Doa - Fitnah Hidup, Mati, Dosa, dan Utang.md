@@ -24,10 +24,7 @@ Ujian ini ada untuk memisahkan siapa yang pantas masuk surga dan siapa yang pant
 
 Jadi "fitnah kehidupan" mencakup semua jenis ujian: yang kita tidak sukai (kehilangan harta, berpisah dari orang tercinta) maupun yang justru diidam-idamkan banyak orang, seperti harta benda. Harta yang paling diburu orang justru hakikatnya adalah ujian:
 
-> [!quote] QS. At-Taghabun: 15 #draft
-> إنما أموالكم وأولادكم فتنة والله عنده أجر عظيم
->
-> "Sesungguhnya hartamu dan anak-anakmu hanyalah cobaan (bagimu), dan di sisi Allah pahala yang besar."
+![[At-Taghabun 1-18#^taghabun15]]
 
 Abdurrahman bin 'Auf _radhiyallahu 'anhu_, saudagar sukses yang banyak berinfak, pernah menyadari bahwa justru lebih mudah bersabar saat diuji kesulitan dibanding saat diuji kelapangan:
 ![[HR. Tirmidzi, no. 2464#^tirmidzi2464]]
@@ -38,10 +35,7 @@ Beliau merasa rasa syukurnya belum sebanding dengan nikmat yang didapat. Inilah 
 
 Fitnah kehidupan juga termasuk ujian dari keluarga sendiri, karena terkadang istri dan anak justru jadi musuh:
 
-> [!quote] QS. At-Taghabun: 14 #draft
-> يا أيها الذين آمنوا إن من أزواجكم وأولادكم عدوا لكم فاحذروهم ۚ وإن تعفوا وتصفحوا وتغفروا فإن الله غفور رحيم
->
-> "Hai orang-orang yang beriman, sesungguhnya di antara isteri-isterimu dan anak-anakmu ada yang menjadi musuh bagimu, maka berhati-hatilah kamu terhadap mereka; dan jika kamu memaafkan dan tidak memarahi serta mengampuni (mereka) maka sesungguhnya Allah Maha Pengampun lagi Maha Penyayang."
+![[At-Taghabun 1-18#^taghabun14]]
 
 Menurut para ulama, fitnah Dajjal juga termasuk bagian dari fitnah al-mahya, karena Dajjal bisa saja muncul selagi kita masih hidup. Soal ini mirip dengan penjelasan ulama pada hadits niat:
 ![[HR. Bukhari no. 1 & HR. Muslim no. 1907#^bukhari1]]
@@ -75,6 +69,8 @@ Padahal sepanjang hidupnya, Nabi hanya berutang satu kali, yaitu saat butuh maka
 
 Urusan utang bukan perkara kecil dalam syariat. Ayat terpanjang dalam Al-Qur'an, QS. Al-Baqarah ayat 282, justru mengatur soal pencatatan utang-piutang dan jumlah saksi yang dibutuhkan, jadi jangan menganggap remeh utang kecil sampai malas mencatatnya.
 
+![[Al-Baqarah 275-286#^baqarah282]]
+
 Nabi bahkan pernah menolak menyalati jenazah orang yang masih punya utang (walau tetap mempersilakan sahabat lain menyalatinya) sebagai bentuk pelajaran keras, dan menyebut bahwa semua dosa orang yang mati syahid diampuni kecuali urusan utang, karena itu hak sesama manusia yang syarat taubatnya harus diselesaikan dulu dengan pemilik hak:
 
 ![[HR. Tirmidzi no. 1078 & Ibnu Majah no. 2413#^tirmidzi1078]]
@@ -89,10 +85,7 @@ Namun ini bukan berarti kita jadi pelit meminjamkan kepada saudara yang benar-be
 
 Allah berfirman soal memberi kelonggaran bagi yang kesulitan membayar:
 
-> [!quote] QS. Al-Baqarah: 280 #draft
-> وإن كان ذو عسرة فنظرة إلى ميسرة وأن تصدقوا خير لكم إن كنتم تعلمون
->
-> "Dan jika (orang yang berhutang itu) dalam kesukaran, maka berilah tangguh sampai Dia berkelapangan, dan menyedekahkan (sebagian atau semua utang) itu, lebih baik bagimu, jika kamu mengetahui."
+![[Al-Baqarah 275-286#^baqarah280]]
 
 Orang yang menangguhkan atau memaafkan utang saudaranya, menurut riwayat Imam Tirmidzi, termasuk golongan yang mendapat naungan Allah di hari kiamat (bukan cuma tujuh golongan yang populer disebut).
 
