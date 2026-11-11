@@ -36,8 +36,7 @@ Sufyan ats-Tsauri menangis karena takut imannya dicabut saat kematian. Malik bin
 
 Rasulullah ﷺ sendiri sering memohon agar hatinya diteguhkan di atas agama. Dalam riwayat yang dikutip artikel, beliau menyatakan bahwa hati berada di antara jari-jari Allah dan Dia membolak-baliknya sesuai kehendak-Nya.
 
-> [!quote] HR. At-Tirmidzi, no. 2140 #draft
-> “Wahai Zat yang membolak-balikkan hati, teguhkanlah hatiku di atas agama-Mu.” Anas bertanya, “Wahai Nabi Allah, kami beriman kepadamu dan kepada apa yang engkau bawa. Apakah engkau masih mengkhawatirkan kami?” Beliau menjawab, “Ya. Sesungguhnya hati berada di antara dua jari Allah. Dia membolak-baliknya sesuai kehendak-Nya.”
+![[HR. Tirmidzi no. 2140 & Ibnu Majah no. 3834#^tirmidzi2140]]
 
 ## Dosa dan Kebiasaan Buruk Mengancam Akhir Hidup
 
@@ -57,10 +56,7 @@ Ibnu Rajab menjelaskan bahwa orang yang masih berharap hidup kerap terus menggan
 
 Ibnu Rajab menyebut bahwa sebagian salaf, termasuk Umar bin Abdul Aziz, memahami firman Allah tentang terhalangnya manusia dari apa yang mereka inginkan sebagai keadaan ketika mereka baru meminta tobat setelah terpisah dari syahwat.
 
-> [!quote] Saba’ 54 #draft
-> وَحِيلَ بَيْنَهُمْ وَبَيْنَ مَا يَشْتَهُونَ
->
-> “Dan dihalangi antara mereka dengan apa yang mereka ingini.” (QS. Saba’: 54)
+![[Saba 28-54#^saba54]]
 
 Al-Hasan al-Bashri memperingatkan agar manusia tidak menggabungkan sakaratulmaut dengan penyesalan atas kesempatan yang terlewat. Ibnu as-Sammak juga mengingatkan bahwa kematian datang mengejutkan dan beratnya tidak dapat dibayangkan. Al-Fudhail bin ‘Iyadh menukil peringatan agar seseorang tidak terlena oleh nikmat Allah sementara ia terus bermaksiat, hingga kebinasaan datang ketika ia sedang berbuat dosa.
 

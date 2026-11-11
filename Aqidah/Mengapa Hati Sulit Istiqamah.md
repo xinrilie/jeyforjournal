@@ -35,6 +35,10 @@ Doa yang sering dibaca Nabi karena hati mudah berbalik adalah “Ya muqallibal q
 
 ![[HR. Tirmidzi no. 3522#^tirmidzi3522]]
 
+![[HR. Tirmidzi no. 2140 & Ibnu Majah no. 3834#^tirmidzi2140]]
+
+![[HR. Tirmidzi no. 2140 & Ibnu Majah no. 3834#^ibnumajah3834]]
+
 ![[HR. Muslim no. 2654#^muslim2654]]
 
 ![[HR. Bukhari no. 7391#^bukhari7391]]
@@ -166,6 +170,12 @@ Terlalu banyak bicara juga merusak hati. Yang bermanfaat tidak masalah, tapi ngo
 Pemilik hati kita adalah Allah, bukan kita. Betapa sulit kita mengontrol hati. Ingin khusyuk tidak bisa, ingin tidak sedih tetap sedih, ingin tidak marah tetap marah, ingin tidak memikirkan maksiat malah memikirkan maksiat. Serahkan kepada Allah, banyak menangis dan berdoa.
 
 Doa yang sering dibaca Nabi: "Ya muqallibal qulub tsabbit qalbi 'ala dinik" (wahai pembolak-balik hati, teguhkan hatiku di atas agama-Mu). Lihat [[Doa Meminta Istiqamah]].
+
+![[HR. Tirmidzi no. 3522#^tirmidzi3522]]
+
+![[HR. Tirmidzi no. 2140 & Ibnu Majah no. 3834#^tirmidzi2140]]
+
+![[HR. Tirmidzi no. 2140 & Ibnu Majah no. 3834#^ibnumajah3834]]
 
 ![[HR. Muslim no. 2654#^muslim2654]]
 

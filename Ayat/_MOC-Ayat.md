@@ -44,7 +44,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[As-Sajdah 23-30]] | Taurat sebagai petunjuk, kepemimpinan dengan sabar dan yakin, tanda umat terdahulu, dan keputusan pada hari Kiamat
 - [[Az-Zukhruf 68-80]] | Kabar gembira bagi hamba yang bertakwa dan keadaan orang zalim pada hari Kiamat
 - [[Qaf 16-29]] | Pengawasan Allah, sakaratulmaut, tiupan sangkakala, dan perhitungan amal
-- [[Saba 28-45]] | Nabi diutus untuk semua manusia, keingkaran orang kafir & keadaan mereka di akhirat (kapan kiamat, dialog di neraka, penyembahan jin, tuduhan sihir, nasib umat terdahulu)
+- [[Saba 28-54]] | Rasul diutus untuk seluruh manusia, dialog para penentang di akhirat, penolakan wahyu, ajakan merenungkan kerasulan Nabi, dan penyesalan saat azab tiba
 - [[Ash-Shaffat 83-113]] | Kisah Ibrahim: hati yang suci, menghancurkan berhala, diselamatkan dari api, ujian menyembelih Ismail, keberkahan atas Ibrahim & Ishaq
 - [[As-Saff 1-14]] | Larangan mengatakan hal yang tidak dilakukan, keteguhan dalam barisan, dan seruan menolong agama Allah
 - [[Az-Zumar 10-41]] | Perintah ikhlas & takwa, kabar gembira bagi penjauh thaghut, perumpamaan hujan & hati yang lembut vs membatu, azab pendusta, pembawa kebenaran vs pendusta atas nama Allah, cukupnya Allah, Al-Qur'an untuk seluruh manusia

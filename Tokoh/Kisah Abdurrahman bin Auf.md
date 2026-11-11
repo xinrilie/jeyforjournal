@@ -1,57 +1,60 @@
-## Nasab dan Keislamannya
-Nama lengkapnya 'Abdurrahman bin 'Auf bin 'Abdi 'Auf bin 'Abdil Harits bin Zahrah bin Kilab Al-Qurasyi Az-Zuhri, dengan kunyah Abu Muhammad. Ibunya bernama Shafiyah, ayahnya 'Auf bin 'Abdu 'Auf. Ia lahir sekitar sepuluh tahun setelah peristiwa pasukan gajah, dan termasuk salah satu dari enam sahabat ahli syura (dewan musyawarah yang ditunjuk Umar untuk memilih khalifah berikutnya).
+## Nasab dan Keislaman
 
-Sebelum masuk Islam, namanya 'Abdul Ka'bah atau 'Abdu 'Amr, lalu diganti oleh Rasulullah _shallallahu 'alaihi wa sallam_ menjadi 'Abdurrahman. Ia termasuk golongan paling awal masuk Islam, hijrah sebanyak dua kali, dan ikut serta dalam Perang Badar serta peperangan-peperangan lainnya. Ia juga salah satu dari sepuluh sahabat yang dikabarkan langsung masuk surga oleh Nabi.
+Nama lengkapnya Abdurrahman bin Auf bin Abdi Auf bin Abdil Harits bin Zahrah bin Kilab al-Qurasyi az-Zuhri. Kunyahnya Abu Muhammad. Ibunya bernama Shafiyah, sedangkan ayahnya Auf bin Abdu Auf. Ia lahir sekitar sepuluh tahun setelah Tahun Gajah dan termasuk salah satu dari enam sahabat ahli syura yang ditunjuk Umar untuk memilih khalifah setelahnya.
 
-## Jual Tanah 40.000 Dinar dan Doa Nabi untuknya
-'Abdurrahman bin 'Auf pernah menjual sebidang tanahnya seharga 40.000 dinar, lalu uangnya dibagikan kepada fakir miskin Bani Zuhrah, orang-orang yang membutuhkan, dan para istri Nabi (Ummahatul Mukminin). Al-Miswar bercerita, ia sendiri yang mengantarkan sebagian dinar itu kepada Aisyah _radhiyallahu 'anha_. Aisyah bertanya siapa pengirimnya, dan ketika dijawab 'Abdurrahman bin 'Auf, Aisyah pun menyampaikan:
+Sebelum masuk Islam, namanya Abdul Ka'bah atau Abdu Amr. Rasulullah ﷺ kemudian menggantinya menjadi Abdurrahman. Ia termasuk orang-orang awal yang masuk Islam, berhijrah dua kali, dan mengikuti Perang Badar serta peperangan lainnya. Ia juga termasuk sepuluh sahabat yang diberi kabar gembira masuk surga.
 
-> [!Hadits] HR. Ahmad, dalam Fadhailush Shahabah (dari Aisyah radhiyallahu 'anha) #draft
-> Tidak ada yang menaruh simpati kepada kalian kecuali dia termasuk orang-orang yang sabar. Semoga Allah 'Azza wa Jalla memberi minum kepada 'Abdurrahman bin 'Auf dengan minuman surga. (nomor hadits belum disebutkan di sumber)
+## Menjual Tanah dan Mendoakan Ummahatul Mukminin
 
-## Ditinggalkan Pemberian Nabi, Tapi Tidak Dimarahi
-Suatu ketika Rasulullah memberikan sesuatu kepada sekelompok sahabat, termasuk di antaranya ada 'Abdurrahman bin 'Auf, tapi ia sendiri tidak diberi apa-apa. Ia pun keluar sambil menangis dan bertemu Umar _radhiyallahu 'anhu_. Umar bertanya kenapa ia menangis, dan ia menjawab khawatir ada keburukan pada dirinya sampai Nabi tidak memberinya apa-apa, padahal sahabat lain diberi. Umar lalu menemui Nabi dan menyampaikan keluhan itu. Nabi menjawab:
+Abdurrahman bin Auf menjual tanahnya seharga 40.000 dinar. Uang itu dibagikan kepada fakir miskin Bani Zuhrah, orang-orang yang membutuhkan, dan Ummahatul Mukminin. Al-Miswar mengantarkan sebagian dinar itu kepada Aisyah. Ketika tahu bahwa Abdurrahman yang mengirimkannya, Aisyah meriwayatkan sabda Rasulullah ﷺ lalu mendoakan Abdurrahman:
 
-> [!Hadits] HR. Ahmad, dalam Fadhailush Shahabah #draft
-> Aku tidak marah kepadanya, tetapi cukup bagiku untuk mempercayai imannya. (nomor hadits belum disebutkan di sumber)
+![[HR. Tirmidzi no. 3749#^tirmidzi3749]]
+![[HR. Tirmidzi no. 3749#^ahmadhakimauf]]
 
-## Introspeksi di Tengah Kekayaan
-Meski hartanya banyak dan terus diinfakkan di jalan Allah, 'Abdurrahman bin 'Auf tetap rajin mengintrospeksi diri. Ia pernah berkata:
+## Kekhawatiran Abdurrahman atas Imannya
+
+Suatu ketika Rasulullah ﷺ memberikan sesuatu kepada sekelompok sahabat, tetapi Abdurrahman bin Auf tidak mendapat bagian. Ia keluar sambil menangis dan bertemu Umar. Abdurrahman khawatir ada keburukan pada dirinya sehingga Rasulullah ﷺ tidak memberinya sesuatu. Umar kemudian menyampaikan kekhawatiran itu kepada Nabi ﷺ. Beliau bersabda:
+
+![[HR. Ahmad, Fadhailush Shahabah no. 1248#^ahmad1248]]
+
+## Menghadapi Ujian Kelapangan
+
+Meski memiliki banyak harta dan menginfakkannya di jalan Allah, Abdurrahman bin Auf tetap mengintrospeksi diri. Ia berkata:
+
 ![[HR. Tirmidzi, no. 2464#^tirmidzi2464]]
 
-## Menangis Mengingat Mus'ab bin Umair dan Hamzah
-Suatu hari ia disuguhi makanan padahal sedang berpuasa. Ia justru teringat Mus'ab bin Umair yang terbunuh syahid, padahal menurutnya Mus'ab lebih baik darinya, tapi ketika wafat kainnya hanya selembar burdah yang kalau ditutupkan ke kepala maka kakinya terbuka, dan kalau menutup kaki maka kepalanya terbuka. Begitu juga Hamzah, syahid dengan kondisi kafan yang sama seadanya. 'Abdurrahman khawatir balasan kebaikan-kebaikannya justru sudah habis dibayar di dunia, lalu ia menangis dan meninggalkan makanan itu.
+Suatu hari, makanan dihidangkan kepadanya ketika ia sedang berpuasa. Ia teringat Mus'ab bin Umair yang terbunuh sebagai syahid. Menurut Abdurrahman, Mus'ab lebih baik darinya, tetapi saat wafat hanya ada selembar burdah untuk mengafaninya. Jika kain itu ditutupkan ke kepala, kakinya terlihat. Jika kakinya ditutup, kepalanya terlihat. Ia juga teringat Hamzah yang wafat dengan keadaan serupa. Abdurrahman khawatir kebaikan-kebaikannya telah dibalas di dunia. Ia pun menangis dan meninggalkan makanan.
 
-Kisah serupa juga diceritakan Naufal bin Al-Hudzali, temannya. Suatu hari 'Abdurrahman pulang ke rumah, mandi, lalu keluar membawa wadah berisi roti dan daging kepada mereka, tapi ia menangis. Ketika ditanya sebabnya, ia menjawab bahwa Rasulullah wafat dalam keadaan beliau dan keluarganya belum pernah kenyang dengan roti gandum, dan ia tidak ingin kebaikannya justru diakhirkan (dibalas belakangan, bukan di akhirat).
+Naufal bin al-Hudzali menceritakan kejadian serupa. Suatu hari Abdurrahman pulang, mandi, lalu kembali membawa wadah berisi roti dan daging. Ia menangis. Ketika ditanya sebabnya, ia berkata bahwa Rasulullah ﷺ wafat dalam keadaan beliau dan keluarganya belum pernah kenyang dengan roti gandum. Abdurrahman khawatir kebaikannya dibalas di dunia dan tidak diakhirkan untuk akhirat.
 
-## Pendapatnya Soal Wabah di Syam
-'Abdullah bin Abbas _radhiyallahu 'anhu_ meriwayatkan, ketika Umar bin Khaththab pergi ke Syam dan sampai di Sargh (desa di perbatasan Syam-Hijaz), rombongannya bertemu Abu 'Ubaidah dan sahabat-sahabatnya yang mengabarkan wabah penyakit sedang mewabah di Syam. Umar meminta pendapat kaum Muhajirin awal, lalu Anshar, dan keduanya berselisih pendapat. Baru ketika Umar meminta pendapat orang-orang tua Quraisy yang hijrah saat Fathu Makkah, mereka sepakat agar rombongan kembali dan tidak masuk ke daerah wabah.
+## Sikap terhadap Wabah di Syam
 
-Abu 'Ubaidah bin Al-Jarrah sempat mempertanyakan, "Apa kita lari dari takdir Allah?" Umar menjawab, "Seandainya selainmu yang mengucapkan itu, wahai Abu 'Ubaidah... Ya, kami lari dari takdir Allah menuju takdir Allah yang lain." Di tengah perdebatan itu, 'Abdurrahman bin 'Auf datang dan menyampaikan bahwa ia punya ilmu soal ini, lalu menyampaikan sabda Nabi:
+Abdullah bin Abbas meriwayatkan bahwa Umar bin Khaththab pergi ke Syam. Ketika tiba di Sargh, sebuah desa di perbatasan Syam dan Hijaz, rombongannya bertemu Abu Ubaidah dan para sahabat yang mengabarkan bahwa wabah sedang menyebar di Syam.
 
-> [!Hadits] HR. Bukhari no. 5398 #draft
+Umar meminta pendapat kaum Muhajirin awal dan kaum Anshar. Pendapat mereka berbeda. Setelah meminta pendapat orang-orang Quraisy yang berhijrah pada Fathu Makkah, Umar memutuskan agar rombongan kembali dan tidak memasuki wilayah wabah.
+
+Abu Ubaidah bertanya, “Apakah kita lari dari takdir Allah?” Umar menjawab, “Seandainya selainmu yang mengucapkan itu, wahai Abu Ubaidah. Ya, kita lari dari takdir Allah menuju takdir Allah yang lain.”
+
+Abdurrahman bin Auf kemudian datang dan menyampaikan bahwa ia mengetahui perkara tersebut. Ia mendengar Rasulullah ﷺ bersabda:
+
+> [!quote] HR. Bukhari no. 5398 #draft
 > فَإِذَا سَمِعْتُمْ بِهِ بِأَرْضٍ فَلاَ تَقْدَمُوا عَلَيْهِ وَإِذَا وَقَعَ بِأَرْضٍ وَأَنْتُمْ بِهَا فَلاَ تَخْرُجُوْا فِرَارًا مِنْهُ
 >
 > Jika kalian mendengar (ada wabah) di suatu negeri, maka janganlah kalian mendatanginya. Dan apabila wabah terjadi di suatu negeri dan kalian berada di dalamnya, maka janganlah kalian keluar/lari darinya.
 
-Riwayat 'Abdurrahman bin 'Auf inilah yang akhirnya memantapkan keputusan Umar untuk membawa rombongan kembali, bukan meneruskan perjalanan ke daerah wabah.
+Riwayat Abdurrahman ini menguatkan keputusan Umar untuk kembali dan tidak memasuki wilayah wabah.
 
-## Kedermawanan dan Jasa-Jasanya
-Pada masa Nabi masih hidup, 'Abdurrahman bin 'Auf pernah menyedekahkan separuh hartanya, lalu bersedekah lagi sebanyak 40.000 dinar (selain kisah penjualan tanah di atas). Sebagian besar hartanya diperoleh dari hasil perniagaan.
+## Kedermawanan dan Jasa
 
-Ja'far bin Burqan menyebutkan, ia mendengar kabar bahwa 'Abdurrahman bin 'Auf telah memerdekakan 3.000 orang budak. Imam Bukhari dalam kitab Tarikh-nya juga mencatat bahwa ia pernah berwasiat memberikan 400 dinar kepada setiap sahabat yang ikut Perang Badar, yang jumlahnya ketika itu sekitar 100 orang.
+Pada masa Rasulullah ﷺ masih hidup, Abdurrahman bin Auf menyedekahkan separuh hartanya, kemudian menyedekahkan lagi 40.000 dinar. Sebagian besar hartanya berasal dari perdagangan.
 
-## Wafatnya
-Ia wafat pada tahun 32 H dalam usia 72 tahun, dimakamkan di pemakaman Baqi', dan jenazahnya disalati oleh Utsman bin Affan _radhiyallahu 'anhu_.
+Ja'far bin Burqan menyampaikan bahwa Abdurrahman bin Auf pernah memerdekakan 3.000 orang. Imam al-Bukhari mencatat dalam kitab *Tarikh*-nya bahwa Abdurrahman berwasiat memberikan 400 dinar kepada setiap sahabat yang mengikuti Perang Badar. Jumlah mereka saat itu sekitar 100 orang.
 
-## Kata Mutiara & Hikmah
-- *"Kami diuji bersama Rasulullah shallallahu 'alaihi wa sallam dengan kesempitan, maka kami bersabar. Kemudian kami diuji dengan kelapangan setelah beliau (wafat), maka kami tidak bersabar."* | 'Abdurrahman bin 'Auf radhiyallahu 'anhu
-- *"Aku tidak marah kepadanya, tetapi cukup bagiku untuk mempercayai imannya."* | Rasulullah shallallahu 'alaihi wa sallam
+## Wafat
 
-## Renungan Pribadi
-'Abdurrahman bin 'Auf adalah orang paling kaya di antara sahabat, tapi justru paling takut kekayaannya jadi ganjaran yang dipercepat di dunia, sampai menangis tiap kali makan enak sementara mengingat Rasulullah dan sahabat lain yang hidup serba kekurangan. Kalau harta yang halal saja membuatnya seresah itu, bagaimana dengan kelapangan hidup yang kita nikmati sekarang, apa pernah terbesit rasa was-was yang sama?
+Abdurrahman bin Auf wafat pada tahun 32 H dalam usia 72 tahun. Ia dimakamkan di Baqi' dan jenazahnya disalatkan oleh Utsman bin Affan.
 
 ---
-Sumber: [Abdurrahman bin Auf (Sahabat yang Sangat Dermawan), Almanhaj.or.id](https://almanhaj.or.id/3801-abdurrahman-bin-auf-sahabat-yang-sangat-dermawan.html)
+Sumber: [Abdurrahman bin Auf (Sahabat yang Sangat Dermawan), Almanhaj](https://almanhaj.or.id/3801-abdurrahman-bin-auf-sahabat-yang-sangat-dermawan.html).
 
 #sirah #sahabat #dermawan #zuhud #wabah

@@ -1,11 +1,11 @@
 > [!Hadits] HR. Tirmidzi, no. 2140
 > حَدَّثَنَا هَنَّادٌ، قَالَ حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ أَبِي سُفْيَانَ، عَنْ أَنَسٍ، قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُكْثِرُ أَنْ يَقُولَ ‏ "‏ يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ ‏"‏ ‏.‏ فَقُلْتُ يَا رَسُولَ اللَّهِ آمَنَّا بِكَ وَبِمَا جِئْتَ بِهِ فَهَلْ تَخَافُ عَلَيْنَا قَالَ ‏"‏ نَعَمْ إِنَّ الْقُلُوبَ بَيْنَ أَصْبُعَيْنِ مِنْ أَصَابِعِ اللَّهِ يُقَلِّبُهَا كَيْفَ يَشَاءُ ‏" ‏ ‏.‏
 >
-> Artinya: Anas berkata, “Rasulullah ﷺ sering berdoa, ‘Wahai Zat yang membolak-balikkan hati, teguhkanlah hatiku di atas agama-Mu.’ Aku bertanya, ‘Wahai Rasulullah, kami telah beriman kepadamu dan kepada ajaran yang engkau bawa. Apakah engkau masih mengkhawatirkan kami?’ Beliau menjawab, ‘Ya. Sesungguhnya hati berada di antara dua jari Allah. Dia membolak-baliknya sesuai kehendak-Nya.’” ^tirmidzi2140
+> Artinya: Anas berkata, “Rasulullah ﷺ sering mengucapkan, ‘Ya Allah, Yang membolak-balikkan hati, tetapkan hatiku di atas agama-Mu.’” Anas melanjutkan, “Wahai Rasulullah, kami telah beriman kepadamu dan kepada ajaran yang engkau bawa. Masihkah ada yang membuatmu khawatir atas kami?” Beliau menjawab, “Benar, sesungguhnya hati-hati itu berada di antara dua jari dari jari-jari Allah, di mana Dia membolak-balikkan hati itu sekehendak-Nya.” ^tirmidzi2140
 
 **Derajat:** Hasan, menurut Imam At-Tirmidzi.
 
-Sumber: [Jami' At-Tirmidzi no. 2140](https://sunnah.com/tirmidhi:2140).
+Sumber: [Jami' At-Tirmidzi no. 2140](https://sunnah.com/tirmidhi:2140) · [Almanhaj](https://almanhaj.or.id/12540-membersihkan-hati-dari-fitnah-syahwat-dan-fitnah-syubhat-2.html).
 
 > [!Hadits] HR. Ibnu Majah, no. 3834
 > حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا الْأَعْمَشُ، عَنْ يَزِيدَ الرَّقَاشِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: كَانَ رَسُولُ اللَّهِ ﷺ يُكْثِرُ أَنْ يَقُولَ: «اللَّهُمَّ ثَبِّتْ قَلْبِي عَلَى دِينِكَ». فَقَالَ رَجُلٌ: يَا رَسُولَ اللَّهِ، تَخَافُ عَلَيْنَا وَقَدْ آمَنَّا بِكَ وَصَدَّقْنَاكَ بِمَا جِئْتَ بِهِ؟ فَقَالَ: «إِنَّ الْقُلُوبَ بَيْنَ إِصْبَعَيْنِ مِنْ أَصَابِعِ الرَّحْمَنِ عَزَّ وَجَلَّ يُقَلِّبُهَا». وَأَشَارَ الْأَعْمَشُ بِإِصْبَعَيْهِ.
