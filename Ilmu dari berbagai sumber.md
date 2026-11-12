@@ -8,8 +8,6 @@ https://rumaysho.com/39823-at-tawwab-allah-maha-menerima-taubat-berkali-kali-tan
 https://muslimah.or.id/13689-rasulullah-tidak-risau-kefakiran-menimpa-umatnya.html
 https://alquranmulia.wordpress.com/2014/02/21/hadits-arbain-ke-41-mengikuti-syariat-allah/
 https://almanhaj.or.id/2656-musuh-musuh-manusia.html
-https://muslim.or.id/96874-doa-untuk-menjaga-tubuh-pendengaran-dan-penglihatan-dari-perbuatan-dosa.html
-https://bersamadakwah.net/riya-dan-sumah/
 Bio
 https://muslim.or.id/28881-mengenal-abu-hurairah-radhiallahuanhu.html
 https://muslim.or.id/84260-abu-said-al-khudri.html

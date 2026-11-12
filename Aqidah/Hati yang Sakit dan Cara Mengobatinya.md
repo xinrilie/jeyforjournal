@@ -9,7 +9,7 @@ Lanjutan pembahasan tentang hati dalam [[Kaidah Mengenal Hati]] dan [[Ciri-ciri 
 
 Ibnul Qayyim menjelaskan bahwa hati yang sakit memiliki dua unsur sekaligus: unsur kehidupan dan unsur kebinasaan. Keduanya saling tarik-menarik. Kadang sisi iman dan kebaikannya lebih kuat, kadang dorongan yang merusak lebih dominan. Karena itu, perilakunya dapat berubah mengikuti hal yang paling dekat dengannya. Berada bersama orang saleh dapat mendorongnya ke masjid dan ketaatan, sedangkan pergaulan yang buruk dapat menariknya ke arah maksiat.
 
-Ustadz Ubaidillah merangkum pembahasan hati Ibnul Qayyim yang tersebar di beberapa kitab, di antaranya *Ad-Da' wa ad-Dawa'*, *Ighatsat al-Lahfan*, *Madarij as-Salikin*, *Zad al-Ma'ad*, dan *Al-Wabil ash-Shayyib*.
+Pembahasan Ibnul Qayyim tentang hati tersebar di beberapa kitab, di antaranya *Ad-Da' wa ad-Dawa'*, *Ighatsat al-Lahfan*, *Madarij as-Salikin*, *Zad al-Ma'ad*, dan *Al-Wabil ash-Shayyib*.
 
 Al-Qur'an menyebut hati yang berpenyakit dan hati yang keras dalam rangkaian ayat tentang godaan setan. Ayat berikutnya menyebut orang berilmu yang beriman dan hati yang tunduk kepada kebenaran Al-Qur'an.
 
@@ -33,7 +33,7 @@ Syubhat diobati dengan ilmu yang melahirkan keyakinan. Ibnul Qayyim dan Ibn Taim
 
 Syahwat adalah kecenderungan jiwa kepada sesuatu yang disukai, sebagaimana definisi Ar-Raghib Al-Ashfahani. An-Nawawi juga membahas syahwat yang halal dan haram. Makan dan hubungan dengan pasangan yang halal merupakan kebutuhan, sedangkan dosa seperti zina bukan kebutuhan tubuh. Seseorang dapat menginginkannya, tetapi keinginan itu tidak menjadikannya kebutuhan yang harus dipenuhi.
 
-QS. Ali 'Imran: 14 menggambarkan kecintaan manusia kepada sejumlah keinginan duniawi. Menurut penjelasan Syekh Fadhil As-Samarra'i yang disampaikan dalam kajian, penyebutan laki-laki yang menginginkan perempuan berkaitan dengan tabiat keturunan, termasuk keinginan perempuan untuk memiliki anak. 
+QS. Ali 'Imran: 14 menggambarkan kecintaan manusia kepada sejumlah keinginan duniawi. Syekh Fadhil As-Samarra'i menjelaskan bahwa penyebutan laki-laki yang menginginkan perempuan berkaitan dengan tabiat keturunan, termasuk keinginan perempuan untuk memiliki anak.
 
 ![[Ali-Imran 1-32#^aliimran14]]
 

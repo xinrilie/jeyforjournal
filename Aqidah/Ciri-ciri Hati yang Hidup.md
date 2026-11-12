@@ -11,7 +11,7 @@ Lanjutan dari [[Kaidah Mengenal Hati]] (Bagian I-III: lokasi hati, hati sumber p
 
 Lanjutan penguat kaidah ketiga sebelum masuk topik baru.
 
-**Catatan praktis dari pemateri:** dua doa di Bagian III ("Allahumma musharrifal qulub" dan "Ya Muqallibal Qulub") maknanya beda nuansa. Riwayat Abdullah bin Amr (Shahih Muslim) minta hati diubah dari yang buruk jadi baik, cocok dipakai kalau lagi banyak maksiat. Riwayat Anas bin Malik (Sunan At-Tirmidzi) minta hati yang sudah baik dikuatkan/diteguhkan, cocok dipakai kalau lagi semangat iman.
+Dua doa di Bagian III ("Allahumma musharrifal qulub" dan "Ya Muqallibal Qulub") memiliki nuansa berbeda. Riwayat Abdullah bin Amr dalam Shahih Muslim memohon agar hati diarahkan dari keadaan buruk kepada kebaikan. Riwayat Anas bin Malik dalam Sunan At-Tirmidzi memohon agar hati yang beriman diteguhkan di atas agama.
 
 ![[HR. Ibnu Majah, no. 88#^ibnumajah88]]
 
@@ -30,7 +30,7 @@ Tafsir Ibnu Jarir Ath-Thabari: ayat ini turun tentang orang-orang Arab Badui, ma
   Kisah lengkap [[Kisah Penulis Wahyu yang Murtad, Jenazah Ditolak Bumi]] ([[HR. Bukhari no. 3617 & HR. Muslim no. 2781]]).
 - Ibnu Abi Sarh, pernah murtad, masuk Islam lagi, wafat tepat setelah shalat Subuh.
   Kisah lengkap [[Kisah Abdullah bin Sa'd bin Abi Sarh]]
-- Pemuda penghafal Qur'an yang murtad karena wanita Nasrani Romawi, **sudah dicatat lengkap di [[Kaidah Mengenal Hati]] Bagian III** (kisah yang sama, diulang pemateri sebagai pengingat).
+- Pemuda penghafal Qur'an yang murtad karena wanita Nasrani Romawi, **sudah dicatat lengkap di [[Kaidah Mengenal Hati]] Bagian III** (kisah yang sama muncul kembali sebagai pengingat).
 
 ![[HR. Muslim no. 118#^6bdc89]]
 
@@ -45,7 +45,7 @@ Kisah Bal'am bin Baura, ahli ibadah yang doanya mustajab, tapi berdoa untuk kepe
 
 ## Bagian V: Tiga Jenis Hati (Salim, Marid, dan Mati)
 
-Pembagian dari Ibnul Qayyim & disebutkan juga oleh Sa'id bin Musayyib: **qalbun salim** (sehat, hatinya mukmin) dan **qalbun marid** (sakit, hatinya munafik/kafir) 
+Ibnul Qayyim dan Sa'id bin Musayyib membagi hati menjadi **qalbun salim** (sehat, hati seorang mukmin) dan **qalbun marid** (sakit, hati seorang munafik atau kafir).
 Catatan lengkapnya di [[Tiga Jenis Hati Menurut Ibnul Qayyim]]
 
 ### 1. Hati Salim (Sehat)
@@ -60,7 +60,7 @@ Tafsir Al-Baghawi: dalilnya nyambung ke QS. As-Saffat
 
 ### 2. Hati Marid (Sakit)
 ![[Al-Baqarah 1-20#^baqarah10]]
-Istilah dari Ustadz: orang yang hatinya sudah di tahap ini diibaratkan Rasulullah seperti "corong", nasihat masuk kuping kanan keluar kuping kiri, tidak membekas.
+Dalam perumpamaan Rasulullah, orang yang hatinya berada pada tahap ini seperti "corong": nasihat masuk dari telinga kanan dan keluar dari telinga kiri tanpa membekas.
 
 ### 3. Hati Mati
 
@@ -76,13 +76,13 @@ Godaan tiap orang beda-beda, ada yang lemah di wanita/pria, ada yang lemah di ja
 
 ### Enam Istilah Hati yang Hidup
 
-Ustadz menyebutkan enam istilah di Qur'an & hadits untuk hati yang hidup: **salim, munib,** dan beberapa istilah lain yang kurang jelas terekam di transkrip (disebutkan semacam "makhmum"/mukhbit, "araq"/lembut, perumpamaan seperti hati burung, dan khusyuk). Mengenai bab ini akan disampaikan di kajian berikutnya
+Enam istilah dalam Al-Qur'an dan hadis untuk hati yang hidup: **salim, munib**, serta beberapa istilah lain yang kurang jelas terekam dalam transkrip, seperti "makhmum"/mukhbit, "araq"/lembut, perumpamaan hati seperti hati burung, dan khusyuk. Pembahasan rinci istilah-istilah ini akan disampaikan pada kajian berikutnya.
 
 ---
 
 ## Bagian VI: Hati yang Hidup Selalu Terhubung dengan Dzikir
 
-Empat ayat yang disebutkan pemateri, semuanya mengaitkan hati yang hidup/khusyuk dengan mengingat Allah:
+Ayat-ayat berikut mengaitkan hati yang hidup atau khusyuk dengan mengingat Allah:
 
 ![[Al-Hadid 1-29#^hadid16]]
 
@@ -109,7 +109,7 @@ Iman itu seperti pakaian, lama-lama pudar warnanya, jadi harus terus diperbarui 
 
 ## 📝 Kesimpulan
 
-Lanjutan kajian ini memperkuat kaidah bahwa hati sangat mudah berbalik arah lewat berderet kisah nyata, dari ulama yang murtad sampai sahabat yang baru beriman di ujung hayat. Dari situ, hati dibagi jadi tiga kondisi: salim (selamat dari syirik), marid (berpenyakit), dan mati. Satu benang merah yang ditekankan pemateri: hati yang hidup selalu ditandai dengan dzikir kepada Allah. Sebaliknya, hati yang jarang mengingat Allah adalah hati yang sudah mulai mati, meski jasadnya masih bernapas.
+Kaidah bahwa hati sangat mudah berbalik arah tampak dalam beragam kisah, dari ulama yang murtad sampai sahabat yang baru beriman di ujung hayat. Hati terbagi menjadi tiga kondisi: salim (selamat dari syirik), marid (berpenyakit), dan mati. Hati yang hidup senantiasa mengingat Allah. Sebaliknya, hati yang jarang mengingat Allah mulai mati meski jasadnya masih bernapas.
 
 ---
 

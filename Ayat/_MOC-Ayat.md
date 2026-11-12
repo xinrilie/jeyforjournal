@@ -83,6 +83,8 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[At-Taghabun 1-18]] | Surah lengkap: iman dan kufur, hari pengumpulan, petunjuk hati saat musibah, keluarga sebagai ujian, dan infak
 - [[Al-Mulk 1-30]] | Surah lengkap: kekuasaan Allah, ujian hidup, ancaman neraka, pengetahuan-Nya atas isi hati, rezeki, dan kebangkitan
 - [[Al-Ma'arij 1-18]] | Kepastian azab hari Kiamat, gambaran dahsyatnya neraka
+- [[Al-Bayyinah 1-8]] | Bukti nyata, perintah beribadah dengan ikhlas, dan balasan bagi orang kafir serta orang beriman
+- [[Al-Ma'un 1-7]] | Ciri pendusta agama: menghardik yatim, mengabaikan orang miskin, lalai salat, riya, dan enggan menolong
 - [[Al-Isra 23-41]] | Perintah tauhid dan berbakti kepada orang tua, hak kerabat, anak yatim, keadilan, serta larangan zina, pembunuhan, boros, dan sombong
 - [[Al-Isra 73-77]] | Upaya memalingkan Nabi dari wahyu dan mengusir beliau, peneguhan Allah, serta ketetapan-Nya bagi para rasul
 - [[Al-Isra 78-85]] | Waktu shalat, tahajud, datangnya kebenaran, Al-Qur'an sebagai penawar, dan pertanyaan tentang roh

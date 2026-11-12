@@ -5,7 +5,7 @@
 
 ## Muqaddimah
 
-Setiap hari hati kita dihinggapi fitnah, dan itu yang membuat hati sangat sulit istiqamah kecuali yang diberi taufik oleh Allah. Kajian ini menjawab satu pertanyaan: kenapa hati sulit istiqamah di atas ketaatan? Pemateri menyebut enam sebab, lalu lima perusak hati, lalu cara mengontrol hati supaya mudah istiqamah.
+Setiap hari hati kita dihinggapi fitnah, dan itu yang membuat hati sangat sulit istiqamah kecuali dengan taufik Allah. Ada enam sebab hati sulit istiqamah, lima perusak hati, dan beberapa cara mengontrolnya agar tetap teguh dalam ketaatan.
 
 Catatan ini nyambung dengan [[Kaidah Mengenal Hati]] dan [[Ciri-ciri Hati yang Hidup]].
 
@@ -17,11 +17,11 @@ Sebagian ulama berkata hati disebut _qalb_ karena suka _taqallub_ (berubah-ubah)
 
 ![[HR. Ahmad no. 23816 & Al-Hakim no. 3142#^alhakim3142]]
 
-Satu pandangan, satu ucapan, atau satu tulisan bisa mengubah hati. Hadits berikut juga disebut pemateri.
+Satu pandangan, satu ucapan, atau satu tulisan bisa mengubah hati. Hadis berikut menggambarkan betapa beratnya fitnah yang menimpa seorang mukmin.
 
 ![[HR. Muslim no. 118#^6bdc89]]
 
-Pemateri memberi contoh zaman sekarang. Seorang pemuda duduk di internet, membuka pemikiran menyimpang, syubhat nonmuslim, pemikiran liberal atau ateis, lalu ragu dengan Islam. Malamnya masih beriman, besoknya sudah menyatakan tidak mau puasa Ramadan dan shalat lagi. Ada juga yang ditantang temannya untuk jadi agnostik, "jangan sok beriman", lalu ragu apakah Tuhan ada atau tidak. Kalau hadits itu terdengar aneh dulu, sekarang sangat mungkin terjadi.
+Contoh pada masa kini: seorang pemuda membuka pemikiran menyimpang dan syubhat nonmuslim di internet, lalu mulai meragukan Islam. Malamnya ia masih beriman, tetapi esoknya menyatakan tidak mau berpuasa Ramadan dan salat lagi. Ada pula yang ditantang temannya untuk menjadi agnostik dengan ejekan, "jangan sok beriman", lalu ragu apakah Tuhan ada atau tidak. Perubahan hati yang digambarkan dalam hadis dapat terjadi dengan cepat.
 
 ![[HR. Ibnu Majah, no. 88#^ibnumajah88]]
 
@@ -47,7 +47,7 @@ Doa yang sering dibaca Nabi karena hati mudah berbalik adalah “Ya muqallibal q
 
 Hati adalah bejana (_wi'a_) yang menampung apa saja: yang terlintas, yang dilihat, didengar, dibicarakan, dibaca. Apa yang dilihat mata tidak berhenti di mata, ia masuk ke hati lewat corong, tersimpan, dan makin lama dilihat makin sulit hilang.
 
-Racunnya bisa bertahan bertahun-tahun. Pemateri menceritakan seseorang yang bertanya kepada Syekh Abdurrazzaq hafizhahullah. Dulu ia sering menonton hal yang haram, dan lintasan itu muncul saat ia sujud atau shalat, padahal sudah bertaubat. Maksiat lalu taubat bukan berarti urusan selesai, dampaknya bisa panjang. Itu juga sebab orang kembali bermaksiat: "file"-nya masih ada di hati. Betapa banyak nyanyian yang masih kita hafal nadanya, sementara ayat tidak kita ingat.
+Racun maksiat bisa bertahan bertahun-tahun. Seseorang pernah bertanya kepada Syekh Abdurrazzaq hafizhahullah tentang lintasan dari tontonan haram yang masih muncul ketika sujud atau salat, meski ia telah bertobat. Maksiat yang disusul tobat tidak selalu langsung menghapus dampaknya. Kenangan maksiat masih tersimpan di hati dan dapat mendorong seseorang kembali melakukannya. Banyak orang masih hafal nada lagu, sementara ayat Al-Qur'an tidak diingat.
 
 Beda hati dengan anggota tubuh. Mata bisa ditutup, tangan bisa dihentikan, tapi hati tetap jalan. Apa yang sudah dilihat tadi masih diolah dan dikelola di hati. Syahwat dan syubhat terus masuk, sementara ilham dari malaikat mengajak kebaikan dan bisikan qarin setan mengajak keburukan. Kerja setan hanya membisik, dan bisikannya di hati.
 
@@ -71,7 +71,7 @@ Kalau seseorang terjerumus dalam satu syahwat, hati tertawan oleh syahwat itu. N
 
 Maksudnya, nafsu yang dimanja menjalar. Kalau kita sering menekan nafsu, hati yang menguasai jiwa. Kalau terbiasa memanjakan, hati yang dikuasai nafsu. Itu sebabnya puasa disunnahkan. Dengan puasa yang benar, bukan hanya menahan makan dan minum tapi juga menundukkan pandangan dan menahan diri dari maksiat, nafsu terlatih untuk dikalahkan hati.
 
-Sebaliknya orang yang biasa memanjakan jiwa tidak akan berhenti pada satu maksiat. Orang yang kecanduan musik misalnya, tidak enak kalau tidak mendengar lagu, bersenandung ke mana-mana. Pemateri menyebut sebagian penghafal Al-Qur'an yang menjauhi musik karena kontradiktif dengan menjaga hafalan. Jiwa yang sudah dimanja akan minta yang lain, dan banyak yang akhirnya jatuh pada khamar, fitnah wanita, ketenaran, atau narkoba.
+Sebaliknya, orang yang biasa memanjakan jiwa tidak akan berhenti pada satu maksiat. Orang yang kecanduan musik, misalnya, merasa tidak nyaman jika tidak mendengar lagu dan terus bersenandung. Sebagian penghafal Al-Qur'an menjauhi musik karena khawatir mengganggu penjagaan hafalan. Jiwa yang dimanja akan meminta kenikmatan lain; banyak orang akhirnya jatuh pada khamar, fitnah wanita, ketenaran, atau narkoba.
 
 ![[HR. Muslim no. 2822#^muslim2822]]
 
@@ -95,7 +95,7 @@ Hati yang dibiarkan tanpa murajaah dan tanpa siraman rohani menjadi usang dan ka
 
 ![[HR. Al-Hakim & Ath-Thabarani#^imanusang]]
 
-Karena itu iman harus diperbarui. Pemateri mengaitkannya dengan ayat tentang orang yang terlalu lama jauh dari wahyu sehingga hatinya keras.
+Iman harus terus diperbarui. Ayat berikut memperingatkan orang-orang yang terlalu lama jauh dari wahyu sehingga hati mereka mengeras.
 
 ![[Al-Hadid 1-29#^hadid16]]
 
@@ -105,7 +105,7 @@ Hadits Hudzaifah bin Al-Yaman radhiyallahu 'anhu, riwayat Muslim (nomor tidak di
 
 ![[HR. Muslim no. 144#^muslim144]]
 
-Pemateri menyebut dua tafsiran perumpamaan tikar. Pertama, fitnah datang seperti anyaman, satu-satu, sedikit demi sedikit, sehingga ketika terjatuh dalam fitnah besar seseorang tidak sadar dan merasa itu natural. Kedua, bekas anyaman tikar menempel di lambung orang yang tidur di atasnya, begitu juga fitnah menempel satu demi satu.
+Dua tafsiran perumpamaan tikar: pertama, fitnah datang seperti anyaman, satu demi satu, sehingga seseorang tidak sadar ketika akhirnya terjatuh dalam fitnah besar dan menganggapnya biasa. Kedua, bekas anyaman tikar menempel di lambung orang yang tidur di atasnya; demikian pula bekas fitnah menempel di hati sedikit demi sedikit.
 
 Contohnya orang tidak langsung berzina. Mulanya main mata, nonton, telepon, ngobrol, rapat, makan bareng, terakhir tidur bareng. Yang tadinya gemetar dan berkata astaghfirullah saat mengeklik hal haram, lama-lama klik tanpa istighfar dan nyaman menontonnya, bahkan gelisah kalau tidak melakukannya. Hati sudah terbalik. Begitu juga syubhat yang bertumpuk-tumpuk sampai orang tidak mengenal sunnah lagi dan menolak akidah ahlus sunnah, dan mengurainya butuh orang yang diberi petunjuk Allah.
 
@@ -127,7 +127,7 @@ Hati terikat kuat pada makhluk, misalnya cinta buta (bucin), kecanduan, atau ber
 
 ![[HR. Tirmidzi no. 2072 & Ahmad no. 18783#^tirmidzi2072]]
 
-Pemateri mengaitkannya dengan jimat.
+Jimat juga termasuk bentuk ketergantungan kepada selain Allah.
 
 ![[HR. Ahmad no. 17458#^ahmad17458]]
 
@@ -135,7 +135,7 @@ Pemateri mengaitkannya dengan jimat.
 
 Dampaknya, orang yang memakai jimat hanya percaya diri kalau jimatnya ada. Contohnya orang berjudi yang merasa kalah karena tidak membawa jimat. Ia merasa yang menjaganya jimat, sehingga lupa kepada Allah. Apalagi kalau menggantungkan hati kepada orang lain: "saya tidak bisa hidup tanpa dia" itu menggantungkan hati pada makhluk. Jadilah hati yang merdeka, hanya bergantung kepada Allah, maka mudah istiqamah.
 
-Pemateri juga menyinggung orang yang meminta-minta ke kuburan, yang hatinya bergantung kepada penghuni kubur. Ada yang beralasan, "kalau minta langsung ke Allah, Allah tidak kenal kamu, harus lewat ring satu, wali fulan." Pemateri memisalkannya dengan ingin bertemu presiden tapi hatinya malah tertuju kepada tangan kanannya. Bantahannya mudah, apakah wali itu kenal kamu? Langsung saja minta kepada Allah.
+Ada orang yang meminta-minta di kuburan dan menggantungkan hati kepada penghuni kubur. Mereka beralasan, "kalau minta langsung ke Allah, Allah tidak kenal kamu, harus lewat ring satu, wali fulan." Ini seperti orang yang ingin bertemu presiden tetapi justru menggantungkan harapan kepada tangan kanannya. Padahal, apakah wali itu mengenal dirinya? Mintalah langsung kepada Allah.
 
 ![[Al-An'am 50-73#^al-anam59]]
 
@@ -245,7 +245,7 @@ Istiqamah datang hanya dari Allah subhanahu wa ta'ala, bahkan bagi Nabi Muhammad
 - Hati yang sulit dikendalikan itu milik Allah, bukan milik kita. Serahkan lewat doa dan tangisan.
 - Pertarungan sebenarnya cuma di awal: tundukkan pandangan, astaghfirullah, jangan kembalikan, jangan di-zoom.
 - Kalau nafsu sering ditekan, hati yang menguasai jiwa. Kalau nafsu dimanja, hati yang dikuasai nafsu.
-- Seperti kata pemateri: dzikir kepada Allah adalah obat, ingat manusia adalah penyakit.
+- Zikir kepada Allah adalah obat; terlalu mengingat manusia adalah penyakit.
 
 ## 📝 Kesimpulan
 

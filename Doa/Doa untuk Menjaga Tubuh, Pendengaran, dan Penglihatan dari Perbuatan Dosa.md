@@ -63,10 +63,7 @@ Teman dekat berpengaruh pada agama dan kebiasaan. Nabi ﷺ mengingatkan agar ses
 
 Isi waktu dengan hal yang bermanfaat, seperti membaca Al-Qur’an, belajar agama, dan membantu orang lain. Kesehatan serta waktu luang adalah dua nikmat yang sering disia-siakan:
 
-> [!Hadits] HR. Bukhari #draft
-> نِعْمَتَانِ مَغْبُونٌ فيهما كثيرٌ من الناس: الصحةُ، والفراغُ
->
-> Ada dua nikmat yang banyak manusia tertipu dalam memanfaatkannya: kesehatan dan waktu luang.
+![[HR. Bukhari no. 6412#^bukhari6412]]
 
 Ibnul Jauzi menjelaskan bahwa ketika sehat dan waktu luang berkumpul, seseorang masih dapat tertipu oleh rasa malas sehingga tidak menggunakannya untuk ketaatan. (Dinukil dalam *Fath al-Bari*, karya Ibnu Hajar, 18/219.)
 

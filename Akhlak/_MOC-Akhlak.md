@@ -1,0 +1,16 @@
+# MOC Akhlak
+
+Indeks catatan akhlak dan penyucian jiwa. Lihat [[_MOC-Kajian]] untuk indeks kajian umum.
+
+- [[Akhlak Para Salaf dalam Berbicara]]
+- [[Berita Bohong dan Bahayanya]]
+- [[Dampak Banyak Bergaul]]
+- [[Hati-Hati Mati Su'ul Khatimah]]
+- [[Khawatir Amalan Lenyap Tanpa Sadar]]
+- [[Penjelasan Hadis Berkata Baik atau Diam]]
+- [[Penyakit Malas]]
+- [[Perusak Hati Menurut Ulama Salaf]]
+- [[Riya dan Sum'ah]]
+- [[Seni Membalas Kebaikan dan Kejahatan]]
+- [[TAKUT NERAKA TAPI TIDUR]]
+- [[Terlalu Kenyang Bikin Malas Ibadah]]
