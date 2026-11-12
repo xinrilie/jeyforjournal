@@ -1,17 +1,11 @@
-# HR. Muslim no. 1400c
-
-> [!Hadits] HR. Muslim no. 1400c #draft
-> Dari Abdullah bin Mas‘ud radhiyallahu ‘anhu, Rasulullah ﷺ bersabda kepada kami:
->
+> [!Hadits] HR. Muslim no. 1400c
 > يَا مَعْشَرَ الشَّبَابِ مَنِ اسْتَطَاعَ مِنْكُمُ الْبَاءَةَ فَلْيَتَزَوَّجْ فَإِنَّهُ أَغَضُّ لِلْبَصَرِ وَأَحْصَنُ لِلْفَرْجِ وَمَنْ لَمْ يَسْتَطِعْ فَعَلَيْهِ بِالصَّوْمِ فَإِنَّهُ لَهُ وِجَاءٌ
 >
-> Abdullah b. Mas'ud reported that Allah's Messenger ﷺ said to us: “O young men, those among you who can support a wife should marry, for it restrains the eyes (from casting evil glances) and preserves one from immorality; but he who cannot afford it should observe fast, for it is a means of controlling sexual desire.”
+> Dari Abdullah bin Mas‘ud radhiyallahu ‘anhu, Rasulullah ﷺ bersabda kepada kami, “Wahai para pemuda, siapa di antara kalian yang mampu menikah, hendaklah ia menikah, karena hal itu lebih menundukkan pandangan dan lebih menjaga kemaluan. Siapa yang belum mampu, hendaklah berpuasa, karena puasa menjadi pengekang baginya.”
 > ^muslim1400c
 
-**Derajat:** Sahih; diriwayatkan oleh Muslim.
+**Derajat:** Sahih; diriwayatkan oleh Imam Muslim dalam *Sahih Muslim*.
 
-Terjemahan callout berbahasa Inggris mengikuti Sunnah.com; `#draft` menandai terjemahan non-Indonesia sesuai konvensi vault.
-
-Sumber: [Sahih Muslim no. 1400c](https://sunnah.com/muslim:1400c).
+Sumber: [Sahih Muslim no. 1400c—teks Arab](https://sunnah.com/muslim:1400c) · [Terjemahan Indonesia](https://sunnahku.org/muslim/kitab-pernikahan).
 
 #hadits #nikah #puasa

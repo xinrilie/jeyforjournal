@@ -71,7 +71,10 @@ Tiga pendorong utama yang dijelaskan Syekh Izzuddin bin Abdussalam dalam *Maqash
 
 ![[HR. Thabrani tentang Sum'ah#^thabraniSumah]]
 
-6. **Pahala amal terhapus.** Keikhlasan merupakan syarat diterimanya amal. QS. Al-Bayyinah: 5 memerintahkan ibadah dengan memurnikan ketaatan kepada Allah, sedangkan QS. Al-Furqan: 23 menggambarkan amal yang dijadikan debu beterbangan. Dalam hadis qudsi, Allah tidak membutuhkan sekutu dan meninggalkan amal yang dicampuri kesyirikan. Peringatan ini menuntut seseorang menjaga niat dan memperbaruinya, bukan berputus asa dari rahmat Allah ketika mendapati kekurangan dalam diri.
+6. **Pahala amal terhapus.** Keikhlasan merupakan syarat diterimanya amal. QS. Al-Bayyinah: 5 memerintahkan ibadah dengan memurnikan ketaatan kepada Allah, 
+
+![[Al-Bayyinah 1-8#^bayyinah5]]
+sedangkan QS. Al-Furqan: 23 menggambarkan amal yang dijadikan debu beterbangan. Dalam hadis qudsi, Allah tidak membutuhkan sekutu dan meninggalkan amal yang dicampuri kesyirikan. Peringatan ini menuntut seseorang menjaga niat dan memperbaruinya, bukan berputus asa dari rahmat Allah ketika mendapati kekurangan dalam diri.
 
 ![[Al-Furqan 21-34#^furqan23]]
 

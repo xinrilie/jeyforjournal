@@ -1,6 +1,6 @@
 # Atsar Ibnu Zubair dalam HR. Muslim no. 1333
 
-> [!Hadits] Atsar Abdullah bin Zubair dalam riwayat Muslim no. 1333
+> [!quote] Atsar Abdullah bin Zubair dalam riwayat Muslim no. 1333
 > Atha’ meriwayatkan bahwa setelah Ka‘bah terbakar pada masa Yazid bin Mu‘awiyah, Abdullah bin Zubair menunda keputusannya hingga musim haji. Ia bermusyawarah dengan orang-orang tentang apakah Ka‘bah akan dibongkar lalu dibangun kembali atau bagian yang rusak diperbaiki. Ibnu Abbas menyarankan memperbaiki bagian yang rusak dan mempertahankan bangunan yang telah diakui kaum Muslimin. Ibnu Zubair menjawab bahwa ia akan memohon petunjuk kepada Rabbnya selama tiga hari, lalu menetapkan keputusan. Setelah tiga hari berlalu, ia memutuskan untuk membongkar dan membangun kembali Ka‘bah.
 > ^atsaribnuzubair1333
 

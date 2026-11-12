@@ -48,12 +48,16 @@ Dalam riwayat doa terdapat dua redaksi alternatif: *fī dīnī wa ma‘āsyī wa
 
 ### Mengangkat Tangan
 
-Hadis istikharah tidak menyebut tata cara mengangkat tangan. Muslim.or.id dan kajian Radio Rodja menganjurkannya ketika berdoa setelah salam. Sebagai dalil umum berdoa, Salman meriwayatkan bahwa Allah Maha Pemalu lagi Maha Pemurah dan tidak mengembalikan tangan hamba yang diangkat kepada-Nya dalam keadaan kosong. ![[HR. Abu Dawud no. 1488, Tirmidzi no. 3556 & Ibnu Majah no. 3865]] Ini dalil umum, bukan tata cara khusus istikharah atau syarat sahnya. Jika berdoa sebelum salam, Radio Rodja tidak menganjurkan mengangkat tangan di dalam salat.
+Hadis istikharah tidak menyebut tata cara mengangkat tangan. Muslim.or.id dan kajian Radio Rodja menganjurkannya ketika berdoa setelah salam. Sebagai dalil umum berdoa, Salman meriwayatkan bahwa Allah Maha Pemalu lagi Maha Pemurah dan tidak mengembalikan tangan hamba yang diangkat kepada-Nya dalam keadaan kosong. ![[HR. Abu Dawud no. 1488, Tirmidzi no. 3556 & Ibnu Majah no. 3865#^abudawud1488]] Ini dalil umum, bukan tata cara khusus istikharah atau syarat sahnya. Jika berdoa sebelum salam, Radio Rodja tidak menganjurkan mengangkat tangan di dalam salat.
 
 ## Setelah Istikharah
 
 - Lanjutkan dengan ikhtiar, pertimbangan yang wajar, dan tawakal. Tidak disyaratkan mendapat mimpi, tanda khusus, atau perasaan mantap yang luar biasa.
-- Tidak perlu menunggu mimpi untuk mengambil keputusan. Riwayat Bukhari no. 7017 dan Muslim no. 2263 menyebut mimpi baik dari Allah, bisikan pikiran sendiri, dan mimpi menakutkan dari setan; terdapat catatan atribusi perawi pada bagian pembagian mimpi tersebut. Riwayat itu membahas mimpi secara umum, bukan tanda khusus jawaban istikharah. Tidak ada dalil dalam sumber panduan yang menjadikan mimpi syarat atau jawaban pasti istikharah. ![[HR. Bukhari no. 7017 & Muslim no. 2263]]
+- Tidak perlu menunggu mimpi untuk mengambil keputusan. Riwayat Bukhari no. 7017 dan Muslim no. 2263 menyebut mimpi baik dari Allah, bisikan pikiran sendiri, dan mimpi menakutkan dari setan; terdapat perbedaan redaksi dan catatan atribusi pada bagian tertentu. Riwayat itu membahas mimpi secara umum, bukan tanda khusus jawaban istikharah. Tidak ada dalil dalam sumber panduan yang menjadikan mimpi syarat atau jawaban pasti istikharah.
+
+![[HR. Bukhari no. 7017 & Muslim no. 2263#^bukhari7017]]
+
+![[HR. Bukhari no. 7017 & Muslim no. 2263#^muslim2263a]]
 - Sumber memberi penekanan berbeda tentang langkah sesudah salat. Rumaysho menganjurkan memilih di antara opsi terlebih dahulu, kemudian menjalankan tekad tanpa menunggu hati mantap; bila dimudahkan, lanjutkan, dan bila terhalang, pertimbangkan untuk meninggalkannya. KonsultasiSyariah juga menganjurkan menjalankan tekad. Muslim.or.id menganjurkan musyawarah dengan orang baik yang dipercaya dan mengikuti pilihan yang menenangkan hati. Semua itu adalah panduan ikhtiar; kemudahan, hambatan, atau rasa tenteram bukan wahyu atau kepastian gaib.
 - Istikharah dapat diulang jika masih diperlukan. Muslim.or.id menyebut pengulangan kedua, ketiga, dan seterusnya. Rumaysho menukil atsar tentang Ibnu Zubair yang menunggu tiga hari sebelum memutuskan pembangunan ulang Ka‘bah. Ini atsar sahabat, bukan sabda Nabi dan bukan batas wajib jumlah salat istikharah. ![[Atsar Ibnu Zubair dalam HR. Muslim no. 1333#^atsaribnuzubair1333]]
 - Terima hasil akhirnya dengan ridha. Doa istikharah sendiri memohon agar Allah menetapkan kebaikan dan menjadikan hamba ridha terhadapnya, meskipun hasilnya berbeda dari harapan awal.
@@ -70,7 +74,13 @@ Hadis istikharah tidak menyebut tata cara mengangkat tangan. Muslim.or.id dan ka
 
 - QS. Fathir 35:2 mengingatkan bahwa rahmat yang Allah buka tidak dapat ditahan siapa pun, dan yang Allah tahan tidak dapat dibuka siapa pun. Ayat ini menjadi pengingat untuk bertawakal kepada Allah. [Teks ayat di sumber Radio Rodja](https://www.radiorodja.com/47897-tata-cara-shalat-istikharah-dan-doa-istikharah-beserta-penjelasan/)
 - QS. Ar-Ra‘d 13:10 menerangkan bahwa Allah mengetahui ucapan rahasia maupun terang-terangan. Ayat ini menguatkan makna bahwa ilmu Allah meliputi perkara gaib dan yang tampak. ![[Ar-Rad 1-43#^arrad10]]
-- QS. An-Nur 24:32 dan hadis Nabi, “Wahai para pemuda, siapa yang mampu menikah hendaklah menikah,” menjadi dalil perintah menikah secara umum. Istikharah bukan untuk menentukan apakah perintah itu ditaati; ia dapat digunakan untuk memilih pasangan atau waktu pernikahan. ![[HR. Bukhari no. 5065#^bukhari5065]] ![[HR. Muslim no. 1400c#^muslim1400c]]
+- QS. An-Nur 24:32 dan hadis Nabi, “Wahai para pemuda, siapa yang mampu menikah hendaklah menikah,” menjadi dalil perintah menikah secara umum. Istikharah bukan untuk menentukan apakah perintah itu ditaati; ia dapat digunakan untuk memilih pasangan atau waktu pernikahan.
+
+![[An-Nur 1-64#^nuran32]]
+
+![[HR. Bukhari no. 5065#^bukhari5065]]
+
+![[HR. Muslim no. 1400c#^muslim1400c]]
 - Bila dua amalan sunah bertabrakan dan tidak mungkin dikerjakan sekaligus, istikharah dapat membantu menentukan mana yang didahulukan. Contoh yang diberikan Rumaysho ialah memilih antara umrah sunah dan mengajar ilmu pada waktu yang sama. Rumaysho juga menyebut pendapat yang membolehkan istikharah untuk memilih waktu pelaksanaan kewajiban yang masih longgar.
 - Syaikh Abdurrazzaq mengaitkan permohonan kebaikan bagi agama, kehidupan, dan akhirat dengan doa Nabi yang meminta perbaikan agama, dunia, dan akhirat. Doa ini merupakan penjelas makna, bukan bagian dari lafaz doa istikharah. ![[HR. Muslim no. 2720#^muslim2720]]
 
