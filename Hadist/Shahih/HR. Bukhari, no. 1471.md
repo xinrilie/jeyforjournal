@@ -1,8 +1,10 @@
 > [!Hadits] HR. Bukhari, no. 1471, dari Zubair bin Al-Awwam
 > لَأَنْ يَأْخُذَ أَحَدُكُمْ حَبْلَهُ، فَيَأْتِيَ بِحُزْمَةِ الْحَطَبِ عَلَى ظَهْرِهِ، فَيَبِيعَهَا، فَيَكُفَّ اللَّهُ بِهَا وَجْهَهُ خَيْرٌ لَهُ مِنْ أَنْ يَسْأَلَ النَّاسَ أَعْطَوْهُ أَوْ مَنَعُوهُ
 >
-> Nabi shallallahu 'alaihi wa sallam bersabda, "Sungguh, seandainya salah seorang dari kalian mengambil seutas tali kemudian kembali dengan memikul seikat kayu bakar di atas punggungnya lalu menjualnya sehingga dengan hal itu Allah menjaga wajahnya, hal itu lebih baik baginya daripada dia meminta-minta kepada sesama manusia, baik mereka memberinya atau menolaknya." (HR. Bukhari, no. 1471, shahih)
+> Nabi shallallahu 'alaihi wa sallam bersabda, "Sungguh, seandainya salah seorang dari kalian mengambil seutas tali kemudian kembali dengan memikul seikat kayu bakar di atas punggungnya lalu menjualnya sehingga dengan hal itu Allah menjaga wajahnya, hal itu lebih baik baginya daripada dia meminta-minta kepada sesama manusia, baik mereka memberinya atau menolaknya."
 > ^bukhari1471
+
+**Derajat:** Shahih; diriwayatkan dalam *Shahih al-Bukhari*.
 
 Sumber:
 - [Hadits Bukhari No. 1471 - Hadits.id](https://www.hadits.id/hadits/bukhari/1471)

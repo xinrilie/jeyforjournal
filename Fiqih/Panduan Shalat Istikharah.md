@@ -20,9 +20,15 @@ Istikharah tidak digunakan untuk memutuskan apakah kewajiban akan dikerjakan ata
 
 Salat istikharah sendiri adalah sunah, bukan kewajiban. Dalam hadis Talhah bin ‘Ubaidullah, Nabi ﷺ menyebut lima salat wajib sehari semalam, lalu menerangkan bahwa salat di luar itu merupakan amalan sukarela. ![[HR. Bukhari no. 2678 & Muslim no. 11#^bukhari2678]] ![[HR. Bukhari no. 2678 & Muslim no. 11#^muslim11a]]
 
-Sebelum istikharah, pikirkan pilihan yang tersedia dan mintalah pertimbangan orang yang berilmu, berpengalaman, dan dapat dipercaya. Musyawarah merupakan sifat orang beriman (QS. Asy-Syura 42:38), lalu setelah bertekad seseorang bertawakal kepada Allah (QS. Ali ‘Imran 3:159). Istikharah bukan ramalan atau cara membuka perkara gaib, melainkan doa agar Allah menetapkan yang terbaik.
+Sebelum memutuskan, pikirkan pilihan yang tersedia dan mintalah pertimbangan orang yang berilmu, berpengalaman, dan dapat dipercaya. Musyawarah merupakan sifat orang beriman (QS. Asy-Syura 42:38). 
 
 ![[Asy-Syura 1-53#^syura38]]
+
+Allah juga memerintahkan musyawarah dan tawakal setelah tekad bulat (QS. Ali ‘Imran 3:159).
+
+![[Ali-Imran 159-164#^aliimran159]]
+
+ Istikharah bukan ramalan atau cara membuka perkara gaib, melainkan doa agar Allah menetapkan yang terbaik.
 
 ## Tata Cara
 
@@ -45,7 +51,6 @@ Sebelum istikharah, pikirkan pilihan yang tersedia dan mintalah pertimbangan ora
 ### Variasi Lafaz Doa
 
 Dalam riwayat doa terdapat dua redaksi alternatif: *fī dīnī wa ma‘āsyī wa ‘āqibati amrī* (“dalam agamaku, kehidupanku, dan akhir urusanku”) atau *fī ‘ājili amrī wa ājilih* (“dalam urusanku yang segera dan yang kemudian”). Kata “atau” menunjukkan keraguan perawi tentang redaksi yang terdengar. Pilih salah satunya, jangan satukan kedua alternatif seolah satu matan. Hal serupa berlaku pada bagian permohonan ketika urusan itu baik maupun buruk. ![[HR. Bukhari no. 1166#^bukhari1166]]
-
 ### Mengangkat Tangan
 
 Hadis istikharah tidak menyebut tata cara mengangkat tangan. Muslim.or.id dan kajian Radio Rodja menganjurkannya ketika berdoa setelah salam. Sebagai dalil umum berdoa, Salman meriwayatkan bahwa Allah Maha Pemalu lagi Maha Pemurah dan tidak mengembalikan tangan hamba yang diangkat kepada-Nya dalam keadaan kosong. ![[HR. Abu Dawud no. 1488, Tirmidzi no. 3556 & Ibnu Majah no. 3865#^abudawud1488]] Ini dalil umum, bukan tata cara khusus istikharah atau syarat sahnya. Jika berdoa sebelum salam, Radio Rodja tidak menganjurkan mengangkat tangan di dalam salat.
@@ -72,7 +77,9 @@ Hadis istikharah tidak menyebut tata cara mengangkat tangan. Muslim.or.id dan ka
 
 ## Dalil Pendukung Lain
 
-- QS. Fathir 35:2 mengingatkan bahwa rahmat yang Allah buka tidak dapat ditahan siapa pun, dan yang Allah tahan tidak dapat dibuka siapa pun. Ayat ini menjadi pengingat untuk bertawakal kepada Allah. [Teks ayat di sumber Radio Rodja](https://www.radiorodja.com/47897-tata-cara-shalat-istikharah-dan-doa-istikharah-beserta-penjelasan/)
+- QS. Fathir 35:2 mengingatkan bahwa rahmat yang Allah buka tidak dapat ditahan siapa pun, dan yang Allah tahan tidak dapat dibuka siapa pun. Ayat ini menjadi pengingat untuk bertawakal kepada Allah.
+
+![[Fathir 1-4#^fathir2]]
 - QS. Ar-Ra‘d 13:10 menerangkan bahwa Allah mengetahui ucapan rahasia maupun terang-terangan. Ayat ini menguatkan makna bahwa ilmu Allah meliputi perkara gaib dan yang tampak. ![[Ar-Rad 1-43#^arrad10]]
 - QS. An-Nur 24:32 dan hadis Nabi, “Wahai para pemuda, siapa yang mampu menikah hendaklah menikah,” menjadi dalil perintah menikah secara umum. Istikharah bukan untuk menentukan apakah perintah itu ditaati; ia dapat digunakan untuk memilih pasangan atau waktu pernikahan.
 

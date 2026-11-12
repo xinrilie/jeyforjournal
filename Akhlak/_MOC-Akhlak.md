@@ -7,6 +7,7 @@ Indeks catatan akhlak dan penyucian jiwa. Lihat [[_MOC-Kajian]] untuk indeks kaj
 - [[Dampak Banyak Bergaul]]
 - [[Hati-Hati Mati Su'ul Khatimah]]
 - [[Khawatir Amalan Lenyap Tanpa Sadar]]
+- [[Larangan Meminta-Minta]]
 - [[Penjelasan Hadis Berkata Baik atau Diam]]
 - [[Penyakit Malas]]
 - [[Perusak Hati Menurut Ulama Salaf]]
