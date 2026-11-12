@@ -18,28 +18,15 @@ Lafaz ini diriwayatkan dari Abdullah bin Amr bin al-Ash.
 
 Allah menciptakan manusia di atas fitrah yang lurus, yaitu kecenderungan untuk mengenal dan mengesakan-Nya serta menerima kebenaran. Fitrah itu selaras dengan agama yang lurus.
 
-> [!quote] Ar-Rum 30 #draft
-> فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًا فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا لَا تَبْدِيلَ لِخَلْقِ اللَّهِ ذَٰلِكَ الدِّينُ الْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ
->
-> Maka hadapkanlah wajahmu dengan lurus kepada agama (Allah); (tetaplah atas) fitrah Allah yang telah menciptakan manusia di atas fitrah itu. Tidak ada perubahan pada fitrah Allah. (Itulah) agama yang lurus; tetapi kebanyakan manusia tidak mengetahui.
+![[Ar-Rum 28-40#^arrum30]]
 
 Menurut Syaikh Abdurrahman as-Sa'di, Allah menanamkan pada akal manusia kecenderungan untuk menilai kebenaran sebagai sesuatu yang baik dan kebatilan sebagai sesuatu yang buruk. Hati manusia pada dasarnya mencintai dan mengutamakan kebenaran. Penyimpangan dari fitrah terjadi karena pengaruh yang merusaknya.
 
-> [!quote] HR. Bukhari, 1/465, dan Muslim, no. 2658 #draft
-> كُلُّ مَوْلُودٍ يُولَدُ عَلَى الْفِطْرَةِ فَأَبَوَاهُ يُهَوِّدَانِهِ أَوْ يُنَصِّرَانِهِ أَوْ يُمَجِّسَانِهِ
->
-> Semua bayi (yang baru lahir) dilahirkan di atas fitrah (cenderung kepada Islam), lalu kedua orangtuanyalah yang menjadikannya orang Yahudi, Nashrani atau Majusi.
-
-**Derajat:** Shahih; diriwayatkan oleh Al-Bukhari dan Muslim.
+![[HR. Bukhari no. 1358 & Muslim no. 2658#^fitrahbayi]]
 
 Allah juga menerangkan bahwa Dia menciptakan para hamba dalam keadaan hanif, lalu setan mendatangi mereka dan memalingkan mereka dari agama.
 
-> [!quote] HR. Muslim, no. 2865, dari Iyadh bin Himar #draft
-> وَإِنِّي خَلَقْتُ عِبَادِي حُنَفَاءَ كُلَّهُمْ وَإِنَّهُمْ أَتَتْهُمُ الشَّيَاطِينُ فَاجْتَالَتْهُمْ عَنْ دِينِهِمْ
->
-> (Allah Azza wa Jalla berfirman): Sesungguhnya Aku menciptakan para hamba-Ku semua dalam keadaan hanif (lurus dan cenderung pada kebenaran) dan sungguh (kemudian) para syaitan mendatangi mereka lalu memalingkan mereka dari agama mereka.
-
-**Derajat:** Shahih; diriwayatkan oleh Muslim.
+![[HR. Muslim no. 2865#^hanifsemua]]
 
 Perjanjian Allah dengan keturunan Adam menegaskan bahwa manusia telah bersaksi bahwa Allah adalah Rabb mereka. Ibnu Taimiyah memaknai fitrah sebagai fitrah Islam, yakni keadaan yang bersih dari keyakinan buruk dan siap menerima tauhid. Ibnu Katsir menjelaskan bahwa Allah mengeluarkan keturunan Adam dalam keadaan mengakui rububiyah-Nya dan bahwa hanya Dia sesembahan yang benar.
 
@@ -51,12 +38,7 @@ Hati yang terus-menerus tertutup dosa disebut terkena *ar-ran*. Setiap dosa meni
 
 ![[Al-Muthaffifin 10-17#^almuthaffifin14]]
 
-> [!quote] HR. Ibnu Majah no. 4244, Al-Hakim, dan Ahmad #draft
-> إِنَّ الْمُؤْمِنَ إِذَا أَذْنَبَ كَانَتْ نُكْتَةٌ سَوْدَاءُ فِي قَلْبِهِ، فَإِنْ تَابَ وَنَزَعَ وَاسْتَغْفَرَ صُقِلَ قَلْبُهُ، فَإِنْ زَادَ زَادَتْ، فَذَلِكَ الرَّانُ الَّذِي ذَكَرَهُ اللَّهُ فِي كِتَابِهِ
->
-> Sesungguhnya seorang hamba jika berbuat dosa maka akan dibubuhkan satu titik hitam di (permukaan) hatinya. Kalau dia (segera) bertaubat, meninggalkan (dosa tersebut) dan memohon ampun (kepada Allah Azza wa Jalla), maka hatinya akan bening (kembali), (tetapi) jika dosanya bertambah maka akan bertambah pula titik hitam tersebut. Itulah (makna) *ar-ran* (penutup hati) yang Allah sebutkan dalam Al-Qur'an, (yang artinya), "Sekali-kali tidak (demikian), bahkan menutupi hati mereka perbuatan (dosa) yang selalu mereka lakukan" [Al-Muthaffifin/83:14].
-
-**Derajat:** Al-Hakim dan adz-Dzahabi menilainya sahih; Al-Albani menilainya hasan.
+![[HR. Tirmidzi no. 3334 & Ibnu Majah no. 4244#^ibnumajah4244]]
 
 Dosa dan godaan setan menghiasi hawa nafsu, lalu menggelapkan dan mengeraskan hati sedikit demi sedikit. Hati yang tertutup dapat kehilangan kemampuan melihat kebenaran sebagai kebenaran dan kebatilan sebagai kebatilan.
 
@@ -141,3 +123,7 @@ Taufik untuk menempuh jalan yang diridai Allah dan mengembalikan hati kepada fit
 Disusun dari [Kembalikan Hatimu Pada Fitrahnya! - Almanhaj](https://almanhaj.or.id/6970-kembalikan-hatimu-pada-fitrahnya.html), tulisan Ustadz Abdullah bin Taslim al-Buthoni.
 
 #aqidah #hati #fitrah #iman #tazkiyatun-nafs
+
+
+
+

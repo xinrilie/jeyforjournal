@@ -31,7 +31,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Ahmad no. 13048]]
 - [[Hadist dari Ibrahim At Taimiy]]
 - [[HR. Ibnu Majah no. 3733]]
-- [[HR. Tirmidzi no. 3334]]
+- [[HR. Tirmidzi no. 3334 & Ibnu Majah no. 4244]]
 - [[HR. Tirmidzi no. 2140 & Ibnu Majah no. 3834]]
 - [[HR. Tirmidzi no. 3522]]
 - [[HR. Tirmidzi, no. 2464]]
@@ -53,8 +53,10 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[Atsar Ibnu Zubair dalam HR. Muslim no. 1333]]
 - [[HR. Bukhari no. 5065]]
 - [[HR. Muslim no. 2720]]
+- [[HR. Muslim no. 2865]]
 - [[HR. Bukhari no. 7017 & Muslim no. 2263]]
 - [[HR. Bukhari no. 1166]]
+- [[HR. Bukhari no. 1358 & Muslim no. 2658]]
 - [[HR. Bukhari no. 6499]]
 - [[HR. Muslim no. 2985]]
 - [[HR. Bukhari no. 6412]]
@@ -163,5 +165,6 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 ## Catatan lain
 
 - [[HR. Ahmad, Fadhailush Shahabah no. 1248]]
+
 
 

@@ -69,7 +69,7 @@ QS. Al-Baqarah: 10 menggambarkan penyakit yang bertambah di dalam hati:
 
 Dosa yang berulang meninggalkan noda hitam pada hati:
 
-![[HR. Tirmidzi no. 3334#^tirmidzi3334]]
+![[HR. Tirmidzi no. 3334 & Ibnu Majah no. 4244#^tirmidzi3334]]
 
 Fitnah yang datang bertahap juga menggores hati:
 
@@ -150,3 +150,4 @@ Hati yang sakit berada di antara kehidupan iman dan kecenderungan menuju kebinas
 - [[Mengapa Hati Sulit Istiqamah]]
 
 #aqidah #hati #tazkiyatun-nafs
+
