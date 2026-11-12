@@ -76,7 +76,11 @@ Tiga pendorong utama yang dijelaskan Syekh Izzuddin bin Abdussalam dalam *Maqash
 ![[Al-Furqan 21-34#^furqan23]]
 
 ![[HR. Muslim no. 2985#^muslim2985]]
-7. **Azab di akhirat.** Dalam hadis sahih riwayat Muslim, tiga orang pertama yang diadili ialah orang yang mati syahid, orang berilmu atau pembaca Al-Qur’an, dan orang dermawan. Mereka mengira amalnya akan memasukkan mereka ke surga, tetapi mereka beramal agar disebut pemberani, alim atau dermawan. Setelah pengakuan itu, mereka diperintahkan masuk neraka. Lihat ![[HR. Muslim 1905#^muslim1905]]Hadis ini mengingatkan bahwa besarnya amal yang tampak tidak menggantikan keikhlasan niat.
+7. **Azab di akhirat.** Dalam hadis sahih riwayat Muslim, tiga orang pertama yang diadili ialah orang yang mati syahid, orang berilmu atau pembaca Al-Qur’an, dan orang dermawan. Mereka mengira amalnya akan memasukkan mereka ke surga, tetapi mereka beramal agar disebut pemberani, alim atau dermawan. Setelah pengakuan itu, mereka diperintahkan masuk neraka.
+
+![[HR. Muslim 1905#^muslim1905]]
+
+Hadis ini mengingatkan bahwa besarnya amal yang tampak tidak menggantikan keikhlasan niat.
 
 ## Cara Menjaga Keikhlasan
 
@@ -89,7 +93,7 @@ Tiga pendorong utama yang dijelaskan Syekh Izzuddin bin Abdussalam dalam *Maqash
 
 ![[HR. Tirmidzi no. 2140 & Ibnu Majah no. 3834#^tirmidzi2140]]
 
-![[Doa Perlindungan dari Syirik Tersembunyi#^doaSyirikTersembunyi]]
+![[HR. Ahmad no. 19622#^doaSyirikTersembunyi]]
 7. **Sadari bahwa keberhasilan terjadi dengan takdir Allah.** Ini penting terutama dalam amal bersama dan dakwah. Keberhasilan bukan semata hasil peran atau prestasi diri; Allah yang memberi taufik dan menyiapkan sebab-sebabnya. Kesadaran ini menjaga seseorang dari merasa paling berjasa atau menuntut pengakuan.
 8. **Perbanyak amal tersembunyi.** Puasa dan amal rahasia lebih mudah dijaga dari pandangan manusia karena tidak mudah diketahui orang lain. Bangun kebiasaan amal tersembunyi secara rutin; kebiasaan itu dapat menjadi latihan menjaga keikhlasan ketika melakukan amal yang memang terlihat orang.
 

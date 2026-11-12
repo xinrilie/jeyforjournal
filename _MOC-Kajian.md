@@ -34,6 +34,7 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 ## Ibadah dan Keutamaan Amal
 
 - [[Keutamaan Hari Jumat]]
+- [[Fiqih/Panduan Shalat Istikharah|Panduan Shalat Istikharah]]
 
 ## Sirah
 

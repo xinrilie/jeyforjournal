@@ -8,10 +8,13 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[Hadits Arba’in ke 41 - Mengikuti Syari’at Allah]]
 - [[Hadits Arba'in ke 5 - Peringatan Bahaya Bid'ah]]
 
+## Draft
+- [[HR. Thabrani tentang Sum'ah]]
+
 ## Hasan
 - [[HR. Ahmad no. 23630]]
 - [[HR. Ibnu Majah no. 4245]]
-- [[Doa Perlindungan dari Syirik Tersembunyi]]
+- [[HR. Ahmad no. 19622]]
 - [[HR. Abu Dawud no. 5090, Ahmad no. 20430 & An-Nasa'i al-Kubra no. 9766]]
 - [[HR. Tirmidzi no. 2499 & Ibnu Majah no. 4251]]
 - [[HR. Tirmidzi no. 3749]]
@@ -44,6 +47,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Abu Dawud, no. 1289]]
 
 ## Shahih
+- [[HR. Bukhari no. 1166]]
 - [[HR. Bukhari no. 6499]]
 - [[HR. Muslim no. 2985]]
 - [[HR. Bukhari no. 6412]]
@@ -152,6 +156,5 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 ## Catatan lain
 
 - [[HR. Ahmad, Fadhailush Shahabah no. 1248]]
-- [[HR. Thabrani tentang Sum'ah]]
 
 

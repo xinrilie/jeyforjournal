@@ -4,8 +4,8 @@
 > Dari Abdullah bin Amr radhiyallahu ‘anhuma, Rasulullah ﷺ bersabda, “Barang siapa memperdengarkan amalnya kepada orang lain agar mereka mengetahuinya, Allah akan menyiarkan aibnya kepada makhluk-Nya, merendahkan, dan menghinakannya.”
 > ^thabraniSumah
 
-**Derajat:** Sahih menurut artikel BersamaDakwah; #draft karena artikel tidak menyebut ulama yang menilainya.
+**Derajat:** Belum terverifikasi. BersamaDakwah menyebutnya sahih tanpa menyebut ulama yang menilai. Al-Haytsami menyebut para perawi jalur Ahmad dan salah satu jalur ath-Thabarani dalam *Al-Mu‘jam al-Kabir* sebagai perawi kitab Shahih; keterangan ini tidak secara eksplisit menetapkan derajat hadis.
 
-Sumber: [Artikel BersamaDakwah tentang Riya dan Sum’ah](https://bersamadakwah.net/riya-dan-sumah/).
+Sumber: [Ath-Thabarani, *Al-Mu‘jam al-Awsat*, no. 5748, dan takhrij jalur Ahmad](https://dorar.net/h/jwr4AM5y?osoul=1) · [Keterangan al-Haytsami tentang jalur ath-Thabarani dalam *Al-Mu‘jam al-Kabir*](https://dorar.net/hadith/sharh/114971) · [Artikel BersamaDakwah tentang Riya dan Sum’ah](https://bersamadakwah.net/riya-dan-sumah/).
 
 #hadits #sumah #riya
