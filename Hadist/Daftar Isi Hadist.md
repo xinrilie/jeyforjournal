@@ -12,6 +12,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Thabrani tentang Sum'ah]]
 
 ## Hasan
+- [[HR. Abu Dawud no. 1488, Tirmidzi no. 3556 & Ibnu Majah no. 3865]]
 - [[HR. Ahmad no. 23630]]
 - [[HR. Ibnu Majah no. 4245]]
 - [[HR. Ahmad no. 19622]]
@@ -47,6 +48,10 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Abu Dawud, no. 1289]]
 
 ## Shahih
+- [[Atsar Ibnu Zubair dalam HR. Muslim no. 1333]]
+- [[HR. Bukhari no. 5065]]
+- [[HR. Muslim no. 2720]]
+- [[HR. Bukhari no. 7017 & Muslim no. 2263]]
 - [[HR. Bukhari no. 1166]]
 - [[HR. Bukhari no. 6499]]
 - [[HR. Muslim no. 2985]]
