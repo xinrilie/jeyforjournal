@@ -7,7 +7,7 @@ Kemunafikan terbagi menjadi dua:
 
 ![[Al-Baqarah 1-20#^baqarah13]]
 
-Ciri nifak i‘tiqadi mencakup mendustakan Rasulullah ﷺ atau sebagian ajarannya, membenci Rasulullah ﷺ atau sebagian ajarannya, senang ketika agama beliau direndahkan, dan tidak senang ketika agama beliau mendapat kemenangan. Penulis secara khusus mengaitkan ciri-ciri ini dengan kelompok yang berpaham liberal atau Jaringan Islam Liberal dan memohon perlindungan Allah dari kesesatan. Ini merupakan penilaian penulis terhadap kelompok tersebut, bukan dasar bagi pembaca untuk menebak isi hati atau memvonis individu.
+Ciri nifak i‘tiqadi yang disebutkan ialah mendustakan Rasulullah ﷺ atau sebagian ajarannya, membenci Rasulullah ﷺ atau sebagian ajarannya, senang ketika agama beliau direndahkan, dan tidak senang ketika agama beliau mendapat kemenangan. Muhammad Abduh Tuasikal mengaitkan ciri-ciri itu dengan kelompok berpaham liberal atau Jaringan Islam Liberal dan memohon perlindungan Allah dari kesesatan. Itu adalah penilaian beliau terhadap kelompok tersebut; ciri-ciri ini tidak menjadi dasar untuk menebak isi hati atau memvonis individu.
 
 ## Perbedaan lahir dan batin sebagai tanda nifak amali
 
@@ -15,7 +15,7 @@ Al-Hasan al-Bashri menggambarkan nifak sebagai ketidaksesuaian hati dan lisan, k
 
 ![[HR. Muslim no. 58#^muslim58]]
 
-Hadis Muslim no. 58 menyebut empat tanda nifak amali. Perhatikan bahwa pengkhianatan pada hadis ini berkaitan dengan perjanjian (عاهد), sedangkan pengkhianatan terhadap amanah titipan (ائتمن) disebut pada riwayat tiga tanda.
+Hadis Muslim no. 58 menyebut empat tanda nifak amali, termasuk mengkhianati amanah ketika dipercaya (ائتمن) dan melanggar perjanjian (عاهد). Riwayat tiga tanda juga menyebut khianat terhadap amanah.
 
 ![[HR. Muslim no. 59#^muslim59a]]
 
@@ -71,31 +71,43 @@ Kata *al-fujur* dalam hadis tentang sifat nifak diartikan keluar dari kebenaran 
 
 ![[HR. Bukhari no. 2457 & Muslim no. 2668#^bukhari2457]]
 
-Beliau juga mengingatkan bahwa sebagian kefasihan berbicara memiliki daya pengaruh seperti sihir (Bukhari no. 5767; [teks hadis](https://sunnah.com/bukhari:5767)). Kepandaian berargumen yang dipakai untuk menyamarkan kebenaran dan memenangkan kebatilan merupakan perilaku tercela.
+![[HR. Bukhari no. 5767#^bukhari5767]]
+
+Kepandaian berargumen yang dipakai untuk menyamarkan kebenaran dan memenangkan kebatilan merupakan perilaku tercela.
 
 ## Melanggar perjanjian
 
-Allah memerintahkan agar perjanjian ditepati dan sumpah tidak dibatalkan setelah diteguhkan (An-Nahl [16]: 91). Nabi ﷺ mengabarkan bahwa setiap pengkhianat akan diberi panji pada hari Kiamat sebagai tanda pengkhianatannya (Bukhari no. 3187; Muslim no. 1735; [teks Muslim](https://sunnah.com/muslim:1735)).
+Allah memerintahkan agar perjanjian ditepati dan sumpah tidak dibatalkan setelah diteguhkan, 
+
+![[An-Nahl 90-100#^928598]]
+
+![[HR. Bukhari no. 3187 & Muslim no. 1735#^bukhari3187]]
+
+![[HR. Bukhari no. 3187 & Muslim no. 1735#^muslim1735a]]
 
 ## Ketidaksesuaian antara ibadah lahir dan keadaan hati
 
 Sebagian ulama salaf menyebut kekhusyukan yang tampak pada tubuh tetapi tidak hadir di hati sebagai kekhusyukan nifak. Umar bin al-Khaththab memperingatkan tentang orang berilmu yang berkata-kata bijak, tetapi perbuatannya menyimpang. Hudzaifah menggambarkan orang munafik sebagai orang yang menerangkan iman, tetapi tidak mengamalkannya. Nukilan-nukilan ini mengingatkan agar ilmu dan penampilan ibadah disertai pengamalan batin dan lahir.
 
-Ibn Mas‘ud menyatakan bahwa dahulu orang yang tertinggal dari salat berjemaah dikenal sebagai munafik, sampai-sampai orang yang lemah pun dipapah dua orang untuk berdiri di saf (Muslim no. 654; [teks hadis](https://sunnah.com/search?q=Sahih+Muslim+654)). Ibrahim an-Nakha‘i juga menyebut tidak terlihatnya seorang tetangga masjid di masjid sebagai tanda yang patut dicurigai. Keterangan ini menunjukkan beratnya meninggalkan salat berjemaah dalam konteks yang dibahas para salaf; jangan menjadikannya dasar untuk memastikan isi hati atau memvonis individu tertentu.
+![[HR. Muslim no. 654#^muslim654]]
+
+Ibrahim an-Nakha‘i juga menyebut tidak terlihatnya seorang tetangga masjid di masjid sebagai tanda yang patut dicurigai. Keterangan ini menunjukkan beratnya meninggalkan salat berjemaah dalam konteks yang dibahas para salaf; jangan menjadikannya dasar untuk memastikan isi hati atau memvonis individu tertentu.
 
 ## Orang beriman takut tertimpa kemunafikan
 
-Hanzhalah al-Usayyidi pernah berkata kepada Abu Bakr bahwa dirinya merasa munafik. Ia menjelaskan bahwa ketika bersama Rasulullah ﷺ, nasihat tentang surga dan neraka terasa sangat nyata, tetapi setelah kembali mengurus keluarga dan pekerjaan, banyak hal terlupakan. Abu Bakr mengatakan bahwa ia pun mengalami hal serupa. Keduanya lalu menghadap Nabi ﷺ. Beliau menjelaskan bahwa keadaan manusia tidak selalu sama: ada waktu untuk beribadah dan mengingat Allah, ada waktu untuk mengurus kehidupan. Jika mereka terus-menerus berada dalam keadaan kuat seperti saat bersama beliau, para malaikat akan menyalami mereka di tempat tidur dan di jalan. Beliau mengulang nasihat “sesaat demi sesaat” tiga kali (Muslim no. 2750; [teks hadis](https://sunnah.com/search?q=Hanzala+Muslim+2750)). Lupa dan berubahnya suasana hati setelah meninggalkan majelis bukan otomatis nifak i‘tiqadi.
+![[HR. Muslim no. 2750a#^muslim2750a]]
+
+Lupa dan berubahnya suasana hati setelah meninggalkan majelis bukan otomatis nifak i‘tiqadi.
 
 Ibnu Abi Mulaikah berkata bahwa ia menjumpai tiga puluh sahabat Nabi ﷺ dan semuanya mengkhawatirkan kemunafikan pada diri mereka. Ia juga menukil bahwa tidak seorang pun dari mereka merasa keimanannya setara dengan Jibril dan Mika’il.
 
 ![[Ibnu Abi Mulaikah tentang Takut Kemunafikan#^ibnu-abi-mulaikah-takut-nifak]]
 
-Imam Ahmad ditanya tentang orang yang tidak khawatir dirinya tertimpa nifak. Beliau menjawab bahwa siapa yang merasa aman dari nifak? Al-Hasan al-Bashri menyebut orang yang tampak padanya sifat nifak dalam amal sebagai munafik dalam perbuatannya, bukan berarti nifak keyakinan; hal serupa dinukil dari Hudzaifah. Asy-Sya‘bi berkata bahwa orang yang berdusta memiliki sifat nifak. Nukilan-nukilan ini memperingatkan sifat perbuatan, bukan menetapkan nifak i‘tiqadi pada pelaku tertentu.
+Imam Ahmad ditanya tentang orang yang tidak khawatir dirinya tertimpa nifak. Beliau menjawab dengan mempertanyakan siapa yang merasa aman dari nifak. Al-Hasan al-Bashri menyebut orang yang tampak padanya sifat nifak dalam amal sebagai munafik dalam perbuatannya, bukan berarti nifak keyakinan; hal serupa dinukil dari Hudzaifah. Asy-Sya‘bi berkata bahwa orang yang berdusta memiliki sifat nifak. Nukilan-nukilan ini memperingatkan sifat perbuatan, bukan menetapkan nifak i‘tiqadi pada pelaku tertentu.
 
 ![[Hasan al-Bashri tentang Takut Kemunafikan#^hasan-takut-nifak]]
 
-Hasan al-Bashri menyatakan bahwa yang takut terhadap kemunafikan adalah orang beriman, sedangkan yang merasa aman darinya adalah orang munafik. Rasa takut yang dimaksud mendorong seseorang mengoreksi diri dan menjauhi sifat nifak, bukan berputus asa dari rahmat Allah.
+Rasa takut terhadap kemunafikan mendorong seseorang mengoreksi diri dan menjauhi sifat nifak, bukan berputus asa dari rahmat Allah.
 
 ## Penutup
 

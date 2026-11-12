@@ -52,6 +52,10 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 
 - [[HR. Muslim no. 2577]]
 ## Shahih
+- [[HR. Muslim no. 2750a]]
+- [[HR. Muslim no. 654]]
+- [[HR. Bukhari no. 3187 & Muslim no. 1735]]
+- [[HR. Bukhari no. 5767]]
 - [[HR. Bukhari no. 2457 & Muslim no. 2668]]
 - [[HR. Bukhari no. 2692 & Muslim no. 2605a]]
 - [[HR. Ahmad no. 17777]]

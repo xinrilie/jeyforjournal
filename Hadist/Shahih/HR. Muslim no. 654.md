@@ -1,0 +1,10 @@
+> [!Hadits] HR. Muslim no. 654
+> عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ قَالَ: مَنْ سَرَّهُ أَنْ يَلْقَى اللَّهَ غَدًا مُسْلِمًا فَلْيُحَافِظْ عَلَى هَؤُلَاءِ الصَّلَوَاتِ حَيْثُ يُنَادَى بِهِنَّ، فَإِنَّ اللَّهَ شَرَعَ لِنَبِيِّكُمْ سُنَنَ الْهُدَى، وَإِنَّهُنَّ مِنْ سُنَنِ الْهُدَى، وَلَوْ أَنَّكُمْ صَلَّيْتُمْ فِي بُيُوتِكُمْ كَمَا يُصَلِّي هَذَا الْمُتَخَلِّفُ فِي بَيْتِهِ لَتَرَكْتُمْ سُنَّةَ نَبِيِّكُمْ، وَلَوْ تَرَكْتُمْ سُنَّةَ نَبِيِّكُمْ لَضَلَلْتُمْ، وَمَا مِنْ رَجُلٍ يَتَطَهَّرُ فَيُحْسِنُ الطُّهُورَ ثُمَّ يَعْمِدُ إِلَى مَسْجِدٍ مِنْ هَذِهِ الْمَسَاجِدِ إِلَّا كَتَبَ اللَّهُ لَهُ بِكُلِّ خَطْوَةٍ يَخْطُوهَا حَسَنَةً، وَيَرْفَعُهُ بِهَا دَرَجَةً، وَيَحُطُّ عَنْهُ بِهَا سَيِّئَةً، وَلَقَدْ رَأَيْتُنَا وَمَا يَتَخَلَّفُ عَنْهَا إِلَّا مُنَافِقٌ مَعْلُومُ النِّفَاقِ، وَلَقَدْ كَانَ الرَّجُلُ يُؤْتَى بِهِ يُهَادَى بَيْنَ الرَّجُلَيْنِ حَتَّى يُقَامَ فِي الصَّفِّ.
+>
+> Abdullah bin Mas‘ud radhiyallahu ‘anhu berkata, “Siapa yang ingin bertemu Allah esok dalam keadaan muslim, hendaklah ia menjaga salat-salat ini di tempat azan dikumandangkan. Sesungguhnya Allah telah menetapkan bagi Nabi kalian jalan-jalan petunjuk, dan salat-salat ini termasuk jalan petunjuk. Seandainya kalian salat di rumah sebagaimana orang yang tertinggal itu salat di rumahnya, berarti kalian telah meninggalkan Sunnah Nabi kalian. Jika kalian meninggalkan Sunnah Nabi kalian, kalian akan tersesat. Tidaklah seseorang bersuci dengan baik, lalu menuju salah satu masjid ini, melainkan Allah mencatat satu kebaikan untuk setiap langkahnya, mengangkatnya satu derajat, dan menghapus satu kesalahannya. Dahulu aku melihat kami; tidak ada yang tertinggal dari salat berjemaah selain orang munafik yang jelas kemunafikannya. Bahkan, seseorang yang sakit pernah dipapah di antara dua orang hingga didirikan di dalam saf.” ^muslim654
+
+**Derajat:** Sahih, diriwayatkan oleh Muslim.
+
+Sumber: [Sahih Muslim no. 654](https://sunnah.com/search?q=Sahih+Muslim+654); [teks dan takhrij di ad-Durar as-Saniyyah](https://dorar.net/hadith/sharh/25376).
+
+#shalat #shalat-berjemaah #masjid
