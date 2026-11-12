@@ -15,6 +15,7 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 - [[Hari Perhitungan (Hisab)]]
 - [[Kaidah Mengenal Hati]]
 - [[Ciri-ciri Hati yang Hidup]]
+- [[Kembalikan Hati pada Fitrahnya]]
 - [[Hati yang Sakit dan Cara Mengobatinya]]
 - [[Tiga Jenis Hati Menurut Ibnul Qayyim]]
 - [[Mengapa Hati Sulit Istiqamah]]

@@ -36,7 +36,7 @@ Meminta di luar tiga keadaan itu termasuk harta haram yang dikonsumsi secara har
 
 ## Meminta kepada penguasa dan ukuran kecukupan
 
-Rasulullah ﷺ mengumpamakan meminta-minta sebagai goresan pada wajah, kecuali meminta kepada penguasa atau karena kebutuhan yang tidak dapat dihindari. Ash-Shan'ani menerangkan bahwa meminta hak dari penguasa—misalnya hak dari baitulmal—tidak tercela, sebab penguasa bertindak sebagai wakil untuk menyalurkan hak tersebut. Penguasa tidak semestinya mengungkit pemberiannya seolah-olah itu milik pribadinya. Penjelasan ini juga menunjukkan bahwa pengecualian dalam hadis mencakup tiga golongan yang disebut dalam hadis Qabishah atau permintaan kepada penguasa untuk memperoleh hak.
+Rasulullah ﷺ mengumpamakan meminta-minta sebagai goresan pada wajah, kecuali meminta kepada penguasa atau karena kebutuhan yang tidak dapat dihindari. Ash-Shan'ani menerangkan bahwa meminta hak dari penguasa, misalnya hak dari baitulmal, tidak tercela, sebab penguasa bertindak sebagai wakil untuk menyalurkan hak tersebut. Penguasa tidak semestinya mengungkit pemberiannya seolah-olah itu milik pribadinya. Penjelasan ini juga menunjukkan bahwa pengecualian dalam hadis mencakup tiga golongan yang disebut dalam hadis Qabishah atau permintaan kepada penguasa untuk memperoleh hak.
 
 ![[HR. Tirmidzi, no. 681#^tirmidzi681]]
 
@@ -96,6 +96,6 @@ Sekelompok orang Anshar meminta kepada Nabi ﷺ dan beliau terus memberi sampai 
 
 ## Sumber
 
-Disusun dari [Larangan Meminta-Minta — Almanhaj](https://almanhaj.or.id/36406-larangan-meminta-minta.html), tulisan Syaikh Amin bin Abdullah asy-Syaqawi, diterjemahkan Muzaffar Sahid Mahsun dan disunting Eko Haryanto Abu Ziyad.
+Disusun dari [Larangan Meminta-Minta: Almanhaj](https://almanhaj.or.id/36406-larangan-meminta-minta.html), tulisan Syaikh Amin bin Abdullah asy-Syaqawi, diterjemahkan Muzaffar Sahid Mahsun dan disunting Eko Haryanto Abu Ziyad.
 
 #akhlak #meminta-minta #qanaah #sedekah #zuhud
