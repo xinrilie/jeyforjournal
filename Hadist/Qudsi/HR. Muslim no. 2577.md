@@ -1,0 +1,20 @@
+> [!Hadits] HR. Muslim no. 2577
+> عَنْ أَبِي ذَرٍّ رضي الله عنه، عَنِ النَّبِيِّ صلى الله عليه وسلم فِيمَا يَرْوِي عَنْ رَبِّهِ تَبَارَكَ وَتَعَالَى أَنَّهُ قَالَ: «يَا عِبَادِي، إِنِّي حَرَّمْتُ الظُّلْمَ عَلَى نَفْسِي، وَجَعَلْتُهُ بَيْنَكُمْ مُحَرَّمًا، فَلَا تَظَالَمُوا. يَا عِبَادِي، كُلُّكُمْ ضَالٌّ إِلَّا مَنْ هَدَيْتُهُ، فَاسْتَهْدُونِي أَهْدِكُمْ. يَا عِبَادِي، كُلُّكُمْ جَائِعٌ إِلَّا مَنْ أَطْعَمْتُهُ، فَاسْتَطْعِمُونِي أُطْعِمْكُمْ. يَا عِبَادِي، كُلُّكُمْ عَارٍ إِلَّا مَنْ كَسَوْتُهُ، فَاسْتَكْسُونِي أَكْسُكُمْ. يَا عِبَادِي، إِنَّكُمْ تُخْطِئُونَ بِاللَّيْلِ وَالنَّهَارِ، وَأَنَا أَغْفِرُ الذُّنُوبَ جَمِيعًا، فَاسْتَغْفِرُونِي أَغْفِرْ لَكُمْ. يَا عِبَادِي، إِنَّكُمْ لَنْ تَبْلُغُوا ضَرِّي فَتَضُرُّونِي، وَلَنْ تَبْلُغُوا نَفْعِي فَتَنْفَعُونِي. يَا عِبَادِي، لَوْ أَنَّ أَوَّلَكُمْ وَآخِرَكُمْ وَإِنْسَكُمْ وَجِنَّكُمْ كَانُوا عَلَى أَتْقَى قَلْبِ رَجُلٍ وَاحِدٍ مِنْكُمْ مَا زَادَ ذَلِكَ فِي مُلْكِي شَيْئًا. يَا عِبَادِي، لَوْ أَنَّ أَوَّلَكُمْ وَآخِرَكُمْ وَإِنْسَكُمْ وَجِنَّكُمْ كَانُوا عَلَى أَفْجَرِ قَلْبِ رَجُلٍ وَاحِدٍ مَا نَقَصَ ذَلِكَ مِنْ مُلْكِي شَيْئًا. يَا عِبَادِي، لَوْ أَنَّ أَوَّلَكُمْ وَآخِرَكُمْ وَإِنْسَكُمْ وَجِنَّكُمْ قَامُوا فِي صَعِيدٍ وَاحِدٍ فَسَأَلُونِي فَأَعْطَيْتُ كُلَّ إِنْسَانٍ مَسْأَلَتَهُ مَا نَقَصَ ذَلِكَ مِمَّا عِنْدِي إِلَّا كَمَا يَنْقُصُ الْمِخْيَطُ إِذَا أُدْخِلَ الْبَحْرَ. يَا عِبَادِي، إِنَّمَا هِيَ أَعْمَالُكُمْ أُحْصِيهَا لَكُمْ، ثُمَّ أُوَفِّيكُمْ إِيَّاهَا، فَمَنْ وَجَدَ خَيْرًا فَلْيَحْمَدِ اللَّهَ، وَمَنْ وَجَدَ غَيْرَ ذَلِكَ فَلَا يَلُومَنَّ إِلَّا نَفْسَهُ».
+>
+> Dari Abu Dzarr رضي الله عنه, Nabi ﷺ meriwayatkan dari Allah -Tabāraka wa Ta‘ālā- bahwa Allah berfirman, “Wahai hamba-hamba-Ku, sesungguhnya Aku telah mengharamkan kezaliman atas diri-Ku, dan Aku menjadikannya haram di antara kalian, maka janganlah kalian saling menzalimi. Wahai hamba-hamba-Ku, kalian semuanya tersesat, kecuali yang Aku beri petunjuk, maka mintalah petunjuk kepada-Ku, niscaya Aku akan tunjuki kalian.
+>
+> Wahai hamba-hamba-Ku, kalian semuanya lapar, kecuali yang Aku beri makan, maka mintalah makan kepada-Ku, niscaya Aku memberikannya kepada kalian. Wahai hamba-hamba-Ku, kalian semuanya telanjang, kecuali yang Aku beri pakaian, maka mintalah pakaian kepada-Ku, niscaya Aku memberikannya kepada kalian. Wahai hamba-hamba-Ku, sesungguhnya kalian itu selalu melakukan kesalahan di waktu siang dan malam, sedangkan Aku mengampuni semua dosa, maka mintalah ampun kepada-Ku, niscaya Aku mengampuni kalian.
+>
+> Wahai hamba-hamba-Ku, sesungguhnya kalian tidak akan bisa menimpakan mudarat kepada-Ku sehingga dapat membahayakan-Ku, sebagaimana kalian tidak akan bisa memberi manfaat kepada-Ku sehingga dapat memberi-Ku manfaat. Wahai hamba-hamba-Ku, sekiranya orang yang paling pertama hingga yang terakhir di antara kalian, dari bangsa manusia dan dari bangsa jin, bertakwa dengan tingkat ketakwaan orang yang paling bertakwa di antara kalian, hal itu tidak akan menambah kekuasaan-Ku sedikit pun.
+>
+> Wahai hamba-hamba-Ku, sekiranya orang yang paling pertama hingga yang terakhir di antara kalian, dari bangsa manusia dan dari bangsa jin, berdosa dengan tingkat kejahatan orang yang paling jahat di antara kalian, hal itu tidak akan mengurangi sedikit pun kekuasaan-Ku.
+>
+> Wahai hamba-hamba-Ku, sekiranya orang yang paling pertama hingga yang terakhir di antara kalian, dari bangsa manusia dan bangsa jin, berkumpul di satu tempat yang luas dan memohon kepada-Ku, kemudian Aku kabulkan permohonan setiap orang, hal itu tidak akan mengurangi kekayaan yang Aku miliki, melainkan seperti yang dikurangi oleh jarum ketika dicelupkan ke laut. Wahai hamba-hamba-Ku, sesungguhnya itulah amal perbuatan kalian, Aku mencatatnya lalu menghadirkannya sempurna kepada kalian.
+>
+> Siapa yang mendapatkan kebaikan, maka hendaklah memuji Allah, dan siapa yang mendapatkan selain itu, maka hendaklah ia tidak mencela kecuali dirinya sendiri.” ^muslim2577
+
+**Derajat:** Sahih; diriwayatkan oleh Muslim.
+
+Sumber: [Sahih Muslim no. 2577a](https://sunnah.com/muslim:2577a) · [Teks Arab dan terjemahan Indonesia, HadeethEnc no. 4810](https://hadeethenc.com/id/browse/hadith/4810).
+
+#hadis-qudsi #hidayah #doa #kezaliman

@@ -1,5 +1,4 @@
 [Dosa Kezaliman: Ingatlah dan Mintalah Maaf](https://rumaysho.com/39041-dosa-kezaliman-ingatlah-dan-mintalah-maaf.html)
-https://rumaysho.com/10836-barangkali-kita-termasuk-munafik.html
 https://almanhaj.or.id/59408-mahsyar-sebuah-penantian-yang-panjang.html
 https://almanhaj.or.id/295-hari-perhitungan-hisab.html
 https://muslimah.or.id/11216-jangan-remehkan-sedekah.html

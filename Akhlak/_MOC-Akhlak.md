@@ -15,3 +15,4 @@ Indeks catatan akhlak dan penyucian jiwa. Lihat [[_MOC-Kajian]] untuk indeks kaj
 - [[Seni Membalas Kebaikan dan Kejahatan]]
 - [[TAKUT NERAKA TAPI TIDUR]]
 - [[Terlalu Kenyang Bikin Malas Ibadah]]
+- [[Barangkali Kita Termasuk Munafik]]

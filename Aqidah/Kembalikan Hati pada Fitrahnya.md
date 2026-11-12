@@ -60,12 +60,7 @@ Syariat Allah membimbing hati agar selamat dari tipu daya setan. Pada asalnya ha
 
 Kebaikan adalah sesuatu yang membuat jiwa tenang dan hati tenteram.
 
-> [!quote] HR. Ahmad, 4/194 #draft
-> الْبِرُّ مَا سَكَنَتْ إِلَيْهِ النَّفْسُ وَاطْمَأَنَّ إِلَيْهِ الْقَلْبُ
->
-> Kebaikan itu adalah sesuatu yang menjadikan jiwa manusia tenang dan hatinya tenteram.
-
-**Derajat:** Dinilai sahih oleh Ibnu Rajab dalam *Jami' al-'Ulum wal-Hikam* dan Al-Albani dalam *Shahih al-Jami'*, no. 2881.
+![[HR. Ahmad no. 17777#^birrthaalabah]]
 
 Ibnu Rajab menjelaskan bahwa Allah menciptakan manusia dengan fitrah yang mengenal, menerima, dan merasa tenang kepada kebenaran. Manusia mencintai kebenaran dan membenci kebalikannya. Karena itu, yang diperintahkan Allah disebut *al-ma'ruf*, sesuatu yang dikenal dan dicintai hati, sedangkan yang dilarang-Nya disebut *al-munkar*, sesuatu yang tidak dikenal dan dibenci hati.
 
@@ -97,32 +92,23 @@ Ibnu Taimiyah berkata, “Orang yang terpenjara adalah orang yang hatinya terhal
 
 Semua kebaikan berada di tangan Allah. Memohon kemudahan dan taufik kepada-Nya merupakan sebab terpenting untuk meraih kebaikan. Dalam hadis qudsi, Allah berfirman bahwa seluruh hamba-Nya tersesat kecuali yang diberi petunjuk oleh-Nya, lalu memerintahkan mereka memohon petunjuk kepada-Nya.
 
-> [!quote] HR. Muslim, no. 2577 #draft
-> يَاعِبَادِي ، كُلُّكُمْ ضَالٌّ إِلاَّ مَنْ هَدَيْتُهُ فَاسْتَهْدُوْنِي أَهْدِكُمْ
->
-> Wahai para hamba-Ku, kalian semua tersesat kecuali orang yang Aku beri petunjuk, maka mintalah petunjuk (taufik) kepada-Ku niscaya Aku akan berikan petunjuk kepada kalian.
-
-**Derajat:** Shahih; diriwayatkan dalam *Shahih Muslim*.
+![[HR. Muslim no. 2577#^muslim2577]]
 
 Rahmat Allah dekat dengan orang yang berbuat baik. Di antara nama-Nya yang menunjukkan keluasan kebaikan dan karunia ialah *Al-Muhsin*, *Al-Barr*, *Al-Wahhab*, *Al-Mannan*, dan *Al-Fattah*. Allah juga memudahkan Al-Qur'an untuk dipelajari dan dijadikan pelajaran. Menurut as-Sa'di, Allah memudahkan lafaz Al-Qur'an untuk dihafal dan disampaikan, serta maknanya untuk dipahami. Orang yang bersungguh-sungguh mempelajarinya akan dimudahkan mencapai tujuan itu. Seorang ulama salaf berkata, “Adakah orang yang mau menuntut ilmu sehingga Allah menolongnya?”
 
-> [!quote] Al-A'raf 56 #draft
-> إِنَّ رَحْمَتَ اللَّهِ قَرِيبٌ مِنَ الْمُحْسِنِينَ
->
-> Sesungguhnya rahmat Allah amat dekat dengan orang-orang yang berbuat kebaikan.
+![[Al-A'raf 54-56#^alaraf56]]
 
-> [!quote] Al-Qamar 17 #draft
-> وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِنْ مُدَّكِرٍ
->
-> Dan sesungguhnya telah Kami mudahkan al-Qur’an untuk pelajaran (petunjuk kebaikan), maka adakah orang yang mau mengambil pelajaran (darinya)?
+![[Al-Qamar 1-55#^alqamar17]]
 
-Taufik untuk menempuh jalan yang diridai Allah dan mengembalikan hati kepada fitrah kebaikannya termasuk nikmat terbesar. Mohonlah kepada Allah agar Dia memudahkan taufik itu dan menerima doa.
+Taufik untuk menempuh jalan yang diridai Allah dan mengembalikan hati kepada fitrah kebaikannya termasuk nikmat terbesar. Syukuri nikmat taufik dan kemudahan dalam melakukan kebaikan serta menjauhi keburukan. Mohonlah kepada Allah dengan nama-nama-Nya yang indah dan sifat-sifat-Nya yang sempurna agar Dia memudahkan kita menempuh jalan yang diridai-Nya dan menerima doa kita. Dia Maha Mendengar lagi Maha Mengabulkan doa.
 
 ## Sumber
 
-Disusun dari [Kembalikan Hatimu Pada Fitrahnya! - Almanhaj](https://almanhaj.or.id/6970-kembalikan-hatimu-pada-fitrahnya.html), tulisan Ustadz Abdullah bin Taslim al-Buthoni.
+Disusun dari [Kembalikan Hatimu Pada Fitrahnya! - Almanhaj](https://almanhaj.or.id/6970-kembalikan-hatimu-pada-fitrahnya.html), tulisan Ustadz Abdullah bin Taslim al-Buthoni, disalin dari Majalah *As-Sunnah*, Edisi 01/Tahun XX (1437 H/2016 M).
 
 #aqidah #hati #fitrah #iman #tazkiyatun-nafs
+
+
 
 
 

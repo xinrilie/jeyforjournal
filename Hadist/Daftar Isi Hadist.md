@@ -47,7 +47,9 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[Nikmat untuk Orang Shalih]]
 - [[HR. Abu Dawud, no. 1289]]
 
+- [[HR. Muslim no. 2577]]
 ## Shahih
+- [[HR. Ahmad no. 17777]]
 - [[HR. Bukhari no. 2678 & Muslim no. 11]]
 - [[HR. Muslim no. 1400c]]
 - [[Atsar Ibnu Zubair dalam HR. Muslim no. 1333]]

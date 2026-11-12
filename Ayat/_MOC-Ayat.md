@@ -17,6 +17,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[An-Nisa 140-147]] | Larangan duduk di majelis yang memperolok ayat Allah, ciri dan ancaman bagi orang munafik, serta jalan taubat
 - [[Al-An'am 50-73]] | Wahyu, peringatan dan rahmat Allah, ilmu-Nya yang meliputi segala sesuatu, serta ajakan bertauhid dan bertakwa
 - [[Al-An'am 111-129]] | Mukjizat tak membuat beriman kecuali Allah menghendaki, setan manusia & jin musuh nabi, Al-Qur'an sebagai hakim, sembelihan nama Allah, cahaya iman vs gelap, hidayah melapangkan dada
+- [[Al-A'raf 54-56]] | Kekuasaan dan pengaturan Allah, adab berdoa, larangan berbuat kerusakan, dan harapan atas rahmat-Nya
 - [[Al-A'raf 103-171]] | Kisah Musa vs Fir'aun (sihir, tulah, laut terbelah), permintaan berhala, Taurat di Tur, patung anak sapi, nabi akhir zaman dalam Taurat-Injil, pelanggaran hari Sabtu
 - [[Al-A'raf 172-202]] | Perjanjian primordial, kisah orang yang berpaling dari ayat Allah, kelemahan berhala, dan adab dakwah
 - [[Al-Anfal 2-4]] | Sifat mukmin sejati: hati gemetar saat disebut nama Allah, iman bertambah dengan ayat, tawakal, shalat & infak, serta balasannya
@@ -83,6 +84,8 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[An-Naba 1-40]] | Surah lengkap: tanda kekuasaan Allah, hari Keputusan, balasan neraka dan kenikmatan bagi orang bertakwa
 - [[At-Taghabun 1-18]] | Surah lengkap: iman dan kufur, hari pengumpulan, petunjuk hati saat musibah, keluarga sebagai ujian, dan infak
 - [[Al-Mulk 1-30]] | Surah lengkap: kekuasaan Allah, ujian hidup, ancaman neraka, pengetahuan-Nya atas isi hati, rezeki, dan kebangkitan
+- [[Al-Qalam 1-52]] | Surah lengkap: kedudukan akhlak Nabi, sifat pendusta, kisah pemilik kebun, balasan orang bertakwa, hari Kiamat, dan kesabaran Rasul
+- [[Al-Qamar 1-55]] | Surah lengkap: tanda Kiamat, kisah kaum terdahulu, ketetapan Allah, dan balasan bagi orang bertakwa
 - [[Al-Ma'arij 1-18]] | Kepastian azab hari Kiamat, gambaran dahsyatnya neraka
 - [[Al-Bayyinah 1-8]] | Bukti nyata, perintah beribadah dengan ikhlas, dan balasan bagi orang kafir serta orang beriman
 - [[Al-Ma'un 1-7]] | Ciri pendusta agama: menghardik yatim, mengabaikan orang miskin, lalai salat, riya, dan enggan menolong
