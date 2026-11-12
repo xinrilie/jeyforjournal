@@ -1,6 +1,12 @@
+> [!Hadits] HR. Muslim no. 58
+> أَرْبَعٌ مَنْ كُنَّ فِيهِ كَانَ مُنَافِقًا خَالِصًا، وَمَنْ كَانَتْ فِيهِ خَصْلَةٌ مِنْهُنَّ كَانَتْ فِيهِ خَصْلَةٌ مِنَ النِّفَاقِ حَتَّى يَدَعَهَا: إِذَا حَدَّثَ كَذَبَ، وَإِذَا عَاهَدَ غَدَرَ، وَإِذَا وَعَدَ أَخْلَفَ، وَإِذَا خَاصَمَ فَجَرَ.
+>
+> Dari Abdullah bin ‘Amr, Rasulullah ﷺ bersabda, “Ada empat sifat; siapa yang memiliki semuanya adalah munafik tulen. Siapa yang memiliki salah satunya, maka ada satu sifat kemunafikan pada dirinya sampai ia meninggalkannya: apabila berbicara, ia berdusta; apabila membuat perjanjian, ia mengkhianatinya; apabila berjanji, ia mengingkarinya; dan apabila berselisih, ia melampaui batas serta menyimpang dari kebenaran.” ^muslim58
 
-> [!NOTE]
-> حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، ح وَحَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا الأَعْمَشُ، ح وَحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنِ الأَعْمَشِ، عَنْ عَبْدِ اللَّهِ بْنِ مُرَّةَ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ قَالَ رَسُولُ اللَّهِ ﷺ " أَرْبَعٌ مَنْ كُنَّ فِيهِ كَانَ مُنَافِقًا خَالِصًا وَمَنْ كَانَتْ فِيهِ خَلَّةٌ مِنْهُنَّ كَانَتْ فِيهِ خَلَّةٌ مِنْ نِفَاقٍ حَتَّى يَدَعَهَا إِذَا حَدَّثَ كَذَبَ وَإِذَا عَاهَدَ غَدَرَ وَإِذَا وَعَدَ أَخْلَفَ وَإِذَا خَاصَمَ فَجَرَ " . غَيْرَ أَنَّ فِي حَدِيثِ سُفْيَانَ " وَإِنْ كَانَتْ فِيهِ خَصْلَةٌ مِنْهُنَّ كَانَتْ فِيهِ خَصْلَةٌ مِنَ النِّفَاقِ " .
-> 
-> Dari Abdullah bin 'Amr, bahwa Rasulullah ﷺ bersabda: "Ada empat karakteristik, siapa yang memiliki semuanya adalah munafik yang murni, dan siapa yang memiliki salah satu dari karakteristik tersebut, maka ia memiliki salah satu karakteristik dari kemunafikan, sampai ia meninggalkannya: Ketika ia berbicara ia berdusta, ketika ia membuat perjanjian ia mengkhianatinya, ketika ia berjanji ia mengingkarinya, dan ketika ia berselisih ia menggunakan kata-kata yang kotor." Dalam riwayat Sufyan (salah satu perawi) disebutkan: "Dan jika ia memiliki salah satu dari karakteristik tersebut, maka ia memiliki salah satu karakteristik dari kemunafikan." ^muslim58
+Dalam salah satu jalur Sufyan terdapat redaksi: “Jika ia memiliki satu sifat di antaranya, maka terdapat satu sifat kemunafikan pada dirinya.”
 
+**Derajat:** Sahih, diriwayatkan dalam *Sahih Muslim*.
+
+Sumber: [Sahih Muslim no. 58](https://sunnah.com/muslim:58).
+
+#nifak #akhlak #amanah #jujur #menepati-janji

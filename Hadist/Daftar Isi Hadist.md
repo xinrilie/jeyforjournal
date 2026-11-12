@@ -43,12 +43,17 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Abu Dawud no. 1330]]
 - [[Hadis Kami Tidak Makan sampai Lapar]]
 
+## Perbedaan Derajat
+- [[HR. Abu Dawud no. 3535]]
+
 ## Qudsi
 - [[Nikmat untuk Orang Shalih]]
 - [[HR. Abu Dawud, no. 1289]]
 
 - [[HR. Muslim no. 2577]]
 ## Shahih
+- [[HR. Bukhari no. 2457 & Muslim no. 2668]]
+- [[HR. Bukhari no. 2692 & Muslim no. 2605a]]
 - [[HR. Ahmad no. 17777]]
 - [[HR. Bukhari no. 2678 & Muslim no. 11]]
 - [[HR. Muslim no. 1400c]]
@@ -106,6 +111,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Bukhari no. 52 & HR. Muslim 1599]]
 - [[HR. Bukhari no. 6018 & HR. Muslim no. 47]]
 - [[HR. Bukhari no. 6062]]
+- [[HR. Bukhari no. 6094 & Muslim no. 2607a]]
 - [[HR. Bukhari no. 6407 & HR. Muslim no. 779]]
 - [[HR. Bukhari no. 6921 & HR. Muslim 120]]
 - [[HR. Bukhari no. 7370]]
@@ -141,6 +147,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Muslim no. 2999]]
 - [[HR. Muslim no. 3002]]
 - [[HR. Muslim no. 58]]
+- [[HR. Muslim no. 59]]
 - [[HR. Muslim, no. 1041]]
 - [[HR. Muslim, no. 1044, Sunan An-Nasa'i, no. 2532 - 2533]]
 - [[HR. Muslim, no. 2300]]
@@ -167,6 +174,5 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 ## Catatan lain
 
 - [[HR. Ahmad, Fadhailush Shahabah no. 1248]]
-
 
 
