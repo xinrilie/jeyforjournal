@@ -18,6 +18,8 @@ Istikharah dilakukan ketika hendak mengambil keputusan dalam perkara yang dibole
 
 Istikharah tidak digunakan untuk memutuskan apakah kewajiban akan dikerjakan atau kemaksiatan akan dilakukan. Kewajiban tetap ditunaikan dan yang haram tetap ditinggalkan. Istikharah dapat digunakan ketika memilih di antara beberapa kebaikan, seperti menentukan mana yang lebih didahulukan, atau memilih waktu untuk kewajiban yang masih memiliki kelonggaran.
 
+Salat istikharah sendiri adalah sunah, bukan kewajiban. Dalam hadis Talhah bin ‘Ubaidullah, Nabi ﷺ menyebut lima salat wajib sehari semalam, lalu menerangkan bahwa salat di luar itu merupakan amalan sukarela. ![[HR. Bukhari no. 2678 & Muslim no. 11#^bukhari2678]] ![[HR. Bukhari no. 2678 & Muslim no. 11#^muslim11a]]
+
 Sebelum istikharah, pikirkan pilihan yang tersedia dan mintalah pertimbangan orang yang berilmu, berpengalaman, dan dapat dipercaya. Musyawarah merupakan sifat orang beriman (QS. Asy-Syura 42:38), lalu setelah bertekad seseorang bertawakal kepada Allah (QS. Ali ‘Imran 3:159). Istikharah bukan ramalan atau cara membuka perkara gaib, melainkan doa agar Allah menetapkan yang terbaik.
 
 ![[Asy-Syura 1-53#^syura38]]
@@ -68,7 +70,7 @@ Hadis istikharah tidak menyebut tata cara mengangkat tangan. Muslim.or.id dan ka
 
 - QS. Fathir 35:2 mengingatkan bahwa rahmat yang Allah buka tidak dapat ditahan siapa pun, dan yang Allah tahan tidak dapat dibuka siapa pun. Ayat ini menjadi pengingat untuk bertawakal kepada Allah. [Teks ayat di sumber Radio Rodja](https://www.radiorodja.com/47897-tata-cara-shalat-istikharah-dan-doa-istikharah-beserta-penjelasan/)
 - QS. Ar-Ra‘d 13:10 menerangkan bahwa Allah mengetahui ucapan rahasia maupun terang-terangan. Ayat ini menguatkan makna bahwa ilmu Allah meliputi perkara gaib dan yang tampak. ![[Ar-Rad 1-43#^arrad10]]
-- QS. An-Nur 24:32 dan hadis Nabi, “Wahai para pemuda, siapa yang mampu menikah hendaklah menikah,” menjadi dalil perintah menikah secara umum. Istikharah bukan untuk menentukan apakah perintah itu ditaati; ia dapat digunakan untuk memilih pasangan atau waktu pernikahan. ![[HR. Bukhari no. 5065#^bukhari5065]]
+- QS. An-Nur 24:32 dan hadis Nabi, “Wahai para pemuda, siapa yang mampu menikah hendaklah menikah,” menjadi dalil perintah menikah secara umum. Istikharah bukan untuk menentukan apakah perintah itu ditaati; ia dapat digunakan untuk memilih pasangan atau waktu pernikahan. ![[HR. Bukhari no. 5065#^bukhari5065]] ![[HR. Muslim no. 1400c#^muslim1400c]]
 - Bila dua amalan sunah bertabrakan dan tidak mungkin dikerjakan sekaligus, istikharah dapat membantu menentukan mana yang didahulukan. Contoh yang diberikan Rumaysho ialah memilih antara umrah sunah dan mengajar ilmu pada waktu yang sama. Rumaysho juga menyebut pendapat yang membolehkan istikharah untuk memilih waktu pelaksanaan kewajiban yang masih longgar.
 - Syaikh Abdurrazzaq mengaitkan permohonan kebaikan bagi agama, kehidupan, dan akhirat dengan doa Nabi yang meminta perbaikan agama, dunia, dan akhirat. Doa ini merupakan penjelas makna, bukan bagian dari lafaz doa istikharah. ![[HR. Muslim no. 2720#^muslim2720]]
 

@@ -48,6 +48,8 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Abu Dawud, no. 1289]]
 
 ## Shahih
+- [[HR. Bukhari no. 2678 & Muslim no. 11]]
+- [[HR. Muslim no. 1400c]]
 - [[Atsar Ibnu Zubair dalam HR. Muslim no. 1333]]
 - [[HR. Bukhari no. 5065]]
 - [[HR. Muslim no. 2720]]
