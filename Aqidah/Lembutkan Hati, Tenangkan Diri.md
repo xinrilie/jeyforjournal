@@ -95,8 +95,7 @@ Al-Qur’an dibaca dengan memahami dan merenungi petunjuk Allah, bukan sekadar m
 > [!quote] Fragmen hadis #draft
 > “Al-Qur’anu hujjatun laka aw ‘alaik.”
 
-> [!quote] Firman Allah #draft
-> “Man ‘amila shalihan min dzakarin aw untsa wa huwa mu’min falanuhyiyannahu hayatan thayyibah.”
+![[An-Nahl 90-100#^nahl92]]
 
 
 ### Berpuasa sunah secara rutin
@@ -179,8 +178,8 @@ Tobat harus disertai harapan kepada Allah. Kisah seorang pembunuh seratus jiwa y
 
 Seseorang pernah memiliki utang yang mengandung dosa. Ia sering salat tahajud dan menangis karena takut sampai utangnya lunas, tetapi kemudian tetap merasa tidak tenang meskipun rumah, kendaraan, usaha, dan keluarganya tercukupi. Lunasinya utang dan terpenuhinya kebutuhan dunia tidak menghilangkan keperluan untuk memikirkan akhirat. Salah satu hal besar yang belum diketahui ialah keselamatan ketika melewati sirat di atas neraka. Semua manusia akan melewatinya, kemudian Allah menyelamatkan orang-orang bertakwa.
 
-> [!quote] Fragmen ayat #draft
-> “Wa in minkum illa wariduha ... tsumman nunajjil-ladzina ittaqaw.”
+![[Maryam 66-87#^maryam71]]
+![[Maryam 66-87#^maryam72]]
 
 Thawus memiliki jalan masuk dari arah pasar. Setiap kali melewatinya dan melihat kepala kambing yang dipanggang, ia teringat kemungkinan dirinya diazab seperti itu. Sumber kisah dan ketepatan rinciannya perlu dipastikan.
 
