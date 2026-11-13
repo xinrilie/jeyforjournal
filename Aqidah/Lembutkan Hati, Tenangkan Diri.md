@@ -89,8 +89,7 @@ Buat kebiasaan membaca Al-Qur’an setiap hari, misalnya satu halaman beserta ar
 
 Al-Qur’an dibaca dengan memahami dan merenungi petunjuk Allah, bukan sekadar mengejar jumlah bacaan. Di akhirat, Al-Qur’an menjadi pembela bagi orang yang mengamalkannya atau menjadi hujah yang memberatkannya jika ia berpaling darinya.
 
-> [!quote] Fragmen hadis #draft
-> “Al-Qur’anu hujjatun laka aw ‘alaik.”
+![[HR. Muslim no. 223#^muslim223]]
 
 ![[An-Nahl 90-100#^nahl92]]
 
