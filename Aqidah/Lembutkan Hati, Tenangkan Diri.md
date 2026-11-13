@@ -30,15 +30,14 @@ Nabi Ibrahim mengajarkan pengenalan kepada Allah melalui pengakuan bahwa ketika 
 
 Ayat Kursi dianjurkan dibaca setelah salat wajib, pada pagi dan petang, serta sebelum tidur. Ada riwayat tentang keutamaan membacanya setelah salat wajib dan riwayat perlindungan pada zikir pagi-petang. Membaca maknanya membantu menghadirkan pengenalan kepada Allah, bukan sekadar mengejar keutamaan bacaan. Ayat itu diuraikan menjadi sepuluh kalimat yang memperkenalkan Allah. Di antara nama Allah yang ditekankan ialah **Al-Hayy** dan **Al-Qayyum**: Allah Mahahidup dan terus mengurus seluruh makhluk, tidak mengantuk dan tidak tidur. Berbeda dari kamera pengawas atau penjaga yang bisa rusak, lengah, tertidur, atau mati, pengawasan Allah tidak pernah terhenti. Ketika tertimpa kesulitan, seorang hamba dapat memohon pertolongan dengan doa *Ya Hayyu ya Qayyum, bi rahmatika astaghith*.
 
-> [!quote] HR. An-Nasa’i #draft
-> “Siapa yang membaca Ayat Kursi setelah setiap salat wajib, tidak ada yang menghalanginya masuk surga selain kematian.” (Abu Umamah)
->
-**Takhrij:** An-Nasa’i no. 9848; Ibnu Hibban dan al-Albani menilai riwayat ini sahih.
+![[HR. An-Nasa'i no. 9848#^nasai9848]]
 
-> [!quote] HR. Tirmidzi no. 2879 #draft
-> “Siapa yang membaca Ḥā Mīm al-Mu’min sampai ‘Ilaihil-maṣīr’ dan Ayat Kursi pada pagi hari, keduanya menjaganya sampai petang; siapa membacanya pada petang hari, keduanya menjaganya sampai pagi.” (Abu Hurairah)
->
-**Takhrij:** Redaksi ini mencakup awal Surah Ghafir bersama Ayat Kursi. At-Tirmidzi menyebut riwayatnya gharīb; Darussalam menilainya daif. Riwayat Ubay bin Ka‘b tentang perlindungan pagi-petang dinilai sahih oleh al-Albani.
+![[HR. Tirmidzi no. 2879#^tirmidzi2879]]
+
+Riwayat Ubay bin Ka‘b memuat kisah jin yang menyebut Ayat Kursi sebagai perlindungan. Tambahan lafaz tentang perlindungan khusus pagi-petang diperselisihkan derajatnya.
+
+![[HR. An-Nasa’i no. 10730 & 10731#^ubaykursi10730]]
+![[HR. An-Nasa’i no. 10730 & 10731#^ubaykursipagipetang]]
 
 ![[Dzikir dan Doa dengan Ya Hayyu Ya Qayyum#^7c4502]]
 
@@ -77,9 +76,9 @@ Berjumpa dengan saudara seiman juga dapat menjadi kesempatan beramal. Mengucapka
 
 Orang yang tersesat khawatir tidak sampai ke tujuan dan tidak tahu cara kembali. Mengenal tujuan saja belum cukup; seorang hamba juga perlu mengetahui jalan yang Allah ridhai. Setelah diutusnya Muhammad ﷺ, jalan itu ditempuh dengan beriman kepada beliau dan mengikuti petunjuk yang beliau bawa. Syahadat menggabungkan pengakuan bahwa hanya Allah yang berhak disembah dan pengakuan bahwa Muhammad adalah utusan-Nya.
 
-> [!quote] Fragmen ayat #draft
-> “Wa innaka latahdi ila shirathin mustaqim.”
-> “Wa la tamutunna illa wa antum muslimun.”
+![[Asy-Syura 1-53#^syura52]]
+
+![[Ali-Imran 100-109#^aliimran102]]
 
 > [!quote] Fragmen hadis #draft
 > Ancaman bagi orang Yahudi atau Nasrani yang mendengar risalah Nabi ﷺ tetapi tidak beriman.

@@ -40,10 +40,12 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Tirmidzi no. 1078 & Ibnu Majah no. 2413]]
 
 ## Dhaif
+- [[HR. Tirmidzi no. 2879]]
 - [[HR. Abu Dawud no. 1330]]
 - [[Hadis Kami Tidak Makan sampai Lapar]]
 
 ## Perbedaan Derajat
+- [[HR. An-Nasa’i no. 10730 & 10731]]
 - [[HR. Abu Dawud no. 3535]]
 
 ## Qudsi
@@ -52,6 +54,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 
 - [[HR. Muslim no. 2577]]
 ## Shahih
+- [[HR. An-Nasa'i no. 9848]]
 - [[HR. Muslim no. 2750a]]
 - [[HR. Muslim no. 654]]
 - [[HR. Bukhari no. 3187 & Muslim no. 1735]]
