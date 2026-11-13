@@ -28,18 +28,22 @@ Nabi Ibrahim mengajarkan pengenalan kepada Allah melalui pengakuan bahwa ketika 
 ![[Asy-Syu'ara 69-104#^syuara80]]
 
 
-Ayat Kursi dianjurkan dibaca setelah salat wajib, pada pagi dan petang, serta sebelum tidur. Bacaan pagi-petang menjadi perlindungan dari gangguan setan, sedangkan membaca Ayat Kursi setelah salat wajib memiliki keutamaan besar. Membaca maknanya membantu menghadirkan pengenalan kepada Allah, bukan sekadar mengejar keutamaan bacaan. Ayat itu diuraikan menjadi sepuluh kalimat yang memperkenalkan Allah. Di antara nama Allah yang ditekankan ialah **Al-Hayy** dan **Al-Qayyum**: Allah Mahahidup dan terus mengurus seluruh makhluk, tidak mengantuk dan tidak tidur. Berbeda dari kamera pengawas atau penjaga yang bisa rusak, lengah, tertidur, atau mati, pengawasan Allah tidak pernah terhenti. Ketika tertimpa kesulitan, seorang hamba dapat memohon pertolongan dengan doa *Ya Hayyu ya Qayyum, bi rahmatika astaghith*.
+Ayat Kursi dianjurkan dibaca setelah salat wajib, pada pagi dan petang, serta sebelum tidur. Ada riwayat tentang keutamaan membacanya setelah salat wajib dan riwayat perlindungan pada zikir pagi-petang. Membaca maknanya membantu menghadirkan pengenalan kepada Allah, bukan sekadar mengejar keutamaan bacaan. Ayat itu diuraikan menjadi sepuluh kalimat yang memperkenalkan Allah. Di antara nama Allah yang ditekankan ialah **Al-Hayy** dan **Al-Qayyum**: Allah Mahahidup dan terus mengurus seluruh makhluk, tidak mengantuk dan tidak tidur. Berbeda dari kamera pengawas atau penjaga yang bisa rusak, lengah, tertidur, atau mati, pengawasan Allah tidak pernah terhenti. Ketika tertimpa kesulitan, seorang hamba dapat memohon pertolongan dengan doa *Ya Hayyu ya Qayyum, bi rahmatika astaghith*.
 
-> [!quote] Fragmen hadis dan doa #draft
-> “Ya Hayyu ya Qayyum, bi rahmatika astaghith.”
+> [!quote] HR. An-Nasa’i #draft
+> “Siapa yang membaca Ayat Kursi setelah setiap salat wajib, tidak ada yang menghalanginya masuk surga selain kematian.” (Abu Umamah)
+>
+**Takhrij:** An-Nasa’i no. 9848; Ibnu Hibban dan al-Albani menilai riwayat ini sahih.
 
-> [!quote] Keutamaan Ayat Kursi #draft
-> Keutamaan membaca Ayat Kursi setelah salat wajib dan perlindungan ketika membacanya pagi-petang.
+> [!quote] HR. Tirmidzi no. 2879 #draft
+> “Siapa yang membaca Ḥā Mīm al-Mu’min sampai ‘Ilaihil-maṣīr’ dan Ayat Kursi pada pagi hari, keduanya menjaganya sampai petang; siapa membacanya pada petang hari, keduanya menjaganya sampai pagi.” (Abu Hurairah)
+>
+**Takhrij:** Redaksi ini mencakup awal Surah Ghafir bersama Ayat Kursi. At-Tirmidzi menyebut riwayatnya gharīb; Darussalam menilainya daif. Riwayat Ubay bin Ka‘b tentang perlindungan pagi-petang dinilai sahih oleh al-Albani.
+
+![[Dzikir dan Doa dengan Ya Hayyu Ya Qayyum#^7c4502]]
 
 
 As-Sa‘di menjelaskan bahwa nama-nama Allah lainnya bermuara pada makna Al-Hayy dan Al-Qayyum. Allah memberi hidup dan mengurus kehidupan seluruh makhluk, sementara Dia sendiri tidak mati.
-
-![[Dzikir dan Doa dengan Ya Hayyu Ya Qayyum#^7c4502]]
 
 Kisah Nabi Ibrahim yang menghancurkan berhala kaumnya menggambarkan kelemahan sesembahan selain Allah: sesuatu yang tidak mampu menciptakan, memberi manfaat, atau bahkan menjawab ketika ditanya. Allah melarang manusia menjadikan tandingan bagi-Nya, padahal mereka mengetahui bahwa sesembahan itu tidak menciptakan apa pun.
 
