@@ -60,8 +60,7 @@ Allah menciptakan jin dan manusia untuk beribadah kepada-Nya. Bekerja, berdagang
 
 Ketika tujuan akhirat menjadi tujuan utama, urusan dunia tetap dikerjakan dengan baik tanpa menjadikannya sumber seluruh harapan dan kecemasan. Dunia bukan tempat tinggal yang kekal. Ambisi dunia yang menguasai hati membuat seseorang takut kehilangan dan terus merasa miskin, sedangkan rezeki telah ditetapkan Allah. Kegelisahan semata tidak menambah rezeki dan tidak menyelesaikan masalah.
 
-> [!quote] Fragmen hadis #draft
-> “Man kanatid-dunya hammuhu.”
+![[HR. Ibnu Majah no. 4105#^ibnumajah4105]]
 
 
 Kuburan mengingatkan bahwa kemewahan tempat pemakaman tidak mengubah kenyataan bahwa manusia akan kembali menjadi jasad. Masa depan yang kekal berada di akhirat, bukan pada kepemilikan dunia.
