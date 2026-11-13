@@ -65,10 +65,9 @@ Ketika tujuan akhirat menjadi tujuan utama, urusan dunia tetap dikerjakan dengan
 
 Kuburan mengingatkan bahwa kemewahan tempat pemakaman tidak mengubah kenyataan bahwa manusia akan kembali menjadi jasad. Masa depan yang kekal berada di akhirat, bukan pada kepemilikan dunia.
 
-Berjumpa dengan saudara seiman juga dapat menjadi kesempatan beramal. Mengucapkan salam, berkenalan, dan berjabat tangan dilakukan dengan mengingat kasih sayang kepada sesama serta berharap ampunan Allah. Ada riwayat tentang gugurnya dosa ketika dua Muslim bertemu dan berjabat tangan. Redaksi dan sumbernya perlu dipastikan sebelum dinukil sebagai hadis.
+Berjumpa dengan saudara seiman juga dapat menjadi kesempatan beramal. Mengucapkan salam, berkenalan, dan berjabat tangan dilakukan dengan mengingat kasih sayang kepada sesama serta berharap ampunan Allah. Dua Muslim yang bertemu lalu berjabat tangan mendapat ampunan sebelum berpisah.
 
-> [!quote] Keutamaan berjabat tangan #draft
-> Keutamaan berjabat tangan: dosa berguguran ketika dua Muslim bertemu.
+![[HR. Abu Dawud no. 5212#^abudawud5212]]
 
 
 ### Tidak mengetahui jalan untuk mendekat kepada Allah
