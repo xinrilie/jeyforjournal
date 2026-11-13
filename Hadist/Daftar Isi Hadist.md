@@ -54,6 +54,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 
 - [[HR. Muslim no. 2577]]
 ## Shahih
+- [[HR. Muslim no. 153]]
 - [[HR. Abu Dawud no. 5212]]
 - [[HR. Ibnu Majah no. 4105]]
 - [[HR. An-Nasa'i no. 9848]]

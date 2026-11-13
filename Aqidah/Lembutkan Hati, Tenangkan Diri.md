@@ -78,8 +78,7 @@ Orang yang tersesat khawatir tidak sampai ke tujuan dan tidak tahu cara kembali.
 
 ![[Ali-Imran 100-109#^aliimran102]]
 
-> [!quote] Fragmen hadis #draft
-> Ancaman bagi orang Yahudi atau Nasrani yang mendengar risalah Nabi ﷺ tetapi tidak beriman.
+![[HR. Muslim no. 153#^muslim153]]
 
 
 ## Amalan yang melembutkan hati dan menenangkan jiwa
