@@ -14,6 +14,7 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 - [[Sifat Istiwa’ Allah di Atas ‘Arsy]]
 - [[Hari Perhitungan (Hisab)]]
 - [[Kaidah Mengenal Hati]]
+- [[Lembutkan Hati, Tenangkan Diri]]
 - [[Ciri-ciri Hati yang Hidup]]
 - [[Kembalikan Hati pada Fitrahnya]]
 - [[Hati yang Sakit dan Cara Mengobatinya]]
