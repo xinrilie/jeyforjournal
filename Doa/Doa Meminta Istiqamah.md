@@ -1,4 +1,4 @@
-Nabi ﷺ sering memohon agar hatinya diteguhkan di atas agama. Riwayat-riwayat berikut saling menguatkan dalam tema keteguhan hati, tetapi berasal dari sahabat dan konteks yang berbeda.
+Nabi ﷺ sering memohon agar hatinya diteguhkan di atas agama. Riwayat-riwayat berikut saling menguatkan dalam tema keteguhan hati, tetapi berasal dari sahabat dan konteks yang berbeda. ^fc6058
 
 ## Riwayat Ummu Salamah
 

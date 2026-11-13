@@ -121,7 +121,7 @@ Rasulullah ﷺ mengabarkan bahwa hati manusia berada dalam kekuasaan Allah dan b
 
 Riwayat lain dari Anas bin Malik radhiyallahu 'anhu menyebut doa yang sering dibaca Rasulullah ﷺ:
 
-![[Doa Meminta Istiqamah#^a5623e]]
+![[Doa Meminta Istiqamah#^fc6058]]
 
 Ketika Anas bertanya kenapa Nabi ﷺ mengulang-ulang doa ini padahal para sahabat sudah beriman, beliau menjawab bahwa hati **tetap bisa dibolak-balikkan** oleh Allah. Tidak ada seorang pun yang bisa menjamin husnul khatimah bagi dirinya.
 
