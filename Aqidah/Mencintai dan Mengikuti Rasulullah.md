@@ -7,10 +7,8 @@
 
 Tidak semua orang merasa senang kepada ilmu, nasihat, dan amal kebaikan, walaupun mengakui bahwa ilmu itu mulia dan menjadi jalan keselamatan. Jika hati merasa senang kepada iman dan kebaikan, itu termasuk karunia Allah. Allah menjadikan iman dicintai dan indah di dalam hati, serta menjadikan kekufuran, kefasikan, dan kemaksiatan dibenci.
 
-> [!quote] QS. Al-Hujurat 49:7–8 #draft
-> Transliterasi yang terekam: “amum rasulallah la yutiukum fi katir minal amri laidum walakinnallah walakinnallaha habbaba ilaikumul imana waaraha ilaikumul kufra wal fusuqa walyan ulaika humur rosyidun fad minallahi Allahuakim.”
->
-> “Ketahuilah bahwa di tengah-tengah kamu ada Rasulullah. Seandainya dia menuruti kemauanmu dalam banyak hal, pasti kamu akan mendapatkan kesusahan. Akan tetapi, Allah menjadikanmu cinta pada keimanan dan menjadikan iman itu indah dalam hatimu serta menjadikanmu benci pada kekufuran, kefasikan, dan kemaksiatan. Mereka itulah orang-orang yang mengikuti jalan kebenaran.”
+![[Al-Hujarat 6-18#^e3dc83]]
+![[Al-Hujarat 6-18#^885ac3]]
 
 Syahadat adalah ikrar dan pemberitahuan bahwa seseorang menjadi hamba Allah serta pengikut Muhammad ﷺ. Seperti akad nikah yang membawa hak dan tanggung jawab, dua kalimat syahadat juga memiliki konsekuensi. Seorang Muslim perlu belajar Al-Qur’an dan sunnah Nabi agar mengetahui kewajiban yang lahir dari ikrar tersebut. Belajar agama bukan pilihan yang dapat diabaikan begitu saja.
 
@@ -35,12 +33,9 @@ Makna *khatam an-nabiyyin* ialah penutup para nabi, tanpa nabi sesudah Muhammad 
 
 Ada pula klaim bahwa gerakan Ahmadiyah merupakan proyek Inggris untuk meredam perlawanan di India, memiliki kitab yang namanya terdengar sebagai *Addakhirah*, dan mempunyai tempat suci di India. Karya Mirza Ghulam Ahmad juga dituduh dicampur dengan Al-Qur’an. Klaim sejarah dan rincian ini perlu sumber tersendiri sebelum dijadikan fakta.
 
-Riwayat dari Tsauban رضي الله عنه memperingatkan munculnya para pendusta yang mengaku nabi. Sumber yang disebut ialah Ahmad, Abu Dawud, dan Ibnu Majah. Lafaz Arabnya rusak dan terjemahannya terpotong. Potongan yang terdengar ialah:
+Riwayat dari Tsauban رضي الله عنه memperingatkan munculnya tiga puluh pendusta yang mengaku nabi. Riwayat ini terdapat dalam Jami' at-Tirmidzi no. 2219, Sunan Abi Dawud no. 4252, dan Musnad Ahmad.
 
-> [!quote] Hadis dari Tsauban tentang para pendusta yang mengaku nabi #draft
-> “Akan muncul pada umatku nanti. Jumlahnya tiga puluh orang. Semuanya mengaku dirinya adalah nabi.”
->
-> Potongan penutup: “Aku adalah penutup para nabi dan tidak ada nabi setelahku.”
+![[HR. Tirmidzi no. 2219#^tirmidzi2219]]
 
 Musailamah al-Kadzdzab menjadi contoh pendusta yang mengaku nabi pada masa awal Islam. Contoh modern yang disebut ialah Mirza Ghulam Ahmad, Mursyadek dari Jawa Barat, dan beberapa orang dari Jombang, Jakarta, serta Malang Selatan. Mursyadek dikaitkan dengan ajaran bernama “Islam sejati” yang membolehkan meninggalkan salat dan puasa serta melakukan zina atas dasar suka sama suka. Ada pula kisah seorang perempuan yang dikatakan mengaku sebagai Maryam, menyatukan agama-agama, dan menyatakan dinikahi Jibril; ia disebut pernah menjanjikan Jibril turun di Monas pada tanggal tertentu, tetapi Jibril tidak datang. Identitas dan rincian contoh-contoh ini tidak seluruhnya terang; tuduhan tentang orang dan ajarannya perlu diverifikasi sebelum dijadikan fakta.
 
@@ -101,6 +96,7 @@ Kewajiban berikutnya adalah menaati apa yang diperintahkan Rasulullah ﷺ. Ali �
 
 Senang kepada iman, ilmu, dan amal saleh adalah karunia Allah. Syahadat kemudian mengikat seorang Muslim pada kewajiban untuk mengenal ajaran yang dibawa Rasulullah ﷺ. Mengaku mencintai beliau harus dibuktikan dengan iman kepada kerasulannya, keyakinan bahwa beliau diutus untuk seluruh manusia, penghormatan dan kecintaan yang mendorong ittiba, serta ketaatan kepada perintah beliau. Ucapan cinta tanpa mengikuti sunnah tidak cukup; demikian pula rasa hormat yang hanya muncul ketika manusia hadir, sementara lupa bahwa Allah selalu mendengar.
 
-**Batas catatan:** Naskah berhenti ketika QS. An-Nisa 4:59 baru mulai dibaca. Lanjutan pembahasan belum tersedia. Potongan ayat dan hadis bertanda `#draft` masih perlu dicocokkan dengan lafaz dan terjemahan yang benar.
+**Batas catatan:** Naskah berhenti ketika QS. An-Nisa 4:59 baru mulai dibaca. Lanjutan pembahasan belum tersedia. Potongan ayat bertanda `#draft` masih perlu dicocokkan dengan lafaz dan terjemahan yang benar.
 
 #aqidah #cintarasul #ittiba #sunnah
+

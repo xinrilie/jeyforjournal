@@ -58,6 +58,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 
 - [[HR. Muslim no. 2577]]
 ## Shahih
+- [[HR. Tirmidzi no. 2219]]
 - [[HR. Bukhari no. 6326 & Muslim no. 2705a]]
 - [[HR. Muslim no. 2820]]
 - [[HR. Al-Bukhari, no. 6309 & HR. Muslim, no. 2747a]]
@@ -193,5 +194,6 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 ## Catatan lain
 
 - [[HR. Ahmad, Fadhailush Shahabah no. 1248]]
+
 
 

@@ -8,10 +8,14 @@
 > 
 > Dan ketahuilah bahwa di tengah-tengah kamu ada Rasulullah. Kalau dia menuruti (kemauan) kamu dalam banyak hal, pasti kamu akan mendapatkan kesusahan. Tetapi Allah menjadikan kamu cinta kepada keimanan, dan menjadikan (iman) itu indah dalam hatimu, serta menjadikan kamu benci kepada kekafiran, kefasikan dan kedurhakaan. Mereka itulah orang-orang yang mengikuti jalan yang lurus,
 
+^e3dc83
+
 > [!Al-Hujarat ayat 8]
 > فَضْلًا مِّنَ اللّٰهِ وَنِعْمَةًۗ وَاللّٰهُ عَلِيْمٌ حَكِيْمٌ ۝٨
 > 
 > sebagai karunia dan nikmat dari Allah. Dan Allah Maha Mengetahui, Mahabijaksana.
+
+^885ac3
 
 > [!Al-Hujarat ayat 9]
 > وَاِنْ طَاۤىِٕفَتٰنِ مِنَ الْمُؤْمِنِيْنَ اقْتَتَلُوْا فَاَصْلِحُوْا بَيْنَهُمَاۚ فَاِنْۢ بَغَتْ اِحْدٰىهُمَا عَلَى الْاُخْرٰى فَقَاتِلُوا الَّتِيْ تَبْغِيْ حَتّٰى تَفِيْۤءَ اِلٰٓى اَمْرِ اللّٰهِۖ فَاِنْ فَاۤءَتْ فَاَصْلِحُوْا بَيْنَهُمَا بِالْعَدْلِ وَاَقْسِطُوْاۗ اِنَّ اللّٰهَ يُحِبُّ الْمُقْسِطِيْنَ ۝٩
