@@ -58,10 +58,9 @@ Riwayat doa qunut ini menyebut al-Walid bin al-Walid, Salamah bin Hisyam, ‘Ayy
 
 ## Menguatkan kepedulian di antara kaum mukminin
 
-Perumpamaan kaum mukminin dalam kasih sayang dan kepedulian ialah satu tubuh. Ketika satu anggota tubuh sakit, bagian tubuh yang lain ikut merasakan sakit, demam, dan sulit tidur.
+Perumpamaan kaum mukminin dalam sikap saling mencintai, menyayangi, dan berempati ialah satu tubuh. Ketika satu anggota tubuh sakit, seluruh tubuh ikut merasakan sakit dengan demam dan sulit tidur.
 
-> [!quote] Perumpamaan kaum mukminin seperti satu tubuh #draft
-> Potongan lafaz yang tertangkap: “Mathalul-jasad.” Permisalan kaum mukminin dalam saling mencintai dan menyayangi seperti satu badan. Apabila satu anggota tubuh sakit, seluruh tubuh merasa sakit, demam, dan tidak bisa tidur.
+![[HR. Bukhari no. 6011 & Muslim no. 2586a#^muslim2586a]]
 
 ## Catatan akhir tentang azan Subuh
 
@@ -75,7 +74,7 @@ Menjelang penutup, pembahasan beralih kepada lafaz *aṣ-ṣalātu khayrun minan
 - Syukuri keamanan dan kecukupan, serta doakan kaum Muslimin yang tertimpa ketakutan, peperangan, dan kekurangan.
 - Jadikan doa sebagai wujud kepedulian kepada saudara seiman.
 
-**Catatan verifikasi:** Doa qunut untuk kaum mukminin yang tertindas dan Mudar telah dicocokkan dengan Sahih al-Bukhari no. 1006 dan Sahih Muslim no. 675a. Potongan ayat, hadis perumpamaan kaum mukminin seperti satu tubuh, dan pembahasan azan Subuh masih memerlukan pemeriksaan.
+**Catatan verifikasi:** Doa qunut untuk kaum mukminin yang tertindas dan Mudar telah dicocokkan dengan Sahih al-Bukhari no. 1006 dan Sahih Muslim no. 675a. Hadis perumpamaan kaum mukminin seperti satu tubuh telah dicocokkan dengan Sahih al-Bukhari no. 6011 dan Sahih Muslim no. 2586a. Potongan ayat dan pembahasan azan Subuh masih memerlukan pemeriksaan.
 
 #doa #sakit #kaummuslimin #hasad #qunutnazilah
 
