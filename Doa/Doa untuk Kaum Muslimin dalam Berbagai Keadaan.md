@@ -10,12 +10,9 @@ Nabi ﷺ mengajarkan doa yang dibaca tujuh kali di sisi orang sakit yang ajalnya
 
 Lafaz hadis ditujukan kepada orang yang dijenguk, dengan kata *yasyfiyaka* (menyembuhkanmu). Jika seseorang berdoa untuk dirinya sendiri, bentuk kata gantinya dapat disesuaikan menjadi *an yasyfiyani* (agar Dia menyembuhkanku). Penyesuaian ini adalah perubahan kata ganti dalam doa, bukan redaksi yang disebutkan dalam matan hadis.
 
-Doa lain yang dinisbatkan kepada kebiasaan Rasulullah ﷺ ketika menjenguk orang sakit diriwayatkan dari Aisyah رضي الله عنها dalam Sahih al-Bukhari dan Sahih Muslim:
+Doa yang diriwayatkan dari Aisyah رضي الله عنها dalam Sahih al-Bukhari:
 
-> [!quote] Doa Rasulullah ﷺ ketika menjenguk orang sakit dari Aisyah #draft
-> “Allahumma Rabban-nās, adzhibil-ba’sa, washfi anta asy-Syāfi, lā syifā’a illā syifā’uka, syifā’an lā yughadiru saqaman.”
->
-> “Ya Allah, Rabb manusia, hilangkanlah penyakit ini dan sembuhkanlah. Engkaulah Maha Penyembuh. Tidak ada kesembuhan kecuali kesembuhan dari-Mu, kesembuhan yang tidak meninggalkan penyakit.”
+![[HR. Bukhari no. 5743#^bukhari5743]]
 
 Doa tersebut memohon kesembuhan dengan menyebut nama dan sifat Allah yang sesuai dengan permintaan. Ketika memohon rezeki, seseorang dapat berdoa dengan menyebut Ya Razzaq; ketika memohon ilmu, Ya ‘Alim; dan ketika memohon kekuatan, Ya Qawiyy.
 
@@ -89,6 +86,7 @@ Menjelang penutup, pembahasan beralih kepada lafaz *aṣ-ṣalātu khayrun minan
 **Catatan verifikasi:** Potongan ayat dan hadis bertanda `#draft` belum dicocokkan dengan redaksi Arab, terjemahan, nomor riwayat, dan derajatnya. Beberapa bagian lafal doa qunut dan pembahasan azan Subuh juga belum tertangkap utuh.
 
 #doa #sakit #kaummuslimin #hasad #qunutnazilah
+
 
 
 
