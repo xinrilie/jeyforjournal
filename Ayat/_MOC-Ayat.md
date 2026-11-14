@@ -87,6 +87,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[At-Taghabun 1-18]] | Surah lengkap: iman dan kufur, hari pengumpulan, petunjuk hati saat musibah, keluarga sebagai ujian, dan infak
 - [[Al-Mulk 1-30]] | Surah lengkap: kekuasaan Allah, ujian hidup, ancaman neraka, pengetahuan-Nya atas isi hati, rezeki, dan kebangkitan
 - [[Al-Qalam 1-52]] | Surah lengkap: kedudukan akhlak Nabi, sifat pendusta, kisah pemilik kebun, balasan orang bertakwa, hari Kiamat, dan kesabaran Rasul
+- [[Adz-Dzariyat 1-60]] | Surah lengkap: kepastian hari pembalasan, sifat orang bertakwa, kisah Ibrahim dan kaum terdahulu, serta tujuan penciptaan jin dan manusia
 - [[Al-Qamar 1-55]] | Surah lengkap: tanda Kiamat, kisah kaum terdahulu, ketetapan Allah, dan balasan bagi orang bertakwa
 - [[Al-Ma'arij 1-18]] | Kepastian azab hari Kiamat, gambaran dahsyatnya neraka
 - [[Al-Bayyinah 1-8]] | Bukti nyata, perintah beribadah dengan ikhlas, dan balasan bagi orang kafir serta orang beriman

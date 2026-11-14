@@ -9,7 +9,7 @@ Segala puji bagi Allah, Pencipta dan Pengatur alam semesta, Pemberi rezeki selur
 
 Setiap manusia dapat merasa lelah menghadapi beban hidup. Ketenangan tidak cukup dicari dengan obat penenang atau hiburan yang tidak membenahi hubungan hati dengan Allah. Penguatan iman serta peran orang tua dan guru penting untuk menumbuhkan hati yang lembut.
 
-Melembutkan hati dan menenangkan diri penting di tengah tekanan hidup. Disebut angka satu dari tiga remaja dan satu dari sepuluh penduduk Indonesia mengalami masalah kesehatan mental, serta rasio tenaga psikiatri sekitar satu banding tiga puluh ribu. Sumber, tahun, dan ketepatan angka-angka tersebut perlu dipastikan sebelum digunakan sebagai data.
+Survei I-NAMHS yang hasilnya dilaporkan pada 2022 mendapati satu dari tiga remaja usia 10–17 tahun mengalami masalah kesehatan mental dalam 12 bulan terakhir. Pada 2023, Menteri Kesehatan menyatakan bahwa satu dari sepuluh orang Indonesia terdeteksi mengalami gangguan kesehatan jiwa, sambil menilai deteksi dini masih lemah. Rasio satu psikiater untuk 30.000 penduduk adalah angka ideal yang disampaikan pengurus PDSKJI pada 2022, bukan rasio aktual Indonesia. ([I-NAMHS/UGM](https://ugm.ac.id/id/berita/23086-hasil-survei-i-namhs-satu-dari-tiga-remaja-indonesia-memiliki-masalah-kesehatan-mental/), [ANTARA 2023](https://www.antaranews.com/berita/3812061/menkes-1-dari-10-orang-indonesia-alami-gangguan-kesehatan-jiwa), [ANTARA 2022](https://en.antaranews.com/news/253389/uniform-distribution-of-mental-health-referral-services-by-2027))
 
 Perubahan cara hidup juga menjadi bahan renungan. Pada masa kecil, hiburan lebih banyak berupa kegiatan bersama dan permainan fisik: menonton siaran televisi bersama warga, mendapat tugas sekolah untuk menyimak acara berita mingguan, bermain setelah mengaji, dan beraktivitas di luar rumah sampai malam. Kini hiburan dan komunikasi tersedia terus-menerus melalui telepon, video pendek, permainan digital, dan layanan daring; sebagian orang menjadi kurang bergerak dan sulit berkonsentrasi lama. Perjalanan yang dahulu ditempuh dengan berjalan kaki kini sering digantikan kendaraan, bahkan oleh anak-anak. Kajian juga membandingkan permainan fisik anak-anak dahulu dengan permainan perang melalui layar saat ini. Perbandingan ini mengingatkan bahwa kenyamanan dan banyaknya hiburan tidak otomatis melembutkan hati atau menenangkan jiwa. Gerak fisik dan aktivitas nyata juga diperlukan. Pengalaman perundungan sudah ada sejak masa sekolah dan pesantren pada 1990-an, tetapi dahulu sering dianggap lumrah; itu bukan alasan untuk menganggap perundungan sebagai hal yang baik.
 
@@ -28,7 +28,7 @@ Nabi Ibrahim mengajarkan pengenalan kepada Allah melalui pengakuan bahwa ketika 
 ![[Asy-Syu'ara 69-104#^syuara80]]
 
 
-Ayat Kursi dianjurkan dibaca setelah salat wajib, pada pagi dan petang, serta sebelum tidur. Ada riwayat tentang keutamaan membacanya setelah salat wajib dan riwayat perlindungan pada zikir pagi-petang. Membaca maknanya membantu menghadirkan pengenalan kepada Allah, bukan sekadar mengejar keutamaan bacaan. Ayat itu diuraikan menjadi sepuluh kalimat yang memperkenalkan Allah. Di antara nama Allah yang ditekankan ialah **Al-Hayy** dan **Al-Qayyum**: Allah Mahahidup dan terus mengurus seluruh makhluk, tidak mengantuk dan tidak tidur. Berbeda dari kamera pengawas atau penjaga yang bisa rusak, lengah, tertidur, atau mati, pengawasan Allah tidak pernah terhenti. Ketika tertimpa kesulitan, seorang hamba dapat memohon pertolongan dengan doa *Ya Hayyu ya Qayyum, bi rahmatika astaghith*.
+Ayat Kursi memiliki riwayat tentang keutamaannya setelah salat wajib. Membaca maknanya membantu menghadirkan pengenalan kepada Allah, bukan sekadar mengejar keutamaan bacaan. Ayat itu diuraikan menjadi sepuluh kalimat yang memperkenalkan Allah. Di antara nama Allah yang ditekankan ialah **Al-Hayy** dan **Al-Qayyum**: Allah Mahahidup dan terus mengurus seluruh makhluk, tidak mengantuk dan tidak tidur. Berbeda dari kamera pengawas atau penjaga yang bisa rusak, lengah, tertidur, atau mati, pengawasan Allah tidak pernah terhenti. Ketika tertimpa kesulitan, seorang hamba dapat memohon pertolongan dengan doa *Ya Hayyu ya Qayyum, bi rahmatika astaghith*.
 
 ![[HR. An-Nasa'i no. 9848#^nasai9848]]
 
@@ -54,8 +54,7 @@ Orang yang bepergian tanpa tujuan tidak tahu ke mana harus berjalan. Demikian pu
 
 Allah menciptakan jin dan manusia untuk beribadah kepada-Nya. Bekerja, berdagang, menikah, mengurus anak, dan mencari nafkah menjadi bagian dari kehidupan, tetapi semuanya dijalani sebagai sarana untuk beribadah, bukan tujuan tertinggi. Seorang pedagang yang terus mengulang rutinitas kerja pernah merenungkan apakah hidup hanya untuk mencari makan dan mengumpulkan harta. Setelah belajar agama, ia memahami bahwa tujuan hidupnya ialah mengabdi kepada Allah.
 
-> [!quote] Firman Allah #draft
-> “Wa ma khalaqtul jinna wal insa illa liya’budun.”
+![[Adz-Dzariyat 1-60#^adzdzariyat56]]
 
 
 Ketika tujuan akhirat menjadi tujuan utama, urusan dunia tetap dikerjakan dengan baik tanpa menjadikannya sumber seluruh harapan dan kecemasan. Dunia bukan tempat tinggal yang kekal. Ambisi dunia yang menguasai hati membuat seseorang takut kehilangan dan terus merasa miskin, sedangkan rezeki telah ditetapkan Allah. Kegelisahan semata tidak menambah rezeki dan tidak menyelesaikan masalah.
@@ -85,7 +84,7 @@ Orang yang tersesat khawatir tidak sampai ke tujuan dan tidak tahu cara kembali.
 
 ### Membaca Al-Qur’an dengan tadabur
 
-Buat kebiasaan membaca Al-Qur’an setiap hari, misalnya satu halaman beserta artinya. Usahakan membacanya sebelum membuka media sosial atau aplikasi lain. Jika belum lancar membaca Arab, pelajari bacaan sambil membaca terjemahan atau tafsir. Jangan meninggalkan Al-Qur’an hanya karena belum mampu membaca dengan baik. Disebut angka sekitar 72 hingga 75 persen umat Islam belum bisa mengaji. Sumber dan ketepatan angka tersebut perlu dipastikan sebelum digunakan.
+Buat kebiasaan membaca Al-Qur’an setiap hari, misalnya satu halaman beserta artinya. Usahakan membacanya sebelum membuka media sosial atau aplikasi lain. Jika belum lancar membaca Arab, pelajari bacaan sambil membaca terjemahan atau tafsir. Jangan meninggalkan Al-Qur’an hanya karena belum mampu membaca dengan baik. Riset IIQ Jakarta terhadap 3.111 Muslim melaporkan 72,25% responden belum mampu membaca Al-Qur’an dengan baik; ini hasil pengujian sampel, bukan sensus seluruh Muslim Indonesia. ([IIQ Jakarta](https://iiq.ac.id/berita/tim-iiq-jakarta-paparkan-hasil-riset-tingginya-buta-aksara-al-quran-di-gedung-dpr-mpr-ri-senayan/))
 
 Al-Qur’an dibaca dengan memahami dan merenungi petunjuk Allah, bukan sekadar mengejar jumlah bacaan. Di akhirat, Al-Qur’an menjadi pembela bagi orang yang mengamalkannya atau menjadi hujah yang memberatkannya jika ia berpaling darinya.
 
@@ -98,16 +97,14 @@ Al-Qur’an dibaca dengan memahami dan merenungi petunjuk Allah, bukan sekadar m
 
 Puasa melatih diri menahan sesuatu yang halal sehingga lebih kuat menahan dorongan kepada yang haram. Mulailah dengan berpuasa satu hari dalam sebulan. Jika mampu, berpuasa dua atau tiga hari juga disebut sebagai pilihan. Tiga hari puasa dalam sebulan disebut setara dengan puasa sebulan penuh dalam pahala. Hari-harinya tidak harus berurutan.
 
-> [!quote] Fragmen hadis #draft
-> Puasa satu hari atau beberapa hari tiap bulan; tiga hari puasa berpahala seperti puasa sebulan.
+![[HR. Bukhari, no. 1977 dan Muslim, no. 1159#^puasatiga1159]]
 
 
 ### Mendirikan salat malam
 
 Jaga salat malam secara rutin. Jika sulit bangun pada akhir malam, salatlah sebelum tidur. Tiga rakaat witir disebut sebagai amalan awal yang dapat dijaga. Ukuran utamanya adalah kesinambungan, meskipun amalnya sedikit.
 
-> [!quote] Fragmen hadis #draft
-> “Khairul ‘amali adwamuha wa in qalla.”
+![[HR. Muslim no. 783b#^muslim783b]]
 
 
 ### Berdoa pada waktu sahur
@@ -122,8 +119,7 @@ Majelis ilmu menjadi tempat berkumpul dengan orang-orang yang mengingatkan kepad
 
 Jika belum mampu menjaga seluruh amalan, jangan tinggalkan zikir. Zikir dengan lisan disertai hati yang mengingat Allah menenangkan hati. Mengingat dunia dan manusia secara berlebihan dapat menambah kecemasan, sedangkan mengingat Allah menumbuhkan harapan kepada Rabb yang berkuasa atas segala sesuatu.
 
-> [!quote] Fragmen hadis #draft
-> “La yazalu lisanuka rathban bi dzikrillah.”
+![[HR. Tirmidzi no. 3375#^tirmidzi3375]]
 
 
 ![[Ar-Rad 1-43#^arrad28]]
@@ -132,15 +128,16 @@ Jika belum mampu menjaga seluruh amalan, jangan tinggalkan zikir. Zikir dengan l
 
 ### Salat berjemaah selama empat puluh hari
 
-Dua riwayat yang sering dikaitkan dengan empat puluh salat perlu dibedakan. Riwayat tentang salat empat puluh kali di Masjid Nabawi dan janji terbebas dari nifak serta neraka memiliki penilaian yang diperselisihkan; banyak ulama melemahkannya, walaupun ada yang menguatkannya. Riwayat lain tentang salat selama empat puluh hari dengan selalu mendapatkan takbiratul ihram imam dinilai sahih. Nomor hadis dan rincian sumber kedua riwayat perlu dipastikan.
+Dua riwayat tentang empat puluh salat ini berbeda dan tidak boleh dicampur. Riwayat salat empat puluh kali di Masjid Nabawi tanpa melewatkan satu salat dinilai mungkar oleh Al-Albani karena perawinya, Nubit bin Umar, tidak dikenal; Al-Haytsami menyebut para perawinya tepercaya. Riwayat lainnya menjanjikan dua pembebasan bagi orang yang menjaga salat berjemaah selama empat puluh hari dan selalu mendapatkan takbir pertama. Derajat riwayat kedua diperselisihkan: Al-Albani menilainya hasan, sedangkan penilaian Darussalam adalah daif. At-Tirmidzi juga mencatat adanya jalur mauquf dan keunikan jalur yang memarfu‘kannya.
 
-> [!quote] Riwayat tentang empat puluh salat #draft
-> Salat empat puluh kali di Masjid Nabawi dan janji terbebas dari nifak serta neraka; salat empat puluh hari dengan selalu mendapatkan takbiratul ihram imam.
+![[HR. Ahmad no. 12583 tentang Salat 40 Kali di Masjid Nabawi#^ahmad12583masjid40]]
+
+![[HR. Tirmidzi no. 241 tentang Takbiratul Ihram#^tirmidzi241takbir]]
 
 
 Empat puluh hari itu hendaknya dipahami sebagai latihan membiasakan diri memakmurkan masjid, bukan target yang setelah tercapai menjadi alasan untuk berhenti salat berjemaah. Uzur safar mungkin tidak memutus rangkaian, dengan perbandingan kepada kafarat puasa. Namun, hukum ini perlu dipastikan sebelum dijadikan pegangan.
 
-Dinukil bahwa Sa‘id bin al-Musayyib pernah berkata bahwa selama dua puluh tahun ia tidak pernah melihat tengkuk orang lain di saf pertama. Sumber dan ketepatan nukilan ini perlu dipastikan.
+Sa‘id bin al-Musayyib berkata bahwa selama lima puluh tahun ia tidak pernah luput dari takbir pertama dan tidak pernah melihat tengkuk orang lain ketika salat, karena menjaga saf pertama. Nukilan ini disebut dalam *Hilyat al-Awliya’* (2/163). ([rujukan nukilan dan takhrij sumber klasik](https://saaid.org/The-clear-religion/195.pdf))
 
 ### Kembali melembutkan hati setelah terjerumus dalam dosa
 
@@ -149,10 +146,6 @@ Masa lalu sebagai penghafal Al-Qur’an tidak menjamin seseorang akan meninggal 
 ![[HR. Bukhari no. 6493 & 6607 & Muslim no. 2651#^bukhari6493]]
 
 Dosa meninggalkan bekas pada hati. Jika seorang hamba bertobat, berhenti dari dosa, dan memohon ampun, hatinya dibersihkan. Jika ia mengulangi dosa, titik hitam itu bertambah.
-
-> [!quote] Fragmen hadis #draft
-> “Akhir amal.”
-
 
 ![[HR. Tirmidzi no. 3334 & Ibnu Majah no. 4244#^tirmidzi3334]]
 
@@ -164,8 +157,7 @@ Al-Qur’an yang pernah dihafal dapat menjadi pembela jika diamalkan, atau menja
 
 Tobat harus disertai harapan kepada Allah. Kisah seorang pembunuh seratus jiwa yang akhirnya diampuni dan diarahkan menuju tempat yang lebih baik menggambarkan luasnya rahmat Allah bagi orang yang sungguh-sungguh kembali kepada-Nya.
 
-> [!quote] Fragmen hadis #draft
-> Kegembiraan Allah menerima tobat hamba-Nya.
+![[HR. Al-Bukhari, no. 6309 & HR. Muslim, no. 2747a#^muslim2747a]]
 
 
 ![[Az-Zumar 53-63#^zumar53]]
@@ -177,21 +169,22 @@ Seseorang pernah memiliki utang yang mengandung dosa. Ia sering salat tahajud da
 ![[Maryam 66-87#^maryam71]]
 ![[Maryam 66-87#^maryam72]]
 
-Thawus memiliki jalan masuk dari arah pasar. Setiap kali melewatinya dan melihat kepala kambing yang dipanggang, ia teringat kemungkinan dirinya diazab seperti itu. Sumber kisah dan ketepatan rinciannya perlu dipastikan.
+Ada kisah bahwa Thawus, ketika melihat kepala kambing panggang di pasar, teringat kemungkinan dirinya diazab seperti itu. Rujukan awal dan ketepatan rincian kisah ini belum ditemukan.
 
-Rasulullah ﷺ tetap beribadah sebagai hamba yang bersyukur, walaupun dosa beliau yang telah lalu dan akan datang diampuni. Syukur tidak membuat seseorang berhenti berdoa atau beribadah. Nabi ﷺ pernah meminta izin kepada Aisyah untuk bermunajat pada malam hari. Aisyah mengatakan bahwa ia tidak suka berpisah dari beliau, tetapi ia menyukai apa yang beliau sukai. Beliau salat sampai menangis hingga janggut, pangkuan, dan tanah di hadapannya basah oleh air mata. Ketika Bilal datang untuk salat Subuh dan bertanya mengapa beliau masih beribadah padahal telah diampuni, Nabi ﷺ menjawab, “Tidakkah aku ingin menjadi hamba yang bersyukur?” Rincian redaksi dan rujukan hadis kisah ini perlu dipastikan.
+Rasulullah ﷺ pernah berdiri lama dalam salat hingga kedua kakinya pecah-pecah. Ketika Aisyah bertanya mengapa beliau tetap beribadah padahal dosa beliau yang telah lalu dan yang akan datang telah diampuni, beliau menjawab:
 
-> [!quote] Fragmen hadis #draft
-> “Afala akun ‘abdan syakura?”
+![[HR. Muslim no. 2820#^muslim2820]]
+
+Ibadah Nabi ﷺ merupakan wujud syukur kepada Allah atas nikmat dan ampunan-Nya.
 
 
 Abu Bakr, yang dijanjikan dipanggil dari pintu-pintu surga, tetap diajarkan doa untuk mengakui banyaknya dosa dan memohon ampunan serta rahmat Allah. Hamba tidak patut merasa dosanya sudah selesai atau merasa aman dari hukuman Allah. Para penghuni surga memohon ampun pada waktu sahur, dan seorang Muslim dianjurkan menjaga Sayyidul Istigfar pada pagi dan petang. Doa tersebut mengajarkan pengenalan kepada Allah sebagai Rabb dan Pencipta, pengakuan atas nikmat dan dosa, serta permohonan ampunan. Mengakui dosa di hadapan Allah, berbaik sangka kepada-Nya, dan tetap mencurigai kekurangan diri menumbuhkan harapan sekaligus kerendahan hati.
 
-> [!quote] Doa Abu Bakr #draft
-> “Allahumma inni zhalamtu nafsi zhulman katsiran.”
+![[HR. Bukhari no. 6326 & Muslim no. 2705a#^bukhari6326]]
 
-> [!quote] Fragmen doa #draft
-> “Allah Rabbi, la usyriku bihi syai’an.”
+Ketika dilanda kesusahan, Asma binti ‘Umais رضي الله عنها diajari kalimat tauhid berikut:
+
+![[HR. Abu Dawud no. 1525 & Ibnu Majah no. 3882#^abudawud1525]]
 
 
 ## 💎 Kata Mutiara & Hikmah
@@ -207,6 +200,6 @@ Ketenangan tidak datang hanya dari bertambahnya hiburan, harta, atau kenyamanan.
 
 ## 📚 Catatan sumber
 
-Nama pemateri, tanggal, kota, sumber statistik kesehatan mental, nomor beberapa hadis, dan rujukan kisah belum dipastikan. Nukilan yang belum terverifikasi ditandai `#draft`.
+Rujukan kisah Thawus dan keterangan tentang safar yang mungkin tidak memutus rangkaian empat puluh hari masih perlu dilacak sebelum dijadikan pegangan.
 
 #aqidah #hati #tazkiyah #dzikir #tobat
