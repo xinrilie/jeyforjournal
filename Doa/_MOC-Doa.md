@@ -15,6 +15,7 @@ Index doa & dzikir, dikelompokkan per tema. Lihat [[_MOC-Kajian]] untuk peta kaj
 
 ## Perlindungan dari Keburukan & Dosa
 - [[Doa Perlindungan dari 8 Keburukan]] | perlindungan dari lemah, malas, pengecut, pikun, kikir, siksa kubur, fitnah hidup-mati
+- [[Doa untuk Kaum Muslimin dalam Berbagai Keadaan]] | doa bagi orang sakit, yang wafat, dan kaum Muslimin yang tertimpa ketakutan atau kesulitan; faedah doa untuk meredakan hasad
 - [[Doa untuk Menjaga Tubuh, Pendengaran, dan Penglihatan dari Perbuatan Dosa]] | doa "Allahumma 'afini", plus bahasan menjaga lisan & pandangan dari dosa
 
 ## Waktu & Momen Khusus
@@ -24,3 +25,4 @@ Index doa & dzikir, dikelompokkan per tema. Lihat [[_MOC-Kajian]] untuk peta kaj
 
 ---
 > **Catatan untuk AI:** kalau satu tema berkembang jadi banyak catatan, boleh dipecah jadi sub-bagian sendiri di sini.
+
