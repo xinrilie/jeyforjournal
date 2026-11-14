@@ -33,7 +33,7 @@ Ayat tersebut dikaitkan dengan Zaid bin Haritsah yang dahulu dikenal sebagai Zai
 
 Makna *khatam an-nabiyyin* ialah penutup para nabi, tanpa nabi sesudah Muhammad ﷺ. Penafsiran Ahmadiyah yang dibahas memahami *khatam* sebagai cincin atau perhiasan para nabi, sehingga dianggap tidak menutup kemungkinan datangnya nabi lain. Keyakinan umum kaum Muslimin ialah kenabian berakhir dengan Muhammad ﷺ.
 
-Ada pula klaim bahwa gerakan Ahmadiyah merupakan proyek Inggris untuk meredam perlawanan di India, memiliki kitab yang namanya terdengar sebagai *Addakhirah*, dan mempunyai tempat suci di India. Transkrip juga menyebut bahwa karya Mirza Ghulam Ahmad dicampur dengan Al-Qur’an. Klaim sejarah dan rincian ini perlu sumber tersendiri sebelum dijadikan fakta.
+Ada pula klaim bahwa gerakan Ahmadiyah merupakan proyek Inggris untuk meredam perlawanan di India, memiliki kitab yang namanya terdengar sebagai *Addakhirah*, dan mempunyai tempat suci di India. Karya Mirza Ghulam Ahmad juga dituduh dicampur dengan Al-Qur’an. Klaim sejarah dan rincian ini perlu sumber tersendiri sebelum dijadikan fakta.
 
 Riwayat dari Tsauban رضي الله عنه memperingatkan munculnya para pendusta yang mengaku nabi. Sumber yang disebut ialah Ahmad, Abu Dawud, dan Ibnu Majah. Lafaz Arabnya rusak dan terjemahannya terpotong. Potongan yang terdengar ialah:
 
@@ -46,7 +46,7 @@ Musailamah al-Kadzdzab menjadi contoh pendusta yang mengaku nabi pada masa awal 
 
 Sindiran bahwa di Indonesia menjadi nabi “lebih mudah daripada menjadi RT” dipakai untuk menggambarkan banyaknya klaim kenabian. Pemilihan RT dijadikan pembanding karena orang sering enggan dicalonkan, sedangkan klaim-klaim kenabian tersebut dikatakan memiliki pengikut, termasuk orang berpendidikan tinggi.
 
-Sebagai contoh sikap yang tidak konsisten dalam mencari pertolongan, diceritakan seorang tetangga dengan penyakit kulit berat yang tidak mau pergi ke rumah sakit setelah seorang dukun melarangnya. Kemudian anak sang dukun sendiri sakit dan dibawa ke rumah sakit. Penjelasan medis yang diberikan dokter spesialis kulit dalam cerita itu tidak tertangkap jelas di transkrip; faedah kisahnya ialah jangan mengabaikan pengobatan yang benar karena larangan yang tidak berdasar.
+Seorang tetangga menderita penyakit kulit berat, tetapi tidak mau pergi ke rumah sakit setelah seorang dukun melarangnya. Belakangan, anak sang dukun sendiri sakit dan dibawa ke rumah sakit. Penjelasan dokter spesialis kulit tentang kondisi si tetangga tidak tertangkap jelas; faedah kisah ini ialah jangan mengabaikan pengobatan yang benar karena larangan tanpa dasar.
 
 ### Meyakini Rasulullah diutus untuk seluruh manusia
 
