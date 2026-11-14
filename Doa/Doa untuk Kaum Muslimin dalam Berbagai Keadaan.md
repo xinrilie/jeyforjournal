@@ -4,14 +4,11 @@ Mendoakan kaum Muslimin dapat dilakukan ketika mereka sakit, wafat, tertimpa ket
 
 Menjenguk orang sakit adalah hak sesama Muslim dan amal yang mulia. Kunjungan itu tetap bernilai meskipun hanya menemani; lebih baik lagi jika disertai doa agar Allah memberi kesembuhan.
 
-Ada doa yang dibaca tujuh kali di sisi orang sakit yang belum tiba ajalnya. Doa ini juga dapat dibaca untuk diri sendiri dengan mengganti kata ganti orang yang didoakan.
+Nabi ﷺ mengajarkan doa yang dibaca tujuh kali di sisi orang sakit yang ajalnya belum tiba:
 
-> [!quote] Hadis Ibnu Abbas tentang doa bagi orang sakit #draft
-> “Manidon, barang siapa menjenguk orang sakit yang belum meninggal, lalu membaca di sisinya tujuh kali: Asallahalim arsyilim yasfi asallahalim.”
->
-> “Aku memohon kepada Allah Yang Mahaagung, Rabb pemilik Arasy yang agung, agar Dia menyembuhkanmu.” Doa ini dibaca tujuh kali. Untuk diri sendiri, lafaznya diubah menjadi “Asallahaladzim rabbal arsyil adzim an yasfiani”.
+![[HR. Abu Dawud no. 3106#^abudawud3106]]
 
-Redaksi Arab dan terjemahan hadis ini perlu diperiksa karena yang tertangkap baru sebagian. Bentuk kata ganti dalam doa untuk diri sendiri juga perlu diverifikasi.
+Lafaz hadis ditujukan kepada orang yang dijenguk, dengan kata *yasyfiyaka* (menyembuhkanmu). Jika seseorang berdoa untuk dirinya sendiri, bentuk kata gantinya dapat disesuaikan menjadi *an yasyfiyani* (agar Dia menyembuhkanku). Penyesuaian ini adalah perubahan kata ganti dalam doa, bukan redaksi yang disebutkan dalam matan hadis.
 
 Doa lain yang dinisbatkan kepada kebiasaan Rasulullah ﷺ ketika menjenguk orang sakit diriwayatkan dari Aisyah رضي الله عنها dalam Sahih al-Bukhari dan Sahih Muslim:
 
@@ -92,6 +89,7 @@ Menjelang penutup, pembahasan beralih kepada lafaz *aṣ-ṣalātu khayrun minan
 **Catatan verifikasi:** Potongan ayat dan hadis bertanda `#draft` belum dicocokkan dengan redaksi Arab, terjemahan, nomor riwayat, dan derajatnya. Beberapa bagian lafal doa qunut dan pembahasan azan Subuh juga belum tertangkap utuh.
 
 #doa #sakit #kaummuslimin #hasad #qunutnazilah
+
 
 
 

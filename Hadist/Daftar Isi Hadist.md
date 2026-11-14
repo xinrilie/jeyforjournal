@@ -45,6 +45,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[Hadis Kami Tidak Makan sampai Lapar]]
 
 ## Perbedaan Derajat
+- [[HR. Abu Dawud no. 3106]]
 - [[HR. Abu Dawud no. 1525 & Ibnu Majah no. 3882]]
 - [[HR. Ahmad no. 12583 tentang Salat 40 Kali di Masjid Nabawi]]
 - [[HR. Tirmidzi no. 241 tentang Takbiratul Ihram]]
@@ -194,6 +195,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 ## Catatan lain
 
 - [[HR. Ahmad, Fadhailush Shahabah no. 1248]]
+
 
 
 
