@@ -1,5 +1,3 @@
-# Doa untuk Kaum Muslimin dalam Berbagai Keadaan
-
 Mendoakan kaum Muslimin dapat dilakukan ketika mereka sakit, wafat, tertimpa ketakutan, kesulitan, atau kekurangan. Doa dapat disertai ikhtiar yang sesuai dengan keadaan mereka.
 
 ## Mendoakan orang yang sakit
@@ -24,20 +22,20 @@ Doa lain yang dinisbatkan kepada kebiasaan Rasulullah ﷺ ketika menjenguk orang
 
 Doa tersebut memohon kesembuhan dengan menyebut nama dan sifat Allah yang sesuai dengan permintaan. Ketika memohon rezeki, seseorang dapat berdoa dengan menyebut Ya Razzaq; ketika memohon ilmu, Ya ‘Alim; dan ketika memohon kekuatan, Ya Qawiyy.
 
-Berdoa tidak menggantikan pengobatan. Berobat kepada dokter dan menggunakan obat merupakan ikhtiar duniawi yang dibolehkan, sedangkan doa adalah ikhtiar kepada Allah. Keduanya dijalankan bersama: tidak hanya berobat tanpa berdoa, dan tidak hanya berdoa sambil meninggalkan pengobatan.
+Berdoa tidak menggantikan pengobatan. Berobat kepada dokter dan menggunakan obat merupakan ikhtiar duniawi yang diperintahkan syariat, sedangkan doa adalah ikhtiar kepada Allah. Dokter sehebat apa pun dan obat seampuh apa pun tidak menyembuhkan jika Allah tidak menghendakinya. Keduanya dijalankan bersama: tidak hanya berobat tanpa berdoa, dan tidak hanya berdoa sambil meninggalkan pengobatan.
 
 Ibn Taimiyah mengingatkan bahwa sebagian orang lebih dahulu mencari berbagai sebab duniawi ketika sakit, tetapi lalai mengingat Allah, Zat yang memberi kesembuhan. Ketika upaya manusia tidak berhasil, barulah ia berdoa dengan sungguh-sungguh. Mengingat dan memohon kepada Allah sejak awal sakit tidak berarti meninggalkan dokter atau obat.
 
 ## Memohon ampun bagi kaum Muslimin yang telah wafat
 
-Surah Al-Hasyr ayat 10 menggambarkan orang-orang beriman setelah kaum Muhajirin dan Ansar yang memohon ampun bagi diri mereka dan saudara-saudara seiman yang telah lebih dahulu beriman.
+Surah Al-Hasyr ayat 8–10 menyebut kaum Muhajirin, kaum Ansar, lalu orang-orang beriman yang datang setelah mereka. Pada ayat 10, generasi setelah Muhajirin dan Ansar memohon ampun bagi diri mereka dan saudara-saudara seiman yang telah lebih dahulu beriman.
 
 > [!quote] QS. Al-Hasyr 59:10 #draft
 > Lafaz yang tertangkap: “Walladzīna jā’ū.”
 >
 > Makna yang disampaikan: “Dan orang-orang yang datang setelah mereka berkata, ‘Ya Allah, ampunilah kami dan saudara-saudara kami yang telah lebih dahulu beriman.’”
 
-Doa ini dapat ditujukan kepada orang tua, kakek-nenek, kerabat, sahabat, dan kaum Muslimin yang telah meninggal. Kita memohon agar Allah mengampuni mereka.
+Doa ini dapat ditujukan kepada orang tua, kakek-nenek, kerabat, sahabat, dan kaum Muslimin yang telah meninggal. Kematian merupakan ujian; orang yang telah wafat lebih dahulu dalam iman termasuk saudara yang dapat kita doakan. Kita memohon agar Allah mengampuni mereka, baik dengan menyebut mereka satu per satu maupun dengan doa yang mencakup seluruh kaum Muslimin.
 
 ## Mendoakan orang lain untuk mengikis hasad
 
@@ -52,11 +50,14 @@ Mendoakan kaum Muslimin juga mengingatkan bahwa mereka adalah saudara seiman. Ay
 >
 > “Sesungguhnya orang-orang beriman itu bersaudara.”
 
-Di antara faedah mendoakan kaum Muslimin ialah seorang Muslim turut mengharapkan kebaikan yang sama untuk dirinya, dan kebiasaan itu dapat membantu menjauhkan hasad. Waktu antara azan dan iqamah juga dapat digunakan untuk mendoakan saudara-saudara seiman.
+Di antara faedah mendoakan kaum Muslimin ialah Allah menjadikan kaum Muslimin turut mendoakan orang yang mendoakan mereka. Kebiasaan ini juga membantu seseorang mengharapkan kebaikan yang sama untuk dirinya dan menjauhkan hasad. Waktu antara azan dan iqamah dapat digunakan untuk mendoakan saudara-saudara seiman.
 
 ## Mendoakan kaum Muslimin yang tertimpa ketakutan dan peperangan
 
-Keamanan, keluarga yang dapat ditemui, pekerjaan, dan makanan merupakan nikmat yang patut disyukuri. Syukur menjadi sebab bertambah dan terjaganya nikmat. Pada saat yang sama, kaum Muslimin yang tertimpa peperangan, ketakutan, atau kehilangan harta perlu didoakan agar Allah menjaga jiwa dan harta mereka serta memberi mereka keselamatan dan kecukupan.
+Keamanan, keluarga yang dapat ditemui, pekerjaan, dan makanan merupakan nikmat yang patut disyukuri. Syukur menjadi sebab bertambah dan terjaganya nikmat. Pada saat yang sama, kaum Muslimin yang tertimpa peperangan, ketakutan, atau kehilangan harta perlu didoakan agar Allah menjaga jiwa dan harta mereka serta memberi mereka keselamatan dan kecukupan. Kaum Muslimin yang diuji dengan kefakiran juga dapat didoakan agar Allah melapangkan rezeki dan mencukupkan kebutuhan mereka.
+
+> [!quote] Doa untuk kaum Muslimin yang fakir
+> “Ya Allah, berikanlah rezeki kepada kaum Muslimin dan cukupkanlah mereka.”
 
 Doa boleh disampaikan dengan bahasa yang dipahami, seperti, “Ya Allah, jagalah kaum Muslimin, lindungilah jiwa dan harta mereka, dan cukupkanlah kebutuhan mereka.” Keterangan bahwa doa dalam bahasa Indonesia dapat dipanjatkan di dalam salat perlu ditinjau lebih lanjut menurut pembahasan fikih.
 
@@ -91,5 +92,6 @@ Menjelang penutup, pembahasan beralih kepada lafaz *aṣ-ṣalātu khayrun minan
 **Catatan verifikasi:** Potongan ayat dan hadis bertanda `#draft` belum dicocokkan dengan redaksi Arab, terjemahan, nomor riwayat, dan derajatnya. Beberapa bagian lafal doa qunut dan pembahasan azan Subuh juga belum tertangkap utuh.
 
 #doa #sakit #kaummuslimin #hasad #qunutnazilah
+
 
 
