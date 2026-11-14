@@ -27,6 +27,7 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 
 - [[Bahaya Syirik Kubur dan Sujud Selain Allah]]
 - [[Makna Syahadat Muhammadur Rasulullah dan Bahaya Bidah]]
+- [[Mencintai dan Mengikuti Rasulullah]]
 
 ## Manhaj
 
