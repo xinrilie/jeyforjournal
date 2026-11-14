@@ -39,10 +39,7 @@ Salah satu cara melawan rasa iri adalah mendoakan kebaikan bagi orang yang mempe
 
 Mendoakan kaum Muslimin juga mengingatkan bahwa mereka adalah saudara seiman. Ayat tentang persaudaraan kaum mukminin disinggung dengan potongan berikut:
 
-> [!quote] Ayat tentang persaudaraan kaum mukminin #draft
-> “Innamal-mu’minūna ikhwah.”
->
-> “Sesungguhnya orang-orang beriman itu bersaudara.”
+![[Al-Hujarat 6-18#^3090c8]]
 
 Di antara faedah mendoakan kaum Muslimin ialah Allah menjadikan kaum Muslimin turut mendoakan orang yang mendoakan mereka. Kebiasaan ini juga membantu seseorang mengharapkan kebaikan yang sama untuk dirinya dan menjauhkan hasad. Waktu antara azan dan iqamah dapat digunakan untuk mendoakan saudara-saudara seiman.
 
@@ -55,14 +52,9 @@ Keamanan, keluarga yang dapat ditemui, pekerjaan, dan makanan merupakan nikmat y
 
 Doa boleh disampaikan dengan bahasa yang dipahami, seperti, “Ya Allah, jagalah kaum Muslimin, lindungilah jiwa dan harta mereka, dan cukupkanlah kebutuhan mereka.” Keterangan bahwa doa dalam bahasa Indonesia dapat dipanjatkan di dalam salat perlu ditinjau lebih lanjut menurut pembahasan fikih.
 
-Rasulullah ﷺ pernah berqunut selama sebulan untuk mendoakan sejumlah sahabat yang tertawan di Makkah sebelum penaklukan kota itu. Nama-nama yang disebut ialah al-Walid bin al-Walid, Salamah bin Hisyam, dan ‘Ayyasy bin Abi Rabi‘ah, serta kaum mukminin yang lemah.
+Riwayat doa qunut ini menyebut al-Walid bin al-Walid, Salamah bin Hisyam, ‘Ayyasy bin Abi Rabi‘ah, dan orang-orang mukmin yang tertindas. Potongan yang terdengar sebagai “anjir mustal mukminin” ialah **“Allāhumma anjil-mustaḍʿafīna minal-mu’minīn”** (اللَّهُمَّ أَنْجِ الْمُسْتَضْعَفِينَ مِنَ الْمُؤْمِنِينَ), “Ya Allah, selamatkanlah orang-orang mukmin yang tertindas.”
 
-> [!quote] Potongan doa qunut untuk sahabat yang tertawan #draft
-> “Allahumma anjil walid bin alwalid. Allahumma anji Salamah bin Ibn Hisyam. Allahumma anji Ayyas bin Abi Rabiah. Allahumma anjir mustal mukminin.”
->
-> Ada pula doa agar Allah memberi hukuman kepada kabilah Mudar, yang dijelaskan sebagai leluhur Quraisy, serta permohonan agar mereka ditimpa kemarau seperti pada zaman Nabi Yusuf. Lafaz doa untuk Mudar tidak tertangkap jelas. Potongan lain yang terdengar ialah “Allahumalna Yusuf.”
-
-Redaksi doa terakhir dan riwayat lengkap qunut ini perlu diperiksa. Jangan menyimpulkan lafaz Arabnya dari potongan yang belum jelas.
+![[HR. Bukhari no. 1006 & Muslim no. 675a#^bukhari1006]]
 
 ## Menguatkan kepedulian di antara kaum mukminin
 
@@ -83,7 +75,7 @@ Menjelang penutup, pembahasan beralih kepada lafaz *aṣ-ṣalātu khayrun minan
 - Syukuri keamanan dan kecukupan, serta doakan kaum Muslimin yang tertimpa ketakutan, peperangan, dan kekurangan.
 - Jadikan doa sebagai wujud kepedulian kepada saudara seiman.
 
-**Catatan verifikasi:** Potongan ayat dan hadis bertanda `#draft` belum dicocokkan dengan redaksi Arab, terjemahan, nomor riwayat, dan derajatnya. Beberapa bagian lafal doa qunut dan pembahasan azan Subuh juga belum tertangkap utuh.
+**Catatan verifikasi:** Doa qunut untuk kaum mukminin yang tertindas dan Mudar telah dicocokkan dengan Sahih al-Bukhari no. 1006 dan Sahih Muslim no. 675a. Potongan ayat, hadis perumpamaan kaum mukminin seperti satu tubuh, dan pembahasan azan Subuh masih memerlukan pemeriksaan.
 
 #doa #sakit #kaummuslimin #hasad #qunutnazilah
 
