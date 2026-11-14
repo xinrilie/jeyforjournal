@@ -12,7 +12,7 @@ Lafaz hadis ditujukan kepada orang yang dijenguk, dengan kata *yasyfiyaka* (meny
 
 Doa yang diriwayatkan dari Aisyah رضي الله عنها dalam Sahih al-Bukhari:
 
-![[HR. Bukhari no. 5743#^bukhari5743]]
+![[HR. Bukhari no. 5743 & 5675, Muslim no. 2191a#^bukhari5743]]
 
 Doa tersebut memohon kesembuhan dengan menyebut nama dan sifat Allah yang sesuai dengan permintaan. Ketika memohon rezeki, seseorang dapat berdoa dengan menyebut Ya Razzaq; ketika memohon ilmu, Ya ‘Alim; dan ketika memohon kekuatan, Ya Qawiyy.
 
@@ -86,6 +86,8 @@ Menjelang penutup, pembahasan beralih kepada lafaz *aṣ-ṣalātu khayrun minan
 **Catatan verifikasi:** Potongan ayat dan hadis bertanda `#draft` belum dicocokkan dengan redaksi Arab, terjemahan, nomor riwayat, dan derajatnya. Beberapa bagian lafal doa qunut dan pembahasan azan Subuh juga belum tertangkap utuh.
 
 #doa #sakit #kaummuslimin #hasad #qunutnazilah
+
+
 
 
 
