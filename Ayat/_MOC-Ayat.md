@@ -72,6 +72,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-Hujarat 6-18]] | Tabayyun berita, ishlah antar mukmin, larangan ghibah/mengolok, kemuliaan karena takwa
 - [[Al-Hadid 1-29]] | Surah lengkap: sifat Allah (Awal-Akhir-Zahir-Batin), iman & infak, cahaya mukmin vs munafik, hati khusyuk, hakikat dunia, takdir musibah, besi & neraca keadilan, rahbaniah
 - [[Al-Mujadilah 1-22]] | Surah lengkap: zihar dan kafaratnya, pembicaraan rahasia, adab majelis, dan sikap terhadap pihak yang menentang Allah dan Rasul-Nya
+- [[Al-Hasyr 8-10]] | Muhajirin yang terusir, keutamaan Ansar, dan doa generasi mukmin setelah mereka
 - [[Al-Ahzab 28-34]] | Pilihan kehidupan dunia atau akhirat, balasan amal, adab ucapan, ibadah, dan mengingat ayat Allah
 - [[Al-Ma'idah 12-19]] | Perjanjian Bani Israil, akibat melupakan peringatan, petunjuk melalui Kitab, dan kekuasaan Allah
 - [[At-Thalaq 1-12]] | Hukum talak dan iddah, ketakwaan dan tawakal, nafkah, serta balasan bagi orang beriman

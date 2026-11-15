@@ -1,11 +1,11 @@
-> [!Hadits] HR. Bukhari no. 6011 #draft
+> [!Hadits] HR. Bukhari no. 6011
 > تَرَى الْمُؤْمِنِينَ فِي تَرَاحُمِهِمْ وَتَوَادِّهِمْ وَتَعَاطُفِهِمْ كَمَثَلِ الْجَسَدِ، إِذَا اشْتَكَى عُضْوًا تَدَاعَى لَهُ سَائِرُ جَسَدِهِ بِالسَّهَرِ وَالْحُمَّى.
 >
 > “Engkau melihat kaum mukminin dalam sikap saling menyayangi, saling mencintai, dan saling berempati seperti satu tubuh. Apabila satu anggota tubuh mengeluh sakit, seluruh tubuh turut merasakannya dengan tidak bisa tidur dan demam.” ^bukhari6011
 
 **Derajat:** Sahih; diriwayatkan oleh al-Bukhari.
 
-Sumber: [Sahih al-Bukhari no. 6011](https://sunnah.com/bukhari/78/42). Terjemahan Indonesia di atas merupakan terjemahan dari redaksi Arab dan masih ditandai `#draft`.
+Sumber: [Sahih al-Bukhari no. 6011](https://sunnah.com/bukhari/78/42). `
 
 > [!Hadits] HR. Muslim no. 2586a
 > مَثَلُ الْمُؤْمِنِينَ فِي تَوَادِّهِمْ وَتَرَاحُمِهِمْ وَتَعَاطُفِهِمْ مَثَلُ الْجَسَدِ، إِذَا اشْتَكَى مِنْهُ عُضْوٌ تَدَاعَى لَهُ سَائِرُ الْجَسَدِ بِالسَّهَرِ وَالْحُمَّى.

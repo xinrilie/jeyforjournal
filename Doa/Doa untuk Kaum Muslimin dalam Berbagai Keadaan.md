@@ -24,10 +24,9 @@ Ibn Taimiyah mengingatkan bahwa sebagian orang lebih dahulu mencari berbagai seb
 
 Surah Al-Hasyr ayat 8–10 menyebut kaum Muhajirin, kaum Ansar, lalu orang-orang beriman yang datang setelah mereka. Pada ayat 10, generasi setelah Muhajirin dan Ansar memohon ampun bagi diri mereka dan saudara-saudara seiman yang telah lebih dahulu beriman.
 
-> [!quote] QS. Al-Hasyr 59:10 #draft
-> Lafaz yang tertangkap: “Walladzīna jā’ū.”
->
-> Makna yang disampaikan: “Dan orang-orang yang datang setelah mereka berkata, ‘Ya Allah, ampunilah kami dan saudara-saudara kami yang telah lebih dahulu beriman.’”
+![[Al-Hasyr 8-10#^hasyr10]]
+
+Potongan *walladhīna jā’ū* berarti “dan orang-orang yang datang”. Ayat ini melanjutkan doanya dengan permohonan ampun bagi diri sendiri dan saudara seiman yang lebih dahulu beriman.
 
 Doa ini dapat ditujukan kepada orang tua, kakek-nenek, kerabat, sahabat, dan kaum Muslimin yang telah meninggal. Kematian merupakan ujian; orang yang telah wafat lebih dahulu dalam iman termasuk saudara yang dapat kita doakan. Kita memohon agar Allah mengampuni mereka, baik dengan menyebut mereka satu per satu maupun dengan doa yang mencakup seluruh kaum Muslimin.
 
@@ -47,7 +46,7 @@ Di antara faedah mendoakan kaum Muslimin ialah Allah menjadikan kaum Muslimin tu
 
 Keamanan, keluarga yang dapat ditemui, pekerjaan, dan makanan merupakan nikmat yang patut disyukuri. Syukur menjadi sebab bertambah dan terjaganya nikmat. Pada saat yang sama, kaum Muslimin yang tertimpa peperangan, ketakutan, atau kehilangan harta perlu didoakan agar Allah menjaga jiwa dan harta mereka serta memberi mereka keselamatan dan kecukupan. Kaum Muslimin yang diuji dengan kefakiran juga dapat didoakan agar Allah melapangkan rezeki dan mencukupkan kebutuhan mereka.
 
-> [!quote] Doa untuk kaum Muslimin yang fakir
+> [!quote] Doa untuk kaum Muslimin yang fakir #draft
 > “Ya Allah, berikanlah rezeki kepada kaum Muslimin dan cukupkanlah mereka.”
 
 Doa boleh disampaikan dengan bahasa yang dipahami, seperti, “Ya Allah, jagalah kaum Muslimin, lindungilah jiwa dan harta mereka, dan cukupkanlah kebutuhan mereka.” Keterangan bahwa doa dalam bahasa Indonesia dapat dipanjatkan di dalam salat perlu ditinjau lebih lanjut menurut pembahasan fikih.
@@ -56,16 +55,17 @@ Riwayat doa qunut ini menyebut al-Walid bin al-Walid, Salamah bin Hisyam, ‘Ayy
 
 ![[HR. Bukhari no. 1006 & Muslim no. 675a#^bukhari1006]]
 
+Riwayat Abu Dawud menyebut Nabi ﷺ berqunut dalam salat Isya selama sebulan, mendoakan al-Walid bin al-Walid, Salamah bin Hisyam, kaum mukminin yang lemah, dan Mudar. Abu Hurairah meriwayatkan bahwa pada suatu pagi Nabi ﷺ tidak mendoakan mereka, lalu menjawab bahwa mereka telah datang.
+
+![[HR. Abu Dawud no. 1442#^abudawud1442]]
+
+Riwayat ini tidak menyebut ‘Ayyasy bin Abi Rabi‘ah, tidak menyebut secara eksplisit bahwa para sahabat yang didoakan tertawan di Makkah, dan tidak menentukan bahwa peristiwa tersebut terjadi sebelum Fath Makkah. Keterangan tentang tawanan di Makkah terdapat dalam penjelasan hadis Bukhari yang ditautkan di atas. Jika frasa “sebelum Fath Makkah” dipertahankan, kronologinya perlu dirujuk ke sumber sejarah.
+
 ## Menguatkan kepedulian di antara kaum mukminin
 
 Perumpamaan kaum mukminin dalam sikap saling mencintai, menyayangi, dan berempati ialah satu tubuh. Ketika satu anggota tubuh sakit, seluruh tubuh ikut merasakan sakit dengan demam dan sulit tidur.
 
 ![[HR. Bukhari no. 6011 & Muslim no. 2586a#^muslim2586a]]
-
-## Catatan akhir tentang azan Subuh
-
-Menjelang penutup, pembahasan beralih kepada lafaz *aṣ-ṣalātu khayrun minan-nawm* dan perbedaan pendapat tentang apakah lafaz itu dikumandangkan pada azan pertama atau azan kedua. Rincian kesimpulan pembahasan tersebut tidak tertangkap dengan jelas.
-
 ## Inti amalan
 
 - Jenguk orang sakit dan doakan kesembuhannya, sambil tetap mendorong pengobatan yang benar.
@@ -74,7 +74,6 @@ Menjelang penutup, pembahasan beralih kepada lafaz *aṣ-ṣalātu khayrun minan
 - Syukuri keamanan dan kecukupan, serta doakan kaum Muslimin yang tertimpa ketakutan, peperangan, dan kekurangan.
 - Jadikan doa sebagai wujud kepedulian kepada saudara seiman.
 
-**Catatan verifikasi:** Doa qunut untuk kaum mukminin yang tertindas dan Mudar telah dicocokkan dengan Sahih al-Bukhari no. 1006 dan Sahih Muslim no. 675a. Hadis perumpamaan kaum mukminin seperti satu tubuh telah dicocokkan dengan Sahih al-Bukhari no. 6011 dan Sahih Muslim no. 2586a. Potongan ayat dan pembahasan azan Subuh masih memerlukan pemeriksaan.
 
 #doa #sakit #kaummuslimin #hasad #qunutnazilah
 
