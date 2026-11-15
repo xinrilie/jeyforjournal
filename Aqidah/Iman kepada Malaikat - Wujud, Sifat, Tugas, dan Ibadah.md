@@ -64,53 +64,7 @@ Allah menetapkan tugas khusus bagi sebagian malaikat, di antaranya:
 
 Keteguhan seseorang ketika menghadapi pertanyaan di alam kubur berkaitan dengan imannya selama hidup. Allah meneguhkan orang-orang beriman dengan perkataan yang teguh di dunia dan di akhirat. Kata “akhirat” pada ayat ini dimaknai sebagai keadaan di alam kubur.
 
-> [!quote] Potongan ayat tentang keteguhan orang beriman #draft
-> Lafaz yang tertangkap: “yuthabbitullāhu alladzīna āmanū bil-qaulits-tsābit fil-ḥayātid-dunyā wa fil-ākhirah”.
->
-> “Allah meneguhkan orang-orang beriman dengan ucapan yang teguh dalam kehidupan dunia dan akhirat.”
-
-Mendekatkan diri kepada Al-Qur’an—membaca, mempelajari, memahami, dan mengamalkannya—menjadi sebab keteguhan hati. Potongan ayat yang dikaitkan dengan turunnya Al-Qur’an melalui Ruhul Kudus berbunyi:
-
-> [!quote] Potongan ayat tentang Ruhul Kudus dan Al-Qur’an #draft
-> “Qul nazzalahu rūḥul-qudusi min rabbika bil-ḥaqq”.
->
-> “Ruhul Kudus menurunkan Al-Qur’an dari Tuhanmu dengan benar untuk meneguhkan hati orang-orang beriman.”
-
-## Buah beriman kepada malaikat
-
-### Mengenal keagungan Allah
-
-Besarnya dan agungnya makhluk menjadi tanda keagungan Penciptanya. Keagungan Jibril mengingatkan bahwa Yang Mahabesar dan Mahakuasa adalah Allah yang menciptakannya.
-
-### Bersyukur atas perhatian Allah kepada manusia
-
-Allah menugaskan malaikat untuk menjaga manusia, mencatat perbuatan mereka, dan mengurus perkara yang membawa kemaslahatan bagi mereka. Kesadaran bahwa ucapan dan perbuatan dicatat mendorong kita berhati-hati dalam beramal dan berbicara.
-
-### Mencintai malaikat
-
-Malaikat dicintai karena mereka taat kepada Allah dan menunaikan ibadah serta tugas yang diperintahkan kepada mereka.
-
-## Ibadah malaikat
-
-Malaikat senantiasa berzikir, bertasbih, memuji Allah, dan berdoa. Mereka juga mengakui bahwa ilmu mereka terbatas pada apa yang Allah ajarkan.
-
-### Pertanyaan malaikat tentang khalifah di bumi
-
-Allah memberitahukan kepada para malaikat bahwa Dia hendak menjadikan khalifah di bumi. Para malaikat bertanya apakah di bumi akan ditempatkan makhluk yang berbuat kerusakan dan menumpahkan darah, sementara mereka bertasbih dengan memuji dan menyucikan Allah. Allah menjawab bahwa Dia mengetahui apa yang tidak mereka ketahui.
-
-> [!quote] QS. Al-Baqarah 2:30 #draft
-> Potongan yang tertangkap: “innī jā‘ilun fil-arḍi khalīfah”; “ataja‘alu fīhā man yufsidu fīhā wa yasfikud-dimā’”; “wa naḥnu nusabbiḥu biḥamdika wa nuqaddisu lak”.
->
-> “Sesungguhnya Aku hendak menjadikan khalifah di bumi.” Para malaikat bertanya, “Apakah Engkau hendak menjadikan di sana orang yang akan berbuat kerusakan dan menumpahkan darah, sedangkan kami bertasbih dengan memuji-Mu dan menyucikan-Mu?”
-
-Keterangan tambahan mengaitkan pertanyaan malaikat dengan jin yang lebih dahulu tinggal di bumi, lalu berbuat kerusakan dan menumpahkan darah. Iblis disebut sebagai pemimpin mereka yang melaporkan kerusakan itu kepada Allah. Allah kemudian memerintahkan Iblis, dibantu para malaikat, untuk memerangi jin yang berbuat kerusakan; mereka melarikan diri ke laut dan bumi disebut tidak memiliki pengurus. Di antara manusia yang kemudian hidup di bumi ada para nabi, rasul, dan orang-orang saleh, yang tidak diketahui para malaikat. Rujukan tafsir dan rincian kisah ini belum jelas; keterangan tersebut perlu dicocokkan sebelum dijadikan penjelasan pasti ayat.
-
-Ketika para malaikat mengakui bahwa mereka hanya mengetahui apa yang Allah ajarkan, mereka menyucikan Allah dan mengakui ilmu serta hikmah-Nya.
-
-> [!quote] QS. Al-Baqarah 2:32 #draft
-> Lafaz yang tertangkap: “subḥānaka lā ‘ilma lanā illā mā ‘allamtanā innaka antal-‘alīmul-ḥakīm”.
->
-> “Mahasuci Engkau. Tidak ada yang kami ketahui selain apa yang telah Engkau ajarkan kepada kami. Sungguh, Engkaulah Yang Maha Mengetahui lagi Mahabijaksana.”
+![[Ibrahim 24-27#^ibrahim27]]
 
 Kisah seorang pembunuh seratus orang juga menggambarkan bahwa malaikat tidak mengetahui perkara gaib kecuali yang Allah beritahukan. Dua malaikat berbeda pendapat tentang nasib orang itu setelah ia meninggal; Allah mengutus malaikat lain untuk memutuskan perkara tersebut. Rincian kisah dan rujukan hadisnya belum jelas.
 

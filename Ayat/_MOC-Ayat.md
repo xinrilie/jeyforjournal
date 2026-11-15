@@ -31,6 +31,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Ar-Rad 1-43]] | Surah lengkap: tanda kekuasaan Allah, ilmu dan pengaturan-Nya, zikir yang menenteramkan hati, serta balasan bagi orang beriman dan pendusta
 - [[Ibrahim; 35-41]] | Doa Nabi Ibrahim minta dijauhkan dari penyembahan berhala
 - [[Ibrahim 21-23]] | Dialog para pengikut dan pemimpin di akhirat, setan berlepas diri dari pengikutnya, dan balasan orang beriman
+- [[Ibrahim 24-27]] | Perumpamaan kalimat yang baik dan buruk; keteguhan orang beriman dengan ucapan yang teguh
 - [[Al-Hijr 1-15]] | Pembukaan surah, penolakan orang kafir terhadap wahyu, penjagaan Al-Qur’an, dan sikap hati orang berdosa
 - [[An-Nahl 36-50]] | Seruan tauhid, kebangkitan, wahyu dan tugas Rasul, peringatan bagi pembuat makar, serta ketundukan makhluk kepada Allah
 - [[An-Nahl 65-81]] | Tanda kekuasaan Allah pada hujan, susu, buah, lebah, kehidupan dan kematian; rezeki, perumpamaan tauhid, hari kiamat, serta nikmat tempat tinggal dan perlindungan
