@@ -45,6 +45,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[Hadis Kami Tidak Makan sampai Lapar]]
 
 ## Perbedaan Derajat
+- [[HR. Ahmad no. 3748 tentang Sayap Jibril]]
 - [[HR. Abu Dawud no. 3106]]
 - [[HR. Abu Dawud no. 1525 & Ibnu Majah no. 3882]]
 - [[HR. Ahmad no. 12583 tentang Salat 40 Kali di Masjid Nabawi]]
@@ -59,6 +60,8 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 
 - [[HR. Muslim no. 2577]]
 ## Shahih
+- [[HR. Bukhari no. 3232, 4858 & Muslim no. 174, 177]]
+- [[HR. Bukhari no. 3207 & Muslim no. 162]]
 - [[HR. Abu Dawud no. 1442]]
 - [[HR. Bukhari no. 6011 & Muslim no. 2586a]]
 - [[HR. Bukhari no. 1006 & Muslim no. 675a]]

@@ -4,8 +4,9 @@ Iman kepada malaikat mencakup keyakinan akan keberadaan mereka, nama-nama yang d
 
 Nabi ﷺ diperlihatkan Baitul Makmur di langit. Letaknya tegak lurus di atas Ka'bah; seandainya dijatuhkan, Baitul Makmur akan jatuh tepat di atasnya. Setiap hari 70.000 malaikat salat di sana. Setelah keluar, mereka tidak kembali lagi; pada hari berikutnya rombongan 70.000 malaikat yang lain datang. Jumlah keseluruhan malaikat yang telah beribadah di sana hanya Allah yang mengetahui.
 
-> [!quote] Potongan riwayat tentang Baitul Makmur #draft
-> Lafaz yang tertangkap: “yusli fi kul yauminuna alfa malakin” dan “ya lam yamu”. Lafaz Arab lengkap dan rujukan riwayat belum jelas.
+![[HR. Bukhari no. 3207 & Muslim no. 162#^bukhari3207baitulmamur]]
+
+![[HR. Bukhari no. 3207 & Muslim no. 162#^muslim162baitulmamur]]
 
 ## Empat perkara dalam iman kepada malaikat
 
@@ -19,10 +20,17 @@ Nama malaikat yang diketahui dari wahyu diimani secara khusus, seperti Jibril da
 
 ### 3. Mengimani sifat mereka yang diberitakan
 
-Jibril memiliki 600 sayap. Nabi ﷺ pernah melihatnya dalam rupa aslinya hingga memenuhi ufuk langit.
+Riwayat sahih dari Ibnu Mas‘ud menyebut Nabi ﷺ melihat Jibril dengan 600 sayap. Dalam riwayat sahih Muslim dari Aisyah, Nabi ﷺ menyebut bahwa rupa asli Jibril yang turun dari langit memenuhi ruang antara langit dan bumi. Riwayat sahih Bukhari yang lain menyebut rafraf hijau menutupi ufuk, tetapi redaksinya tidak secara eksplisit menyebut Jibril.
 
-> [!quote] Potongan riwayat tentang Jibril dalam rupa aslinya #draft
-> Jibril memiliki “600 sayap” dan terlihat “memenuhi ufuk langit”. Teks Arab dan rujukan riwayat belum disebutkan dengan jelas.
+![[HR. Bukhari no. 3232, 4858 & Muslim no. 174, 177#^bukhari3232jibril600]]
+
+![[HR. Bukhari no. 3232, 4858 & Muslim no. 174, 177#^muslim177jibril]]
+
+![[HR. Bukhari no. 3232, 4858 & Muslim no. 174, 177#^bukhari4858rafraf]]
+
+Redaksi bahwa setiap sayap Jibril menutupi ufuk berasal dari varian riwayat Ahmad no. 3748. Para penilai berbeda dalam menilai sanadnya, sehingga redaksi itu tidak disamakan dengan riwayat sahih di atas.
+
+![[HR. Ahmad no. 3748 tentang Sayap Jibril#^ahmad3748jibril]]
 
 Jibril juga dapat menjelma menjadi seorang laki-laki dengan izin Allah. Dalam hadis Jibril, ia datang dengan rambut sangat hitam dan pakaian sangat putih, tanpa tanda-tanda perjalanan. Ia duduk dengan menyandarkan lututnya ke lutut Nabi ﷺ. Para sahabat tidak mengenalinya. Ia bertanya tentang Islam, iman, ihsan, hari Kiamat, dan tanda-tandanya. Setelah ia pergi, Nabi ﷺ bertanya kepada Umar bin Khattab apakah ia mengetahui siapa orang itu. Umar menjawab bahwa Allah dan Rasul-Nya lebih mengetahui. Nabi ﷺ menjelaskan bahwa orang itu adalah Jibril yang datang untuk mengajarkan agama.
 
