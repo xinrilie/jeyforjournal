@@ -11,7 +11,7 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 
 ## Aqidah
 
-- [[Iman kepada Malaikat — Wujud, Sifat, Tugas, dan Ibadah]]
+- [[Iman kepada Malaikat - Wujud, Sifat, Tugas, dan Ibadah]]
 - [[Sifat Istiwa’ Allah di Atas ‘Arsy]]
 - [[Hari Perhitungan (Hisab)]]
 - [[Kaidah Mengenal Hati]]

@@ -1,5 +1,3 @@
-# Iman kepada Malaikat: Wujud, Sifat, Tugas, dan Ibadah
-
 Iman kepada malaikat mencakup keyakinan akan keberadaan mereka, nama-nama yang diketahui, sifat-sifat yang diberitakan, serta tugas yang Allah tetapkan. Mereka adalah makhluk Allah yang taat, beribadah siang dan malam, dan tidak merasa letih atau bosan.
 
 ## Baitul Makmur
