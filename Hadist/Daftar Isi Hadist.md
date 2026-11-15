@@ -45,6 +45,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[Hadis Kami Tidak Makan sampai Lapar]]
 
 ## Perbedaan Derajat
+- [[HR. Bukhari no. 6485 & 6486 & Tirmidzi no. 2313]]
 - [[HR. Ahmad no. 3748 tentang Sayap Jibril]]
 - [[HR. Abu Dawud no. 3106]]
 - [[HR. Abu Dawud no. 1525 & Ibnu Majah no. 3882]]
@@ -60,6 +61,8 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 
 - [[HR. Muslim no. 2577]]
 ## Shahih
+- [[HR. Bukhari no. 6408 & Muslim no. 2689]]
+- [[HR. Muslim no. 2766]]
 - [[HR. Tirmidzi no. 3120 & Abu Dawud no. 4753]]
 - [[HR. Muslim no. 8]]
 - [[HR. Bukhari no. 3232, 4858 & Muslim no. 174, 177]]

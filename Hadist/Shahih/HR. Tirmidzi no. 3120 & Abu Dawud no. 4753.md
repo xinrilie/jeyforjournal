@@ -1,8 +1,3 @@
-## Ringkasan untuk catatan terkait
-
-> [!Hadits] Pertanyaan di alam kubur
-> Dalam riwayat Tirmidzi, pertanyaannya: «مَنْ رَبُّكَ؟ وَمَا دِينُكَ؟ وَمَنْ نَبِيُّكَ؟» — “Siapa Rabbmu? Apa agamamu? Siapa nabimu?” Riwayat Abu Dawud juga menyebut bentuk pertanyaan ketiga: «مَا هَذَا الرَّجُلُ الَّذِي بُعِثَ فِيكُمْ؟» — “Siapakah orang yang diutus di tengah kalian?” Lafaz “Apa amalmu?” tidak terdapat dalam redaksi yang dirujuk di catatan ini.
-> ^pertanyaan-kubur
 ## Pertanyaan di alam kubur
 
 > [!Hadits] HR. Tirmidzi no. 3120 — pertanyaan tentang Rabb, agama, dan nabi

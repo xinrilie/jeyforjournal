@@ -67,6 +67,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Az-Zumar 10-41]] | Perintah ikhlas & takwa, kabar gembira bagi penjauh thaghut, perumpamaan hujan & hati yang lembut vs membatu, azab pendusta, pembawa kebenaran vs pendusta atas nama Allah, cukupnya Allah, Al-Qur'an untuk seluruh manusia
 - [[Az-Zumar 42-52]] | Jiwa saat tidur dan mati, syafaat hanya milik Allah, penyesalan para pendusta, ujian nikmat, dan ketetapan rezeki
 - [[Az-Zumar 53-63]] | Seruan bertobat sebelum azab, penyesalan di akhirat, balasan bagi pendusta, keselamatan orang bertakwa, dan kekuasaan Allah
+- [[Al-Mu'min 7-9]] | Tasbih dan doa malaikat pemikul ‘Arsy bagi orang beriman: ampunan, perlindungan dari neraka dan keburukan, serta surga bagi mereka dan keluarga saleh
 - [[Muhammad 7-19]] | Perintah menolong agama Allah, balasan bagi kufur, sikap munafik, tanda kiamat & perintah tauhid-istighfar
 - [[Muhammad 20-38]] | Sikap terhadap perintah, hati yang terkunci, ujian, ketaatan, kehidupan dunia, dan seruan berinfak
 - [[Al-Hujarat 1-5]] | Adab kepada Rasulullah, larangan mendahului & meninggikan suara di hadapan beliau
