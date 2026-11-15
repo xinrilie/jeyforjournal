@@ -60,6 +60,8 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 
 - [[HR. Muslim no. 2577]]
 ## Shahih
+- [[HR. Tirmidzi no. 3120 & Abu Dawud no. 4753]]
+- [[HR. Muslim no. 8]]
 - [[HR. Bukhari no. 3232, 4858 & Muslim no. 174, 177]]
 - [[HR. Bukhari no. 3207 & Muslim no. 162]]
 - [[HR. Abu Dawud no. 1442]]

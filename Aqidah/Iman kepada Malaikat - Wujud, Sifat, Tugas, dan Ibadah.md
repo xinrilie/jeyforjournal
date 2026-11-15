@@ -34,8 +34,7 @@ Redaksi bahwa setiap sayap Jibril menutupi ufuk berasal dari varian riwayat Ahma
 
 Jibril juga dapat menjelma menjadi seorang laki-laki dengan izin Allah. Dalam hadis Jibril, ia datang dengan rambut sangat hitam dan pakaian sangat putih, tanpa tanda-tanda perjalanan. Ia duduk dengan menyandarkan lututnya ke lutut Nabi ﷺ. Para sahabat tidak mengenalinya. Ia bertanya tentang Islam, iman, ihsan, hari Kiamat, dan tanda-tandanya. Setelah ia pergi, Nabi ﷺ bertanya kepada Umar bin Khattab apakah ia mengetahui siapa orang itu. Umar menjawab bahwa Allah dan Rasul-Nya lebih mengetahui. Nabi ﷺ menjelaskan bahwa orang itu adalah Jibril yang datang untuk mengajarkan agama.
 
-> [!quote] Potongan hadis Jibril #draft
-> Jibril datang dengan rupa seorang laki-laki, bertanya tentang Islam, iman, ihsan, Kiamat, dan tanda-tandanya, lalu Nabi ﷺ menjelaskan: “Itu adalah Jibril. Dia datang kepada kalian untuk mengajarkan agama kalian.”
+![[HR. Muslim no. 8#^muslim8jibril]]
 
 Malaikat hanya turun dan menjelma atas perintah Allah. Nabi ﷺ pernah meminta agar Jibril lebih sering datang. Jawaban Jibril dikaitkan dengan firman Allah:
 
@@ -57,10 +56,11 @@ Allah menetapkan tugas khusus bagi sebagian malaikat, di antaranya:
 ![[HR. Bukhari, no. 3208 & Muslim, no. 2643#^bukhari3208]]
 
 - **Dua malaikat pencatat amal** menyertai manusia, satu di kanan dan satu di kiri. Mereka mencatat ucapan dan perbuatan. Raqib dan Atid diterangkan sebagai sifat, bukan nama kedua malaikat itu.
-- **Munkar dan Nakir** bertanya kepada orang yang telah dikuburkan tentang Tuhannya, agamanya, nabinya, dan amalnya. Pertanyaan di alam kubur merupakan ujian besar; pertanyaan itu digambarkan berlangsung keras dan dengan bentakan.
+- **Pertanyaan di alam kubur** dalam riwayat yang diperiksa mencakup siapa Rabb seseorang, apa agamanya, dan siapa nabinya. Dalam redaksi lain, pertanyaan ketiga berbunyi, “Apa pendapatmu tentang orang yang diutus di tengah kalian?” Lafaz “Apa amalmu?” tidak terdapat dalam redaksi yang dirujuk di catatan berikut.
 
-> [!quote] Potongan pertanyaan malaikat di alam kubur #draft
-> “Siapa Tuhanmu? Apa agamamu? Siapa nabimu? Apa amalmu?” Lafaz hadis dan bentuk pertanyaannya perlu dicocokkan.
+![[HR. Tirmidzi no. 3120 & Abu Dawud no. 4753#^tirmidzi3120kubur]]
+![[HR. Tirmidzi no. 3120 & Abu Dawud no. 4753#^abudawud4753tiga]]
+![[HR. Tirmidzi no. 3120 & Abu Dawud no. 4753#^abudawud4753man]]
 
 ## Keteguhan iman ketika menghadapi pertanyaan kubur
 
