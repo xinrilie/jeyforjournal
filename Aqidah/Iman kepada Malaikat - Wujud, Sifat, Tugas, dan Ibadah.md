@@ -58,9 +58,7 @@ Allah menetapkan tugas khusus bagi sebagian malaikat, di antaranya:
 - **Dua malaikat pencatat amal** menyertai manusia, satu di kanan dan satu di kiri. Mereka mencatat ucapan dan perbuatan. Raqib dan Atid diterangkan sebagai sifat, bukan nama kedua malaikat itu.
 - **Pertanyaan di alam kubur** dalam riwayat yang diperiksa mencakup siapa Rabb seseorang, apa agamanya, dan siapa nabinya. Dalam redaksi lain, pertanyaan ketiga berbunyi, “Apa pendapatmu tentang orang yang diutus di tengah kalian?” Lafaz “Apa amalmu?” tidak terdapat dalam redaksi yang dirujuk di catatan berikut.
 
-![[HR. Tirmidzi no. 3120 & Abu Dawud no. 4753#^tirmidzi3120kubur]]
-![[HR. Tirmidzi no. 3120 & Abu Dawud no. 4753#^abudawud4753tiga]]
-![[HR. Tirmidzi no. 3120 & Abu Dawud no. 4753#^abudawud4753man]]
+![[HR. Tirmidzi no. 3120 & Abu Dawud no. 4753#^pertanyaan-kubur]]
 
 ## Keteguhan iman ketika menghadapi pertanyaan kubur
 
