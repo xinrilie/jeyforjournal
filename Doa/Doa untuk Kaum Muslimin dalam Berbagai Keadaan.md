@@ -55,6 +55,8 @@ Riwayat doa qunut ini menyebut al-Walid bin al-Walid, Salamah bin Hisyam, ‘Ayy
 
 ![[HR. Bukhari no. 1006 & Muslim no. 675a#^bukhari1006]]
 
+![[HR. Bukhari no. 1006 & Muslim no. 675a#^muslim675a]]
+
 Riwayat Abu Dawud menyebut Nabi ﷺ berqunut dalam salat Isya selama sebulan, mendoakan al-Walid bin al-Walid, Salamah bin Hisyam, kaum mukminin yang lemah, dan Mudar. Abu Hurairah meriwayatkan bahwa pada suatu pagi Nabi ﷺ tidak mendoakan mereka, lalu menjawab bahwa mereka telah datang.
 
 ![[HR. Abu Dawud no. 1442#^abudawud1442]]
