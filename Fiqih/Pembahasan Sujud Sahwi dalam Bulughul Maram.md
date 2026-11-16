@@ -1,15 +1,16 @@
-# Pembahasan Sujud Sahwi dalam Bulughul Maram
-
 Catatan ini melanjutkan pembahasan *Ahadits al-Ahkam* dari kitab *Bulughul Maram*, pada bab sujud sahwi dan pembahasan terkait. Materi berisi tiga hadis: riwayat al-Mughirah bin Syu‘bah tentang orang yang berdiri meninggalkan tasyahud awal, riwayat Umar tentang lupa makmum, dan riwayat Tsauban tentang sujud setelah salam.
 
 ## Hadis al-Mughirah: orang yang berdiri meninggalkan tasyahud awal
 
 Riwayat al-Mughirah bin Syu‘bah رضي الله عنه membahas orang yang seharusnya duduk untuk tasyahud awal, tetapi telanjur berdiri.
 
-> [!quote] Riwayat al-Mughirah tentang berdiri meninggalkan tasyahud awal #draft
-> Jika seseorang seharusnya duduk tasyahud awal setelah rakaat kedua, tetapi telanjur berdiri: apabila ia telah tegak sempurna, ia melanjutkan salatnya dan melakukan dua sujud sahwi. Jika belum berdiri sempurna, ia duduk kembali dan tidak perlu sujud sahwi menurut redaksi riwayat ini.
+Riwayat al-Mughīrah bin Syu‘bah membedakan orang yang teringat sebelum tegak berdiri sempurna dengan orang yang sudah tegak: yang pertama duduk kembali, sedangkan yang kedua tidak kembali duduk dan melakukan dua sujud sahwi. Redaksi menyebut duduk kembali pada keadaan pertama, tetapi tidak menyatakan secara eksplisit bahwa ia tidak melakukan sujud sahwi.
 
-Riwayat ini disebut terdapat dalam Sunan Abu Dawud, Ibnu Majah, dan ad-Daraquthni. Lafaz yang dinisbatkan kepada ad-Daraquthni dinilai lemah sanadnya. Al-Albani disebut menilai ada *mutābi‘* atau penguat sahih bagi hadis ini. Matan Arab lengkap, nomor, jalur penguat, dan rincian penilaian tersebut belum dicocokkan.
+![[HR. Abu Dawud no. 1036 & Ibnu Majah no. 1208#^ibnumajah1208]]
+
+Riwayat Abu Dawud no. 1036 dan Ibnu Majah no. 1208 memuat redaksi yang hampir sama, tetapi penilaian yang dicantumkan berbeda: Al-Albani menilai riwayat Abu Dawud sahih, sedangkan Darussalam menilai riwayat Ibnu Majah daif. Riwayat perbuatan al-Mughīrah yang dicatat Abu Dawud no. 1037 dan Tirmidzi no. 365 menyebut ia meneruskan salat setelah bangkit lalu melakukan sujud sahwi. Rincian penilaian tiap redaksi dicatat dalam [[HR. Abu Dawud no. 1036 & Ibnu Majah no. 1208]].
+
+Rincian redaksi dan penilaian riwayat al-Mughīrah yang dibahas di sini dicatat pada [[HR. Abu Dawud no. 1036 & Ibnu Majah no. 1208]].
 
 ### Jika sudah berdiri tegak sempurna
 
@@ -94,7 +95,9 @@ Masalah menggabungkan kelupaan yang menuntut sujud pada waktu berbeda dinyatakan
 | Makmum masbuk dan imam sujud setelah salam | Ada pandangan ikut sujud bersama imam atau menyempurnakan rakaat dahulu |
 | Beberapa kelupaan menuntut waktu sujud berbeda | Ada empat pandangan; masalah ijtihadiah dan tidak perlu kaku |
 
-**Batas verifikasi:** Nomor hadis, teks Arab lengkap, sanad penguat, dan penilaian hadis pada tiga riwayat belum diverifikasi terpisah dari materi kajian. Kutipan hadis karena itu masih berstatus `#draft`.
+**Batas verifikasi:** Riwayat Umar dan Tsauban pada catatan ini masih berupa kutipan draf; nomor hadis, teks lengkap, sanad penguat, dan penilaiannya belum dicocokkan.
 
 #fiqih #shalat #sujud-sahwi #bulughul-maram
+
+
 
