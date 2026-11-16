@@ -22,10 +22,7 @@ Cinta kepada Rasulullah ﷺ memiliki sejumlah konsekuensi.
 
 Seorang Muslim mengimani Muhammad ﷺ sebagai salah seorang rasul yang diutus Allah, penutup para nabi, dan tidak ada nabi setelah beliau. QS. Al-Ahzab 33:40 menjadi dalil tentang kedudukan beliau sebagai penutup para nabi. Ayat ini juga dikaitkan dengan larangan menisbatkan anak angkat sebagai anak kandung.
 
-> [!quote] QS. Al-Ahzab 33:40 #draft
-> Transliterasi yang terekam: “Maa kaana Muhammadun aba ahadim miralikum wakin walakin rasulallahi wa khatam nabiyin. Waanallahu bikull syaaiin alima.”
->
-> “Muhammad itu bukanlah bapak dari seseorang di antara kamu, melainkan dia adalah utusan Allah dan penutup para nabi. Allah Maha Mengetahui segala sesuatu.”
+![[Al-Ahzab 35-40#^alahzab40]]
 
 Ayat tersebut dikaitkan dengan Zaid bin Haritsah yang dahulu dikenal sebagai Zaid bin Muhammad karena kedekatannya dengan Nabi ﷺ. Anak angkat tidak boleh dinisbatkan sebagai anak kandung orang yang mengasuhnya. Pengasuhan anak tetap perlu dilakukan dengan memahami aturan nasab; jika hendak mengadopsi atau mengasuh anak, mintalah penjelasan kepada ahli ilmu agar hak dan nasab anak terjaga.
 
@@ -96,7 +93,7 @@ Kewajiban berikutnya adalah menaati apa yang diperintahkan Rasulullah ﷺ. Ali �
 
 Senang kepada iman, ilmu, dan amal saleh adalah karunia Allah. Syahadat kemudian mengikat seorang Muslim pada kewajiban untuk mengenal ajaran yang dibawa Rasulullah ﷺ. Mengaku mencintai beliau harus dibuktikan dengan iman kepada kerasulannya, keyakinan bahwa beliau diutus untuk seluruh manusia, penghormatan dan kecintaan yang mendorong ittiba, serta ketaatan kepada perintah beliau. Ucapan cinta tanpa mengikuti sunnah tidak cukup; demikian pula rasa hormat yang hanya muncul ketika manusia hadir, sementara lupa bahwa Allah selalu mendengar.
 
-**Batas catatan:** Naskah berhenti ketika QS. An-Nisa 4:59 baru mulai dibaca. Lanjutan pembahasan belum tersedia. Potongan ayat bertanda `#draft` masih perlu dicocokkan dengan lafaz dan terjemahan yang benar.
+**Batas catatan:** Naskah berhenti ketika QS. An-Nisa 4:59 baru mulai dibaca. Lanjutan pembahasan belum tersedia.
 
 #aqidah #cintarasul #ittiba #sunnah
 
