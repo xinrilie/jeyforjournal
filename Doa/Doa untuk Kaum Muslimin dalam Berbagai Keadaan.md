@@ -46,7 +46,7 @@ Di antara faedah mendoakan kaum Muslimin ialah Allah menjadikan kaum Muslimin tu
 
 Keamanan, keluarga yang dapat ditemui, pekerjaan, dan makanan merupakan nikmat yang patut disyukuri. Syukur menjadi sebab bertambah dan terjaganya nikmat. Pada saat yang sama, kaum Muslimin yang tertimpa peperangan, ketakutan, atau kehilangan harta perlu didoakan agar Allah menjaga jiwa dan harta mereka serta memberi mereka keselamatan dan kecukupan. Kaum Muslimin yang diuji dengan kefakiran juga dapat didoakan agar Allah melapangkan rezeki dan mencukupkan kebutuhan mereka.
 
-> [!quote] Doa untuk kaum Muslimin yang fakir #draft
+> [!quote] Doa untuk kaum Muslimin yang fakir
 > “Ya Allah, berikanlah rezeki kepada kaum Muslimin dan cukupkanlah mereka.”
 
 Doa boleh disampaikan dengan bahasa yang dipahami, seperti, “Ya Allah, jagalah kaum Muslimin, lindungilah jiwa dan harta mereka, dan cukupkanlah kebutuhan mereka.” Keterangan bahwa doa dalam bahasa Indonesia dapat dipanjatkan di dalam salat perlu ditinjau lebih lanjut menurut pembahasan fikih.
