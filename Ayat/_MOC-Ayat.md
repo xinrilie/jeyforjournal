@@ -4,6 +4,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 
 - [[Al-Baqarah 1-20]] | Al-Qur'an petunjuk bagi orang bertakwa, orang kafir yang hatinya terkunci, sifat & perumpamaan orang munafik
 - [[Al-Baqarah 21-22]] | Perintah beribadah hanya kepada Allah, larangan menyekutukan-Nya
+- [[Al-Baqarah 165-167]] | Kecintaan kepada Allah dibandingkan tandingan-Nya, dan penyesalan para pemimpin serta pengikut kesesatan pada hari Kiamat
 - [[Al-Baqarah 261-274]] | Adab infak & sedekah: pahala berlipat, ciri fakir yang berhak disedekahi, godaan setan vs janji Allah
 - [[Al-Baqarah 275-286]] | Larangan riba, pahala sedekah, pencatatan utang, hisab, dan doa penutup surah
 - [[Ali-Imran 1-32]] | Sifat Allah, wahyu, doa agar hati teguh, perhiasan dunia dan balasan takwa, Islam, kekuasaan Allah, serta ketaatan kepada Rasul

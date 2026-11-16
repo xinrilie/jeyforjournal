@@ -60,10 +60,7 @@ Allah memperingatkan agar keluarga, pasangan, anak, kerabat, harta, perdagangan,
 
 Kecintaan tertinggi seorang mukmin adalah kepada Allah. Al-Baqarah 2:165 membandingkan orang yang menjadikan tandingan bagi Allah dan mencintainya seperti mencintai Allah dengan orang beriman yang sangat kuat cintanya kepada Allah. Ayat ini juga memperingatkan tentang azab bagi orang zalim.
 
-> [!quote] QS. Al-Baqarah 2:165 #draft
-> Transliterasi yang terekam: “waminanasi yattakhidu min dunillahi anada anta yuhibbunahum kahubbillah walladzina amanu asyadu hubban lillah Annal quwwata lillah annal quwwata lillahi jami wa annallaha syadidulab.”
->
-> Terjemahan yang terekam: “Di antara manusia ada yang menjadikan sesuatu selain Allah sebagai tandingan-tandingan baginya. Yang mereka cintai seperti dicintai Allah. Adapun orang-orang yang beriman sangat kuat cinta mereka kepada Allah. Sekiranya orang-orang yang berbuat zalim itu melihat ketika mereka melihat azab pada hari kiamat bahwa kekuatan itu semuanya mil dan bahwa Allah sangat keras azabnya. Niscaya mereka mengesa pun.”
+![[Al-Baqarah 165-167#^albaqarah165]]
 
 Memuliakan Rasulullah ﷺ juga tampak pada cara menjaga lisan. Saat marah, kecewa, atau tersinggung, sebagian orang menganggap wajar bila mencela, meremehkan, mengungkit keburukan, atau berkata kasar. Namun, seseorang sering mampu menahan ucapan di depan orang yang disegani. Kehadiran seorang ustaz, misalnya, membuat orang tua lebih lembut kepada anak atau cucu yang sedang bertingkah dan membuat pasangan menceritakan masalah rumah tangga dengan tutur kata yang tertata. Ketika tamu itu pulang, sikap tersebut dapat berubah menjadi teriakan, meja atau pintu dibanting, dan pertengkaran dengan pasangan.
 
