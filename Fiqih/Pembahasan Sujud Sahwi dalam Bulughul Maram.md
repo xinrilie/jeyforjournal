@@ -10,8 +10,6 @@ Riwayat al-Mughīrah bin Syu‘bah membedakan orang yang teringat sebelum tegak 
 
 Riwayat Abu Dawud no. 1036 dan Ibnu Majah no. 1208 memuat redaksi yang hampir sama, tetapi penilaian yang dicantumkan berbeda: Al-Albani menilai riwayat Abu Dawud sahih, sedangkan Darussalam menilai riwayat Ibnu Majah daif. Riwayat perbuatan al-Mughīrah yang dicatat Abu Dawud no. 1037 dan Tirmidzi no. 365 menyebut ia meneruskan salat setelah bangkit lalu melakukan sujud sahwi. Rincian penilaian tiap redaksi dicatat dalam [[HR. Abu Dawud no. 1036 & Ibnu Majah no. 1208]].
 
-Rincian redaksi dan penilaian riwayat al-Mughīrah yang dibahas di sini dicatat pada [[HR. Abu Dawud no. 1036 & Ibnu Majah no. 1208]].
-
 ### Jika sudah berdiri tegak sempurna
 
 Orang yang baru menyadari bahwa ia meninggalkan tasyahud awal setelah berdiri tegak sempurna tidak kembali duduk. Ia melanjutkan salat dan mengganti tasyahud awal yang tertinggal dengan sujud sahwi. Alasannya, ia telah masuk ke posisi berdiri, yang merupakan rukun salat. Sujud sahwi untuk kekurangan tasyahud awal dilakukan sebelum salam, berdasarkan hadis Ibnu Buhainah yang telah dibahas sebelumnya.
@@ -33,10 +31,9 @@ Makmum yang berdiri ketika imam duduk tasyahud awal harus kembali mengikuti imam
 
 Riwayat yang dinisbatkan kepada Umar رضي الله عنه menyatakan bahwa makmum tidak menanggung sujud sahwi tersendiri ketika ia lupa, sedangkan jika imam lupa, imam dan makmum sama-sama melakukan sujud sahwi.
 
-> [!quote] Riwayat Umar tentang lupa makmum dan imam #draft
-> “Tidak ada lupa bagi orang yang berada di belakang imam. Jika imam lupa, maka kewajiban itu berlaku atas imam dan orang-orang yang di belakangnya.”
+![[HR. Ad-Daraquthni no. 1413 & Al-Baihaqi no. 4050#^daraquthni1413]]
 
-Riwayat ini disebut diriwayatkan al-Bazzar dan al-Baihaqi dengan sanad lemah. Meskipun demikian, maknanya dinilai benar dalam pembahasan fikih yang disampaikan. Disebutkan bahwa jumhur ulama berpendapat imam menanggung lupa makmum yang salat bersamanya dari awal sampai akhir. Ibnul Mundzir menukil kesepakatan dari Ishaq mengenai pendapat tersebut.
+Ibn Hajar menyandarkan riwayat ini kepada al-Bazzar dan al-Baihaqi dengan sanad lemah. Jalur Ad-Daraquthni dan al-Baihaqi yang dapat dicocokkan juga dinilai lemah; jalur al-Bazzar belum dipastikan nomor dan teksnya. Makna fikih yang dibahas tetap dicatat sebagai pendapat ulama, bukan sebagai hadis sahih. Jumhur ulama berpendapat imam menanggung lupa makmum yang salat bersamanya dari awal sampai akhir. Ibnul Mundzir menukil kesepakatan dari Ishaq mengenai pendapat tersebut.
 
 ### Jika makmum lupa sementara imam tidak lupa
 
@@ -61,10 +58,11 @@ Ada dua pandangan tentang makmum masbuk ketika imam melakukan sujud sahwi setela
 
 Riwayat Tsauban رضي الله عنه menyebut bahwa setiap kelupaan ditambal dengan dua sujud setelah salam.
 
-> [!quote] Riwayat Tsauban tentang dua sujud setelah kelupaan #draft
-> “Setiap kelupaan ada dua sujud, dilakukan setelah salam.”
+![[HR. Abu Dawud no. 1038 & Ibnu Majah no. 1219#^abudawud1038]]
 
-Riwayat ini disebut terdapat dalam Sunan Abu Dawud dan Ibnu Majah dengan sanad lemah. Al-Albani disebut menilainya *hasan li-ghairihi* karena adanya riwayat-riwayat penguat (*syawāhid*). Lafaz lengkap, nomor hadis, jalur para penguat, dan penilaian tersebut belum dicocokkan.
+![[HR. Abu Dawud no. 1038 & Ibnu Majah no. 1219#^ibnumajah1219]]
+
+Riwayat ini terdapat dalam Sunan Abu Dawud no. 1038, Ahmad no. 22417, dan Sunan Ibnu Majah no. 1219. Al-Albani menyebut sanadnya lemah tetapi memiliki penguat, dan menilai keseluruhan hadis hasan dalam *Sahih Abi Dawud*. Darussalam menilai riwayat Ibnu Majah no. 1219 hasan. Kedua redaksi dan rincian derajat dicatat pada [[HR. Abu Dawud no. 1038 & Ibnu Majah no. 1219]].
 
 ### Apakah jumlah sujud sahwi berulang mengikuti jumlah kelupaan?
 
@@ -95,7 +93,7 @@ Masalah menggabungkan kelupaan yang menuntut sujud pada waktu berbeda dinyatakan
 | Makmum masbuk dan imam sujud setelah salam | Ada pandangan ikut sujud bersama imam atau menyempurnakan rakaat dahulu |
 | Beberapa kelupaan menuntut waktu sujud berbeda | Ada empat pandangan; masalah ijtihadiah dan tidak perlu kaku |
 
-**Batas verifikasi:** Riwayat Umar dan Tsauban pada catatan ini masih berupa kutipan draf; nomor hadis, teks lengkap, sanad penguat, dan penilaiannya belum dicocokkan.
+**Catatan verifikasi:** Riwayat Umar berstatus lemah. Riwayat Tsauban dinilai hasan dengan penguat. Perbedaan jalur, redaksi, dan penilaian dicatat di berkas hadis yang di-embed di atas.
 
 #fiqih #shalat #sujud-sahwi #bulughul-maram
 

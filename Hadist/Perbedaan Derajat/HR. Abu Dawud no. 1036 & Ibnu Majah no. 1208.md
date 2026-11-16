@@ -5,14 +5,14 @@
 >
 > Jika imam berdiri setelah dua rakaat, lalu teringat sebelum tegak berdiri, hendaklah ia duduk kembali. Jika telah tegak berdiri, jangan duduk kembali dan lakukanlah dua sujud sahwi. (Dari al-Mughīrah bin Syu‘bah رضي الله عنه) ^abudawud1036
 
-**Derajat:** Al-Albani menilai riwayat Abu Dawud no. 1036 sahih sebagaimana dicantumkan Sunnah.com. Abu Dawud menyebut bahwa ia tidak meriwayatkan hadis lain dalam kitabnya dari Jabir al-Ju‘fi selain hadis ini.
+**Derajat:** Al-Albani menilai hadis ini sahih karena jalur-jalur penguatnya dalam *as-Silsilah ash-Shahihah* no. 321. Untuk sanad riwayat Abu Dawud dan Ibnu Majah ini secara khusus, Al-Albani menyebut Jabir al-Ju‘fi sebagai perawi yang matruk dalam *Irwa’ al-Ghalil* 2/109. Sunnah.com mencantumkan penilaian Al-Albani sahih untuk Abu Dawud no. 1036 dan Darussalam daif untuk Ibnu Majah no. 1208. Jadi, penilaian sanad tertentu dan penilaian hadis setelah penguat dibedakan.
 
 > [!Hadits] HR. Ibnu Majah no. 1208 
 > إِذَا قَامَ أَحَدُكُمْ مِنَ الرَّكْعَتَيْنِ فَلَمْ يَسْتَتِمَّ قَائِمًا فَلْيَجْلِسْ فَإِذَا اسْتَتَمَّ قَائِمًا فَلَا يَجْلِسْ وَيَسْجُدْ سَجْدَتَيِ السَّهْوِ.
 >
 > Jika salah seorang dari kalian berdiri setelah dua rakaat dan belum tegak berdiri sempurna, hendaklah ia duduk kembali. Jika telah tegak sempurna, jangan duduk kembali dan lakukanlah dua sujud sahwi. (Dari al-Mughīrah bin Syu‘bah رضي الله عنه) ^ibnumajah1208
 
-**Derajat:** Darussalam menilai riwayat Ibnu Majah no. 1208 daif. Perbedaan penilaian dicatat sesuai penilai dan rujukan masing-masing; tidak disimpulkan sendiri.
+**Derajat:** Darussalam menilai riwayat Ibnu Majah no. 1208 daif. Al-Albani menilai hadis dengan redaksi ini sahih karena jalur-jalur penguatnya dalam *as-Silsilah ash-Shahihah* no. 321, sementara sanad ini sendiri lemah karena Jabir al-Ju‘fi.
 
 Dalam kedua redaksi, perintah duduk kembali disebutkan untuk keadaan belum tegak sempurna. Tidak ada kalimat tersendiri yang secara eksplisit menyatakan “tidak perlu sujud sahwi” pada keadaan itu.
 
@@ -31,5 +31,7 @@ Dalam kedua redaksi, perintah duduk kembali disebutkan untuk keadaan belum tegak
 - [Sunan Ibn Majah no. 1208](https://sunnah.com/ibnmajah:1208)
 - [Sunan Abi Dawud no. 1037](https://sunnah.com/abudawud:1037)
 - [Jami‘ at-Tirmidhi no. 365](https://sunnah.com/tirmidhi:365)
+- [Penilaian Al-Albani dan jalur-jalur riwayat al-Mughīrah](https://dorar.net/h/Od2PaUAH)
+- [Penilaian Al-Albani terhadap sanad dalam Irwa’ al-Ghalil](https://dorar.net/h/rT31OfXT)
 
 #shalat #sujud-sahwi #tasyahud-awal

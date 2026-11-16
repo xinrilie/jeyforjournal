@@ -12,6 +12,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Thabrani tentang Sum'ah]]
 
 ## Hasan
+- [[HR. Abu Dawud no. 1038 & Ibnu Majah no. 1219]]
 - [[HR. Abu Dawud no. 1488, Tirmidzi no. 3556 & Ibnu Majah no. 3865]]
 - [[HR. Ahmad no. 23630]]
 - [[HR. Ibnu Majah no. 4245]]
@@ -40,6 +41,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Tirmidzi no. 1078 & Ibnu Majah no. 2413]]
 
 ## Dhaif
+- [[HR. Ad-Daraquthni no. 1413 & Al-Baihaqi no. 4050]]
 - [[HR. Tirmidzi no. 2879]]
 - [[HR. Abu Dawud no. 1330]]
 - [[Hadis Kami Tidak Makan sampai Lapar]]
