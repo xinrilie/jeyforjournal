@@ -14,7 +14,7 @@ Syahadat adalah ikrar dan pemberitahuan bahwa seseorang menjadi hamba Allah sert
 
 ## Mengaku mencintai Rasulullah, tetapi meninggalkan sunnah
 
-Meninggalkan sunnah Rasulullah ﷺ menjadi sebab ketiga dari sepuluh sebab yang membuat doa tidak terkabul, hati mengeras, dan hati mati. Dua sebab sebelumnya belum tercakup di sini.
+Meninggalkan sunnah Rasulullah ﷺ menjadi sebab ketiga dari sepuluh sebab yang membuat doa tidak terkabul, hati mengeras, dan hati mati. 
 
 Cinta kepada Rasulullah ﷺ memiliki sejumlah konsekuensi.
 
@@ -86,8 +86,6 @@ Kewajiban berikutnya adalah menaati apa yang diperintahkan Rasulullah ﷺ. Ali �
 ## Kesimpulan
 
 Senang kepada iman, ilmu, dan amal saleh adalah karunia Allah. Syahadat kemudian mengikat seorang Muslim pada kewajiban untuk mengenal ajaran yang dibawa Rasulullah ﷺ. Mengaku mencintai beliau harus dibuktikan dengan iman kepada kerasulannya, keyakinan bahwa beliau diutus untuk seluruh manusia, penghormatan dan kecintaan yang mendorong ittiba, serta ketaatan kepada perintah beliau. Ucapan cinta tanpa mengikuti sunnah tidak cukup; demikian pula rasa hormat yang hanya muncul ketika manusia hadir, sementara lupa bahwa Allah selalu mendengar.
-
-**Batas catatan:** Naskah berhenti ketika QS. An-Nisa 4:59 baru mulai dibaca. Lanjutan pembahasan belum tersedia.
 
 #aqidah #cintarasul #ittiba #sunnah
 
