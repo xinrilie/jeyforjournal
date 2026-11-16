@@ -35,6 +35,10 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 - [[Tidak Berlebihan dalam Ketaatan (Ghuluw)]]
 - [[Dampak Buruk Bid'ah]]
 
+## Fiqih
+
+- [[Fiqih/Pembahasan Sujud Sahwi dalam Bulughul Maram|Pembahasan Sujud Sahwi dalam Bulughul Maram]]
+
 ## Ibadah dan Keutamaan Amal
 
 - [[Keutamaan Hari Jumat]]
@@ -70,3 +74,4 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 
 ---
 Jika satu tema berkembang menjadi banyak catatan, buat sub-MOC di folder tema tersebut dan tautkan dari sini.
+
