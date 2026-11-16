@@ -5,7 +5,7 @@
 
 **Derajat:** Sahih; diriwayatkan al-Bukhari.
 
-**Keterangan:** Abu az-Zinad menyatakan bahwa seluruh doa tersebut dibaca pada salat Subuh. Ini merupakan keterangan perawi, bukan bagian dari sabda Nabi ﷺ.
+**Keterangan:** Ibn Abi az-Zinad meriwayatkan dari ayahnya bahwa seluruh doa tersebut dibaca pada salat Subuh. Ini merupakan keterangan perawi, bukan bagian dari sabda Nabi ﷺ.
 
 Sumber: [Sahih al-Bukhari no. 1006](https://sunnah.com/bukhari:1006); terjemahan Indonesia [Ensiklopedia Hadis HadeethEnc](https://hadeethenc.com/id/browse/hadith/8297).
 
@@ -16,6 +16,6 @@ Sumber: [Sahih al-Bukhari no. 1006](https://sunnah.com/bukhari:1006); terjemahan
 
 **Derajat:** Sahih; diriwayatkan Muslim.
 
-Sumber: [Sahih Muslim no. 675a](https://sunnah.com/muslim:675a).
+Sumber: [Sahih Muslim no. 675a](https://sunnah.com/muslim:675a); terjemahan Indonesia dicocokkan dengan [Tajdidul Iman, Pembahasan Fiqih Edisi 104](https://tajdiduliman.or.id/artikel/pembahasan-fiqih-edisi-104-shalat-bagian-69-makna-qunut-dan-pandangan-ulama-tentang-qunut-shubuh/).
 
 #qunut #qunutnazilah #doa #sahabat
