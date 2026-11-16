@@ -1,4 +1,4 @@
-Catatan ini melanjutkan pembahasan *Ahadits al-Ahkam* dari kitab *Bulughul Maram*, pada bab sujud sahwi dan pembahasan terkait. Materi berisi tiga hadis: riwayat al-Mughirah bin Syu‘bah tentang orang yang berdiri meninggalkan tasyahud awal, riwayat Umar tentang lupa makmum, dan riwayat Tsauban tentang sujud setelah salam.
+Catatan ini melanjutkan pembahasan *Ahadits al-Ahkam* dari kitab *Bulughul Maram*, pada bab sujud sahwi dan pembahasan terkait. Tiga riwayat yang menjadi pembahasan utama ialah riwayat al-Mughirah bin Syu‘bah tentang orang yang berdiri meninggalkan tasyahud awal, riwayat Umar tentang lupa makmum, dan riwayat Tsauban tentang sujud setelah salam. Riwayat Abdullah bin Buhainah juga menjadi dalil sujud sahwi sebelum salam ketika tasyahud awal terlupa.
 
 ## Hadis al-Mughirah: orang yang berdiri meninggalkan tasyahud awal
 
@@ -12,7 +12,9 @@ Riwayat Abu Dawud no. 1036 dan Ibnu Majah no. 1208 memuat redaksi yang hampir sa
 
 ### Jika sudah berdiri tegak sempurna
 
-Orang yang baru menyadari bahwa ia meninggalkan tasyahud awal setelah berdiri tegak sempurna tidak kembali duduk. Ia melanjutkan salat dan mengganti tasyahud awal yang tertinggal dengan sujud sahwi. Alasannya, ia telah masuk ke posisi berdiri, yang merupakan rukun salat. Sujud sahwi untuk kekurangan tasyahud awal dilakukan sebelum salam, berdasarkan hadis Ibnu Buhainah yang telah dibahas sebelumnya.
+Orang yang baru menyadari bahwa ia meninggalkan tasyahud awal setelah berdiri tegak sempurna tidak kembali duduk. Ia melanjutkan salat dan mengganti tasyahud awal yang tertinggal dengan sujud sahwi. Alasannya, ia telah masuk ke posisi berdiri, yang merupakan rukun salat. Sujud sahwi untuk kekurangan tasyahud awal dilakukan sebelum salam, berdasarkan riwayat Abdullah bin Buhainah رضي الله عنه:
+
+![[HR. Bukhari no. 829 & Muslim no. 570#^bukhari829]]
 
 ### Jika belum berdiri tegak sempurna
 
