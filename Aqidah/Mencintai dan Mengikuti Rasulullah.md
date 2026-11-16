@@ -56,10 +56,7 @@ Bayangkan seseorang berkali-kali mengatakan mencintai pasangannya, tetapi tidak 
 
 Allah memperingatkan agar keluarga, pasangan, anak, kerabat, harta, perdagangan, dan rumah tidak lebih dicintai daripada Allah, Rasul-Nya, dan perjuangan di jalan-Nya.
 
-> [!quote] QS. At-Taubah 9:24 #draft
-> Transliterasi yang terekam: “azwajukum wa azwajukum wairatukum wa amwalunumuhah waaratun taksya kasataha wa masakinuha ahabtaba ilaikum wa jihadin fi sabilihi fatarabbasu fatarabbasu hatta yahdiallahu biamrih wallahu la yahdilumal fasqin.”
->
-> “Katakanlah, ‘Bapak-bapakmu, anak-anakmu, saudara-saudaramu, pasangan-pasanganmu, keluargamu, harta kekayaan yang kamu usahakan, perniagaan yang kamu khawatirkan kerugiannya, serta tempat tinggal yang kamu sukai lebih kamu cintai daripada Allah dan Rasul-Nya serta berjihad di jalan-Nya, maka tunggulah sampai Allah mendatangkan keputusan-Nya.’ Allah tidak memberi petunjuk kepada kaum yang fasik.”
+![[At-Taubah 23-24#^attaubah24]]
 
 Kecintaan tertinggi seorang mukmin adalah kepada Allah. Al-Baqarah 2:165 membandingkan orang yang menjadikan tandingan bagi Allah dan mencintainya seperti mencintai Allah dengan orang beriman yang sangat kuat cintanya kepada Allah. Ayat ini juga memperingatkan tentang azab bagi orang zalim.
 

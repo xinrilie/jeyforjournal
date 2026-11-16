@@ -77,6 +77,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-Hasyr 8-10]] | Muhajirin yang terusir, keutamaan Ansar, dan doa generasi mukmin setelah mereka
 - [[Al-Ahzab 28-34]] | Pilihan kehidupan dunia atau akhirat, balasan amal, adab ucapan, ibadah, dan mengingat ayat Allah
 - [[Al-Ahzab 35-40]] | Sifat orang beriman, ketaatan kepada ketetapan Allah dan Rasul, kisah Zaid dan aturan anak angkat, serta Nabi Muhammad ﷺ sebagai penutup para nabi
+- [[At-Taubah 23-24]] | Larangan mendahulukan kerabat yang menolak iman dan kecintaan kepada keluarga, harta, serta tempat tinggal di atas Allah, Rasul-Nya, dan jihad
 - [[Al-Ma'idah 12-19]] | Perjanjian Bani Israil, akibat melupakan peringatan, petunjuk melalui Kitab, dan kekuasaan Allah
 - [[At-Thalaq 1-12]] | Hukum talak dan iddah, ketakwaan dan tawakal, nafkah, serta balasan bagi orang beriman
 - [[At-Taubah 38-59]] | Berangkat di jalan Allah, kemunafikan, tawakal, dan adab terhadap sedekah
