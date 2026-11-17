@@ -1,10 +1,8 @@
-# Dosa Kezaliman: Ingat dan Mintalah Maaf
-
 ## Makna zalim
 
-Secara bahasa, *zhulm* berarti meletakkan sesuatu bukan pada tempatnya dan mengambil sesuatu yang bukan haknya. Secara istilah, zalim ialah melakukan sesuatu yang menyimpang dari kebenaran, baik dengan mengurangi, menambah, atau melampaui batas.
+Secara bahasa, *zhulm* berarti meletakkan sesuatu bukan pada tempatnya dan mengambil sesuatu yang bukan haknya. Makna ini dinukil dari *al-‘Ain* karya al-Khalil bin Ahmad, *Tahdzib al-Lughah* karya al-Azhari, dan *Bahjah al-Majalis* karya Ibnu ‘Abdil Barr. Secara istilah, zalim ialah meletakkan sesuatu bukan pada tempatnya, baik dengan mengurangi, menambah, atau menyimpang dari waktu maupun tempat yang semestinya. Ini merupakan definisi al-Asfahani dalam *Mufradat Alfazh al-Qur’an*.
 
-Syekh Ibnu ‘Utsaimin menjelaskan bahwa kezaliman berporos pada dua hal: melakukan yang haram dan meninggalkan kewajiban. Karena itu, kezaliman mencakup pelanggaran terhadap hak Allah, hak orang lain, maupun hak diri sendiri.
+Syekh Ibnu ‘Utsaimin menjelaskan bahwa kezaliman ialah kekurangan, yang dapat terjadi dengan melakukan hal terlarang atau melalaikan kewajiban. Kezaliman berporos pada dua hal: melakukan yang haram dan meninggalkan kewajiban (*Syarh Riyadh ash-Shalihin*, 2:486). Karena itu, kezaliman mencakup pelanggaran terhadap hak Allah, hak orang lain, maupun hak diri sendiri.
 
 ## Larangan berbuat zalim
 
@@ -18,6 +16,9 @@ Allah mengancam orang zalim dengan laknat, azab yang pedih, dan tidak memperoleh
 
 ![[An-Nur 1-64#^nur22]]
 
+> [!quote] QS. Ghafir 40:18 #draft
+> “Orang-orang zalim tidak mempunyai teman setia dan tidak pula seorang pemberi syafaat yang diterima syafaatnya.”
+
 > [!quote] QS. Al-An'am 6:21 #draft
 > “Sesungguhnya orang-orang yang zalim itu tidak mendapat keberuntungan.”
 
@@ -27,7 +28,7 @@ Riwayat qudsi dari Abu Dzarr menyatakan bahwa Allah mengharamkan kezaliman atas 
 
 Rasulullah ﷺ juga memperingatkan bahwa kezaliman menjadi kegelapan pada hari kiamat:
 
-> [!quote] HR. Bukhari no. 2447 dan Muslim no. 2578 #draft
+> [!quote] HR. Bukhari no. 2447; Muslim no. 2578 atau 2579 #draft
 > اتَّقوا الظُّلمَ . فإنَّ الظُّلمَ ظلماتٌ يومَ القيامةِ
 >
 > Jauhilah kezaliman, karena kezaliman adalah kegelapan pada hari kiamat.
@@ -46,10 +47,7 @@ Orang yang datang pada hari kiamat membawa pahala salat, puasa, dan zakat bisa m
 
 ### Kezaliman menjadi kegelapan pada hari kiamat
 
-> [!quote] HR. Bukhari no. 2447 dan Muslim no. 2579 #draft
-> الظُّلْمُ ظُلُمَاتٌ يَوْمَ القِيَامَةِ
->
-> Kezaliman adalah kegelapan pada hari kiamat.
+Rujukan Muslim pada sumber tidak konsisten: bagian ini mencantumkan no. 2578 dan 2579 untuk matan yang sama. Nomor riwayat perlu dicocokkan sebelum `#draft` dihapus.
 
 ### Doa orang yang dizalimi
 
@@ -74,6 +72,9 @@ Kezaliman dapat dibagi menjadi tiga berdasarkan pihak yang dilanggar haknya.
 
    > [!quote] QS. Al-An'am 6:93 #draft
    > “Siapakah yang lebih zalim daripada orang yang mengada-adakan kebohongan terhadap Allah?”
+
+   > [!quote] QS. Al-Insan 76:31 #draft
+   > “Allah telah menyediakan azab yang pedih bagi orang-orang zalim.”
 
 2. **Kezaliman terhadap sesama manusia.** Allah tidak menyukai orang yang menzalimi manusia dan melampaui batas tanpa hak. Hak orang lain juga dilindungi dalam larangan membunuh jiwa tanpa alasan yang benar.
 
@@ -105,7 +106,7 @@ Kezaliman sering terjadi dalam pergaulan sehari-hari, termasuk di antara teman, 
 
 ![[HR. Bukhari no. 2449#^e11c9b]]
 
-Ibnul Qayyim menjelaskan bahwa makin lama hubungan pergaulan, makin banyak sebab keburukan dan permusuhan. Karena itu, dampak buruk yang muncul di antara kerabat dan orang yang sering bergaul bisa lebih besar daripada yang terjadi dengan orang jauh.
+Ibnul Qayyim menjelaskan bahwa makin lama hubungan pergaulan, makin banyak sebab keburukan dan permusuhan. Karena itu, dampak buruk yang muncul di antara kerabat dan orang yang sering bergaul bisa lebih besar daripada yang terjadi dengan orang jauh (*Miftah Dar as-Sa‘adah*, 1:422).
 
 ## Jika permintaan maaf tidak diterima
 
@@ -132,17 +133,17 @@ Ada tiga riwayat yang menyebut ancaman bagi orang yang menolak permintaan maaf. 
 >
 > Takhrij yang dicantumkan: al-Hakim dalam *al-Mustadrak* 4:154. Al-Hakim menilainya sahih, sedangkan adz-Dzahabi dan Al-Albani menilai sanadnya lemah.
 
-Ibnu Hibban menganjurkan orang berakal untuk menerima permintaan maaf saudaranya dan menganggap kesalahan itu seolah-olah tidak pernah terjadi. Jika seseorang pernah lalai terhadap saudaranya, hendaknya ia meminta maaf.
+Ibnu Hibban menganjurkan orang berakal untuk menerima permintaan maaf saudaranya dan menganggap kesalahan itu seolah-olah tidak pernah terjadi. Jika seseorang pernah lalai terhadap saudaranya, hendaknya ia meminta maaf (*Raudhatul ‘Uqala’ wa Nuzhatul Fudhala’*, 1:183).
 
 Syair yang dinukil Muhammad bin ‘Abdullah bin Zanji al-Baghdadi juga menganjurkan menerima permintaan maaf dengan tulus, menjaga saudara dari sikap keras, dan memaafkannya karena pemaafan merupakan sifat orang mulia.
 
-Imam al-Ghazali menyebut memaafkan dan bersabar sebagai sikap utama ketika kesalahan saudara mengganggu hati. Bila permintaan maaf masih dapat diterima dengan penafsiran yang baik, persaudaraan menjadi alasan untuk menerimanya.
+Imam al-Ghazali menyebut memaafkan dan bersabar sebagai sikap utama ketika kesalahan saudara mengganggu hati. Bila permintaan maaf masih dapat diterima dengan penafsiran yang baik, persaudaraan menjadi alasan untuk menerimanya (*Ihya’ ‘Ulumuddin*, 2:185–186).
 
 ## Tetap berbuat baik meskipun belum dimaafkan
 
 Jika permintaan maaf belum diterima, tetaplah berbuat baik. Gangguan atau pemutusan hubungan dari orang lain tidak semestinya menghentikan kebaikan.
 
-Abu Bakar ash-Shiddiq pernah bersumpah tidak lagi membantu Misthah bin Utsatsah setelah Misthah ikut menyebarkan tuduhan terhadap Aisyah. Allah menegur Abu Bakar agar memaafkan dan berlapang dada serta mengingat bahwa ia mengharapkan ampunan Allah.
+Syekh Salim bin ‘Id al-Hilali menjelaskan bahwa gangguan atau pemutusan hubungan dari orang lain tidak semestinya menghentikan kebaikan (*Bahjah an-Nazhirin*, 1:360). Abu Bakar ash-Shiddiq pernah bersumpah tidak lagi membantu Misthah bin Utsatsah setelah Misthah ikut menyebarkan tuduhan terhadap Aisyah. Allah menegur Abu Bakar agar memaafkan dan berlapang dada serta mengingat bahwa ia mengharapkan ampunan Allah.
 
 ![[An-Nur 1-64#^nur22]]
 
@@ -154,7 +155,7 @@ Abu Bakar ash-Shiddiq meminta Nabi ﷺ mengajarkan doa untuk dibaca dalam salat.
 
 ## Syarat tobat yang tulus
 
-Ibnu Katsir menjelaskan bahwa tobat nasuha mencakup:
+Ibnu Katsir menjelaskan bahwa tobat nasuha mencakup (*Tafsir al-Qur’an al-‘Azhim*, 7:323):
 
 1. Meninggalkan dosa yang sedang dilakukan.
 2. Menyesali dosa yang telah lalu.
@@ -166,6 +167,8 @@ Kezaliman perlu disusul dengan tobat, pengembalian hak, permintaan maaf, dan tek
 ## Sumber
 
 - [Dosa Kezaliman: Ingatlah dan Mintalah Maaf — Rumaysho](https://rumaysho.com/39041-dosa-kezaliman-ingatlah-dan-mintalah-maaf.html)
+- [IslamQA: Tobat dari kezaliman dan meminta pemilik hak menghalalkan](https://islamqa.info/ar/answers/116388/)
+- [Ad-Durar as-Saniyyah: pembahasan akhlak terkait](https://dorar.net/alakhlaq/4384/)
 - Artikel merujuk *al-‘Ain*, *Tahdzib al-Lughah*, *Bahjah al-Majalis*, *Mufradat Alfazh al-Qur’an*, *Syarh Riyadh ash-Shalihin*, *Miftah Dar as-Sa‘adah*, *Raudhatul ‘Uqala’*, *Ihya’ ‘Ulumuddin*, dan *Tafsir al-Qur’an al-‘Azhim*.
 
 #akhlak #kezaliman #tobat #memaafkan
