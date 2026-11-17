@@ -5,6 +5,7 @@ Indeks catatan akhlak dan penyucian jiwa. Lihat [[_MOC-Kajian]] untuk indeks kaj
 - [[Akhlak Para Salaf dalam Berbicara]]
 - [[Berita Bohong dan Bahayanya]]
 - [[Dampak Banyak Bergaul]]
+- [[Dosa Kezaliman - Ingat dan Mintalah Maaf]]
 - [[Hati-Hati Mati Su'ul Khatimah]]
 - [[Khawatir Amalan Lenyap Tanpa Sadar]]
 - [[Larangan Meminta-Minta]]
