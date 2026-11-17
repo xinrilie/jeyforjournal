@@ -108,12 +108,7 @@ Ibnul Qayyim menjelaskan bahwa makin lama hubungan pergaulan, makin banyak sebab
 
 Ada tiga riwayat yang menyebut ancaman bagi orang yang menolak permintaan maaf. Ketiganya dinyatakan lemah dalam rujukan yang dicantumkan sumber. Riwayat-riwayat tersebut tidak menjadi dasar untuk memastikan ancaman itu sebagai sabda Nabi ﷺ. Anjuran memaafkan tetap merupakan akhlak mulia yang menjaga kasih sayang dan persaudaraan.
 
-> [!quote] Riwayat Judan tentang penolakan maaf #draft
-> مَنْ اعْتَذَرَ إِلَى أَخِيهِ بِمَعْذِرَةٍ ، فَلَمْ يَقْبَلْهَا كَانَ عَلَيْهِ مِثْلُ خَطِيئَةِ صَاحِبِ مَكْسٍ
->
-> Barang siapa meminta maaf kepada saudaranya, lalu permintaan maaf itu tidak diterima, ia menanggung dosa seperti dosa pemungut pajak yang zalim.
->
-> Takhrij yang dicantumkan: Abu Dawud dalam *al-Marasil* no. 521; Ibnu Majah no. 3718; Ibnu Hibban dalam *Raudhatul ‘Uqala’*; ath-Thabrani; dan al-Baihaqi. Al-Albani mencantumkannya dalam *as-Silsilah adh-Dha‘ifah* no. 1907.
+![[HR. Ibnu Majah no. 3718 & Thabrani al-Awsath no. 8644#^ibnumajah3718]]
 
 > [!quote] Riwayat Aisyah tentang penolakan maaf #draft
 > عَفُوا تَعْفُ نِسَاؤُكُمْ، وَبَرُّوا آبَاءَكُمْ يَبَرَّكُمْ أَبْنَاؤُكُمْ، وَمَنْ اعْتَذَرَ إِلَى أَخِيهِ الْمُسْلِمِ مِنْ شَيْءٍ بَلَغَهُ عَنْهُ فَلَمْ يَقْبَلْ عُذْرَهُ لَمْ يَرِدْ عَلَيَّ الْحَوْضَ
