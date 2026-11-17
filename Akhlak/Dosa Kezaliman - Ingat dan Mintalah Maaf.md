@@ -16,8 +16,7 @@ Allah mengancam orang zalim dengan laknat, azab yang pedih, dan tidak memperoleh
 
 ![[An-Nur 1-64#^nur22]]
 
-> [!quote] QS. Ghafir 40:18 #draft
-> “Orang-orang zalim tidak mempunyai teman setia dan tidak pula seorang pemberi syafaat yang diterima syafaatnya.”
+![[Ghafir 13-20#^ghafir18]]
 
 > [!quote] QS. Al-An'am 6:21 #draft
 > “Sesungguhnya orang-orang yang zalim itu tidak mendapat keberuntungan.”
