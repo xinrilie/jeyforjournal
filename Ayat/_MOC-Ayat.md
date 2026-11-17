@@ -60,6 +60,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Az-Zukhruf 68-80]] | Kabar gembira bagi hamba yang bertakwa dan keadaan orang zalim pada hari Kiamat
 - [[Fathir 1-4]] 
 - [[Fatir 5-7]] | Peringatan agar tidak tertipu dunia dan setan, serta balasan bagi orang kafir dan beriman
+- [[Al-Mu'min 13-20]] | Tanda kekuasaan Allah, perintah ikhlas, Hari Pertemuan, keadilan hisab, dan ilmu Allah
 - [[Qaf 16-29]] | Pengawasan Allah, sakaratulmaut, tiupan sangkakala, dan perhitungan amal
 - [[Saba 28-54]] | Rasul diutus untuk seluruh manusia, dialog para penentang di akhirat, penolakan wahyu, ajakan merenungkan kerasulan Nabi, dan penyesalan saat azab tiba
 - [[Asy-Syura 1-53]] | Surah lengkap: wahyu dan tauhid, ketetapan rezeki, balasan akhirat, sifat orang beriman, serta petunjuk Al-Qur'an
