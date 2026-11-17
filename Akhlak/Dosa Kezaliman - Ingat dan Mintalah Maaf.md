@@ -28,14 +28,11 @@ Riwayat qudsi dari Abu Dzarr menyatakan bahwa Allah mengharamkan kezaliman atas 
 
 Rasulullah ﷺ juga memperingatkan bahwa kezaliman menjadi kegelapan pada hari kiamat:
 
-> [!quote] HR. Bukhari no. 2447; Muslim no. 2578 atau 2579 #draft
-> اتَّقوا الظُّلمَ . فإنَّ الظُّلمَ ظلماتٌ يومَ القيامةِ
->
-> Jauhilah kezaliman, karena kezaliman adalah kegelapan pada hari kiamat.
+![[HR. Bukhari no. 2447 & Muslim no. 2578-2579#^muslim2578]]
 
 Seorang Muslim adalah saudara bagi Muslim lainnya. Ia tidak boleh menzalimi atau menelantarkannya, dan hendaknya membantu kebutuhan saudaranya.
 
-![[HR. Muslim no. 2564]]
+![[HR. Muslim no. 2564#^635210]]
 
 ## Akibat kezaliman
 
@@ -47,7 +44,9 @@ Orang yang datang pada hari kiamat membawa pahala salat, puasa, dan zakat bisa m
 
 ### Kezaliman menjadi kegelapan pada hari kiamat
 
-Rujukan Muslim pada sumber tidak konsisten: bagian ini mencantumkan no. 2578 dan 2579 untuk matan yang sama. Nomor riwayat perlu dicocokkan sebelum `#draft` dihapus.
+Riwayat Jabir dalam Muslim no. 2578 memuat larangan berbuat zalim dan kikir, sedangkan riwayat Ibn ‘Umar dalam Bukhari no. 2447 dan Muslim no. 2579 memuat redaksi singkat tentang kezaliman sebagai kegelapan. Keduanya sahih, tetapi berasal dari sahabat dan redaksi yang berbeda.
+
+![[HR. Bukhari no. 2447 & Muslim no. 2578-2579#^muslim2579]]
 
 ### Doa orang yang dizalimi
 
