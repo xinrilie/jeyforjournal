@@ -16,6 +16,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[An-Nisa 58-70]] | Amanah, ketaatan pada Allah-Rasul-ulil amri, sikap terhadap kemunafikan
 - [[An-Nisa 110-115]] | Istighfar setelah berbuat dosa, dosa ditanggung pelakunya, menuduh orang tak bersalah, karunia Allah kepada Nabi, pembicaraan rahasia yang berpahala (sedekah-ma'ruf-ishlah), ancaman bagi penentang Rasul & pengikut selain jalan mukmin
 - [[An-Nisa 140-147]] | Larangan duduk di majelis yang memperolok ayat Allah, ciri dan ancaman bagi orang munafik, serta jalan taubat
+- [[Al-An'am 1-49]] | Penciptaan dan ilmu Allah, pendustaan terhadap wahyu, kebangkitan, kesabaran para rasul, serta petunjuk dan tanda-tanda kekuasaan-Nya
 - [[Al-An'am 50-73]] | Wahyu, peringatan dan rahmat Allah, ilmu-Nya yang meliputi segala sesuatu, serta ajakan bertauhid dan bertakwa
 - [[Al-An'am 111-129]] | Mukjizat tak membuat beriman kecuali Allah menghendaki, setan manusia & jin musuh nabi, Al-Qur'an sebagai hakim, sembelihan nama Allah, cahaya iman vs gelap, hidayah melapangkan dada
 - [[Al-A'raf 54-56]] | Kekuasaan dan pengaturan Allah, adab berdoa, larangan berbuat kerusakan, dan harapan atas rahmat-Nya
@@ -108,6 +109,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Al-A'la]] | Penyucian nama Allah, penciptaan, perbandingan dunia-akhirat
 
 *(indeks kerja teknis: lihat masing-masing file untuk teks Arab & footnote lengkap)*
+
 
 
 
