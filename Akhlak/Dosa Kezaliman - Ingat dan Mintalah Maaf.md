@@ -52,10 +52,7 @@ Riwayat Jabir dalam Muslim no. 2578 memuat larangan berbuat zalim dan kikir, sed
 
 Doa orang yang dizalimi tidak terhalang dari Allah, sehingga seseorang harus takut terhadap akibat menzalimi orang lain.
 
-> [!quote] HR. Bukhari no. 2448 dan 1496, Muslim no. 19 #draft
-> اتَّقِ دَعْوَةَ المَظْلُومِ، فإنَّهَا ليسَ بيْنَهَا وبيْنَ اللَّهِ حِجَابٌ.
->
-> Takutlah terhadap doa orang yang dizalimi, karena tidak ada penghalang antara doanya dan Allah.
+![[HR. Bukhari no. 2448 & 1496 & Muslim no. 19a#^bukhari2448]]
 
 ## Jenis-jenis kezaliman
 
