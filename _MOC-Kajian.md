@@ -38,6 +38,7 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 ## Fiqih
 
 - [[Fiqih/Pembahasan Sujud Sahwi dalam Bulughul Maram|Pembahasan Sujud Sahwi dalam Bulughul Maram]]
+- [[Fiqih/Bulughul Maram - Tangan dan Jari Saat Tasyahud Awal dan Akhir|Bulughul Maram – Tangan dan Jari Saat Tasyahud Awal dan Akhir]]
 
 ## Ibadah dan Keutamaan Amal
 
