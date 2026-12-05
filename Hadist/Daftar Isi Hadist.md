@@ -65,7 +65,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 
 - [[HR. Muslim no. 2577]]
 ## Shahih
-- [[HR. Muslim no. 680 115 116 - Tangan dan Jari Saat Tasyahud]]
+- [[HR. Muslim no. 680, 115, 116]]
 - [[HR. Bukhari no. 2448 & 1496 & Muslim no. 19a]]
 - [[HR. Bukhari no. 2447 & Muslim no. 2578-2579]]
 - [[HR. Bukhari no. 829 & Muslim no. 570]]

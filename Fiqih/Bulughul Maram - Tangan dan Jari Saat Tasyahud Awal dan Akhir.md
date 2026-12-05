@@ -26,127 +26,123 @@ status: published
 
 ## Muqaddimah
 
+Sekarang kita pelajari, cara melakukan tasyahud terutama posisi tangan dan jari, lalu cara berisyarat dengan jari telunjuk dan jari lainnya. Pembahasan Bulughul Maram kali ini penting sekali agar shalat kita sesuai dengan ajaran Nabi shallallahu 'alaihi wa sallam.
+
+**Bulughul Maram karya Imam Ibnu Hajar Al-Asqalani**
+
+**Kitab Shalat**
+
+**بَابُ صِفَةِ الصَّلاَةِ**
+
+**Bab Sifat Shalat**
+
 Catatan ini membahas **Bab Sifat Shalat** dari kitab *Bulughul Maram* karya Imam Ibnu Hajar Al-Asqalani, khususnya hadits nomor 313 (HR. Muslim no. 680, 115, 116) tentang posisi tangan dan jari saat duduk tasyahud. Pembahasan ini meliputi dua bentuk genggaman tangan kanan, hukum berisyarat dengan jari telunjuk, kapan isyarat dimulai dan berakhir, serta perbedaan pandangan ulama terkait menggerakkan jari telunjuk.
 
-Tautan ke catatan hadis asal: [[HR. Muslim no. 680 115 116 - Tangan dan Jari Saat Tasyahud]]
+Tautan ke catatan hadis asal: [[HR. Muslim no. 680, 115, 116]]
 
 ---
 
 ## Hadis Asal: Hadits #313 (HR. Muslim no. 680, 115, 116)
 
-![[HR. Muslim no. 680 115 116 - Tangan dan Jari Saat Tasyahud#^muslim680]]
+![[HR. Muslim no. 680, 115, 116#^muslim680]]
 
 Hadits ini diriwayatkan oleh Imam Muslim dari Ibnu 'Umar *radhiyallahu 'anhuma* dan menjadi dalil utama dalam bab ini. Terdapat dua redaksi (riwayat) yang sedikit berbeda mengenai bentuk genggaman tangan kanan.
 
 ---
 
-## Dua Keadaan Genggaman Tangan Kanan
+## Faedah Hadits
 
-Berdasarkan hadits Ibnu 'Umar, terdapat dua bentuk genggaman yang disyariatkan saat tasyahud. Kedua bentuk ini sama-sah menurut ulama:
+### 1. Maksud "genggaman lima puluh tiga" dan "genggaman seluruh jari"
 
-### (a) Genggaman Lima Puluh Tiga (بِسْبَابَةٍ وَخَمْسِينَ)
-- **Jari kelingking dan jari manis** digenggam ke telapak tangan
-- **Jari tengah dan jari jempol** membentuk lingkaran (membentuk angka **tiga** menurut *hisabiyah* Arab)
-- **Jari telunjuk (sabbaabah)** lurus dan berisyarat
-- Penjelasan: Syaikh Abdullah Al-Fauzan, *Minhah Al-Allam fi Syarh Bulugh Al-Maram* 3:147-148
+"Beliau membuat genggaman lima puluh tiga, dan beliau menunjuk dengan jari telunjuknya", yang dimaksud "genggaman lima puluh tiga" adalah menggenggam jari kelingking dan jari manis pada bagian telapak, lalu membentuk lingkaran antara jari tengah dan jari jempol. Tiga itu dibentuk dengan lingkaran jari tengah dan jempol. Sedangkan lima puluh dibentuk dengan digenggamnya jari kelingking dan jari manis. Itulah cara *hisabiyah* (perhitungan) menurut orang Arab untuk menyebut genggaman lima puluh tiga. Lalu berisyarat dengan jari *sabbaabah* (jari telunjuk, yang berada di samping jari jempol) ketika menyebut *laa ilaha illallah*, sebagai isyarat tauhid. Demikian dijelaskan oleh Syaikh 'Abdullah Al-Fauzan dalam *Minhah Al-Allam fii Syarh Bulugh Al-Maram*, 3:147-148.
 
-### (b) Genggaman Seluruh Jari (قَبْضَ أَصَابِعَهُ كُلَّهَا)
-- **Empat jari** (kelingking, manis, tengah, jempol) digenggam ke telapak tangan
-- **Jari telunjuk** lurus dan berisyarat
-- Penjelasan: Syaikh Muhammad Musthafa Az-Zuhaily, *Fiqh Bulugh Al-Maram* 1:504
+Adapun Syaikh Muhammad Musthafa Az-Zuhailiy dalam *Fiqh Bulugh Al-Maram* (1:504) menjelaskan mengenai bentuk genggaman lima puluh tiga adalah jari jempol berada lurus di bawah jari telunjuk, lalu jari telunjuk memberikan isyarat, sedangkan tiga jari lain (jari kelingking, jari manis, dan jari tengah) digenggam.
 
-> Kedua bentuk ini **sama-sah** karena keduanya berasal dari riwayat Muslim yang shahih. Ulama tidak mensyaratkan salah satu secara eksklusif.
+Adapun kalimat "beliau menggenggam seluruh jari-jarinya dan menunjuk dengan jari yang ada di sebelah ibu jari" adalah empat jari (jari kelingking, jari manis, jari tengah, dan jari jempol) digenggam lalu jari telunjuk memberi isyarat.
 
----
+### 2. Posisi tangan dan jari saat duduk tasyahud
 
-## Posisi Tangan Kiri
+Hadits ini menerangkan mengenai keadaan tangan saat duduk tasyahud, di mana orang yang shalat meletakkan telapak tangan kanan pada paha yang kanan dan telapak tangan kiri pada paha yang kiri. Adapun keadaan jari terdapat dua keadaan sebagaimana disebutkan dalam hadits Ibnu 'Umar *radhiyallahu 'anhuma*:
 
-- Telapak tangan kiri diletakkan di atas lutut kiri (atau di paha kiri)
-- Jari-jari tangan kini **dibentangkan rapat** (tidak renggang)
-- Dihadapkan ke arah kiblat
-- Tidak melakukan *'abats* (gerakan sia-sia)
+**(a)** menggenggam jari kelingking dan jari manis, lalu jari tengah dan jari jempol membentuk lingkaran, lalu jari telunjuk berisyarat dan berdoa dengannya;
 
----
+**(b)** menggenggam jari kelingking, jari manis, dan jari tengah, lalu jari jempol digenggam (bersama tiga jari sebelumnya), lalu jari telunjuk berisyarat dan berdoa dengannya.
 
-## Hukum dan Hikmah Berisyarat dengan Jari Telunjuk
+Adapun jari tangan kiri dibentangkan dalam keadaan rapat, tidak renggang, lalu dihadapkan ke arah kiblat. Jari tangan kiri diletakkan di atas lutut kiri atau di lutut, agar tangan kiri tidak melakukan *'abats* (suatu hal yang sia-sia).
 
-| Aspek | Hukum / Keterangan |
-|-------|-------------------|
-| **Hukum** | Sunnah muakkad (Imam Syafii, *Al-Majmu'* 3:301) |
-| **Jari yang berisyarat** | Hanya jari telunjuk tangan kanan (*sabbaabah*) |
-| **Jika jari telunjuk terpotong/sakit** | **Tidak** diganti jari lain (tangan kanan maupun kiri) — Syaikh Az-Zuhaily, *Fiqh Bulugh Al-Maram* 1:505 |
-| **Hikmah** | Menunjukkan **tauhid/keesaan Allah** dengan ucapan, perbuatan, dan keyakinan |
-| **Arah isyarat** | Menghadap kiblat |
-| **Pandangan mata** | Disunnahkan tidak melewati isyarat jari telunjuk (HR. Abu Dawud, shahih) |
+### 3. Hikmah jari telunjuk memberi isyarat
 
----
+Hikmah jari telunjuk memberi isyarat adalah untuk menunjukkan **tauhid atau keesaan Allah** dengan ucapan, perbuatan, dan keyakinan.
 
-## Kapan Isyarat Dimulai dan Berakhir?
+### 4. Apakah jari telunjuk digerak-gerakkan?
 
-| Ulama / Kitab | Kapan Diangkat | Kapan Diturunkan |
-|---------------|----------------|------------------|
-| Imam Nawawi (*Syarh Sahih Muslim* 5:73-74) | Saat ucapan **"illallah"** (pada hamzah) | - |
-| Imam Nawawi (*Al-Majmu'* 3:301) | Saat hamzah *laa ilaha illallah* | Sesaat sebelum berdiri ke rakaat ke-3 (tasyahud awal) / sebelum salam (tasyahud akhir) |
-| Imam Ar-Ramli (*Nihayah Al-Muhtaj* 1:522) | Saat ucapan **"illallah"** | Hingga sesaat sebelum berdiri (tasyahud awal) / hingga salam (tasyahud akhir) |
+Ada hadits dari Wail bin Hujr yang menyebutkan hal ini. Namun, Zaidah bin Qudamah bersendirian dalam hal ini yang menyebutkan bahwa jari telunjuk digerak-gerakkan. Ada ulama yang menerima tambahan ini karena berasal dari perawi yang **'adel**, seorang penghafal, *mutqin*, dan *dhabith* (kuat hafalannya). Ada ulama juga yang menolak tambahan ini karena alasan ia menyelisihi riwayat yang banyak yang tidak menyebutkan jari itu digerak-gerakkan, sehingga riwayat tambahan itu dianggap **wahm** (termasuk riwayat yang lemah).
 
-**Kesimpulan praktis:** Jari telunjuk diangkat saat mulai mengucapkan **hamzah** pada kalimat *laa ilaha **illallah***, dan tetap diangkat hingga:
-- **Tasyahud awal:** sesaat sebelum berdiri untuk rakaat ketiga
-- **Tasyahud akhir:** hingga mengucapkan salam
+### 5. Cakupan: tasyahud awal dan akhir
+
+Yang dibahas dalam hadits Ibnu 'Umar adalah duduk tasyahud yaitu tasyahud awal dan akhir.
+
+### 6. Jari yang berisyarat dan pengecualian
+
+Yang berisyarat adalah jari telunjuk, bukan jari yang lain. Seandainya jari telunjuk terpotong atau sedang dalam keadaan sakit, maka tidak berisyarat dengan jari tangan kanan yang lain atau isyarat dengan jari tangan kiri. Demikian keterangan dari Syaikh Muhammad Musthafa Az-Zuhaily dalam *Fiqh Bulugh Al-Maram*, 1:505.
+
+### 7. Duduk selain tasyahud awal dan akhir
+
+Duduk selain tasyahud awal dan akhir tidak ada isyarat dengan jari telunjuk.
+
+### 8. Pandangan mata
+
+Disunnahkan agar pandangan tidak lewat dari isyarat jari tadi karena ada hadits sahih yang disebutkan dalam Sunan Abi Daud yang menerangkan hal tersebut.
+
+**Baca juga:** [**Kelemahan Hadits Menggerak-Gerakkan Jari Telunjuk Saat Tasyahud (Penjelasan Syaikh Musthafa Al-'Adawi)**](1409-hukum-menggerakkan-telunjuk-dalam-tasyahud.html)
 
 ---
 
-## Apakah Jari Telunjuk Digerak-gerakkan?
+## Catatan: Awal dan Akhir Berisyarat dengan Jari Telunjuk
 
-**Terdapat perbedaan pandangan ulama:**
+Imam Syafii menegaskan bahwa berisyarat dengan jari telunjuk dihukumi sunnah sebagaimana didukung dari berbagai hadits. Lihat *Al-Majmu'*, 3:301.
 
-| Pendangan | Dasar | Status |
-|-----------|-------|--------|
-| **Digerakkan** | Hadits Wail bin Hujr (HR. Abu Dawud, Nasa'i, dll.) — Zaidah bin Qudamah perawi *tsiqah*, *mutqin*, *dhabith* | Diterima sebagian ulama (termasuk Syaikh Albani di *Sifat Shalat an-Nabi*) |
-| **Tidak digerakkan** | Riwayat Ibnu 'Umar (Muslim) **tidak menyebut** gerakan; riwayat Wail bersendirian (*wahm*) karena menyelisihi riwayat yang banyak | Pendangan Syaikh Musthafa Al-Adawi, Syaikh Al-Fauzan (cenderung diamkan saja) |
+Imam Nawawi dalam *Syarh Shahih Muslim* (5:73-74) berkata, "Berisyarat dengan jari telunjuk dimulai dari ucapan "**illallah**" dari ucapan syahadat. Berisyarat dilakukan dengan jari tangan kanan, bukan yang lainnya. Jika jari tersebut terpotong atau sakit, maka tidak digunakan jari lain untuk berisyarat, tidak dengan jari tangan kanan yang lain, tidak pula dengan jari tangan kiri. Disunnahkan agar pandangan tidak lewat dari isyarat jari tadi karena ada hadits sahih yang disebutkan dalam Sunan Abi Daud yang menerangkan hal tersebut. Isyarat tersebut dengan mengarah kiblat. Isyarat tersebut untuk menunjukkan tauhid dan ikhlas."
 
-> **Catatan:** Syaikh Abdullah Al-Fauzan dalam *Minhah Al-Allam* 3:150-151 cenderung memilih **tidak digerakkan** karena riwayat Ibnu 'Umar yang shahih dan mutawatir maknanya tidak menyebut gerakan, sedangkan riwayat Wail bersendirian (*syadz*). Namun, jika seseorang menggerakkannya dengan keyakinan mengikuti riwayat Wail, tidak dibidas.
+Dalam *Al-Majmu'* (3:301), Imam Nawawi *rahimahullah* berkata, "Dari semua ucapan dan sisi pandang tersebut dapat disimpulkan bahwa disunnahkan mengisyaratkan jari telunjuk tangan kanan, lalu mengangkatnya ketika sampai huruf hamzah dari ucapannya (laa ilaaha illalllah) …"
 
----
+Imam Ar-Ramli Asy-Syafi'i *rahimahullah* berkata, "Jari telunjuk diangkat saat ucapan "**illallah**", yaitu mulai mengangkatnya ketika pengucapan hamzah sebagaimana mengikuti riwayat Imam Muslim dalam masalah tersebut. Hal itu tampak jelas menunjukkan bahwa jari telunjuk tetap diangkat sampai sesaat sebelum berdiri ke rakaat ketiga pada tasyahud awal atau sampai salam pada tasyahud akhir." (Lihat *Nihayah Al-Muhtaj*, 1:522).
 
-## Cakupan: Tasyahud Awal dan Akhir
-
-Hadits Ibnu 'Umar dan penjelasan ulama (**Imam Nawawi, Imam Ar-Ramli**) menunjukkan bahwa tata cara ini berlaku untuk:
-1. **Tasyahud awal** (setelah rakaat kedua)
-2. **Tasyahud akhir** (rakaat terakhir sebelum salam)
-
-**Duduk selain tasyahud awal dan akhir** (misal: duduk istirahat, duduk di antara dua sujud) **tidak ada isyarat jari telunjuk**.
+**Baca juga:** [Kapan Menurunkan Jari Telunjuk Saat Tasyahud?](10026-sifat-shalat-nabi-28-kapan-menurunkan-jari-telunjuk-saat-tasyahud.html)
 
 ---
 
-## Perbandingan Dua Bentuk Genggaman
+### Referensi
 
-| Elemen | Genggaman (a) Lima Puluh Tiga | Genggaman (b) Seluruh Jari |
-|--------|-------------------------------|----------------------------|
-| **Jari kelingking** | Digenggam | Digenggam |
-| **Jari manis** | Digenggam | Digenggam |
-| **Jari tengah** | Bentuk lingkaran dengan jempol | Digenggam |
-| **Jari jempol** | Bentuk lingkaran dengan tengah | Digenggam (di bawah telunjuk) |
-| **Jari telunjuk** | Lurus, berisyarat | Lurus, berisyarat |
-| **Rujukan ulama** | Syaikh Al-Fauzan (*Minhah* 3:147) | Syaikh Az-Zuhaily (*Fiqh Bulugh* 1:504) |
+1.  *Al-Majmu' Syarh Al-Muhadzdzab li Asy-Syairazi.* Cetakan kedua, Tahun 1427 H. Imam Yahya bin Syarf An-Nawawi. Tahqiq: Muhammad Najib Al-Muthi'i. Penerbit Daar 'Alam Al-Kutub.
+2.  *Fiqh Bulugh Al-Maram li Bayaan Al-Ahkaam Asy-Syar'iyyah.* Cetakan pertama, Tahun 1443 H. Syaikh Prof. Dr. Muhammad Musthafa Az-Zuhaily. Penerbit Maktabah Daar Al-Bayan. 1:504-505.
+3.  *Minhah Al-Allam fi Syarh Bulugh Al-Maram.* Cetakan pertama, Tahun 1432 H. Syaikh 'Abdullah bin Shalih Al-Fauzan. Penerbit Dar Ibnul Jauzi. Jilid Ketiga. 3:147-154.
 
 ---
 
-## 💎 Kata Mutiara & Hikmah
+Malam Kamis, 23 Rajab 1443 H, 23 Februari 2022
 
-- *"Jari telunjuk adalah penunjuk tauhid; mengangkatnya saat *laa ilaha illallah* melambangkan pengakuan keesaan Allah dengan lidah, hati, dan anggota badan."* — Syaikh Al-Fauzan
-- *"Dua bentuk genggaman sama-sah karena keduanya mahrus dari Nabi ﷺ; jangan membuatnya sebab perselisihan."* — Ringkasan faedah hadits
-- *"Tasyahud adalah maqam tauhid; oleh itu isyaratnya dengan jari yang menunjuk (telunjuk), bukan jari lain."* — Imam Nawawi
+[@ Darush Sholihin Panggang Gunungkidul](//darushsholihin.com/)
+
+[Muhammad Abduh Tuasikal](about-me)
+
+Artikel [Rumaysho.Com](/)
+
+Tags: bulughul maram, bulughul maram cara shalat, bulughul maram shalat, cara shalat, cara shalat nabi, cara tasyahud, duduk tahiyat, duduk tasyahud, rakaat terakhir, sifat shalat nabi, tahiyat akhir, tahiyat awal, tasyahud akhir, tasyahud awal
 
 ---
 
 ## 📝 Kesimpulan
 
-1. **Posisi tangan:** Kanan di lutut kanan, kiri di lutut kiri; jari kiri dibentangkan rapat menghadap kiblat.
-2. **Genggaman tangan kanan:** Dua bentuk shahih — (a) kelingking & manis digenggam, tengah & jempol lingkaran, telunjuk isyarat; (b) keempat jari digenggam, telunjuk isyarat. **Keduanya boleh dipilih.**
-3. **Isharat jari telunjuk:** Sunnah muakkad, mulai saat hamzah *illallah*, hingga sebelum berdiri (awal) / salam (akhir).
-4. **Menggerakkan jari:** Ada khilaf; riwayat Ibnu 'Umar (mayoritas) diamkan, riwayat Wail (bersendirian) digerakkan. **Lebih utama diamkan** mengikuti riwayat yang mutawatir maknanya.
-5. **Jika telunjuk terpotong/sakit:** Tidak diganti jari lain.
-6. **Hanya berlaku** pada tasyahud awal dan akhir, bukan duduk lainnya.
+1. Posisi tangan saat tasyahud: telapak tangan kanan pada paha kanan, telapak tangan kiri pada paha kiri.
+2. Keadaan jari tangan kanan: dua bentuk yang sama-sah — (a) jari kelingking dan jari manis digenggam, jari tengah dan jari jempol membentuk lingkaran, jari telunjuk berisyarat dan berdoa; (b) jari kelingking, jari manis, dan jari tengah digenggam bersama jari jempol, jari telunjuk berisyarat dan berdoa.
+3. Jari tangan kiri: dibentangkan rapat, tidak renggang, dihadapkan ke arah kiblat, diletakkan di atas lutut kiri atau di lutut, agar tidak melakukan *'abats*.
+4. Berisyarat dengan jari telunjuk (sabbaabah) tangan kanan saat menyebut *laa ilaha illallah*, sebagai isyarat tauhid.
+5. Jari telunjuk diangkat saat mulai mengucapkan hamzah dari *laa ilaha illallah*, dan tetap diangkat sampai sesaat sebelum berdiri ke rakaat ketiga pada tasyahud awal atau sampai salam pada tasyahud akhir.
+6. Jika jari telunjuk terpotong atau sakit, tidak berisyarat dengan jari lain (tidak dengan jari tangan kanan yang lain, tidak pula dengan jari tangan kiri).
+7. Duduk selain tasyahud awal dan akhir tidak ada isyarat jari telunjuk.
+8. Disunnahkan agar pandangan tidak lewat dari isyarat jari telunjuk.
+9. Ada khilaf mengenai apakah jari telunjuk digerak-gerakkan: ada ulama yang terima (berdasarkan hadits Wail bin Hujr) dan ada yang menolak (menilai wahm karena menyelisihi riwayat yang banyak).
 
 ---
 
@@ -155,24 +151,28 @@ Hadits Ibnu 'Umar dan penjelasan ulama (**Imam Nawawi, Imam Ar-Ramli**) menunjuk
 | No. | Dalil/Nukilan | Sumber |
 |-----|---------------|--------|
 | 1 | Hadits Ibnu 'Umar: posisi tangan & jari tasyahud | HR. Muslim no. 680, 115, 116 |
-| 2 | Hadits Wail bin Hujr: menggerakkan jari telunjuk | HR. Abu Dawud, Nasa'i, dll. (perlu verifikasi terpisah) |
-| 3 | Penjelasan genggaman lima puluh tiga | Syaikh Abdullah Al-Fauzan, *Minhah Al-Allam* 3:147-148 |
-| 4 | Penjelasan genggaman seluruh jari | Syaikh Muhammad Musthafa Az-Zuhaily, *Fiqh Bulugh Al-Maram* 1:504-505 |
-| 5 | Hukum isyarat & kapan diangkat/diturunkan | Imam Nawawi, *Al-Majmu'* 3:301 & *Syarh Sahih Muslim* 5:73-74 |
-| 6 | Batas isyarat hingga berdiri/salam | Imam Ar-Ramli, *Nihayah Al-Muhtaj* 1:522 |
-| 7 | Jika telunjuk terpotong tidak diganti | Syaikh Az-Zuhaily, *Fiqh Bulugh Al-Maram* 1:505 |
+| 2 | Penjelasan genggaman lima puluh tiga | Syaikh Abdullah Al-Fauzan, *Minhah Al-Allam* 3:147-148 |
+| 3 | Penjelasan genggaman lima puluh tiga (alternatif) | Syaikh Muhammad Musthafa Az-Zuhaily, *Fiqh Bulugh Al-Maram* 1:504 |
+| 4 | Penjelasan genggaman seluruh jari | Riwayat Muslim (kadinggian dalam teks hadits) |
+| 5 | Posisi tangan kanan dan kiri | Hadits Ibnu 'Umar, HR. Muslim |
+| 6 | Hikmah jari telunjuk = tauhid | Syaikh Al-Fauzan, *Minhah Al-Allam* 3:147-148 |
+| 7 | Apakah jari telunjuk digerakkan | Hadits Wail bin Hujr (perlu verifikasi terpisah) |
+| 8 | Jika jari telunjuk terpotong/sakit tidak diganti | Syaikh Muhammad Musthafa Az-Zuhaily, *Fiqh Bulugh Al-Maram* 1:505 |
+| 9 | Hukum berisyarat jari telunjuk (sunnah) | Imam Syafii, *Al-Majmu'* 3:301 |
+| 10 | Kapan diangkat/diturunkan jari telunjuk | Imam Nawawi, *Al-Majmu'* 3:301 & *Syarh Sahih Muslim* 5:73-74; Imam Ar-Ramli, *Nihayah Al-Muhtaj* 1:522 |
+| 11 | Pandangan mata tidak lewat dari isyarat jari | Hadits sahih HR. Abu Dawud |
+| 12 | Duduk selain tasyahud awal dan akhir tidak ada isyarat | Hadits Ibnu 'Umar, HR. Muslim |
 
 > [!warning] Catatan Kejujuran Ilmiah
-> Hadits Wail bin Hujr dan rincian takhrijnya (nomor hadis, derajat per jalur) **belum diverifikasi** ke sumber asli dalam catatan ini. Perlu dibuatkan berkas hadis terpisah di `Hadist/` setelah verifikasi.
+> Hadits Wail bin Hujr dan rincian takhrijnya (nomor hadis, derajat per jalur) **belum diverifikasi** ke sumber asli dalam catatan ini. Perlu dibuatkan berkas hadis terpisah di `Hadist/` setelah verifikasi. Link internal ke artikel Rumaysho.com (1409-hukum-menggerakkan-telunjuk-dalam-tasyahud.html dan 10026-sifat-shalat-nabi-28-kapan-menurunkan-jari-telunjuk-saat-tasyahud.html) **belum diverifikasi** apakah masih tersedia di vault.
 
 ---
 
 ## 🔗 Catatan Terkait
 
-- [[HR. Muslim no. 680 115 116 - Tangan dan Jari Saat Tasyahud]] — Berkas hadis asal (embed di atas)
+- [[HR. Muslim no. 680, 115, 116]] — Berkas hadis asal (embed di atas)
 - [[Pembahasan Sujud Sahwi dalam Bulughul Maram]] — Seri Bulughul Maram Bab Sifat Shalat (sebelumnya)
 - [[Fiqih/Panduan Shalat Istikharah|Panduan Shalat Istikharah]] — Fiqih shalat lain
-- [[Doa/Dzikir dan Doa dengan Ya Hayyu Ya Qayyum|Dzikir Ya Hayyu Ya Qayyum]] — Dzikir terkait khusyuk dalam shalat
 
 ---
 
