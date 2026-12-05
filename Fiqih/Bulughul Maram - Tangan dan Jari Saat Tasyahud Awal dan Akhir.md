@@ -1,22 +1,3 @@
----
-title: "Bulughul Maram – Shalat: Tangan dan Jari Saat Duduk Tasyahud Awal dan Akhir"
-aliases: []
-tags:
-  - kajian
-  - catatan-kajian
-  - fiqih
-  - shalat
-  - tasyahud
-  - bulughul-maram
-date: 2022-02-23
-pemateri: "Muhammad Abduh Tuasikal, MSc"
-lokasi: "Darush Sholihin Panggang Gunungkidul"
-kitab_rujukan: "Bulughul Maram karya Imam Ibnu Hajar Al-Asqalani"
-seri: "Bulughul Maram - Bab Sifat Shalat"
-bagian_ke: 1
-status: published
----
-
 # Catatan Kajian: Bulughul Maram – Shalat: Tangan dan Jari Saat Duduk Tasyahud Awal dan Akhir
 
 > [!quote] Inti Kajian
