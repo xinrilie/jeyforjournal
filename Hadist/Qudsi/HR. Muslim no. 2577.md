@@ -17,4 +17,4 @@
 
 Sumber: [Sahih Muslim no. 2577a](https://sunnah.com/muslim:2577a) · [Teks Arab dan terjemahan Indonesia, HadeethEnc no. 4810](https://hadeethenc.com/id/browse/hadith/4810).
 
-#hadis-qudsi #hidayah #doa #kezaliman
+#hadits-qudsi #hidayah #doa #kezaliman

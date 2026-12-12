@@ -1,6 +1,6 @@
 Dari Ibrahim At Taimiy dari ayahnya, ia berkata, “Kami duduk bersama Umar ibnul Khaththab radliallahu ‘anhu. Lalu ada seorang pria memuji orang lain yang berada di hadapannya. Umar lalu berkata,
 
-> [!NOTE]
+> [!Note]
 > عقرت الرجل، عقرك الله
 > 
 > _“Engkau telah menyembelih orang itu, semoga Allah menyembelihmu.”_**(Hasan secara sanad)**
@@ -11,7 +11,7 @@ Dari Ibrahim At Taimiy dari ayahnya, ia berkata, “Kami duduk bersama Umar ibnu
 > 
 > _“Pujian itu adalah penyembelihan.”_**(Shahih secara sanad)** ^hadist
 
-> [!NOTE]
+> [!Note]
 > Muhammad (guru imam Bukhari-ed) berkata,
 > 
 > يعني إذا قبلها
@@ -20,3 +20,4 @@ Dari Ibrahim At Taimiy dari ayahnya, ia berkata, “Kami duduk bersama Umar ibnu
 
 ^199ec6
 
+#hadits #hasan #pujian #sahabat

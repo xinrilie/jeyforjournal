@@ -8,4 +8,4 @@
 
 Sumber: [Jami‘ At-Tirmidzi no. 3375](https://sunnah.com/tirmidhi:3375); [Ensiklopedia Hadis HadeethEnc](https://hadeethenc.com/id/browse/hadith/4716); [takhrij dan penilaian al-Albani](https://dorar.net/hadith/sharh/113728).
 
-#dzikir #lisan #amal
+#zikir #lisan #amal

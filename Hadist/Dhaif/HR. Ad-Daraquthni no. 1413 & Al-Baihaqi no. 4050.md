@@ -11,4 +11,4 @@
 
 Sumber: [Entri hadis dan keterangan sanad di al-Durar al-Saniyyah](https://dorar.net/h/n17qtxOg), [riwayat Ad-Daraquthni no. 1413 dan Al-Baihaqi no. 4050](https://dorar.net/h/dStv1ntv), [Bulughul Maram 337](https://www.hadithbd.com/hadith/bulugh-al-maram/337).
 
-#shalat #sujud-sahwi #makmum
+#salat #sujud-sahwi #makmum

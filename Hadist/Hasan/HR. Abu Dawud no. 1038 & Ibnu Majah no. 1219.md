@@ -18,4 +18,4 @@
 
 Sumber: [Sunan Abi Dawud no. 1038](https://sunnah.com/abudawud/2/649), [Sunan Ibn Majah no. 1219](https://sunnah.com/ibnmajah:1219), [penilaian Al-Albani dalam Irwa’ al-Ghalil](https://dorar.net/h/HSGMMhl5), [penilaian Al-Albani dalam Sahih Abi Dawud](https://dorar.net/h/43RToXMF).
 
-#shalat #sujud-sahwi
+#salat #sujud-sahwi

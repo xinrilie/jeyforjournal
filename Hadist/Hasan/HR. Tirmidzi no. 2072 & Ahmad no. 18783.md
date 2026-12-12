@@ -10,4 +10,4 @@ Sunnah.com juga mencantumkan penilaian da'if dari Darussalam untuk Tirmidzi no. 
 
 Sumber: [Jami' at-Tirmidzi 2072](https://sunnah.com/tirmidhi:2072), [Dorar, takhrij dan penilaian](https://dorar.net/h/AUqW4csH?osoul=1), [Musnad Ahmad no. 18783](https://islamtics.com/ar/hadith/musnad-ahmad/books/683-hadith-of-abdullah-ibn-ukaim-may-allah-be-pleased-with/), [Sunan Abi Dawud 3883](https://sunnah.com/abudawud:3883).
 
-#tawakal #tangkal #jimat #bergantung_kepada_allah
+#tawakal #tangkal #jimat #bergantung-kepada-allah

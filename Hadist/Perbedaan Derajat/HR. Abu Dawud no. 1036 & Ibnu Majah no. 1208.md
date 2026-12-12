@@ -34,4 +34,4 @@ Dalam kedua redaksi, perintah duduk kembali disebutkan untuk keadaan belum tegak
 - [Penilaian Al-Albani dan jalur-jalur riwayat al-Mughīrah](https://dorar.net/h/Od2PaUAH)
 - [Penilaian Al-Albani terhadap sanad dalam Irwa’ al-Ghalil](https://dorar.net/h/rT31OfXT)
 
-#shalat #sujud-sahwi #tasyahud-awal
+#salat #sujud-sahwi #tasyahud-awal

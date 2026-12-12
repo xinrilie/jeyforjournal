@@ -12,5 +12,5 @@
 
 Sumber: [Jami’ At-Tirmidzi no. 2499](https://sunnah.com/tirmidhi:2499) · [Takhrij dan penilaian hadis](https://dorar.net/h/Axwahn2Z).
 
-#tobat #dosa #ampunan
+#taubat #dosa #ampunan
 

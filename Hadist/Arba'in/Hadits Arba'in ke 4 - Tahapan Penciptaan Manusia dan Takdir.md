@@ -41,3 +41,5 @@ Hadits Arbain Nawawi ke-4 ini sepatutnya jadi renungan besar, agar kita tidak so
 
 ---
 Sumber: [Muslim.or.id - Keadaan Seseorang Tergantung Akhir Hayatnya](https://muslim.or.id/21880-keadaan-seseorang-tergantung-akhir-hayatnya.html), [BersamaDakwah - Hadits Arbain Nawawi 4](https://bersamadakwah.net/arbain-nawawi-4/), [Rumaysho - Amalan Tergantung pada Akhirnya](https://rumaysho.com/13187-amalan-tergantung-pada-akhirnya.html) (untuk hadits Sahl bin Sa'd)
+
+#hadits #arbain #takdir #penciptaan-manusia
