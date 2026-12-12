@@ -42,3 +42,5 @@ Surah ke-107 ini berarti “barang-barang yang berguna”. Surah ini menjelaskan
 > dan enggan (menolong dengan) barang berguna. ^almaun7
 
 **Sumber teks Arab dan terjemahan:** [TafsirWeb, Surat al-Ma’un](https://tafsirweb.com/37394-surat-al-maun-lengkap.html).
+
+#al-quran #tafsir #al-maun #salat #tolong-menolong

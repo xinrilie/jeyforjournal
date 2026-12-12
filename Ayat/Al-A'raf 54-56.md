@@ -16,3 +16,5 @@
 > Dan janganlah kamu membuat kerusakan di muka bumi, sesudah (Allah) memperbaikinya dan berdoalah kepada-Nya dengan rasa takut (tidak akan diterima) dan harapan (akan dikabulkan). Sesungguhnya rahmat Allah amat dekat kepada orang-orang yang berbuat baik. ^alaraf56
 
 Sumber: [TafsirWeb, Surat al-A'raf](https://tafsirweb.com/37108-surat-al-araf-lengkap.html).
+
+#al-quran #tafsir #al-araf #kekuasaan-allah #doa

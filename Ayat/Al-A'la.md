@@ -20,3 +20,5 @@
 17. padahal kehidupan akhirat itu lebih baik dan lebih kekal.
 18. Sesungguhnya ini terdapat dalam kitab-kitab yang dahulu,
 19. (yaitu) kitab-kitab Ibrahim dan Musa.
+
+#al-quran #tafsir #al-ala #penciptaan #akhirat

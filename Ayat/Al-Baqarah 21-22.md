@@ -1,4 +1,4 @@
-> [!Al-Baqarah ayat 21-22]
+> [!Ayat] Al-Baqarah ayat 21-22
 > يٰٓاَيُّهَا النَّاسُ اعْبُدُوْا رَبَّكُمُ الَّذِيْ خَلَقَكُمْ وَالَّذِيْنَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُوْنَۙ ۝٢١
 > 
 > *Wahai manusia! Sembahlah Tuhanmu yang telah menciptakan kamu dan orang-orang yang sebelum kamu, agar kamu bertakwa.*

@@ -48,4 +48,4 @@ Surah ke-98 ini berarti “Pembuktian”. Surah ini menjelaskan kedudukan risala
 
 **Sumber teks Arab dan terjemahan:** [TafsirWeb, Surat al-Bayyinah](https://tafsirweb.com/37375-surat-al-bayyinah-lengkap.html).
 
-#alquran #albayyinah #ikhlas #ahlikitab #iman #amal
+#al-quran #albayyinah #ikhlas #ahlikitab #iman #amal

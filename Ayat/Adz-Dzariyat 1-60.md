@@ -310,4 +310,4 @@
 
 Sumber: [TafsirWeb, Surat Adz-Dzariyat lengkap](https://tafsirweb.com/37266-surat-adz-dzariyat-lengkap.html).
 
-#quran #tafsir #adz-dzariyat
+#al-quran #tafsir #adz-dzariyat
