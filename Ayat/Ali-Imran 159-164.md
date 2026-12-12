@@ -36,4 +36,4 @@
 
 Sumber teks Arab dan terjemahan: [TafsirWeb, Surat Ali Imran ayat 159–164](https://tafsirweb.com/37100-surat-ali-imran-lengkap.html).
 
-#ayat #aliimran
+#ayat #ali-imran

@@ -185,3 +185,5 @@
 > ^qashash88
 
 Sumber teks Arab dan terjemahan: [TafsirWeb, Surah Al-Qashash](https://tafsirweb.com/37155-surat-al-qashash-lengkap.html).
+
+#al-quran #tafsir #al-qashash #azab #akhirat

@@ -339,3 +339,4 @@ aliases:
 
 **Sumber teks Arab dan terjemahan:** [TafsirWeb, Surat an-Nur lengkap](https://tafsirweb.com/37147-surat-an-nur-lengkap.html).
 
+#al-quran #tafsir #an-nur #menjaga-pandangan #kehormatan

@@ -279,3 +279,5 @@
 > ^arrad43
 
 Sumber teks Arab dan terjemahan: [TafsirWeb, Surah Ar-Ra‘d](https://tafsirweb.com/37123-surat-ar-rad-lengkap.html).
+
+#al-quran #tafsir #ar-rad #zikir #ilmu

@@ -41,3 +41,5 @@
 > ^nisa42
 
 Sumber teks Arab dan terjemahan: [TafsirWeb, Surah An-Nisa](https://tafsirweb.com/37121-surat-an-nisa-lengkap.html).
+
+#al-quran #tafsir #an-nisa #tauhid #ihsan

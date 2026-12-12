@@ -74,3 +74,5 @@
 > Allah-lah yang menciptakan kamu, kemudian memberimu rezeki, kemudian mematikanmu, kemudian menghidupkanmu (kembali). Adakah di antara yang kamu sekutukan dengan Allah itu yang dapat berbuat sesuatu dari yang demikian itu? Maha Sucilah Dia dan Maha Tinggi dari apa yang mereka persekutukan. ^arrum40
 
 Sumber: [TafsirWeb, Surat ar-Rum](https://tafsirweb.com/37159-surat-ar-rum-lengkap.html).
+
+#al-quran #tafsir #ar-rum #fitrah #taubat

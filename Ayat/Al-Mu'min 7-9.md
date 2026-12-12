@@ -17,4 +17,4 @@
 
 Sumber teks Arab dan terjemahan: [TafsirWeb — Al-Mu’min 40:7](https://tafsirweb.com/8819-surat-al-mumin-ayat-7.html), [40:8](https://tafsirweb.com/8820-surat-al-mumin-ayat-8.html), dan [40:9](https://tafsirweb.com/8821-surat-al-mumin-ayat-9.html). Surah Al-Mu’min juga dikenal sebagai Ghāfir.
 
-#quran #malaikat #doa #ampunan #surga
+#al-quran #malaikat #doa #ampunan #surga

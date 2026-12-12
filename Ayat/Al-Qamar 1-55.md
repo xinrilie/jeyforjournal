@@ -284,3 +284,5 @@
 > di tempat yang disenangi di sisi Tuhan Yang Berkuasa. ^alqamar55
 
 Sumber: [TafsirWeb, Surat al-Qamar](https://tafsirweb.com/37272-surat-al-qamar-lengkap.html).
+
+#al-quran #tafsir #al-qamar #kiamat #azab

@@ -269,3 +269,5 @@
 > Dan Al Quran itu tidak lain hanyalah peringatan bagi seluruh umat. ^alqalam52
 
 Sumber: [TafsirWeb, Surat al-Qalam](https://tafsirweb.com/37310-surat-al-qalam-lengkap.html).
+
+#al-quran #tafsir #al-qalam #sabar #kisah
