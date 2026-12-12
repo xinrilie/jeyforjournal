@@ -97,7 +97,7 @@ Orang yang menangguhkan atau memaafkan utang saudaranya, menurut riwayat Imam Ti
 ---
 Sumber: [Penjelasan Hadits ke 344-346 Kitab al-Lu'lu wa al-Marjan (Bag. ke-2), Ustadz Muhammad Yusran Anshar, IAI STIBA Makassar](https://stiba.ac.id/2016/02/25/penjelasan-hadits-ke-344-346-kitab-al-lulu-wa-al-marjan-bag-ke-2/)
 
-#aqidah #qadar #ujian #husnulkhatimah #utang #fitnah
+#aqidah #qadar #ujian #husnul-khatimah #utang #fitnah
 
 
 

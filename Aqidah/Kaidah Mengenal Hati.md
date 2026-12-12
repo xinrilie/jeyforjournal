@@ -98,7 +98,7 @@ Dari Anas bin Malik radhiyallahu 'anhu, Rasulullah ﷺ bersabda:
 
 Hadis ini menghubungkan amalan batin dengan amalan zahir. Ancaman terhadap orang yang menyakiti tetangganya juga mengingatkan bahwa iman tampak dalam perilaku:
 
-> [!Hadist] HR. Bukhari no. 6016 & HR. Muslim no.46
+> [!Hadits] HR. Bukhari no. 6016 & HR. Muslim no.46
 > لَا يَدْخُلُ الْجَنَّةَ مَنْ لَا يَأْمَنُ جَارُهُ بَوَائِقَهُ
 >
 > *"Tidak akan masuk surga orang yang tetangganya tidak merasa aman dari keburukannya."* (Dari Abu Hurairah radhiyallahu 'anhu; [[HR. Bukhari no. 6016 & Muslim no. 46]])
@@ -200,3 +200,4 @@ Nomor jilid dan halaman kitab klasik berbeda antar-cetakan; karena itu rujukan d
 
 ---
 
+#aqidah #hati #qalb

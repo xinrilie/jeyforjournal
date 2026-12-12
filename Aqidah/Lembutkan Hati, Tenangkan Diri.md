@@ -36,8 +36,8 @@ Ayat Kursi memiliki riwayat tentang keutamaannya setelah salat wajib. Membaca ma
 
 Riwayat Ubay bin Ka‘b memuat kisah jin yang menyebut Ayat Kursi sebagai perlindungan. Tambahan lafaz tentang perlindungan khusus pagi-petang diperselisihkan derajatnya.
 
-![[HR. An-Nasa’i no. 10730 & 10731#^ubaykursi10730]]
-![[HR. An-Nasa’i no. 10730 & 10731#^ubaykursipagipetang]]
+![[HR. An-Nasa'i no. 10730 & 10731#^ubaykursi10730]]
+![[HR. An-Nasa'i no. 10730 & 10731#^ubaykursipagipetang]]
 
 ![[Dzikir dan Doa dengan Ya Hayyu Ya Qayyum#^7c4502]]
 
@@ -202,4 +202,4 @@ Ketenangan tidak datang hanya dari bertambahnya hiburan, harta, atau kenyamanan.
 
 Rujukan kisah Thawus dan keterangan tentang safar yang mungkin tidak memutus rangkaian empat puluh hari masih perlu dilacak sebelum dijadikan pegangan.
 
-#aqidah #hati #tazkiyah #dzikir #tobat
+#aqidah #hati #tazkiyah #zikir #taubat

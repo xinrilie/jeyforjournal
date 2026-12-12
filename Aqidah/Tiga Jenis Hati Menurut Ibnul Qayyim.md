@@ -41,7 +41,7 @@ Allah tidak menerima amalan kecuali dengan dua syarat ini. Jalan selamat dari pe
 
 Secara bahasa _salim_ mengandung makna sehat, selamat, bersih, lurus, suci. Ulama menjelaskan hati baru disebut salim kalau terhindar dari kesyirikan, akidah menyimpang, dan pemikiran sesat, serta bebas dari penyakit hati seperti hasad, ujub, dan riya'. Pemilik hati ini terpacu untuk taat karena di hatinya ketakwaan bersemayam.
 
-> [!Hadist] HR. Muslim no. 2564
+> [!Hadits] HR. Muslim no. 2564
 > التَّقْوَى هَاهُنَا وَيُشِيرُ إِلَى صَدْرِهِ ثَلَاثَ مَرَّاتٍ
 >
 > Takwa itu di sini, sambil menunjuk ke dada sebanyak tiga kali. ([[HR. Muslim no. 2564]])
@@ -137,4 +137,4 @@ Sumber:
 - [Kultum Ramadhan: Tiga Jenis Hati Manusia, Baladena](https://baladena.id/kultum-ramadhan-tiga-jenis-hati-manusia/) (Muhammad Faishal Fadhli, dakwah.id). Hanya definisi hati mati yang disandarkan ke Ibnul Qayyim, sisanya penjelasan penulis
 - [Tips Membersihkan Hati Menurut Ibnul Qayyim, Bincang Syariah](https://bincangsyariah.com/kolom/tips-membersihkan-hati-menurut-ibnul-qayyim/) (dibaca dari file HTML yang diupload Jey, situsnya memblokir akses otomatis)
 
-#aqidah #hati #ibnulqayyim
+#aqidah #hati #ibnul-qayyim

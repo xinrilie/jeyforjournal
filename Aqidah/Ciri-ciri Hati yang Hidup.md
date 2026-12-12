@@ -90,7 +90,7 @@ Ayat-ayat berikut mengaitkan hati yang hidup atau khusyuk dengan mengingat Allah
 
 ![[Al-Anfal 2-4#^anfal2]]
 
-> [!note] HR. Bukhari & Muslim
+> [!Note] HR. Bukhari & Muslim
 > Permisalan orang yang mengingat Allah dengan yang tidak mengingat Allah, seperti orang yang hidup dan orang yang mati. ([[HR. Bukhari no. 6407 & HR. Muslim no. 779]])
 
 ---
@@ -120,5 +120,5 @@ Kaidah bahwa hati sangat mudah berbalik arah tampak dalam beragam kisah, dari ul
 - [[Hati yang Sakit dan Cara Mengobatinya]]
 - [[Mengapa Hati Sulit Istiqamah]]
 
-#aqidah #hati #tauhid #dzikir
+#aqidah #hati #tauhid #zikir
 

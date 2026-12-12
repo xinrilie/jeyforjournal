@@ -3,7 +3,7 @@ Banyak kaum muslimin yang mengatakan dirinya bertauhid. Tapi tidak sedikit dari 
 
 Padahal Rasulullah bersabda:
 
-> [!HR. Bukhari, no. 1330; Muslim, no. 529]
+> [!Hadits] HR. Bukhari, no. 1330; Muslim, no. 529
 > Dari ‘Aisyah _radhiyallahu ‘anha_, Nabi _shallallahu ‘alaihi wa sallam_ berkata ketika sakit saat menjelang kematian beliau,
 > 
 > لَعَنَ اللَّهُ الْيَهُودَ وَالنَّصَارَى ، اتَّخَذُوا قُبُورَ أَنْبِيَائِهِمْ مَسْجِدًا
@@ -23,3 +23,5 @@ Allah Azza wa Jalla berfirman,
 Ketika Mu‘adz kembali dari Syam, ia mendapati penduduknya bersujud kepada para uskup dan pemuka mereka. Ia lalu sujud kepada Nabi ﷺ karena menganggap beliau lebih layak dihormati. Nabi ﷺ melarangnya.
 
 ![[HR. Ibnu Majah no. 1853#^ibnumajah1853]]
+
+#tauhid #syirik

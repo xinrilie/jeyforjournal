@@ -84,3 +84,5 @@ Akhlak, ibadah, dan akidah perlu ditimbang dengan petunjuk Nabi ﷺ. Doa *ihdina
 Kajian ini menegaskan bahwa syahadat Muhammadur Rasulullah bukan sekadar ucapan, tapi mengikat empat syarat yang harus terpenuhi sekaligus. Sejarah penolakan Yahudi dan Quraisy menunjukkan bahwa kebenaran dakwah Nabi sebenarnya sudah diketahui, tapi ditolak karena hasad dan fanatisme, bukan karena kurangnya bukti. Menghadapi perpecahan umat yang sudah dikabarkan Nabi sejak awal, solusi yang ditawarkan konsisten dari awal sampai akhir kajian: kembali pada Al-Qur'an dan sunnah, mengikuti jalan para sahabat, dan menjauhi setiap perkara baru dalam ibadah walau diniatkan baik.
 
 ---
+
+#tauhid #bidah #sunnah #ittiba

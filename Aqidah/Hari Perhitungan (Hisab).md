@@ -10,7 +10,7 @@ Syaikh Muhammad bin Shalih Al-'Utsaimin _rahimahullah_ pernah ditanya, "Apakah h
 Yakni, azab ini akan menimpa orang-orang kafir dalam sehari yang kadarnya lima puluh ribu tahun.
 
 Penjelasan ini didukung oleh hadits dari Abu Hurairah _radhiyallahu 'anhu_:
-> [!HR. Muslim, dari Abu Hurairah]
+> [!Hadits] HR. Muslim, dari Abu Hurairah
 > مَا مِنْ صَاحِبِ ذَهَبٍ وَلَا فِضَّةٍ لاَ يُؤَدِّيْ مِنْهَا حَقَّهَا إِلاَّ إِذَا كاَنَ يَوْمُ اْلقِيَامَةِ صُفِّحَتْ لَهُ صَفَائِحُ مِنْ نَارٍ فَأُحْمِيَ عَلَيْهَا فِيْ نَارِ جَهَنَّمَ فَيُكْوَى بِهَا جَنْبُهُ وَجَبِيْنُهُ وَظَهْرُهُ كُلَّمَا بَرَدَتْ أُعِيْدَتْ لَهُ فِي يَوْمٍ كَانَ مِقْدَارُهُ خَمْسِيْنَ أَلْفَ سَنَةٍ حَتَّى يُقْضَى بَيْنَ اْلعِبَادِ
 > 
 > “Tidaklah pemilik emas maupun perak yang enggan membayar zakatnya kecuali pada hari kiamat akan dibuatkan untuknya lempengan-lempengan dari api, lalu dipanaskan kemudian dibakarkan dahi, lambung dan punggungnya dengannya. Setiap kali menjadi dingin, maka diulangi lagi dalam sehari yang lamanya 50.000 tahun sampai diputuskan masalah di kalangan manusia.” (HR. Muslim)
@@ -53,7 +53,7 @@ Contoh sikap salaf dalam hal ini terlihat dari jawaban Imam Malik _rahimahullah_
 
 Mempertanyakan secara mendalam perkara semacam ini termasuk bid'ah, karena para sahabat _radhiyallahu 'anhum_, generasi paling tamak terhadap ilmu dan kebaikan, tidak pernah bertanya kepada Nabi dengan pertanyaan semacam itu. Cukuplah mereka menjadi teladan.
 
-Pembahasan lebih lanjut soal dalil istiwa ada di [[Sifat Istiwa’ Allah di Atas ‘Arsy]].
+Pembahasan lebih lanjut soal dalil istiwa ada di [[Sifat Istiwa' Allah di Atas 'Arsy]].
 
 ## 💎 Kata Mutiara & Hikmah
 
