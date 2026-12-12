@@ -9,4 +9,4 @@
 
 Sumber: [Ensiklopedia Hadis HadeethEnc, Al-Arba'in An-Nawawiyyah no. 23](https://hadeethenc.com/id/browse/hadith/66526); [Sahih Muslim no. 223](https://sunnah.com/muslim/2/1).
 
-#iman #alquran #amal #tazkiyah
+#iman #al-quran #amal #tazkiyah

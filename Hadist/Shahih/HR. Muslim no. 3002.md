@@ -1,4 +1,4 @@
-> [!HR. Muslim no. 3002]
+> [!Hadits] HR. Muslim no. 3002
 > حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، جَمِيعًا عَنِ ابْنِ مَهْدِيٍّ، - وَاللَّفْظُ
 > لاِبْنِ الْمُثَنَّى قَالاَ حَدَّثَنَا عَبْدُ الرَّحْمَنِ، عَنْ سُفْيَانَ، عَنْ حَبِيبٍ، عَنْ مُجَاهِدٍ، عَنْ أَبِي مَعْمَرٍ،
 > قَالَ قَامَ رَجُلٌ يُثْنِي عَلَى أَمِيرٍ مِنَ الأُمَرَاءِ فَجَعَلَ الْمِقْدَادُ يَحْثِي عَلَيْهِ التُّرَابَ وَقَالَ أَمَرَنَا
@@ -6,3 +6,4 @@
 > 
 > Abu Ma'mar melaporkan bahwa seorang lelaki memuji seorang pemimpin di antara para pemimpin, lalu Miqdad mulai melemparkan debu kepadanya dan ia berkata: "Rasulullah ﷺ memerintahkan kami untuk melemparkan debu ke wajah-wajah para pemuji yang berlebihan."
 
+#hadits #sahih #pujian

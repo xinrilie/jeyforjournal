@@ -7,4 +7,4 @@
 
 Sumber: [Sahih Muslim no. 2750a](https://sunnah.com/muslim/50); [teks dan takhrij di ad-Durar as-Saniyyah](https://dorar.net/h/OS8TQihj?osoul=1).
 
-#iman #dzikir #keseimbangan
+#iman #zikir #keseimbangan

@@ -11,4 +11,4 @@
 
 Sumber: [Shahih Muslim, Kitab al-Masajid wa Mawadi' al-Salah, Bab Kayfa al-Tashahhud](https://sunnah.com/muslim:580)
 
-#shalat #tasyahud #tangan #jari-telunjuk #bulughul-maram
+#salat #tasyahud #tangan #jari-telunjuk #bulughul-maram

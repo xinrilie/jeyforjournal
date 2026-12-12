@@ -8,4 +8,4 @@
 
 Sumber: [Sahih Muslim no. 2820](https://sunnah.com/muslim:2820); [Rumaysho, “Jadi Hamba yang Bersyukur dengan Tahajud”](https://rumaysho.com/21998-jadi-hamba-yang-bersyukur-dengan-tahajud.html).
 
-#syukur #salatmalam #ibadah
+#syukur #salat-malam #ibadah

@@ -1,4 +1,4 @@
-> [!HR. Muslim no. 2965]
+> [!Hadits] HR. Muslim no. 2965
 > حَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَعَبَّاسُ بْنُ عَبْدِ الْعَظِيمِ، - وَاللَّفْظُ لإِسْحَاقَ - قَالَ
 > عَبَّاسٌ حَدَّثَنَا وَقَالَ، إِسْحَاقُ أَخْبَرَنَا - أَبُو بَكْرٍ الْحَنَفِيُّ، حَدَّثَنَا بُكَيْرُ بْنُ مِسْمَارٍ، حَدَّثَنِي
 > عَامِرُ بْنُ سَعْدٍ، قَالَ كَانَ سَعْدُ بْنُ أَبِي وَقَّاصٍ فِي إِبِلِهِ فَجَاءَهُ ابْنُهُ عُمَرُ فَلَمَّا رَآهُ سَعْدٌ
@@ -7,7 +7,9 @@
 > 
 > Diriwayatkan dari Amir bin Sa'd bahwa Sa'd bin Abi Waqqas sedang berada di antara unta-untanya ketika putranya, Umar, datang kepadanya. Ketika Sa'd melihatnya, ia berkata: Aku berlindung kepada Allah dari keburukan penunggang ini. Dan ketika ia turun, ia berkata kepadanya: Apakah kamu meninggalkan unta dan domba-dombamu dan membiarkan orang-orang berselisih memperebutkan kekuasaan? Sa'd menepuk dadanya dan berkata: Diamlah. Aku mendengar Rasulullah ﷺ bersabda:
 
-> [!HR. Muslim no. 2965]
+> [!Hadits] HR. Muslim no. 2965
 >  إِنَّ اللَّهَ يُحِبُّ الْعَبْدَ التَّقِيَّ الْغَنِيَّ الْخَفِيَّ
 > 
 >  "Sesungguhnya Allah mencintai hamba yang bertakwa, kaya, dan tersembunyi (dari pandangan manusia)." ^muslim2965
+
+#hadits #sahih #sahabat
