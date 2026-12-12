@@ -1,17 +1,17 @@
-# Graph Report - 01-JeyForJournal  (2026-12-01)
+# Graph Report - 01-JeyForJournal  (2026-12-05)
 
 ## Corpus Check
-- 404 files · ~195,782 words
+- 406 files · ~197,655 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 1 file(s) not represented in the graph (top: (none) 1)
 
 ## Summary
-- 1209 nodes · 1316 edges · 150 communities (108 shown, 42 thin omitted)
+- 1228 nodes · 1338 edges · 154 communities (110 shown, 44 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `dafa6e31`
+- Built from commit: `054b7415`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -40,7 +40,6 @@
 - Panduan Shalat Istikharah.md
 - MOC Kajian Ilmu Syar‘i
 - _MOC-Akhlak.md
-- Dampak Banyak Bergaul.md
 - Larangan Meminta-Minta.md
 - Kaidah Mengenal Hati.md
 - Al-Baqarah 261-274.md
@@ -71,7 +70,7 @@
 - Doa untuk Kaum Muslimin dalam Berbagai Keadaan.md
 - Kandungan Doa
 - Hati-Hati Mati Su'ul Khatimah.md
-- Seni Membalas Kebaikan dan Kejahatan.md
+- Catatan Kajian: Bulughul Maram – Shalat: Tangan dan Jari Saat Duduk Tasyahud Awal dan Akhir
 - Adz-Dzariyat 1-60.md
 - Al-An'am 50-73.md
 - Al-Hijr 1-15.md
@@ -119,7 +118,7 @@
 - Az-Zukhruf 68-80.md
 - Hud 100-123.md
 - Hud 1-11.md
-- Ibrahim 21-23.md
+- Faedah Hadits
 - Maryam 51-65.md
 - Maryam 66-87.md
 - Dzikir dan Doa dengan Ya Hayyu Ya Qayyum.md
@@ -140,15 +139,15 @@
 - HR. Bukhari no. 2663 & HR. Muslim no. 3001.md
 - HR. Bukhari no. 41 & HR. An-Nasa'i no. 4998.md
 - HR. Bukhari no. 6408 & Muslim no. 2689.md
-- Al-A'la.md
-- Al-Ankabut 1-5.md
+- Al-Hajj 49-57.md
+- Hadis al-Mughirah: orang yang berdiri meninggalkan tasyahud awal
 - Al-Baqarah 165-167.md
 - Al-Mu'min 7-9.md
 - Al-Mulk 1-30.md
 - An-Nahl 90-100.md
 - An-Nisa 44-57.md
 - At-Taubah 23-24.md
-- Taha 1-8.md
+- HR. Abu Dawud no. 1036 & Ibnu Majah no. 1208.md
 - HR. Ad-Daraquthni no. 1413 & Al-Baihaqi no. 4050.md
 - HR. Ibnu Majah no. 3718 & Thabrani al-Awsath no. 8644.md
 - HR. Tirmidzi, no. 2616 & Ibnu Majah, no. 3973.md
@@ -163,27 +162,31 @@
 - HR. Muslim no. 2720.md
 - HR. Muslim no. 2766.md
 - HR. Tirmidzi no. 2458.md
+- HR. Bukhari no. 4372 & HR. Muslim no. 1764.md
+- Al-Isra 73-77.md
+- Asy-Syura 1-53.md
+- Ibrahim 24-27.md
 
 ## God Nodes (most connected - your core abstractions)
 1. `MOC Kajian Ilmu Syar‘i` - 12 edges
 2. `Ar-Rad 1-43` - 11 edges
-3. `Catatan Kajian: Iman kepada Malaikat — Wujud, Sifat, Tugas, dan Ibadah` - 10 edges
-4. `Tiga Jenis Hati Menurut Ibnul Qayyim` - 10 edges
-5. `Abu Ubaidah bin Al-Jarrah, Orang Paling Terpercaya di Umat Ini` - 10 edges
-6. `Mengenal & Mengobati Penyakit Malas` - 9 edges
-7. `Catatan Kajian: Hati yang Sakit dan Cara Mengobatinya` - 9 edges
-8. `Mengapa Hati Sulit Istiqamah di Atas Ketaatan` - 9 edges
-9. `Daftar Isi Hadist` - 9 edges
-10. `Delapan Pelajaran Hatim` - 9 edges
+3. `Tiga Jenis Hati Menurut Ibnul Qayyim` - 10 edges
+4. `Abu Ubaidah bin Al-Jarrah, Orang Paling Terpercaya di Umat Ini` - 10 edges
+5. `Catatan Kajian: Iman kepada Malaikat — Wujud, Sifat, Tugas, dan Ibadah` - 10 edges
+6. `Faedah Hadits` - 9 edges
+7. `Daftar Isi Hadist` - 9 edges
+8. `Catatan Kajian: Hati yang Sakit dan Cara Mengobatinya` - 9 edges
+9. `Delapan Pelajaran Hatim` - 9 edges
+10. `Mengapa Hati Sulit Istiqamah di Atas Ketaatan` - 9 edges
 
 ## Surprising Connections (you probably didn't know these)
 - None detected - all connections are within the same source files.
 
-## Communities (150 total, 42 thin omitted)
+## Communities (154 total, 44 thin omitted)
 
 ### Community 1 - "_MOC-Ayat.md"
 Cohesion: 0.04
-Nodes (13): Kekuasaan Allah dan adab berdoa (54-56), Sifat orang beriman, ketaatan kepada Allah dan Rasul, dan penutup para nabi (35-40), Amanah, ujian keluarga, dan furqan (27-29), Godaan terhadap wahyu, peneguhan Allah, dan upaya pengusiran (73-77), Tentang Musa Dicampakkan ke Sungai Nill, Isa, para hawariyyun, dan bantahan kepada Ahli Kitab (45-68), Wahyu, tauhid, ketetapan Allah, dan sifat orang beriman (1-53), Zakat dan sikap munafik serta mukmin (60-72) (+5 more)
+Nodes (13): Terjemahan, Kekuasaan Allah dan adab berdoa (54-56), Sifat orang beriman, ketaatan kepada Allah dan Rasul, dan penutup para nabi (35-40), Amanah, ujian keluarga, dan furqan (27-29), Ujian iman dan pertemuan dengan Allah (1-5), Tentang Musa Dicampakkan ke Sungai Nill, Isa, para hawariyyun, dan bantahan kepada Ahli Kitab (45-68), Zakat dan sikap munafik serta mukmin (60-72) (+5 more)
 
 ### Community 2 - "_MOC-Atsar.md"
 Cohesion: 0.05
@@ -210,16 +213,16 @@ Cohesion: 0.11
 Nodes (17): 1. Mengimani keberadaan mereka, 2. Mengimani nama mereka, 3. Mengimani sifat mereka yang diberitakan, 4. Mengimani tugas-tugas mereka, Baitul Makmur, Catatan Kajian: Iman kepada Malaikat — Wujud, Sifat, Tugas, dan Ibadah, Doa malaikat bagi orang beriman, Empat perkara dalam iman kepada malaikat (+9 more)
 
 ### Community 8 - "Pembahasan Sujud Sahwi dalam Bulughul Maram.md"
-Cohesion: 0.11
-Nodes (16): Apakah jumlah sujud sahwi berulang mengikuti jumlah kelupaan?, Hadis al-Mughirah: orang yang berdiri meninggalkan tasyahud awal, Hadis Tsauban: dua sujud untuk setiap kelupaan, Hadis Umar: lupa makmum dan tanggungan imam, Jika belum berdiri tegak sempurna, Jika imam lupa sementara makmum tidak lupa, Jika kelupaan menuntut sujud sebelum dan sesudah salam, Jika makmum lupa sementara imam tidak lupa (+8 more)
+Cohesion: 0.18
+Nodes (9): Apakah jumlah sujud sahwi berulang mengikuti jumlah kelupaan?, Hadis Tsauban: dua sujud untuk setiap kelupaan, Hadis Umar: lupa makmum dan tanggungan imam, Jika imam lupa sementara makmum tidak lupa, Jika kelupaan menuntut sujud sebelum dan sesudah salam, Jika makmum lupa sementara imam tidak lupa, Pengecualian: makmum masbuk, Ringkasan pembedaan keadaan (+1 more)
 
 ### Community 9 - "Mengenal & Mengobati Penyakit Malas"
 Cohesion: 0.12
 Nodes (17): Akar 1: Riya' (Beramal untuk Dilihat Manusia) & Jarang Berdzikir, Akar 2: Terlalu Cinta Dunia & Takut Mati, Akar 3: Fudhul (Berlebihan dalam Makan, Tidur, dan Bergaul), Akar 4: Dosa yang Belum Ditaubati, Bagian I: Empat Akar Penyakit Malas, Bagian II: Doa Perlindungan, Membedakan *‘Ajz* dan *Kasal*, Bagian III: Empat Obat Penyakit Malas, Bagian IV: Teladan Penguat Semangat (+9 more)
 
 ### Community 10 - "Ciri-ciri Hati yang Hidup.md"
-Cohesion: 0.13
-Nodes (10): HR. Bukhari no. 4372, HR. Muslim no. 1764, Abdullah bin Sa'd dan Penulis Wahyu yang Tidak Dikenal, Kiprahnya Setelah Kembali kepada Islam, Latar Belakang, Murtad dan Diampuni saat Fathu Makkah, Riwayat tentang Perubahan Dikte Wahyu, Kisah (+2 more)
+Cohesion: 0.20
+Nodes (8): Abdullah bin Sa'd dan Penulis Wahyu yang Tidak Dikenal, Kiprahnya Setelah Kembali kepada Islam, Latar Belakang, Murtad dan Diampuni saat Fathu Makkah, Riwayat tentang Perubahan Dikte Wahyu, Kisah, Pelajaran, Riwayat Hadis
 
 ### Community 11 - "Catatan Kajian: Hati yang Sakit dan Cara Mengobatinya"
 Cohesion: 0.13
@@ -274,12 +277,8 @@ Cohesion: 0.17
 Nodes (12): Akhlak, Aqidah, Belum Diproses, Fiqih, Ibadah dan Keutamaan Amal, Ilmu dan Faedah Umum, Indeks Sumber, Manhaj (+4 more)
 
 ### Community 25 - "_MOC-Akhlak.md"
-Cohesion: 0.22
-Nodes (6): MOC Akhlak, Diam dan Akibat Ucapan, Hadis Berkata Baik atau Diam, Hadis tentang Menjaga Lisan dan Kemaluan, Keselamatan Orang Lain dari Gangguan Lisan dan Tangan, Orang yang Bangkrut pada Hari Kiamat
-
-### Community 26 - "Dampak Banyak Bergaul.md"
-Cohesion: 0.22
-Nodes (4): Kesimpulan dan Solusi, Keraguan Orang Kafir dan Keputusan Allah di Hari Kiamat (55-57), Nabi sebagai Pemberi Peringatan dan Balasan Dua Golongan (49-51), Setan Memasukkan Godaan ke dalam Keinginan Rasul dan Nabi (52-54)
+Cohesion: 0.19
+Nodes (7): MOC Akhlak, Diam dan Akibat Ucapan, Hadis Berkata Baik atau Diam, Hadis tentang Menjaga Lisan dan Kemaluan, Keselamatan Orang Lain dari Gangguan Lisan dan Tangan, Orang yang Bangkrut pada Hari Kiamat, Abu Umamah dan Beban Utang
 
 ### Community 27 - "Larangan Meminta-Minta.md"
 Cohesion: 0.18
@@ -314,7 +313,7 @@ Cohesion: 0.20
 Nodes (9): Catatan Kajian: Mencintai dan Mengikuti Rasulullah, Kesimpulan, Menaati perintah Rasulullah ﷺ, Mencintai, memuliakan, dan mengikuti beliau, Mengaku mencintai Rasulullah, tetapi meninggalkan sunnah, Mengimani beliau sebagai Rasul terakhir, Meyakini Rasulullah diutus untuk seluruh manusia, Pokok kewajiban kepada Rasulullah ﷺ (+1 more)
 
 ### Community 35 - "_MOC-Kajian.md"
-Cohesion: 0.25
+Cohesion: 0.29
 Nodes (5): Bagian I: Berapa Lama Hari Hisab?, Bagian II: Berat bagi Kafir, Ringan bagi Mukmin, Bagian III: Larangan Berlebihan Mendalami Perkara Ghaib, 💎 Kata Mutiara & Hikmah, Dalil Sifat Istiwa’
 
 ### Community 36 - "Al-A'raf 172-202.md"
@@ -322,8 +321,8 @@ Cohesion: 0.22
 Nodes (8): Akhlak Dakwah: Pemaaf, Berlindung dari Setan, Takwa (199-202), Hidayah, Kesesatan, dan Penghuni Neraka (178-180), Kelemahan Berhala (192-198), Kisah Orang yang Melepaskan Diri dari Ayat Allah (175-177), Penciptaan Manusia Berpasangan & Kisah Kesyirikan Anak (189-191), Peringatan bagi Pendusta & Kebesaran Allah (183-188), Perjanjian Primordial Anak Adam (172-174), Umat Pemberi Petunjuk & Istidraj (181-182)
 
 ### Community 37 - "An-Nur 1-64"
-Cohesion: 0.22
-Nodes (8): Adab rumah, menjaga pandangan, dan menjaga kehormatan (27-34), An-Nur 1-64, Berita bohong dan tuduhan terhadap Ummul Mukminin, Cahaya Allah dan tanda-tanda kekuasaan-Nya (35-46), Hukum zina, tuduhan zina, dan li'an (1-10), Izin, adab keluarga, dan kepemilikan Allah (58-64), Larangan menuduh orang beriman, Sikap terhadap keputusan Rasul dan janji bagi orang beriman (47-57)
+Cohesion: 0.14
+Nodes (11): Adab rumah, menjaga pandangan, dan menjaga kehormatan (27-34), An-Nur 1-64, Berita bohong dan tuduhan terhadap Ummul Mukminin, Cahaya Allah dan tanda-tanda kekuasaan-Nya (35-46), Hukum zina, tuduhan zina, dan li'an (1-10), Izin, adab keluarga, dan kepemilikan Allah (58-64), Larangan menuduh orang beriman, Sikap terhadap keputusan Rasul dan janji bagi orang beriman (47-57) (+3 more)
 
 ### Community 38 - "Daftar Isi Hadist"
 Cohesion: 0.22
@@ -334,8 +333,8 @@ Cohesion: 0.22
 Nodes (8): Akhir Hayat, Nama dan Latar Belakang, Peringatan tentang Su’ul Khatimah, Perjalanan Menuntut Ilmu, Reaksi Dunia Islam dan Pengasingan, Sebab Penyimpangan: Sombong dan Cinta Ketenaran, Sebagian Pemikiran Ateisnya, Titik Balik: Menjadi Ateis
 
 ### Community 40 - "Fitnah Terhadap Ummul Mukminin.md"
-Cohesion: 0.25
-Nodes (6): Berita Bohong dan Bahayanya, Kisah Haditsul Ifki, Aisyah jatuh sakit, Aisyah tertinggal dari rombongan di Muraisi‘, Berita bohong menyebar, Turunnya ayat pembebasan Aisyah
+Cohesion: 0.14
+Nodes (11): Berita Bohong dan Bahayanya, Kisah Haditsul Ifki, Dua Sisi Ujian, Jangan Berharap Balasan Manusia, Kisah Hadisul Ifki dan Abu Bakar, Memaafkan dan Tetap Berbuat Baik, Tingkatan Membalas Menurut Ibnu Taimiyah, Aisyah jatuh sakit (+3 more)
 
 ### Community 41 - "Riya dan Sum'ah.md"
 Cohesion: 0.25
@@ -390,16 +389,16 @@ Cohesion: 0.29
 Nodes (6): Inti amalan, Memohon ampun bagi kaum Muslimin yang telah wafat, Mendoakan kaum Muslimin yang tertimpa ketakutan dan peperangan, Mendoakan orang lain untuk mengikis hasad, Mendoakan orang yang sakit, Menguatkan kepedulian di antara kaum mukminin
 
 ### Community 55 - "Kandungan Doa"
-Cohesion: 0.29
-Nodes (6): Abu Umamah dan Beban Utang, Berlindung dari kegundahan dan kesedihan, Berlindung dari kelemahan dan kemalasan, Berlindung dari lilitan utang dan tekanan orang lain, Berlindung dari sifat pengecut dan kikir, Kandungan Doa
+Cohesion: 0.40
+Nodes (5): Berlindung dari kegundahan dan kesedihan, Berlindung dari kelemahan dan kemalasan, Berlindung dari lilitan utang dan tekanan orang lain, Berlindung dari sifat pengecut dan kikir, Kandungan Doa
 
 ### Community 56 - "Hati-Hati Mati Su'ul Khatimah.md"
 Cohesion: 0.33
 Nodes (5): Dosa dan Kebiasaan Buruk Mengancam Akhir Hidup, Hal-hal yang Mengingatkan pada Akhir Kehidupan, Ketakutan Orang Saleh Menjelang Wafat, Kisah Orang yang Terlena hingga Ajal, Segera Bertobat dan Menyiapkan Akhir yang Baik
 
-### Community 57 - "Seni Membalas Kebaikan dan Kejahatan.md"
-Cohesion: 0.33
-Nodes (5): Dua Sisi Ujian, Jangan Berharap Balasan Manusia, Kisah Hadisul Ifki dan Abu Bakar, Memaafkan dan Tetap Berbuat Baik, Tingkatan Membalas Menurut Ibnu Taimiyah
+### Community 57 - "Catatan Kajian: Bulughul Maram – Shalat: Tangan dan Jari Saat Duduk Tasyahud Awal dan Akhir"
+Cohesion: 0.20
+Nodes (8): Catatan: Awal dan Akhir Berisyarat dengan Jari Telunjuk, Catatan Kajian: Bulughul Maram – Shalat: Tangan dan Jari Saat Duduk Tasyahud Awal dan Akhir, 🔗 Catatan Terkait, 📚 Daftar Rujukan Dalil, Hadis Asal: Hadits #313 (HR. Muslim no. 680, 115, 116), 📝 Kesimpulan, Muqaddimah, Referensi
 
 ### Community 58 - "Adz-Dzariyat 1-60.md"
 Cohesion: 0.33
@@ -450,8 +449,8 @@ Cohesion: 0.33
 Nodes (5): Embargo Gandum, Keteguhan Setelah Rasulullah ﷺ Wafat, Latar Belakang, Masuk Islam dan Umrah, Penangkapan dan Perlakuan Rasulullah ﷺ
 
 ### Community 70 - "Penjelasan Lengkap"
-Cohesion: 0.40
-Nodes (5): 1. Kebanyakan Bicara (كثرة الكلام), 2. Kebanyakan Makan (كثرة الأكل), 3. Kebanyakan Tidur (كثرة النوم), 4. Kebanyakan Bergaul (كثرة المخالطة), Penjelasan Lengkap
+Cohesion: 0.29
+Nodes (6): 1. Kebanyakan Bicara (كثرة الكلام), 2. Kebanyakan Makan (كثرة الأكل), 3. Kebanyakan Tidur (كثرة النوم), 4. Kebanyakan Bergaul (كثرة المخالطة), Kesimpulan dan Solusi, Penjelasan Lengkap
 
 ### Community 71 - "Terlalu Kenyang Bikin Malas Ibadah.md"
 Cohesion: 0.40
@@ -585,9 +584,9 @@ Nodes (3): Dua Golongan di Hari Kiamat: Celaka dan Bahagia (105-109), Nasihat Pe
 Cohesion: 0.50
 Nodes (3): Pembukaan surah, seruan tauhid, dan ajakan bertobat (1-4), Pengetahuan Allah, rezeki, dan balasan bagi pendusta (5-8), Sikap manusia saat menerima nikmat dan musibah (9-11)
 
-### Community 105 - "Ibrahim 21-23.md"
-Cohesion: 0.50
-Nodes (3): Dialog para pengikut dan pemimpin mereka (21), Orang beriman dimasukkan ke surga (23), Setan berlepas diri dari para pengikutnya (22)
+### Community 105 - "Faedah Hadits"
+Cohesion: 0.22
+Nodes (9): 1. Maksud "genggaman lima puluh tiga" dan "genggaman seluruh jari", 2. Posisi tangan dan jari saat duduk tasyahud, 3. Hikmah jari telunjuk memberi isyarat, 4. Apakah jari telunjuk digerak-gerakkan?, 5. Cakupan: tasyahud awal dan akhir, 6. Jari yang berisyarat dan pengecualian, 7. Duduk selain tasyahud awal dan akhir, 8. Pandangan mata (+1 more)
 
 ### Community 106 - "Maryam 51-65.md"
 Cohesion: 0.50
@@ -613,23 +612,35 @@ Nodes (3): Catatan verifikasi, Pertanyaan di alam kubur, Sumber
 Cohesion: 0.67
 Nodes (3): Ancaman bagi Orang yang Tidak Menjaga Lisan, Makna Iman yang Mendorong Menjaga Lisan, Pertanggungjawaban Anggota Tubuh
 
+### Community 126 - "Al-Hajj 49-57.md"
+Cohesion: 0.50
+Nodes (3): Keraguan Orang Kafir dan Keputusan Allah di Hari Kiamat (55-57), Nabi sebagai Pemberi Peringatan dan Balasan Dua Golongan (49-51), Setan Memasukkan Godaan ke dalam Keinginan Rasul dan Nabi (52-54)
+
+### Community 127 - "Hadis al-Mughirah: orang yang berdiri meninggalkan tasyahud awal"
+Cohesion: 0.50
+Nodes (4): Hadis al-Mughirah: orang yang berdiri meninggalkan tasyahud awal, Jika belum berdiri tegak sempurna, Jika menjadi makmum, Jika sudah berdiri tegak sempurna
+
+### Community 134 - "HR. Abu Dawud no. 1036 & Ibnu Majah no. 1208.md"
+Cohesion: 0.50
+Nodes (3): Berdiri meninggalkan tasyahud awal, Riwayat perbuatan al-Mughīrah, Sumber
+
 ## Knowledge Gaps
-- **42 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **44 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Mengapa Hati Sulit Istiqamah di Atas Ketaatan` connect `Mengapa Hati Sulit Istiqamah di Atas Ketaatan` to `Mengapa Hati Sulit Istiqamah.md`?**
-  _High betweenness centrality (0.030) - this node is a cross-community bridge._
+- **Why does `Tiga Jenis Hati Menurut Ibnul Qayyim` connect `Tiga Jenis Hati Menurut Ibnul Qayyim` to `_MOC-Kajian.md`?**
+  _High betweenness centrality (0.058) - this node is a cross-community bridge._
 - **Should `Daftar Isi Hadist.md` be split into smaller, more focused modules?**
   _Cohesion score 0.015267175572519083 - nodes in this community are weakly interconnected._
+- **Why does `Mengapa Hati Sulit Istiqamah di Atas Ketaatan` connect `Mengapa Hati Sulit Istiqamah di Atas Ketaatan` to `Mengapa Hati Sulit Istiqamah.md`?**
+  _High betweenness centrality (0.050) - this node is a cross-community bridge._
 - **Should `_MOC-Ayat.md` be split into smaller, more focused modules?**
   _Cohesion score 0.044444444444444446 - nodes in this community are weakly interconnected._
+- **Why does `Catatan Kajian: Hati yang Sakit dan Cara Mengobatinya` connect `Catatan Kajian: Hati yang Sakit dan Cara Mengobatinya` to `_MOC-Kajian.md`?**
+  _High betweenness centrality (0.031) - this node is a cross-community bridge._
 - **Should `_MOC-Atsar.md` be split into smaller, more focused modules?**
   _Cohesion score 0.047619047619047616 - nodes in this community are weakly interconnected._
 - **Should `Tidak Berlebihan dalam Ketaatan (Ghuluw).md` be split into smaller, more focused modules?**
   _Cohesion score 0.05855855855855856 - nodes in this community are weakly interconnected._
-- **Should `Mengapa Hati Sulit Istiqamah di Atas Ketaatan` be split into smaller, more focused modules?**
-  _Cohesion score 0.07692307692307693 - nodes in this community are weakly interconnected._
-- **Should `Catatan Kajian: Lembutkan Hati, Tenangkan Diri` be split into smaller, more focused modules?**
-  _Cohesion score 0.09523809523809523 - nodes in this community are weakly interconnected._

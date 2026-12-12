@@ -1164,9 +1164,9 @@
     "semantic_hash": ""
   },
   "Hadist/Daftar Isi Hadist.md": {
-    "mtime": 1794932277.579206,
-    "seen": 1796132901.6139147,
-    "ast_hash": "e62c7f874fe7554520146f09a8c70283",
+    "mtime": 1796462031.6023028,
+    "seen": 1796471616.7188492,
+    "ast_hash": "6bc3d129e7ab9604579a5d5439453231",
     "semantic_hash": ""
   },
   "Hadist/Dhaif/HR. Abu Dawud no. 1330.md": {
@@ -2418,15 +2418,27 @@
     "semantic_hash": ""
   },
   "_MOC-Kajian.md": {
-    "mtime": 1794840773.2748208,
-    "seen": 1796132901.6139147,
-    "ast_hash": "659be126bad0fc61080e87c7444f08c9",
+    "mtime": 1796461404.5160084,
+    "seen": 1796471616.7188492,
+    "ast_hash": "1aea572be9c3c5cb04ccac3fe7a6714f",
     "semantic_hash": ""
   },
   "images (2).jpg": {
     "mtime": 1787917525.4157107,
     "seen": 1796132901.6139147,
     "ast_hash": "6088160f5cfef08a7a681f8b47322cf7",
+    "semantic_hash": ""
+  },
+  "Fiqih/Bulughul Maram - Tangan dan Jari Saat Tasyahud Awal dan Akhir.md": {
+    "mtime": 1796463156.5472043,
+    "seen": 1796471616.7188492,
+    "ast_hash": "cfc26b78d8765cc55501b308c17dc2ef",
+    "semantic_hash": ""
+  },
+  "Hadist/Shahih/HR. Muslim no. 680, 115, 116.md": {
+    "mtime": 1796461260.879987,
+    "seen": 1796471616.7188492,
+    "ast_hash": "3800785ed6d2e02b033f709ed77a0e04",
     "semantic_hash": ""
   }
 }

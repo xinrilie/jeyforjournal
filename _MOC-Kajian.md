@@ -11,6 +11,7 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 
 ## Aqidah
 
+- [[Penciptaan Nabi Adam - Dalil dan Batas Pengetahuan]]
 - [[Iman kepada Malaikat - Wujud, Sifat, Tugas, dan Ibadah]]
 - [[Sifat Istiwa’ Allah di Atas ‘Arsy]]
 - [[Hari Perhitungan (Hisab)]]
@@ -43,10 +44,12 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 ## Ibadah dan Keutamaan Amal
 
 - [[Keutamaan Hari Jumat]]
+- [[Ibadah dan Keutamaan Amal/Waktu Sore - Peristiwa Gaib dan Amalan|Waktu Sore: Peristiwa Gaib dan Amalan]]
 - [[Fiqih/Panduan Shalat Istikharah|Panduan Shalat Istikharah]]
 
 ## Sirah
 
+- [[Istri-Istri Nabi ﷺ - Teladan dalam Rumah Tangga]]
 - [[Fitnah Terhadap Ummul Mukminin]]
 - [[Kisah Abu Umamah Gundah karena Hutang]]
 - [[Kisah Tsumamah bin Utsal al-Hanafi]]
@@ -56,6 +59,7 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 ## Akhlak
 
 - [[Akhlak/_MOC-Akhlak|MOC Akhlak]]
+- [[Akhlak/Sibukkan Diri dengan Kebaikan dan Waspadai Ujub|Sibukkan Diri dengan Kebaikan dan Waspadai Ujub]]
 
 ## Tokoh
 
