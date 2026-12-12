@@ -16,4 +16,4 @@ Terjemahan Indonesia dicocokkan dengan [riwayat Talhah dalam Al-Quran-Sunnah](ht
 
 Sumber: [Sahih al-Bukhari no. 2678](https://sunnah.com/bukhari:2678) · [Sahih Muslim no. 11a](https://sunnah.com/muslim:11a).
 
-#hadits #salat_sunah #ibadah
+#hadits #salat-sunah #ibadah

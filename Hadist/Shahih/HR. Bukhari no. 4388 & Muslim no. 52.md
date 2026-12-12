@@ -12,4 +12,4 @@
 
 Sumber: [Sahih al-Bukhari 4388](https://sunnah.com/bukhari:4388), [Shahih Muslim 52 di Hadits.id](https://www.hadits.id/hadits/muslim/52)
 
-#yaman #iman #kelembutan_hati
+#yaman #iman #kelembutan-hati

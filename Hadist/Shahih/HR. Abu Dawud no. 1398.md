@@ -6,4 +6,4 @@
 
 Sumber: [Sunan Abu Dawud, no. 1398](https://dorar.net/h/81Me80JN?osoul=1). Dinilai sahih oleh Al-Albani.
 
-#hadits #qiyamullail #shalat-malam
+#hadits #qiyamullail #salat-malam

@@ -6,4 +6,4 @@
 
 Sumber: *Shahih al-Bukhari*, Kitab ar-Riqaq, Bab Hifzh al-Lisan. [Teks hadis](https://sunnah.com/bukhari:6474)
 
-#hadist #shahih #bukhari #lisan #menjaga-kemaluan
+#hadits #sahih #bukhari #lisan #menjaga-kemaluan

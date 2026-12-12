@@ -18,4 +18,4 @@
 
 **Takhrij dan penilaian:** [Sunan Abu Dawud 1052](https://sunnah.com/abudawud:1052), [Sunan An-Nasa'i 1369](https://sunnah.com/nasai:1369), [Jami' At-Tirmidzi 500](https://sunnah.com/tirmidhi:500), [Sunan Ibnu Majah 1125](https://sunnah.com/ibnmajah:1125), [penilaian Al-Albani](https://dorar.net/h/eg9HcwC2?osoul=1), [Syu'aib al-Arnauth](https://dorar.net/h/JP3HrSD4), dan [Ibnu Hajar](https://dorar.net/h/uIOYdOvR?osoul=1).
 
-#jumat #shalat #hati
+#jumat #salat #hati

@@ -15,3 +15,5 @@
 **Derajat:** Sahih; diriwayatkan dalam *Shahih Muslim*.
 
 Sumber: [Shahih al-Bukhari no. 52 - Sunnah.com](https://sunnah.com/bukhari:52), [Shahih Muslim no. 1599 - Sunnah.com](https://sunnah.com/muslim:1599)
+
+#hadits #sahih #syubhat #makanan-halal

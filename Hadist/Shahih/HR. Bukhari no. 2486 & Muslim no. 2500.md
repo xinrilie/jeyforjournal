@@ -6,4 +6,4 @@
 
 Sumber: [Shahih Al-Bukhari no. 2486](https://www.hadits.id/hadits/bukhari/2486), [Shahih Muslim no. 2500](https://www.hadits.id/hadits/muslim/2500)
 
-#tolong_menolong #ukhuwah
+#tolong-menolong #ukhuwah

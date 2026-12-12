@@ -1,14 +1,15 @@
 ## Bab Apa yang Dilarang dalam Memuji dan Hendaknya Mengatakan Apa yang Diketahui
-> [!HR. Bukhari no. 2663]
+> [!Hadits] HR. Bukhari no. 2663
 > حَدَّثَنَا مُحَمَّدُ بْنُ صَبَّاحٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ زَكَرِيَّاءَ، حَدَّثَنَا بُرَيْدُ بْنُ عَبْدِ اللَّهِ، عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى ـ رضى الله عنه ـ قَالَ سَمِعَ النَّبِيُّ ﷺ رَجُلاً يُثْنِي عَلَى رَجُلٍ، وَيُطْرِيهِ فِي مَدْحِهِ فَقَالَ " أَهْلَكْتُمْ ـ أَوْ قَطَعْتُمْ ـ ظَهْرَ الرَّجُلِ ".
 > 
 > Diriwayatkan dari Abu Musa Al-Ash'ari: Nabi ﷺ mendengar seseorang memuji orang lain dan berlebihan dalam pujiannya. Nabi ﷺ bersabda, "Kalian telah merusak atau memotong punggung orang itu (karena memujinya terlalu banyak)."
 
 ## Bab Larangan Memuji, Jika Terlalu Berlebihan dan Dikhawatirkan Menjadi Fitnah bagi yang Dipuji
-> [!HR. Muslim no. 3001]
+> [!Hadits] HR. Muslim no. 3001
 > حَدَّثَنِي أَبُو جَعْفَرٍ، مُحَمَّدُ بْنُ الصَّبَّاحِ حَدَّثَنَا إِسْمَاعِيلُ بْنُ زَكَرِيَّاءَ، عَنْ بُرَيْدِ بْنِ،
 > عَبْدِ اللَّهِ بْنِ أَبِي بُرْدَةَ عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى، قَالَ سَمِعَ النَّبِيُّ ﷺ
 > رَجُلاً يُثْنِي عَلَى رَجُلٍ وَيُطْرِيهِ فِي الْمِدْحَةِ فَقَالَ " لَقَدْ أَهْلَكْتُمْ أَوْ قَطَعْتُمْ ظَهْرَ الرَّجُلِ "
 > 
 > Abu Musa melaporkan bahwa Rasulullah ﷺ melihat seseorang memuji orang lain atau memujinya secara berlebihan. Maka beliau bersabda: "Kamu telah membunuhnya, atau kamu telah memotong punggung seseorang."
 
+#hadits #sahih #pujian

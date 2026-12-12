@@ -1,7 +1,8 @@
-> [!HR. Bukhari no. 2449]
+> [!Hadits] HR. Bukhari no. 2449
 > Dari Abu Hurairah _radhiyallahu ‘anhu_, Nabi _shallallahu ‘alaihi wa sallam_ bersabda,
 > 
 > مَنْ كَانَتْ لَهُ مَظْلَمَةٌ لِأَخِيهِ مِنْ عِرْضِهِ أَوْ شَيْءٍ فَلْيَتَحَلَّلْهُ مِنْهُ الْيَوْمَ قَبْلَ أَنْ لَا يَكُونَ دِينَارٌ وَلَا دِرْهَمٌ إِنْ كَانَ لَهُ عَمَلٌ صَالِحٌ أُخِذَ مِنْهُ بِقَدْرِ مَظْلَمَتِهِ وَإِنْ لَمْ تَكُنْ لَهُ حَسَنَاتٌ أُخِذَ مِنْ سَيِّئَاتِ صَاحِبِهِ فَحُمِلَ عَلَيْهِ
 > 
 > “_Barang siapa yang pernah berbuat zalim terhadap kehormatan saudaranya atau mengambil sesuatu darinya, hendaknya segera meminta maaf dan kehalalannya (di dunia ini) sebelum tiba hari di mana dinar dan dirham tak lagi bermanfaat. Jika tidak, maka pada hari kiamat, amal salehnya akan diambil sebanding dengan kezaliman yang telah diperbuat. Jika ia tidak lagi memiliki kebaikan, maka keburukan orang yang pernah ia zalimi akan dipindahkan kepadanya._” (HR. Bukhari, no. 2449) ^e11c9b
 
+#hadits #sahih #kezaliman #memaafkan
