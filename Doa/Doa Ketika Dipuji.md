@@ -1,6 +1,6 @@
 Doa yang dipanjatkan Abu Bakar Ash-Shiddiq _radhiyallahu 'anhu_ ketika dipuji orang lain, agar tidak terlena dan tetap sadar bahwa Allah lebih tahu keadaan diri yang sebenarnya.
 
-> [!DOA]
+> [!Doa]
 > اللَّهُمَّ أَنْتَ أَعْلَمُ مِنِّى بِنَفْسِى وَأَنَا أَعْلَمُ بِنَفْسِى مِنْهُمْ اللَّهُمَّ اجْعَلْنِى خَيْرًا مِمَّا يَظُنُّوْنَ وَاغْفِرْ لِى مَا لاَ يَعْلَمُوْنَ وَلاَ تُؤَاخِذْنِى بِمَا يَقُوْلُوْنَ
 >
 > _"Allaahumma anta a'lamu minnii bi nafsii, wa ana a'lamu bi nafsii minhum. Allaahummaj'alnii khoiron mimmaa yazhunnuun, waghfir lii maa laa ya'lamuun, wa laa tu-aakhidznii bimaa yaquuluun."_
@@ -11,7 +11,7 @@ Doa yang dipanjatkan Abu Bakar Ash-Shiddiq _radhiyallahu 'anhu_ ketika dipuji or
 
 **Versi lain (lebih pendek), berstatus hadits marfu':**
 
-> [!DOA] Versi Lain
+> [!Doa] Versi Lain
 > اللَّهُمَّ لاَ تُؤَاخِذْنِي بِمَا يَقُوْلُوْنَ ، وَاغْفِرْ لِي مَالاَ يَعْلَمُوْنَ. وَاجْعَلْنِي خَيْرًا مِمَّا يَظُنُّوْنَ
 >
 > _"Allahumma laa tu'akhidznii bimaa yaquuluun, waghfirlii maa laa ya'lamuun, waj'alnii khairon mimmaa yazhunnuun."_

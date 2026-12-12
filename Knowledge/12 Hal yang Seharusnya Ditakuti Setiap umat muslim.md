@@ -96,7 +96,7 @@ Selain itu, terdapat pula kisah dari Abdullah bin Rawahah _radhiyallahu ‘anhu
 # 10. Takut Meninggal Sebelum Bertaubat
 ![[HR. Muslim, no. 2759#^322f99]]
 
-> [!NOTE]
+> [!Note]
 > Ali bin Abi Thalib RA. berkata,
 > "Taubat adalah nama yang mencakup enam perkara:
 > 1. Menyesali dosa-dosa yang telah berlalu.

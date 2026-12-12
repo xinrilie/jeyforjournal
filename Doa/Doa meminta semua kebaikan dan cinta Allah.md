@@ -9,3 +9,5 @@
 # Kandungan Do’a yang Penuh Berkah
 - Pertama, do’a di atas berisi meminta segala macam kebaikan dan meminta agar dijauhkan dari berbagai kemungkaran. Yang namanya kebaikan adalah segala hal yang Allah cintai berupa perkataan dan perbuatan, baik amalan wajib maupun amalan sunnah. Sedangkan kejelekan adalah setiap yang Allah benci berupa perkataan dan perbuatan.
 - Mencintai orang miskin termasuk kebaikan. Dalam do’a yang diajarkan di atas, mencintai orang miskin disebutkan secara tersendiri dan ini menunjukkan pentingnya amalan ini, di samping menunjukkan kemuliaannya. Mencintai orang miskin dan dekat dengan mereka akan memudahkan hisab seorang muslim pada hari kiamat. [[HR. Muslim no. 2699]]
+
+#doa #cinta #keberkahan

@@ -109,3 +109,5 @@ Menariknya, doa ini menghubungkan urusan dunia (semangat, harta, keberanian) den
 
 [[Penyakit Malas|Catatan lain penyebab penyakit malas]]
 [[HR. Muslim no. 2722, HR. An-Nasa'i no. 5458 & HR. Ahmad, no. 19308|Doa lain ada di hadist Muslim no. 2722]]
+
+#doa #perlindungan #utang

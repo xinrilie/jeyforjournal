@@ -103,4 +103,4 @@ Pertimbangkan pilihan dan bermusyawarah → tekadkan urusan yang hendak dipilih 
 - [Ammi Nur Baits, “Tata Cara Shalat Istikharah” — Konsultasi Syariah](https://konsultasisyariah.com/8754-tata-cara-shalat-istikharah.html)
 - [Muhammad Idris, “Panduan Ringkas Salat Istikharah” — Muslim.or.id](https://muslim.or.id/103977-panduan-ringkas-salat-istikharah.html)
 
-#fiqih #shalat #istikharah #doa #ibadah
+#fiqih #salat #istikharah #doa #ibadah

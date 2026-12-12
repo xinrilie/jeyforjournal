@@ -89,5 +89,5 @@ Jaga tubuh, pendengaran, dan penglihatan dengan tobat, zikir, teman yang baik, w
 - Hadis tentang teman dekat: Abu Dawud dan At-Tirmidzi; dinilai sahih oleh Al-Albani dalam *Silsilah al-Ahadits ash-Shahihah*, no. 927.
 - Penjelasan Ibnul Jauzi tentang kesehatan, waktu luang, dan kemalasan: *Fath al-Bari*, 18/219.
 
-#doa #zikir #tobat #menjaga-pandangan #menjaga-pendengaran
+#doa #zikir #taubat #menjaga-pandangan #menjaga-pendengaran
 

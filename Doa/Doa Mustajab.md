@@ -3,7 +3,7 @@
 # Doa Pertama 
 Di antara doa yang bersumber dari Nabi _shallallahu ‘alaihi wa sallam_ adalah sebagaimana yang disebutkan dalam As-Sunan dan Shahih Ibnu Hibban dari ‘Abdullah bin Buraidah, dari ayahnya, bahwasanya Rasulullah _shallallahu ‘alaihi wa sallam_ pernah mendengar seseorang sedang berdoa:
 
-> [!DOA]
+> [!Doa]
 > 
 > اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنِّي أَشْهَدُ أَنَّكَ أَنْتَ اللهُ لَا إِلَهَ إِلَّا أَنْتَ الأَحَدُ الصَّمَدُ الَّذِي لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ
 > 
@@ -19,7 +19,7 @@ Nabi _shallallahu ‘alaihi wa sallam_ lalu bersabda,
 # Doa Kedua
 Masih dalam As-Sunan dan Shahih Ibnu Hibban, dari Anas bin Malik, ia duduk bersama Rasulullah _shallallahu ‘alaihi wa sallam_, sementara tidak jauh dari mereka ada laki-laki yang sedang shalat. Kemudian, laki-laki itu berdoa:
 
-> [!DOA]
+> [!Doa]
 > اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنَّ لَكَ الْحَمْدُ لَا إِلَهَ إِلَّا أَنْتَ الْمَنَّانُ بَدِيعُ السَّمَاوَاتِ وَالْأَرْضِ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ، يَا حَيُّ يَا قَيُّومُ
 > 
 > ALLAHUMMA INNI AS-ALUKA BI-ANNA LAKAL HAMDU LAA ILAHA ILLA ANTA AL-MANNAAN BADII’US SAMAAWAATI WAL ARDHI, YAA DZAL JALAALI WAL IKROOM, YA HAYYU YA QOYYUUM.
@@ -29,3 +29,4 @@ Nabi shallallahu ‘alaihi wa sallam lantas berkata,
 
 (HR. An-Nasai, 3:52; Abu Daud, no. 1495; Ibnu Majah, no. 3858; Tirmidzi, no. 3544; Ibnu Hibban, no. 893; Ahmad, 3:158, 245, 265; Al-Bukhari dalam Al-Adab Al-Mufrad, no. 705; Ibnu Abi Syaibah, 10:272, dari jalur Anas, sebagiannya sahih dilihat dari dzatnya).
 
+#doa #mustajab

@@ -38,3 +38,4 @@ Ayat-ayat tersebut mencela orang yang termakan berita bohong dan memuji kaum muk
 
 Ibnu Hajar rahimahullah menjelaskan bahwa sahabat yang dimaksud adalah Abu Ayyub al-Anshari. Setelah perkara itu jelas, Rasulullah ﷺ menjatuhkan sanksi kepada orang-orang yang terlibat.
 
+#sirah #aisyah #fitnah #dusta

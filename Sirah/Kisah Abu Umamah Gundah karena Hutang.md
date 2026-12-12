@@ -49,3 +49,5 @@ Hadis ini memperingatkan bahwa sejak awal berniat tidak membayar utang adalah be
 ![[HR. Ibnu Majah no. 2410#^ibnumajah2410]]
 
 [[Penyakit Malas|Catatan terkait: penyebab dan bahaya malas]]
+
+#sirah #utang #doa #kesusahan

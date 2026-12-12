@@ -2,7 +2,7 @@ Beberapa dzikir dan do’a yang menggunakan nama Allah _Al-Hayyu Al-Qayyum_.
 
 ### Pertama, meminta dengan nama Allah yang agung Al-Hayyu Al-Qayyum dalam do’a
 
-> [!NOTE]
+> [!Note]
 > عَنْ أَنَسٍ أَنَّهُ كَانَ مَعَ رَسُولِ اللَّهِ -صلى الله عليه وسلم- جَالِسًا وَرَجُلٌ يُصَلِّى ثُمَّ دَعَا اللَّهُمَّ إِنِّى أَسْأَلُكَ بِأَنَّ لَكَ الْحَمْدَ لاَ إِلَهَ إِلاَّ أَنْتَ الْمَنَّانُ بَدِيعُ السَّمَوَاتِ وَالأَرْضِ يَا ذَا الْجَلاَلِ وَالإِكْرَامِ يَا حَىُّ يَا قَيُّومُ.
 > 
 > فَقَالَ النَّبِىُّ -صلى الله عليه وسلم- « لَقَدْ دَعَا اللَّهَ بِاسْمِهِ الْعَظِيمِ الَّذِى إِذَا دُعِىَ بِهِ أَجَابَ وَإِذَا سُئِلَ بِهِ أَعْطَى »
@@ -19,7 +19,7 @@ Kemudian Nabi _shallallahu ‘alaihi wa sallam_ bersabda, “_Sungguh ia telah
 
 Dari Anas bin Malik _radhiyallahu ‘anhu_, ia berkata bahwa Nabi _shallallahu ‘alaihi wa sallam_ bersabda pada Fatimah (puterinya), “Apa yang menghalangimu untuk mendengar wasiatku atau yang kuingatkan padamu setiap pagi dan petang yaitu ucapkanlah:
 
-> [!NOTE]
+> [!Note]
 > يَا حَيُّ يَا قَيُّوْمُ بِرَحْمَتِكَ أَسْتَغِيْثُ، وَأَصْلِحْ لِيْ شَأْنِيْ كُلَّهُ وَلاَ تَكِلْنِيْ إِلَى نَفْسِيْ طَرْفَةَ عَيْنٍ أَبَدًا
 > 
 > “_Ya hayyu ya qoyyum bi rahmatika astaghiits, wa ash-lihlii sya’nii kullahu wa laa takilnii ilaa nafsii thorfata ‘ainin abadan_ 
@@ -31,7 +31,7 @@ Dari Anas bin Malik _radhiyallahu ‘anhu_, ia berkata bahwa Nabi _shallallahu
 
 #### Ketiga, ketika dirundung duka
 
-> [!NOTE]
+> [!Note]
 > عَنْ أَنَسِ بْنِ مَالِكٍ قَالَ كَانَ النَّبِىُّ -صلى الله عليه وسلم- إِذَا كَرَبَهُ أَمْرٌ قَالَ « يَا حَىُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ »
 > 
 > Dari Anas bin Malik, ia berkata, “Nabi _shallallahu ‘alaihi wa sallam_ ketika dapat masalah berat, beliau membaca: _Yaa Hayyu Yaa Qayyum, bi rahmatika as-taghiits_
@@ -40,10 +40,11 @@ Dari Anas bin Malik _radhiyallahu ‘anhu_, ia berkata bahwa Nabi _shallallahu
 
 Ada juga doa yang lafazhnya hampir mirip dengan lafazh di atas dari hadits Abu Bakrah _radhiyallahu ‘anhu_ bahwasanya Nabi _shallallahu ‘alaihi wa sallam_ bersabda,
 
-> [!NOTE]
+> [!Note]
 > دَعَوَاتُ الْمَكْرُوبِ اللَّهُمَّ رَحْمَتَكَ أَرْجُو فَلاَ تَكِلْنِى إِلَى نَفْسِى طَرْفَةَ عَيْنٍ وَأَصْلِحْ لِى شَأْنِى كُلَّهُ لاَ إِلَهَ إِلاَّ أَنْتَ
 > 
 > “Doa orang yang dirundung duka: _Allahumma rahmataka arjuu fa laa takilnii ilaa nafsii thorfata ‘ainin wa ash-lihlii sya’nii kullahu laa ilaha illa anta_ 
 > 
 > (Ya Allah, dengan rahmat-Mu, aku berharap, janganlah Engkau sandarkan urusanku pada diriku walau sekejap mata, perbaikilah segala urusanku seluruhnya, tidak ada ilah yang berhak disembah selain Engkau).” (HR. Abu Daud no. 5090, Ahmad 5: 42. Syaikh Syu’aib Al-Arnauth mengatakan bahwa sanad hadits ini hasan karena mengingat adanya penguat).
 
+#doa #asmaul-husna #zikir-pagi-petang

@@ -158,3 +158,5 @@ Tags: bulughul maram, bulughul maram cara shalat, bulughul maram shalat, cara sh
 ---
 
 *Catatan pribadi disusun ulang dari artikel Rumaysho.com (23 Februari 2022) untuk memudahkan muroja'ah dan amal.*
+
+#fiqih #tasyahud #bulughul-maram

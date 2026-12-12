@@ -97,7 +97,7 @@ Masalah menggabungkan kelupaan yang menuntut sujud pada waktu berbeda dinyatakan
 
 **Catatan verifikasi:** Riwayat Umar berstatus lemah. Riwayat Tsauban dinilai hasan dengan penguat. Perbedaan jalur, redaksi, dan penilaian dicatat di berkas hadis yang di-embed di atas.
 
-#fiqih #shalat #sujud-sahwi #bulughul-maram
+#fiqih #salat #sujud-sahwi #bulughul-maram
 
 
 
