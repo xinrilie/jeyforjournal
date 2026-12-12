@@ -42,4 +42,4 @@
 
 Sumber teks Arab dan terjemahan: [TafsirWeb — Ghafir 40:13](https://tafsirweb.com/8825-surat-al-mumin-ayat-13.html), [40:14](https://tafsirweb.com/8826-surat-al-mumin-ayat-14.html), [40:15](https://tafsirweb.com/8827-surat-al-mumin-ayat-15.html), [40:16](https://tafsirweb.com/8828-surat-al-mumin-ayat-16.html), [40:17](https://tafsirweb.com/8829-surat-al-mumin-ayat-17.html), [40:18](https://tafsirweb.com/8830-surat-al-mumin-ayat-18.html), [40:19](https://tafsirweb.com/8831-surat-al-mumin-ayat-19.html), dan [40:20](https://tafsirweb.com/8832-surat-al-mumin-ayat-20.html). Surah Ghafir juga dikenal sebagai Al-Mu’min.
 
-#quran #tauhid #ikhlas #kiamat #akhirat
+#al-quran #tauhid #ikhlas #kiamat #akhirat

@@ -693,3 +693,5 @@
 > ^yusuf111
 
 Sumber teks Arab dan terjemahan: [TafsirWeb, Surah Yusuf](https://tafsirweb.com/37118-surat-yusuf-lengkap.html).
+
+#al-quran #tafsir #yusuf #kisah-nabi #sabar

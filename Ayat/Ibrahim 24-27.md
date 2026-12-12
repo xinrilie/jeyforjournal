@@ -22,4 +22,4 @@
 
 Sumber teks Arab dan terjemahan: [TafsirWeb — Ibrāhīm 24](https://tafsirweb.com/4070-surat-ibrahim-ayat-24.html), [25](https://tafsirweb.com/4071-surat-ibrahim-ayat-25.html), [26](https://tafsirweb.com/4072-surat-ibrahim-ayat-26.html), dan [27](https://tafsirweb.com/4073-surat-ibrahim-ayat-27.html).
 
-#quran #ibrahim #keteguhan-iman
+#al-quran #ibrahim #keteguhan-iman
