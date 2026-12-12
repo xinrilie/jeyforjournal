@@ -7,7 +7,7 @@
 > [!Hadits] HR. Muslim, no. 47
 > حَدَّثَنِي حَرْمَلَةُ بْنُ يَحْيَى، أَنْبَأَنَا ابْنُ وَهْبٍ، قَالَ أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي هُرَيْرَةَ، عَنْ رَسُولِ اللَّهِ ﷺ قَالَ " مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ جَارَهُ وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ " .
 >
-> Diriwayatkan dari Abu Hurairah bahwa Rasulullah ﷺ bersabda: 'Barangsiapa yang beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau lebih baik diam; dan barangsiapa yang beriman kepada Allah dan hari akhir, hendaklah ia memuliakan tetangganya; dan barangsiapa yang beriman kepada Allah dan hari akhir, hendaklah ia memuliakan tamunya.'
+> Diriwayatkan dari Abu Hurairah bahwa Rasulullah ﷺ bersabda: 'Barangsiapa yang beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau diam; dan barangsiapa yang beriman kepada Allah dan hari akhir, hendaklah ia memuliakan tetangganya; dan barangsiapa yang beriman kepada Allah dan hari akhir, hendaklah ia memuliakan tamunya.'
 > ^muslim47
 
 #hadits #sahih #tetangga #adab
