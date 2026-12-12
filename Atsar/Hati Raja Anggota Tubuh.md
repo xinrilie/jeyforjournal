@@ -16,4 +16,4 @@ Ada atsar lain dengan perumpamaan serupa yang dinisbatkan kepada Abu Hurairah. R
 
 Sumber: Ibnu Rajab, *Jāmi‘ al-‘Ulūm wa al-Ḥikam*, syarah Hadis ke-6, [Islamweb](https://www.islamweb.net/ar/library/content/81/24/%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3-%D8%A5%D9%86-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%84-%D8%A8%D9%8A%D9%86-%D9%88%D8%A5%D9%86-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85-%D8%A8%D9%8A%D9%86); atsar Abu Hurairah, [Dorar](https://dorar.net/h/BVUuulJ0?osoul=1), dinilai lemah oleh Muhammad Jar Allah al-Sa‘di dalam *An-Nawāfiḥ al-‘Aṭirah*, hlm. 228.
 
-#atsar #hati #anggota_tubuh
+#atsar #hati #anggota-tubuh

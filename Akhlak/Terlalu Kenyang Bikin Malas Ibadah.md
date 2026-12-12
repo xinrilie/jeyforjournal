@@ -37,3 +37,5 @@ Kedua kisah tersebut menunjukkan bolehnya makan sampai kenyang dan puas secara w
 Syaikh Al-Albani menyebut riwayat “kami adalah kaum yang hanya makan bila lapar dan berhenti makan sebelum kenyang” sebagai *la ashla lahu* dalam *Silsilah al-Ahadits ash-Shahihah*, 7/1651–1652. Dalam istilah hadis, *la ashla lahu* dapat berarti tidak memiliki sanad atau memiliki sanad tetapi tidak sahih.
 
 Muslim yang baik bersikap sederhana dalam makan. Manfaatnya besar, sebagaimana ditunjukkan dalam perkataan Imam Asy-Syafi‘i di atas.
+
+#akhlak #adab-makan #malas

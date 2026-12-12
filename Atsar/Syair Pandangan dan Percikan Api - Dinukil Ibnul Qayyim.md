@@ -8,4 +8,4 @@ Ibnul Qayyim mengutip syair ini dalam *Al-Jawab al-Kafi* saat membahas dampak pa
 
 Sumber: Ibnul Qayyim, *Al-Jawab al-Kafi liman Sa'ala 'an ad-Dawa' as-Syafi* (*ad-Da' wa ad-Dawa'*), [teks kitab](https://d1.islamhouse.com/data/ar_ih_books/single-03/ar-alda-w-aldawa.pdf).
 
-#atsar #syair #menjaga_pandangan #ibnul_qayyim
+#atsar #syair #menjaga-pandangan #ibnul-qayyim

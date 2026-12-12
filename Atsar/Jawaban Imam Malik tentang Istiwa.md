@@ -8,4 +8,4 @@ Perkataan ini dinukil dalam pembahasan akidah tentang sifat istiwa. Dalam bebera
 
 Sumber yang disebutkan: Al-Baihaqi, *Al-Asma' wa as-Sifat*, 2/304–305; Adz-Dzahabi, *Al-'Uluw*.
 
-#atsar #akidah #istiwa #imam_malik
+#atsar #aqidah #istiwa #imam-malik

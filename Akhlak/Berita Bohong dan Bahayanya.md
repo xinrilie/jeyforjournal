@@ -2,7 +2,7 @@
 
 Sikap seharusnya seorang muslim terhadap berita-berita yang belum jelas kebenarannya.
 
-> [!NOTE] Allah berfirman,
+> [!Note] Allah berfirman,
 > 
 > **يَاأَيُّهَا الَّذِينَ ءَامَنُوا إِن جَآءَكُمْ فَاسِقُُ بِنَبَإٍ فَتَبَيَّنُوا أَن تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَى مَافَعَلْتُمْ نَادِمِينَ**
 > “_Hai orang-orang yang beriman, jika datang kepadamu orang fasik membawa suatu berita, maka periksalah dengan teliti, agar kamu tidak menimpakan suatu musibah kepada suatu kaum tanpa mengetahui keadaannya yang menyebabkan kamu menyesal atas perbuatanmu itu_“. [Al Hujurat/49 : 6]. #fitnah

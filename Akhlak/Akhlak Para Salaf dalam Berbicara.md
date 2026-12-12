@@ -32,3 +32,5 @@ Imam Ahmad mengeluarkan begitu juga Tirmidzi dari hadits Abu Umamah dari Rasulul
 > “_Rasa malu dan diam karena takut salah adalah termasuk keimanan, dan kejelekan lidah dan banyak bicara adalah dua cabang dari kemunafikan._” (Dihasankan oleh Tirmidzy dan dikeluarkan oleh Al-Hakim dan dishahihkannya).
 
 [[Penjelasan Hadis Berkata Baik atau Diam|Ucapan para salaf tentang keutamaan diam]]
+
+#akhlak #adab #lisan

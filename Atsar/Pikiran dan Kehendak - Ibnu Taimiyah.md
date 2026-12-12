@@ -8,4 +8,4 @@ Ibnu Taimiyah membahas hubungan akal dengan hati dan otak. Ia menyebut bahwa ruh
 
 Sumber: Ibnu Taimiyah, *Majmu' al-Fatawa*, jilid 9, hlm. 276. [Teks Arab pada Midad](https://ebntaymiah.midad.com/masail/4649/%D9%85%D9%83%D8%A7%D9%86-%D8%B3%D9%83%D9%86-%D8%A7%D9%84%D8%B9%D9%82%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D8%B3%D8%AF/8) · [PDF jilid 9](https://www.cia.gov/library/abbottabad-compound/14/147CA4D62A813C5D382EFDB03112490E_mft09.pdf)
 
-#atsar #ibnu_taimiyah #hati
+#atsar #ibnu-taimiyah #hati

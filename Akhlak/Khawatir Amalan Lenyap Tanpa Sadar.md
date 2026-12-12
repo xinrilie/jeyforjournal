@@ -95,3 +95,5 @@ Demikianlah keadaan orang-orang yang tauhidnya lurus. Mereka khawatir diri merek
 ![[HR. Muslim no. 119#^muslim119-tsabit]]
 
 ![[Ibnul Qayyim tentang Mendahulukan Pendapat atas Sunnah#^ibnulqayyim-mendahulukan-pendapat]]
+
+#akhlak #riya #nifak

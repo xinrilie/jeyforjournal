@@ -104,3 +104,5 @@ Dari Abu Hurairah radhiyallahu ‘anhu, Rasulullah ﷺ menjelaskan siapa orang y
 ![[HR. Muslim no. 2581#^muslim2581]]
 
 [[Akhlak Para Salaf dalam Berbicara|Catatan lain tentang akhlak para salaf tentang diam]]
+
+#akhlak #lisan #menjaga-kemaluan

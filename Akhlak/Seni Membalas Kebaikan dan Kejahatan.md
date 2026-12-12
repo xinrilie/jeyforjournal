@@ -42,3 +42,4 @@ Hadis ini mengingatkan agar hak orang yang dizalimi diselesaikan sebelum hari ki
 2. **Muqtasid**: kejahatan dibalas setimpal. Ini dibolehkan sebagai bentuk keadilan.
 3. **Muhsin**: kejahatan dibalas dengan kebaikan yang lebih baik. Inilah tingkatan terbaik.
 
+#akhlak #memaafkan #adab

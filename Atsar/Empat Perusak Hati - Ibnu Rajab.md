@@ -6,4 +6,4 @@
 
 Sumber: Ibnu Rajab, *Jami‘ al-‘Ulum wa al-Hikam*, 1/224.
 
-#atsar #hati #ibnu_rajab
+#atsar #hati #ibnu-rajab

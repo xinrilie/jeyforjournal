@@ -220,3 +220,5 @@ Dengan kata lain, obat malas bukan trik motivasi sesaat, melainkan **rutinitas i
 | 11  | Hadis tasbih-tahmid-takbir sebelum tidur       | HR. Bukhari & Muslim, dari Ali bin Abi Thalib                |
 | 12  | Hadis qudsi 4 rakaat di awal siang             | HR. Abu Dawud, disahihkan Al-Albani                          |
 | 13  | Hadis 10/100/1000 ayat                         | Diriwayatkan dari Abdullah bin Amr radhiyallahu 'anhuma      |
+
+#akhlak #malas #cintadunia

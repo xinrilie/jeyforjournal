@@ -64,3 +64,5 @@ Inilah jalan untuk memperoleh *qalbun salim* (hati yang selamat), sebagaimana Al
 Setiap yang berlebihan itu tidak baik karena akan merusak hati. Rusaknya hati akan menjadikan seseorang memiliki penyakit malas. [[Penyakit Malas|Catatan lain tentang bahaya berlebihan]]
 
 ---
+
+#akhlak #hati #penyakit-hati

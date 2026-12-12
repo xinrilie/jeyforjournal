@@ -6,4 +6,4 @@
 
 Sumber: Imam Al-Muzani, *Syarhus Sunnah*, dikutip dalam [Rumaysho.com](https://rumaysho.com/20025-syarhus-sunnah-masuk-surga-dengan-takdir-allah.html).
 
-#atsar #takdir #al_muzani
+#atsar #takdir #al-muzani

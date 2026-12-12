@@ -6,4 +6,4 @@
 
 Sumber: Al-Ajurri, *Akhlaq Hamalat al-Qur'an*, hlm. 41, [teks kitab](https://ablibrary.net/book_content/b/11158/41).
 
-#atsar #al_quran #tadabbur #ibn_masud
+#atsar #al-quran #tadabbur #ibn-masud

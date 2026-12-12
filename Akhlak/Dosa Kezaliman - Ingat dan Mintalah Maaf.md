@@ -161,4 +161,4 @@ Kezaliman perlu disusul dengan tobat, pengembalian hak, permintaan maaf, dan tek
 - [Ad-Durar as-Saniyyah: pembahasan akhlak terkait](https://dorar.net/alakhlaq/4384/)
 - Artikel merujuk *al-‘Ain*, *Tahdzib al-Lughah*, *Bahjah al-Majalis*, *Mufradat Alfazh al-Qur’an*, *Syarh Riyadh ash-Shalihin*, *Miftah Dar as-Sa‘adah*, *Raudhatul ‘Uqala’*, *Ihya’ ‘Ulumuddin*, dan *Tafsir al-Qur’an al-‘Azhim*.
 
-#akhlak #kezaliman #tobat #memaafkan
+#akhlak #kezaliman #taubat #memaafkan

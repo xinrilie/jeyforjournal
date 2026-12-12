@@ -10,4 +10,4 @@ Catatan sumber: tautan Shamela yang diberikan mengarah ke *As-Sahih al-Musnad mi
 
 Sumber: [Shamela](https://shamela.ws/book/37620/430), [HadithAnswers](https://hadithanswers.com/music-leads-to-hypocrisy/), [Dorar](https://dorar.net/hadith/sharh/148872), [Islamweb](https://www.islamweb.net/ar/fatwa/5679/), [Rumaysho](https://rumaysho.com/372-saatnya-meninggalkan-musik.html).
 
-#atsar #nyanyian #hati #abdullah_bin_masud
+#atsar #nyanyian #hati #abdullah-bin-masud

@@ -52,3 +52,4 @@ Jika memang bisa memberikan manfaat pada orang lain seperti orang berilmu, maka 
 - [[Hati yang Sakit dan Cara Mengobatinya]]: pengaruh pergaulan baik dan buruk pada hati.
 - [[Bersahabat dengan Orang Baik]]: pengaruh teman yang baik sebagai sisi positif pergaulan.
 
+#akhlak #pergaulan #hati

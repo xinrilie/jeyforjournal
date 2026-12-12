@@ -6,4 +6,4 @@
 
 Sumber: Ibnul Qayyim, *Al-Fawa'id*, hlm. 174.
 
-#atsar #hati #lintasan #ibnul_qayyim
+#atsar #hati #lintasan #ibnul-qayyim

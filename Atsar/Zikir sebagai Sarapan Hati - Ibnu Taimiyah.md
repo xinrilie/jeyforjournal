@@ -8,4 +8,4 @@ Ibnul Qayyim menceritakan bahwa Ibnu Taimiyah selesai salat Subuh lalu berzikir 
 
 Sumber: Ibnul Qayyim, *Al-Wabil ash-Shayyib min al-Kalim ath-Thayyib*, hlm. 42 pada edisi yang ditampilkan [Ablibrary](https://ablibrary.net/book_content/b/18482/42); redaksi dan nomor halaman dapat berbeda menurut edisi.
 
-#atsar #zikir #ibnu_taimiyah
+#atsar #zikir #ibnu-taimiyah

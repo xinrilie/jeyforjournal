@@ -8,4 +8,4 @@ Sumber: Ibnu Katsir, *Tafsir al-Qur'an al-'Azim*, tafsir Surah Muhammad: 30, [Is
 
 Lihat juga: [[Hati Raja Anggota Tubuh]]
 
-#atsar #utsman_bin_affan #hati #lisan
+#atsar #utsman-bin-affan #hati #lisan
