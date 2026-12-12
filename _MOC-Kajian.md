@@ -13,7 +13,7 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 
 - [[Penciptaan Nabi Adam - Dalil dan Batas Pengetahuan]]
 - [[Iman kepada Malaikat - Wujud, Sifat, Tugas, dan Ibadah]]
-- [[Sifat Istiwa’ Allah di Atas ‘Arsy]]
+- [[Sifat Istiwa' Allah di Atas 'Arsy]]
 - [[Hari Perhitungan (Hisab)]]
 - [[Kaidah Mengenal Hati]]
 - [[Lembutkan Hati, Tenangkan Diri]]

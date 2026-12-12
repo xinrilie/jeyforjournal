@@ -10,3 +10,5 @@ _“Kemudian Dia berada di atas ‘Arsy (singgasana).”_
 
 Dan dalam Surat Thaha: 5 dengan lafazh:
 ![[Taha 1-8#^taha5]]
+
+#aqidah #istiwa #asma-wa-sifat

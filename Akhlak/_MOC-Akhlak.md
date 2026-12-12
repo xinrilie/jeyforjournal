@@ -15,6 +15,6 @@ Indeks catatan akhlak dan penyucian jiwa. Lihat [[_MOC-Kajian]] untuk indeks kaj
 - [[Riya dan Sum'ah]]
 - [[Sibukkan Diri dengan Kebaikan dan Waspadai Ujub]]
 - [[Seni Membalas Kebaikan dan Kejahatan]]
-- [[TAKUT NERAKA TAPI TIDUR]]
+- [[Takut Neraka tapi Tidur]]
 - [[Terlalu Kenyang Bikin Malas Ibadah]]
 - [[Barangkali Kita Termasuk Munafik]]

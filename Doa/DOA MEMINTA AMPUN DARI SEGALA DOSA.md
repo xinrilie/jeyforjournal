@@ -1,4 +1,4 @@
-> [!DOA]
+> [!Doa]
 > 
 > اللَّهُمَّ اغْفِرْ لِي خَطِيئَتِي وَجَهْلِي وَإِسْرَافِي فِي أَمْرِي وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي
 > اللَّهُمَّ اغْفِرْ لِي جِدِّي وَهَزْلِي وَخَطَئِي وَعَمْدِي وَكُلُّ ذَلِكَ عِنْدِي  
@@ -16,3 +16,4 @@
 > _dan Engkau lah Yang mengakhirkan (derajat mereka)._  
 > _Dan Engkau Maha Kuasa atas segala sesuatu._
 
+#doa #istighfar #ampunan

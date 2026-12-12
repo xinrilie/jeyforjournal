@@ -11,6 +11,7 @@ Index seluruh catatan ayat Al-Qur'an yang sudah ditafsirkan/ditadabburi, diurutk
 - [[Ali-Imran 45-68]] | Kabar kelahiran Isa, mukjizatnya, penegasan tauhid, mubahalah, dan kedudukan Ibrahim
 - [[Ali-Imran 100-109]] | Waspada mengikuti orang yang mengembalikan pada kekufuran, takwa sebenar-benarnya, berpegang pada tali Allah, umat yang menyeru kebaikan, larangan berpecah, hari wajah putih & hitam
 - [[Ali-Imran 169-175]] | Kedudukan syuhada di sisi Allah, larangan takut kepada manusia selain Allah
+- [[Ali-Imran 159-164]] | Lemah lembut kepada sahabat, musyawarah, tawakal, dan janji pertolongan Allah
 - [[An-Nisa 36-42]] | Perintah tauhid dan ihsan kepada sesama, larangan kikir dan riya, keadilan Allah, serta kesaksian pada hari Kiamat
 - [[An-Nisa 44-57]] | Sikap Ahli Kitab yang menyimpang, ancaman bagi pelaku syirik
 - [[An-Nisa 58-70]] | Amanah, ketaatan pada Allah-Rasul-ulil amri, sikap terhadap kemunafikan

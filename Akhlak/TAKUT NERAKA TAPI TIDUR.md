@@ -13,3 +13,5 @@ Doa Mu‘adz bin Jabal ketika bertahajud:
 ![[Doa Muadz saat Tahajud#^doa-muadz-tahajud]]
 
 ![✍](https://static.xx.fbcdn.net/images/emoji.php/v9/te2/1/16/270d.png) Ustadz Najmi Umar Bakkar
+
+#akhlak #neraka #malas

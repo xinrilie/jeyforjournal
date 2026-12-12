@@ -7,7 +7,7 @@ Index doa & dzikir, dikelompokkan per tema. Lihat [[_MOC-Kajian]] untuk peta kaj
 - [[Dzikir dan Doa dengan Ya Hayyu Ya Qayyum]] | kumpulan dzikir dengan nama Al-Hayyu Al-Qayyum, termasuk saat dirundung duka
 
 ## Ampunan & Taubat
-- [[DOA MEMINTA AMPUN DARI SEGALA DOSA]] | doa memohon ampun atas segala jenis dosa, sengaja maupun tidak
+- [[Doa Meminta Ampun dari Segala Dosa]] | doa memohon ampun atas segala jenis dosa, sengaja maupun tidak
 
 ## Kebaikan & Cinta Allah
 - [[Doa meminta semua kebaikan dan cinta Allah]] | doa mencakup permintaan kebaikan, cinta Allah, dan cinta orang-orang shalih

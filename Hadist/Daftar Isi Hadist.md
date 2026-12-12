@@ -5,7 +5,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 ## Arba'in
 - [[Hadits Arba'in ke 28 - Ikutilah Sunnah, Tinggalkan Bidah, Taat Pemimpin]]
 - [[Hadits Arba'in ke 4 - Tahapan Penciptaan Manusia dan Takdir]]
-- [[Hadits Arba’in ke 41 - Mengikuti Syari’at Allah]]
+- [[Hadits Arba'in ke 41 - Mengikuti Syari'at Allah]]
 - [[Hadits Arba'in ke 5 - Peringatan Bahaya Bid'ah]]
 
 ## Draft
@@ -56,7 +56,7 @@ Indeks semua catatan hadis dalam vault. Pilih kategori, lalu buka catatan melalu
 - [[HR. Ahmad no. 12583 tentang Salat 40 Kali di Masjid Nabawi]]
 - [[HR. Tirmidzi no. 241 tentang Takbiratul Ihram]]
 - [[HR. Tirmidzi no. 3375]]
-- [[HR. An-Nasa’i no. 10730 & 10731]]
+- [[HR. An-Nasa'i no. 10730 & 10731]]
 - [[HR. Abu Dawud no. 3535]]
 
 ## Qudsi
