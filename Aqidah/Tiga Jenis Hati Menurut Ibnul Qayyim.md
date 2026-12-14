@@ -1,6 +1,4 @@
 
-# Tiga Jenis Hati Menurut Ibnul Qayyim
-
 > [!quote] Inti
 > Baik buruknya seseorang sangat tergantung pada hatinya. Ibnul Qayyim membagi hati jadi tiga: salim (selamat), mayyit (mati), dan maridh (sakit).
 
@@ -22,13 +20,13 @@ Ibnul Qayyim menjelaskan hati ini bersih dari berbagai syahwat yang berseberanga
 
 Jadi intinya hati yang selamat dari syirik, mengikhlaskan penghambaan hanya kepada Allah dalam kehendak, cinta, tawakal, inabah (taubat), merendahkan diri, khasyyah (takut), dan raja' (pengharapan). Kalau ia mencintai, membenci, memberi, atau menolak, semuanya karena Allah.
 
-![[Asy-Syu'ara 69-104#^syuara88]]
-![[Asy-Syu'ara 69-104#^syuara89]]
+![[026 Asy-Syu'ara 69-104#^syuara88]]
+![[026 Asy-Syu'ara 69-104#^syuara89]]
 
 ### Selamat dari ketundukan kepada selain Rasul
 
 Belum cukup hanya ikhlas, hati ini juga harus hanya berhakim kepada Rasulullah ﷺ. Ia mengikat hatinya kuat-kuat untuk mengikuti beliau dalam ucapan dan perbuatan, menjadikan apa yang dibawa beliau sebagai hakim dalam segala hal besar maupun kecil, dan tidak mendahului beliau dalam kepercayaan, ucapan, maupun perbuatan. Dalilnya ayat pertama Al-Hujarat.
-![[Al-Hujarat 1-5#^hujarat1]]
+![[049 Al-Hujarat 1-5#^hujarat1]]
 
 ### Dua pertanyaan untuk setiap amal
 
@@ -53,7 +51,7 @@ Hati yang kosong dari kehidupan. Tidak mengenal Rabbnya apalagi beribadah kepada
 Ia menghamba kepada selain Allah dalam cinta, takut, harap, ridha, benci, pengagungan, dan kehinaan. Kalau mencintai, membenci, atau memberi, semuanya karena nafsu. Hawa nafsu jadi pemimpinnya, syahwat komandannya, kebodohan sopirnya, kelalaian kendaraannya. Ia terbuai pikiran mengejar tujuan duniawi, mabuk hawa nafsu dan kesenangan semu. Orang yang menasihati tidak dipedulikan, ia terus mengikuti langkah setan. Hawa nafsu membuatnya tuli dan buta. Hatinya telah ditutup rapat oleh Allah dan kelak di akhirat disiksa dengan seburuk-buruknya siksaan.
 
 Bergaul dengan pemilik hati seperti ini adalah racun dan menemaninya adalah kehancuran. Orang seperti ini tidak tepat dijadikan teman dekat.
-![[Al-Kahfi 27-31#^kahfi28]]
+![[018 Al-Kahfi 27-31#^kahfi28]]
 
 Hati yang mati adalah hati yang gelap, jauh dari sinar hidayah, dan lebih berbahaya daripada jasad yang mati. Jasad yang mati memutus seseorang dari nikmat dunia, sedangkan hati yang mati memutusnya dari nikmat dunia dan akhirat. Perumpamaannya seperti rumah kosong puluhan tahun yang dihuni serangga berbahaya, burung yang singgah hanya untuk membuang kotoran, ular berbisa, dan hewan beracun. Isinya hanya kelalaian, angan-angan, syahwat, dan niat buruk, terjadi ketika seseorang berpaling dari Allah dan memusuhi orang-orang saleh yang menegakkan nahi munkar.
 
@@ -65,7 +63,7 @@ Hati yang hidup tetapi sakit. Di dalamnya ada dua unsur yang saling tarik-menari
 - **Unsur pembinasa:** cinta nafsu dan usaha keras mendapatkannya, dengki, takabur, bangga diri, cinta jabatan, membuat kerusakan di bumi.
 
 Hati ini diuji oleh dua penyeru. Satu menyeru kepada Allah, Rasul-Nya, dan hari akhirat. Satu lagi menyeru kepada kenikmatan sesaat. Ia akan memenuhi seruan yang paling dekat dengan dirinya.
-![[Al-Baqarah 1-20#^baqarah10]]
+![[002 Al-Baqarah 1-20#^baqarah10]]
 
 Penjelasan penulisnya, bukan langsung dari Ibnul Qayyim.
 
@@ -80,10 +78,11 @@ Penjelasan penulisnya, bukan langsung dari Ibnul Qayyim.
 
 Almanhaj menyebut Allah membagi hati jadi tiga dalam ayat ini. Dua hati terkena keburukan (hati yang ada penyakit dan hati yang keras/mati), dan satu hati yang selamat, yaitu hati mukmin yang merendahkan diri kepada Rabbnya, tenang dengan-Nya, tunduk, berserah diri, dan taat.
 
-> [!Ayat] QS. Al-Hajj 22:52-54 
-> وَمَآ اَرْسَلْنَا مِنْ قَبْلِكَ مِنْ رَّسُوْلٍ وَّلَا نَبِيٍّ اِلَّآ اِذَا تَمَنّٰىٓ اَلْقَى الشَّيْطٰنُ فِيْٓ اُمْنِيَّتِهٖ ۚ فَيَنْسَخُ اللّٰهُ مَا يُلْقِى الشَّيْطٰنُ ثُمَّ يُحْكِمُ اللّٰهُ اٰيٰتِهٖ ۗ وَاللّٰهُ عَلِيْمٌ حَكِيْمٌ ۙ ۝٥٢ لِّيَجْعَلَ مَا يُلْقِى الشَّيْطٰنُ فِتْنَةً لِّلَّذِيْنَ فِيْ قُلُوْبِهِمْ مَّرَضٌ وَّالْقَاسِيَةِ قُلُوْبُهُمْ ۗ وَاِنَّ الظّٰلِمِيْنَ لَفِيْ شِقَاقٍۢ بَعِيْدٍ ۙ ۝٥٣ وَّلِيَعْلَمَ الَّذِيْنَ اُوْتُوا الْعِلْمَ اَنَّهُ الْحَقُّ مِنْ رَّبِّكَ فَيُؤْمِنُوْا بِهٖ فَتُخْبِتَ لَهٗ قُلُوْبُهُمْ ۗ وَاِنَّ اللّٰهَ لَهَادِ الَّذِيْنَ اٰمَنُوْٓا اِلٰى صِرَاطٍ مُّسْتَقِيْمٍ ۝٥٤
->
->Kami tidak mengutus seorang rasul dan tidak (pula) seorang nabi sebelum engkau (Nabi Muhammad), kecuali apabila dia mempunyai suatu keinginan, setan pun memasukkan (godaan-godaan) ke dalam keinginannya itu. Lalu, Allah menghapus apa yang dimasukkan setan itu, kemudian Allah memantapkan ayat-ayat-Nya (dalam hati orang-orang beriman). Allah Maha Mengetahui lagi Mahabijaksana, Dia (Allah) hendak menjadikan apa yang dilontarkan setan itu sebagai cobaan bagi orang-orang yang di dalam hatinya ada penyakit dan hatinya keras. Sesungguhnya orang-orang yang zalim itu benar-benar dalam perselisihan yang jauh (dari kebenaran). Agar orang-orang yang telah diberi ilmu itu mengetahui bahwa ia (Al-Qur’an) adalah kebenaran dari Tuhanmu sehingga mereka beriman dan hati mereka tunduk kepadanya. Sesungguhnya Allah benar-benar Maha Pemberi petunjuk kepada orang-orang yang beriman ke jalan yang lurus. ([[Al-Hajj 49-57|QS. Al-Hajj 22:52-54]])
+![[022 Al-Hajj 49-57#^hajj52]]
+
+![[022 Al-Hajj 49-57#^hajj53]]
+
+![[022 Al-Hajj 49-57#^hajj54]]
 
 Ringkasan tiga keadaan hati:
 
@@ -101,7 +100,7 @@ Ringkasan tiga keadaan hati:
 
 **2. Belajar kepada ulama**, karena pemahaman mereka terhadap Al-Qur'an dan hadits lebih baik daripada orang awam.
 
-![[An-Nahl 36-50#^annahl43]]
+![[016 An-Nahl 36-50#^annahl43]]
 
 **3. Bergaul dengan komunitas yang mengantar pada kebaikan**, karena kebaikan menular.
 
