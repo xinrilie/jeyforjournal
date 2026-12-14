@@ -7,8 +7,8 @@
 
 Tidak semua orang merasa senang kepada ilmu, nasihat, dan amal kebaikan, walaupun mengakui bahwa ilmu itu mulia dan menjadi jalan keselamatan. Jika hati merasa senang kepada iman dan kebaikan, itu termasuk karunia Allah. Allah menjadikan iman dicintai dan indah di dalam hati, serta menjadikan kekufuran, kefasikan, dan kemaksiatan dibenci.
 
-![[Al-Hujarat 6-18#^e3dc83]]
-![[Al-Hujarat 6-18#^885ac3]]
+![[049 Al-Hujarat 6-18#^hujarat7]]
+![[049 Al-Hujarat 6-18#^hujarat8]]
 
 Syahadat adalah ikrar dan pemberitahuan bahwa seseorang menjadi hamba Allah serta pengikut Muhammad ﷺ. Seperti akad nikah yang membawa hak dan tanggung jawab, dua kalimat syahadat juga memiliki konsekuensi. Seorang Muslim perlu belajar Al-Qur’an dan sunnah Nabi agar mengetahui kewajiban yang lahir dari ikrar tersebut. Belajar agama bukan pilihan yang dapat diabaikan begitu saja.
 
@@ -22,7 +22,7 @@ Cinta kepada Rasulullah ﷺ memiliki sejumlah konsekuensi.
 
 Seorang Muslim mengimani Muhammad ﷺ sebagai salah seorang rasul yang diutus Allah, penutup para nabi, dan tidak ada nabi setelah beliau. QS. Al-Ahzab 33:40 menjadi dalil tentang kedudukan beliau sebagai penutup para nabi. Ayat ini juga dikaitkan dengan larangan menisbatkan anak angkat sebagai anak kandung.
 
-![[Al-Ahzab 35-40#^alahzab40]]
+![[033 Al-Ahzab 35-40#^alahzab40]]
 
 Ayat tersebut dikaitkan dengan Zaid bin Haritsah yang dahulu dikenal sebagai Zaid bin Muhammad karena kedekatannya dengan Nabi ﷺ. Anak angkat tidak boleh dinisbatkan sebagai anak kandung orang yang mengasuhnya. Pengasuhan anak tetap perlu dilakukan dengan memahami aturan nasab; jika hendak mengadopsi atau mengasuh anak, mintalah penjelasan kepada ahli ilmu agar hak dan nasab anak terjaga.
 
@@ -44,7 +44,7 @@ Seorang tetangga menderita penyakit kulit berat, tetapi tidak mau pergi ke rumah
 
 Muhammad ﷺ diutus bukan hanya kepada satu kabilah atau kelompok, tetapi kepada seluruh manusia sebagai pembawa kabar gembira dan peringatan. Karena itu, dakwah Islam disampaikan seluas-luasnya. Risalah yang dibawa Nabi ﷺ tidak tepat digambarkan sebagai penjajahan.
 
-![[Saba 28-54#^saba28]]
+![[034 Saba 28-54#^saba28]]
 
 Gagasan bahwa Islam dari Indonesia adalah Islam yang paling murni, sementara Islam dari Timur Tengah dianggap penjajah, ditanggapi dengan pertanyaan mendasar: siapa nabinya, dari mana ajaran Islam dikenal, apa kitabnya, ke mana kiblatnya, berapa kali salat, kapan puasa Ramadan dan hari raya, serta dari mana tata cara wudu diperoleh? Pokok keberatan itu ialah seluruh dasar ibadah tersebut berasal dari risalah yang sama, dibawa Rasulullah ﷺ.
 
@@ -56,11 +56,11 @@ Bayangkan seseorang berkali-kali mengatakan mencintai pasangannya, tetapi tidak 
 
 Allah memperingatkan agar keluarga, pasangan, anak, kerabat, harta, perdagangan, dan rumah tidak lebih dicintai daripada Allah, Rasul-Nya, dan perjuangan di jalan-Nya.
 
-![[At-Taubah 23-24#^attaubah24]]
+![[009 At-Taubah 23-24#^attaubah24]]
 
 Kecintaan tertinggi seorang mukmin adalah kepada Allah. Al-Baqarah 2:165 membandingkan orang yang menjadikan tandingan bagi Allah dan mencintainya seperti mencintai Allah dengan orang beriman yang sangat kuat cintanya kepada Allah. Ayat ini juga memperingatkan tentang azab bagi orang zalim.
 
-![[Al-Baqarah 165-167#^albaqarah165]]
+![[002 Al-Baqarah 165-167#^albaqarah165]]
 
 Memuliakan Rasulullah ﷺ juga tampak pada cara menjaga lisan. Saat marah, kecewa, atau tersinggung, sebagian orang menganggap wajar bila mencela, meremehkan, mengungkit keburukan, atau berkata kasar. Namun, seseorang sering mampu menahan ucapan di depan orang yang disegani. Kehadiran seorang ustaz, misalnya, membuat orang tua lebih lembut kepada anak atau cucu yang sedang bertingkah dan membuat pasangan menceritakan masalah rumah tangga dengan tutur kata yang tertata. Ketika tamu itu pulang, sikap tersebut dapat berubah menjadi teriakan, meja atau pintu dibanting, dan pertengkaran dengan pasangan.
 
@@ -70,9 +70,9 @@ Perbedaan sikap itu menunjukkan bahwa rasa segan dan hormat mampu mengendalikan 
 
 Kewajiban berikutnya adalah menaati apa yang diperintahkan Rasulullah ﷺ. Ali ‘Imran 3:32 memerintahkan ketaatan kepada Allah dan Rasul-Nya. An-Nisa 4:59 memerintahkan orang beriman untuk menaati Allah, Rasul, dan ulil amri; bila berselisih, perkara dikembalikan kepada Allah dan Rasul.
 
-![[Ali-Imran 1-32#^aliimran32]]
+![[003 Ali-Imran 1-32#^aliimran32]]
 
-![[An-Nisa 58-70#^annisa59]]
+![[004 An-Nisa 58-70#^annisa59]]
 
 ## Pokok kewajiban kepada Rasulullah ﷺ
 

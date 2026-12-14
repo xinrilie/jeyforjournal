@@ -51,7 +51,7 @@ Racun maksiat bisa bertahan bertahun-tahun. Seseorang pernah bertanya kepada Sye
 
 Beda hati dengan anggota tubuh. Mata bisa ditutup, tangan bisa dihentikan, tapi hati tetap jalan. Apa yang sudah dilihat tadi masih diolah dan dikelola di hati. Syahwat dan syubhat terus masuk, sementara ilham dari malaikat mengajak kebaikan dan bisikan qarin setan mengajak keburukan. Kerja setan hanya membisik, dan bisikannya di hati.
 
-![[Ibrahim 21-23#^ibrahim22]]
+![[014 Ibrahim 21-23#^ibrahim22]]
 
 Setan tidak pernah menarik tangan kita untuk mengeklik atau menarik kaki kita ke tempat maksiat, ia hanya membisik. Bahkan saat tidur pun ia bisa menggoda lewat mimpi, misalnya nostalgia maksiat atau bertemu mantan.
 
@@ -83,7 +83,7 @@ Efek dosa yang pertama bukan ke fisik, ekonomi, atau keluarga, tapi ke hati.
 
 ![[HR. Tirmidzi no. 3334 & Ibnu Majah no. 4244#^tirmidzi3334]]
 
-![[Al-Muthaffifin 10-17#^almuthaffifin14]]
+![[083 Al-Muthaffifin 10-17#^almuthaffifin14]]
 
 Sebagian orang menyangka maksiat aman: korupsi tapi bisa umrah dan haji, riba tapi bisa bangun masjid, judi online tapi bisa bantu anak yatim. Mereka lupa yang pertama diserang adalah hati. Dampaknya sulit khusyuk dalam shalat, sulit mentadabburi Al-Qur'an, dan akhirnya hati cinta maksiat yang harusnya dibenci. Bahkan ia nyaman dengan maksiat dan tidak mengingkari kekufuran, tanda hatinya bermasalah. Seperti racun yang masuk, lama-lama bengkak lalu meledak.
 
@@ -97,7 +97,7 @@ Hati yang dibiarkan tanpa murajaah dan tanpa siraman rohani menjadi usang dan ka
 
 Iman harus terus diperbarui. Ayat berikut memperingatkan orang-orang yang terlalu lama jauh dari wahyu sehingga hati mereka mengeras.
 
-![[Al-Hadid 1-29#^hadid16]]
+![[057 Al-Hadid 1-29#^hadid16]]
 
 ### 6. Fitnah datang tiada henti
 
@@ -137,7 +137,7 @@ Dampaknya, orang yang memakai jimat hanya percaya diri kalau jimatnya ada. Conto
 
 Ada orang yang meminta-minta di kuburan dan menggantungkan hati kepada penghuni kubur. Mereka beralasan, "kalau minta langsung ke Allah, Allah tidak kenal kamu, harus lewat ring satu, wali fulan." Ini seperti orang yang ingin bertemu presiden tetapi justru menggantungkan harapan kepada tangan kanannya. Padahal, apakah wali itu mengenal dirinya? Mintalah langsung kepada Allah.
 
-![[Al-An'am 50-73#^al-anam59]]
+![[006 Al-An'am 50-73#^al-anam59]]
 
 Apalagi manusia, Allah tahu bahkan lintasan hati.
 
@@ -185,14 +185,14 @@ Menurut para ulama, maksudnya dari satu ketaatan ke ketaatan yang lain. Karena k
 
 Pertarungan kita cuma klik atau tidak. Kalau tidak mampu menahan jari, jangan lihat. Jangan coba-coba mengobrol dengan lawan jenis sambil tertawa, karena kita lemah.
 
-![[Yusuf 1-111#^yusuf24]]
-![[Yusuf 1-111#^yusuf25]]
+![[012 Yusuf 1-111#^yusuf24]]
+![[012 Yusuf 1-111#^yusuf25]]
 
 Yusuf kabur karena ia tahu tidak ada jaminan hati bisa bertahan selamanya. Jangan merasa iman saya kuat, lalu lewat tempat lokalisasi: hari pertama kuat, hari kedua mulai goyang, hari ketiga dan keempat masuk dan tidak keluar-keluar. Mintalah keselamatan (_'afiyah_), kalau bisa jangan sampai kecipratan.
 
 Syahwat itu hitungan detik atau menit. Kalau sudah di puncaknya, kita tidak bisa mengendalikan diri.
 
-![[Yusuf 1-111#^yusuf31]]
+![[012 Yusuf 1-111#^yusuf31]]
 
 Begitu juga syubhat. Jangan coba-coba mendengar syubhat meski merasa sudah nyaman dalam iman dan akidah sudah benar. Para salaf takut kepadanya.
 
@@ -202,10 +202,10 @@ Kalau sudah punya dalil dari Al-Qur'an, sunnah, dan perkataan salaf, ngapain men
 
 ### 3. Amalan yang melembutkan hati: baca dan tadabbur Al-Qur'an
 
-![[Al-Furqan 21-34#^furqan30]]
+![[025 Al-Furqan 21-34#^furqan30]]
 
 Kita kurang membaca dan kurang mempelajari isi Al-Qur'an. Ubah cara membaca, jangan sekadar asal baca. Allah memerintahkan tadabbur,
-![[Muhammad 20-38#^muhammad24]]
+![[047 Muhammad 20-38#^muhammad24]]
 Baca ayat, baca terjemahannya, kalau ada klik tafsirnya dan dengarkan sedikit-sedikit, misalnya satu halaman atau tiga ayat sehari. Belajar tafsir dari awal itu luar biasa indah, mengikat kita langsung dengan firman Allah. Orang Arab membaca langsung paham, kita tidak, jadi bacalah terjemahannya.
 
 ![[Berhenti pada Keajaiban Al Quran#^ibn-masud-tadabbur-quran]]
@@ -216,8 +216,8 @@ Maksudnya, gerakkan hati untuk memahami maksud ayat, tidak usah buru-buru. Kaitk
 
 Shalat malam termasuk yang paling kuat.
 
-![[Al-Muzzammil 1-20#^almuzzammil1]]
-![[Al-Muzzammil 1-20#^almuzzammil2]]
+![[073 Al-Muzzammil 1-20#^almuzzammil1]]
+![[073 Al-Muzzammil 1-20#^almuzzammil2]]
 
 Sebagian ulama menamai surat ini _zadud da'iyah_, bekal seorang dai, karena dai butuh men-charge imannya di malam hari. Besok ia akan menghadapi berbagai fitnah: fitnah dakwah, popularitas, dunia, wanita. Kalau tidak mengisi iman, ia akan terjatuh. Kita pun, dari bangun pagi sampai beraktivitas, banyak fitnah datang dari arah yang tidak kita duga. Cukup bangun malam meski tiga rakaat witir lalu berdoa.
 
@@ -234,11 +234,11 @@ Kalau hati tiba-tiba terasa tidak nyaman atau menginginkan sesuatu yang tidak je
 
 ### 6. Istiqamah hanya dari Allah
 
-![[Al-Isra 73-77#^alisra74]]
+![[017 Al-Isra 73-77#^alisra74]]
 
 Istiqamah datang hanya dari Allah subhanahu wa ta'ala, bahkan bagi Nabi Muhammad ﷺ.
 
-![[An-Nur 1-64#^nur21]]
+![[024 An-Nur 1-64#^nur21]]
 
 ## 💎 Kata Mutiara & Hikmah
 
@@ -253,7 +253,7 @@ Hati sulit istiqamah karena enam sebab: tabiat yang cepat berubah, lintasan yang
 
 ## 📚 Daftar Rujukan Dalil
 
-Sudah di-embed dari vault: [[HR. Ahmad no. 23816 & Al-Hakim no. 3142]], [[HR. Muslim no. 118]], [[HR. Ibnu Majah, no. 88]], [[HR. Muslim no. 2654]], [[HR. Bukhari no. 7391]], [[HR. Muslim no. 2822]], [[HR. Tirmidzi no. 3334 & Ibnu Majah no. 4244]], [[HR. Tirmidzi no. 2305 & Ibnu Majah no. 4193]], [[HR. Al-Hakim & Ath-Thabarani]], [[HR. Muslim no. 144]], [[HR. Tirmidzi no. 2072 & Ahmad no. 18783]], [[HR. Ahmad no. 17458]], [[HR. Muslim no. 2702, Abu Dawud no. 1515 & Bukhari no. 6307]], [[Ibrahim 21-23]], [[Al-Muthaffifin 10-17]], [[Al-Hadid 1-29]] (ayat 16), [[Al-Furqan 21-34]] (ayat 30), [[An-Nur 1-64]] (ayat 21), [[Al-Muzzammil 1-20]] (ayat 1-2), [[Al-Isra 73-77]] (ayat 74).
+Sudah di-embed dari vault: [[HR. Ahmad no. 23816 & Al-Hakim no. 3142]], [[HR. Muslim no. 118]], [[HR. Ibnu Majah, no. 88]], [[HR. Muslim no. 2654]], [[HR. Bukhari no. 7391]], [[HR. Muslim no. 2822]], [[HR. Tirmidzi no. 3334 & Ibnu Majah no. 4244]], [[HR. Tirmidzi no. 2305 & Ibnu Majah no. 4193]], [[HR. Al-Hakim & Ath-Thabarani]], [[HR. Muslim no. 144]], [[HR. Tirmidzi no. 2072 & Ahmad no. 18783]], [[HR. Ahmad no. 17458]], [[HR. Muslim no. 2702, Abu Dawud no. 1515 & Bukhari no. 6307]], [[014 Ibrahim 21-23]], [[083 Al-Muthaffifin 10-17]], [[057 Al-Hadid 1-29]] (ayat 16), [[025 Al-Furqan 21-34]] (ayat 30), [[024 An-Nur 1-64]] (ayat 21), [[073 Al-Muzzammil 1-20]] (ayat 1-2), [[017 Al-Isra 73-77]] (ayat 74).
 
 ## 🔗 Catatan Terkait
 
