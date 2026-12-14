@@ -9,7 +9,7 @@
 
 Lafaz "malas" dalam ayat ini disebut dalam konteks salat orang munafik:
 
-![[An-Nisa 140-147#^annisa142]]
+![[004 An-Nisa 140-147#^annisa142]]
 
 **Poin penting:**
 
@@ -24,7 +24,7 @@ Dulu para sahabat justru *khawatir dan takut* jangan-jangan diri mereka sendiri 
 
 ### Akar 2: Terlalu Cinta Dunia & Takut Mati
 
-![[At-Taubah 38-59#^attaubah38]]
+![[009 At-Taubah 38-59#^attaubah38]]
 
 Ibnu Katsir menafsirkan sikap "merasa berat" ini sebagai **malas**. Berbeda dari akar pertama (kasus orang munafik), ayat ini justru ditujukan kepada **orang-orang beriman**, sebagai teguran, bukan sekadar cerita orang lain.
 
@@ -84,7 +84,7 @@ Terkadang disinggung pula fenomena i'tikaf yang "salah kaprah", hanya berpindah 
 
 Ibnu Qayyim menjelaskan bahwa dosa **melemahkan** kekuatan seseorang. Landasannya:
 
-![[As-Saff 1-14#^assaff5]]
+![[061 As-Saff 1-14#^assaff5]]
 
 **Kaidah pentingnya:**
 

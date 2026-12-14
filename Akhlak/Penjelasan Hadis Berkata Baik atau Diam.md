@@ -75,15 +75,15 @@ Penjagaan anggota tubuh ini sebagaimana firman-Nya:
 
 ### Pertanggungjawaban Anggota Tubuh
 
-![[Al-Isra 23-41#^alisra36]]
+![[017 Al-Isra 23-41#^alisra36]]
 
-![[Qaf 16-29#^qaf18]]
+![[050 Qaf 16-29#^qaf18]]
 
 Yakni, para malaikat selalu mengawasi dan menyaksikan keadaan manusia, seperti yang disebutkan dalam firman-Nya:
 
-![[Al-Infithar 1-19#^infithar10]]
-![[Al-Infithar 1-19#^infithar11]]
-![[Al-Infithar 1-19#^infithar12]]
+![[082 Al-Infithar 1-19#^infithar10]]
+![[082 Al-Infithar 1-19#^infithar11]]
+![[082 Al-Infithar 1-19#^infithar12]]
 
 ### Ancaman bagi Orang yang Tidak Menjaga Lisan
 

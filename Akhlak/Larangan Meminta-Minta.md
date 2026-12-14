@@ -2,7 +2,7 @@ Meminta-minta yang tercela ialah sengaja meminta harta atau kebutuhan kepada ora
 
 ## Orang miskin yang menjaga kehormatan diri
 
-![[Al-Baqarah 261-274#^albaqarah273]]
+![[002 Al-Baqarah 261-274#^albaqarah273]]
 
 Orang miskin yang dimuliakan dalam ayat ini menjaga diri dari meminta-minta. Keadaan mereka tidak selalu tampak, sehingga orang yang tidak mengetahui kondisi mereka mengira mereka berkecukupan. Mereka dikenali dari tanda-tandanya dan tidak meminta secara mendesak. Ibnu Katsir menjelaskan bahwa ayat ini mencakup orang yang tidak memelas atau memaksa manusia meminta sesuatu yang tidak benar-benar dibutuhkannya; orang yang masih memiliki kecukupan tetapi tetap meminta termasuk meminta dengan mendesak.
 
