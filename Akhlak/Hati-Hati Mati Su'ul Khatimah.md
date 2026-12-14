@@ -12,7 +12,7 @@ Hatim al-Asham mengingatkan empat perkara yang hasilnya tidak diketahui manusia:
 
 Sahl bin Abdullah menyebut bahwa orang-orang yang benar-benar beriman takut akan akhir yang buruk setiap kali berhadapan dengan dosa dan gerak-gerik mereka sendiri. Gambaran itu terdapat pada orang-orang yang beramal dengan hati yang takut.
 
-![[Al-Mu'minun; 57-61#^6caa3c]]
+![[023 Al-Mu'minun 57-61#^almuminun60]]
 
 ‘Atha al-Khaffaf bercerita bahwa ia hampir selalu mendapati Sufyan ats-Tsauri menangis. Saat ditanya, Sufyan menjawab bahwa ia takut namanya tercatat sebagai orang yang celaka dalam ketetapan Allah.
 
@@ -20,7 +20,7 @@ Ibnul Mubarak menyebut empat hal yang membuat orang berakal tidak merasa aman: d
 
 Al-Hasan al-Bashri mengingatkan agar bersegera, sebab hidup hanyalah rangkaian napas. Ketika napas berhenti, terputuslah amal. Ia memuji orang yang mengoreksi diri dan menangisi dosa-dosanya, lalu mengingatkan bahwa Allah menghitung waktu bagi mereka yang menunda.
 
-![[Maryam 66-87#^maryam84]]
+![[019 Maryam 66-87#^maryam84]]
 
 ## Ketakutan Orang Saleh Menjelang Wafat
 
@@ -28,7 +28,7 @@ Ali bin Abi Thalib mengunjungi Umar bin Khattab setelah ia ditikam. Umar menangi
 
 Seorang lelaki Madinah yang sedang sekarat panik. Ia menjelaskan bahwa jika utusan gubernur datang, ia akan merasa gentar; apalagi jika yang datang adalah utusan Rabb semesta alam. Sebagian orang lain menangis menjelang kematian karena takut menghadapi sesuatu yang tidak pernah mereka perkirakan dan tidak tahu apa yang akan terjadi pada hati mereka.
 
-![[Az-Zumar 42-52#^zumar47]]
+![[039 Az-Zumar 42-52#^zumar47]]
 
 Ada pula yang berharap bisa mati dalam keadaan Islam jika syahadat berada di pintu rumah, sebab ia tidak tahu perubahan apa yang mungkin terjadi pada hatinya dalam perjalanan dari pintu kamar ke pintu rumah.
 
@@ -48,15 +48,15 @@ Kebiasaan berbuat dosa membuat seseorang semakin sulit meninggalkannya. Ia menun
 
 Ibnu Rajab menjelaskan bahwa orang yang masih berharap hidup kerap terus menggantungkan diri pada kenikmatan dunia dan menunda tobat. Ketika kematian datang dan harapan hidup terputus, barulah ia menyesali kelalaiannya dan ingin kembali untuk bertobat serta beramal saleh. Kesempatan itu sudah tidak ada. Karena itu, Allah memerintahkan manusia untuk bertobat dan mengikuti wahyu sebelum azab datang tiba-tiba.
 
-![[Az-Zumar 53-63#^zumar54]]
-![[Az-Zumar 53-63#^zumar55]]
-![[Az-Zumar 53-63#^zumar56]]
-![[Az-Zumar 53-63#^zumar57]]
-![[Az-Zumar 53-63#^zumar58]]
+![[039 Az-Zumar 53-63#^zumar54]]
+![[039 Az-Zumar 53-63#^zumar55]]
+![[039 Az-Zumar 53-63#^zumar56]]
+![[039 Az-Zumar 53-63#^zumar57]]
+![[039 Az-Zumar 53-63#^zumar58]]
 
 Ibnu Rajab menyebut bahwa sebagian salaf, termasuk Umar bin Abdul Aziz, memahami firman Allah tentang terhalangnya manusia dari apa yang mereka inginkan sebagai keadaan ketika mereka baru meminta tobat setelah terpisah dari syahwat.
 
-![[Saba 28-54#^saba54]]
+![[034 Saba 28-54#^saba54]]
 
 Al-Hasan al-Bashri memperingatkan agar manusia tidak menggabungkan sakaratulmaut dengan penyesalan atas kesempatan yang terlewat. Ibnu as-Sammak juga mengingatkan bahwa kematian datang mengejutkan dan beratnya tidak dapat dibayangkan. Al-Fudhail bin ‘Iyadh menukil peringatan agar seseorang tidak terlena oleh nikmat Allah sementara ia terus bermaksiat, hingga kebinasaan datang ketika ia sedang berbuat dosa.
 

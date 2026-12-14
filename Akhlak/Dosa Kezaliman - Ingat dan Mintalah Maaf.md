@@ -8,18 +8,17 @@ Syekh Ibnu ‘Utsaimin menjelaskan bahwa kezaliman ialah kekurangan, yang dapat 
 
 Allah mengancam orang zalim dengan laknat, azab yang pedih, dan tidak memperoleh keberuntungan.
 
-![[Hud 12-24#^hud18]]
+![[011 Hud 12-24#^hud18]]
 
-![[Hud 100-123#^hud102]]
+![[011 Hud 100-123#^hud102]]
 
-![[Saba 28-54#^saba42]]
+![[034 Saba 28-54#^saba42]]
 
-![[An-Nur 1-64#^nur22]]
+![[024 An-Nur 1-64#^nur22]]
 
-![[Ghafir 13-20#^ghafir18]]
+![[040 Ghafir 13-20#^ghafir18]]
 
-> [!quote] QS. Al-An'am 6:21 #draft
-> “Sesungguhnya orang-orang yang zalim itu tidak mendapat keberuntungan.”
+![[006 Al-An'am 1-49#^al-anam21]]
 
 Riwayat qudsi dari Abu Dzarr menyatakan bahwa Allah mengharamkan kezaliman atas diri-Nya dan mengharamkannya di antara manusia, maka mereka tidak boleh saling menzalimi.
 
@@ -59,39 +58,31 @@ Kezaliman dapat dibagi menjadi tiga berdasarkan pihak yang dilanggar haknya.
 
 1. **Kezaliman terhadap Allah.** Bentuk terbesarnya adalah syirik, kekufuran, dan nifak. Allah menyebut syirik sebagai kezaliman yang besar. Termasuk pula berdusta atas nama Allah.
 
-   > [!quote] QS. Luqman 31:13 #draft
-   > “Sesungguhnya syirik itu benar-benar kezaliman yang besar.”
+   ![[031 Luqman 12-19#^luqman13]]
 
-   > [!quote] QS. Az-Zumar 39:32 #draft
-   > “Siapakah yang lebih zalim daripada orang yang membuat kebohongan terhadap Allah dan mendustakan kebenaran ketika datang kepadanya?”
+   ![[039 Az-Zumar 10-41#^zumar32]]
 
-   > [!quote] QS. Al-An'am 6:93 #draft
-   > “Siapakah yang lebih zalim daripada orang yang mengada-adakan kebohongan terhadap Allah?”
+   ![[006 Al-An'am 74-110#^al-anam93]]
 
-   > [!quote] QS. Al-Insan 76:31 #draft
-   > “Allah telah menyediakan azab yang pedih bagi orang-orang zalim.”
+   ![[076 Al-Insan 1-31#^insan31]]
 
 2. **Kezaliman terhadap sesama manusia.** Allah tidak menyukai orang yang menzalimi manusia dan melampaui batas tanpa hak. Hak orang lain juga dilindungi dalam larangan membunuh jiwa tanpa alasan yang benar.
 
-   ![[Asy-Syura 1-53#^syura42]]
+   ![[042 Asy-Syura 1-53#^syura42]]
 
-   ![[Al-Isra 23-41#^alisra33]]
+   ![[017 Al-Isra 23-41#^alisra33]]
 
 3. **Kezaliman terhadap diri sendiri.** Manusia dapat menzalimi dirinya dengan syirik, maksiat, dan pelanggaran lainnya. Pada hakikatnya, orang yang berbuat zalim kepada pihak lain juga memulai kezaliman terhadap dirinya sendiri.
 
-   > [!quote] QS. Fathir 35:32 #draft
-   > “Di antara mereka ada yang menzalimi dirinya sendiri.”
+   ![[035 Fatir 27-32#^fathir32]]
 
-   > [!quote] QS. An-Naml 27:44 #draft
-   > “Ya Tuhanku, sesungguhnya aku telah menzalimi diriku sendiri.”
+   ![[027 An-Naml 34-44#^naml44]]
 
-   ![[An-Nisa 58-70#^annisa64]]
+   ![[004 An-Nisa 58-70#^annisa64]]
 
-   > [!quote] QS. An-Nahl 16:33 #draft
-   > “Allah tidak menzalimi mereka, tetapi merekalah yang menzalimi diri mereka sendiri.”
+   ![[016 An-Nahl 28-35#^annahl33]]
 
-   > [!quote] QS. Al-Baqarah 2:57 #draft
-   > “Mereka tidak menzalimi Kami, tetapi merekalah yang menzalimi diri mereka sendiri.”
+   ![[002 Al-Baqarah 40-61#^baqarah57]]
 
 Ibnu Rajab membagi kezaliman menjadi dua: kezaliman terhadap diri sendiri, yang terbesar adalah syirik lalu berbagai maksiat; dan kezaliman terhadap orang lain, yaitu segala bentuk ketidakadilan serta penyimpangan dalam hubungan sosial.
 
@@ -109,19 +100,9 @@ Ada tiga riwayat yang menyebut ancaman bagi orang yang menolak permintaan maaf. 
 
 ![[HR. Ibnu Majah no. 3718 & Thabrani al-Awsath no. 8644#^ibnumajah3718]]
 
-> [!quote] Riwayat Aisyah tentang penolakan maaf #draft
-> عَفُوا تَعْفُ نِسَاؤُكُمْ، وَبَرُّوا آبَاءَكُمْ يَبَرَّكُمْ أَبْنَاؤُكُمْ، وَمَنْ اعْتَذَرَ إِلَى أَخِيهِ الْمُسْلِمِ مِنْ شَيْءٍ بَلَغَهُ عَنْهُ فَلَمْ يَقْبَلْ عُذْرَهُ لَمْ يَرِدْ عَلَيَّ الْحَوْضَ
->
-> Maafkanlah, niscaya kalian akan dimaafkan; berbaktilah kepada orang tua, niscaya anak-anak kalian berbakti kepada kalian. Barang siapa meminta maaf kepada saudaranya atas sesuatu yang sampai kepadanya, lalu permintaan maafnya tidak diterima, ia tidak akan datang ke telagaku.
->
-> Takhrij yang dicantumkan: ath-Thabrani dalam *al-Mu‘jam al-Awsath*. Al-Haitsami menyebut dalam sanadnya ada Khalid bin Zaid al-‘Umari, seorang perawi pendusta.
+![[HR. Thabrani al-Awsath tentang Menolak Maaf (Aisyah)#^aisyah-maaf-ditolak]]
 
-> [!quote] Riwayat Abu Hurairah tentang menerima permintaan maaf #draft
-> عَفُوا عَنْ نِسَاءِ النَّاسِ تَعِفَّ نِسَاؤُكُمْ، وَبَرُّوا آبَاءَكُمْ تَبَرَّكُمْ أَبْنَاؤُكُمْ، وَمَنْ أَتَاهُ أَخُوهُ مُتَنَصِّلًا فَلْيَقْبَلْ ذَلِكَ مِنْهُ، مُحِقًّا كَانَ أَوْ مُبْطِلًا، فَإِنْ لَمْ يَفْعَلْ لَمْ يَرِدْ عَلَيَّ الْحَوْضَ
->
-> Barang siapa didatangi saudaranya untuk meminta maaf, hendaklah ia menerima permintaan maaf itu, baik saudaranya benar maupun salah. Jika tidak, ia tidak akan datang ke telaga Nabi ﷺ.
->
-> Takhrij yang dicantumkan: al-Hakim dalam *al-Mustadrak* 4:154. Al-Hakim menilainya sahih, sedangkan adz-Dzahabi dan Al-Albani menilai sanadnya lemah.
+![[HR. Al-Hakim tentang Menolak Maaf (Abu Hurairah)#^hurairah-maaf-ditolak]]
 
 Ibnu Hibban menganjurkan orang berakal untuk menerima permintaan maaf saudaranya dan menganggap kesalahan itu seolah-olah tidak pernah terjadi. Jika seseorang pernah lalai terhadap saudaranya, hendaknya ia meminta maaf (*Raudhatul ‘Uqala’ wa Nuzhatul Fudhala’*, 1:183).
 
@@ -135,7 +116,7 @@ Jika permintaan maaf belum diterima, tetaplah berbuat baik. Gangguan atau pemutu
 
 Syekh Salim bin ‘Id al-Hilali menjelaskan bahwa gangguan atau pemutusan hubungan dari orang lain tidak semestinya menghentikan kebaikan (*Bahjah an-Nazhirin*, 1:360). Abu Bakar ash-Shiddiq pernah bersumpah tidak lagi membantu Misthah bin Utsatsah setelah Misthah ikut menyebarkan tuduhan terhadap Aisyah. Allah menegur Abu Bakar agar memaafkan dan berlapang dada serta mengingat bahwa ia mengharapkan ampunan Allah.
 
-![[An-Nur 1-64#^nur22]]
+![[024 An-Nur 1-64#^nur22]]
 
 ## Doa memohon ampun atas kezaliman
 

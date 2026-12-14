@@ -8,13 +8,13 @@ Menurut Ibnu Baththal, bab ini membantah Murji’ah yang berpandangan bahwa oran
 
 Ibrahim at-Taimi termasuk fuqaha tabi’in dan ahli ibadah. Ia sering menasihati orang lain, tetapi takut amalnya menyelisihi ucapannya sehingga orang yang melihatnya akan mendustakannya. Ia teringat celaan Allah kepada orang yang menyuruh kebaikan, tetapi tidak mengamalkannya:
 
-![[As-Saff 1-14#^assaff3]]
+![[061 As-Saff 1-14#^assaff3]]
 
 Karena itu, ia takut termasuk golongan pendusta atau menyerupai perilaku mereka (_Fath al-Bari_, 1/136–137).
 
 ## Ucapan Ibnu Abi Mulaikah
 
-![[Ibnu Abi Mulaikah tentang Takut Kemunafikan#^ibnu-abi-mulaikah-takut-nifak]]
+![[Ibnu Abi Mulaikah tentang Takut Kemunafikan#^ibnu-abi-mulaikah-takut-nifak]] ^e2a691
 
 Para Sahabat yang ditemui oleh Ibnu Abi Mulaikah ketika itu, yang paling mulia di antara mereka, adalah ‘Aisyah, Asma’, Ummu Salamah, Abdullah bin ‘Abbas, Abdullah bin ‘Umar, Abdullah bin ‘Amr, Abu Hurairah, ‘Uqbah bin al-Harits, dan al-Miswar bin Makhramah.
 
@@ -30,7 +30,7 @@ Perasaan itu muncul dalam diri mereka karena seorang mukmin terkadang amalannya 
 ## Takut Amal Tidak Diterima
 
 Allah _ta’ala_ berfirman:
-![[Al-Mu'minun; 57-61#^6caa3c]]
+![[023 Al-Mu'minun 57-61#^almuminun60]]
 
 ![[Tafsir Ibnu Katsir tentang Ihsan dan Rasa Takut#^ibnukatsir-ihsan-takut]]
 
@@ -42,23 +42,23 @@ Rasa takut terhadap amal yang tidak diterima mendorong seseorang untuk terus ber
 
 Allah tidak menzalimi siapa pun. Kebaikan sekecil apa pun dibalas dan dilipatgandakan:
 
-![[An-Nisa 36-42#^nisa40]]
+![[004 An-Nisa 36-42#^nisa40]]
 
 Orang yang datang membawa kebaikan mendapat balasan yang lebih baik, sedangkan keburukan dibalas setimpal:
 
-![[Al-Qashash 58-88#^qashash84]]
+![[028 Al-Qasas 58-88#^qashash84]]
 
 Allah tidak menyia-nyiakan pahala orang yang beriman dan beramal saleh:
 
-![[Al-Kahfi 27-31#^kahfi30]]
+![[018 Al-Kahfi 27-31#^kahfi30]]
 
-![[Al-Kahfi 27-31#^kahfi31]]
+![[018 Al-Kahfi 27-31#^kahfi31]]
 
-![[Yusuf 1-111#^yusuf90]]
+![[012 Yusuf 1-111#^yusuf90]]
 
 Allah tidak membutuhkan azab bagi hamba yang bersyukur dan beriman:
 
-![[An-Nisa 140-147#^annisa147]]
+![[004 An-Nisa 140-147#^annisa147]]
 
 Syukur mencakup ketundukan hati, pujian lisan, ketaatan anggota tubuh, dan tidak menggunakan nikmat untuk bermaksiat.
 
@@ -66,7 +66,7 @@ Rasa takut yang terpuji melahirkan kehati-hatian, wara’, takwa, kesungguhan be
 
 Allah juga memuji orang yang menjaga silaturahim, takut kepada-Nya, dan mengkhawatirkan hisab yang buruk:
 
-![[Ar-Rad 1-43#^arrad21]]
+![[013 Ar-Rad 1-43#^arrad21]]
 
 Al-Fudhail bin ‘Iyadh berkata, “Siapa yang takut kepada Allah, rasa takut itu akan membimbingnya kepada segala kebaikan.”
 
@@ -80,7 +80,7 @@ Pembahasan keseimbangan rasa takut dan harap serta dalil-dalil di atas: [Almanha
 
 Demikianlah keadaan orang-orang yang tauhidnya lurus. Mereka khawatir diri mereka terjerumus dalam hal-hal yang merusak keimanan tanpa mereka sadari. Ibrahim _‘alaihis salam_, seorang Nabi Allah, Ulul Azmi, bapak para Nabi, pemimpin orang-orang yang bertauhid, dan kekasih ar-Rahman, pun menyimpan rasa takut yang sangat besar terhadap kemusyrikan. Allah _ta’ala_ mengisahkan doa yang beliau panjatkan:
 
-![[Ibrahim; 35-41#^7db5bc]]
+![[014 Ibrahim 35-41#^ibrahim35]]
 
 ![[Ibrahim at-Taimi tentang Takut Syirik#^ibrahim-attaymi-takut-syirik]]
 
@@ -90,7 +90,7 @@ Demikianlah keadaan orang-orang yang tauhidnya lurus. Mereka khawatir diri merek
 
 ## Kisah Tsabit bin Qais
 
-![[Al-Hujarat 1-5#^08713a]]
+![[049 Al-Hujarat 1-5#^hujarat2]]
 
 ![[HR. Muslim no. 119#^muslim119-tsabit]]
 
