@@ -1,0 +1,57 @@
+name: Streak Saver
+
+on:
+  schedule:
+    - cron: '5 16 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  saver:
+    runs-on: ubuntu-latest
+    env:
+      GH_PAT: ${{ secrets.GH_PAT }}
+      GH_OWNER: ${{ github.repository_owner }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Top up to 11 using viewer graph total via PAT only
+        run: |
+          TODAY=$(date -u +%F)
+          START_ISO="${TODAY}T00:00:00Z"
+          END_ISO="$START_ISO"
+          TOTAL=""
+          if [ -n "$GH_PAT" ]; then
+            QUERY="query { viewer { contributionsCollection(from: \"$START_ISO\", to: \"$END_ISO\") { totalCommitContributions restrictedContributionsCount } } }"
+            BODY=$(printf '%s' "$QUERY" | jq -Rs '{query: .}')
+            RESP=$(curl -s -X POST -H "Authorization: Bearer $GH_PAT" -H "Content-Type: application/json" -d "$BODY" https://api.github.com/graphql)
+            TOTAL=$(printf '%s' "$RESP" | jq -r 'if .data.viewer.contributionsCollection then (.data.viewer.contributionsCollection.totalCommitContributions // 0) + (.data.viewer.contributionsCollection.restrictedContributionsCount // 0) else empty end' || true)
+          fi
+          if ! [[ "$TOTAL" =~ ^[0-9]+$ ]]; then
+            echo "Graph count unavailable (PAT missing or query failed). Aborting without commits."
+            exit 0
+          fi
+          USER_JSON=$(curl -s -H "Authorization: Bearer $GH_PAT" "https://api.github.com/users/$GH_OWNER" || true)
+          UID_NUM=$(printf '%s' "$USER_JSON" | jq -r '.id // empty' || true)
+          if [[ "$UID_NUM" =~ ^[0-9]+$ ]]; then
+            git config user.name "$GH_OWNER"
+            git config user.email "${UID_NUM}+${GH_OWNER}@users.noreply.github.com"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          fi
+          TARGET=11
+          MADE=0
+          while [ "$TOTAL" -lt "$TARGET" ]; do
+            git commit -q --allow-empty -m "chore: daily streak saver $TODAY"
+            TOTAL=$((TOTAL + 1))
+            MADE=1
+          done
+          if [ "$MADE" -eq 1 ]; then
+            git push origin HEAD:main
+          else
+            echo "Already at target today (WIB): $TOTAL"
+          fi
