@@ -18,3 +18,5 @@ Indeks catatan akhlak dan penyucian jiwa. Lihat [[_MOC-Kajian]] untuk indeks kaj
 - [[Takut Neraka tapi Tidur]]
 - [[Terlalu Kenyang Bikin Malas Ibadah]]
 - [[Barangkali Kita Termasuk Munafik]]
+- [[Musuh-Musuh Manusia]]
+- [[Rasulullah Tidak Risau Kefakiran Menimpa Umatnya]]

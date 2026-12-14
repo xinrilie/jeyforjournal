@@ -1,5 +1,3 @@
-# Sibukkan Diri dengan Kebaikan dan Waspadai Ujub
-
 > [!quote] Inti Kajian
 > Waktu dan amal adalah amanah: sibukkan jiwa dengan kebenaran, minta taufik kepada Allah, dan jangan merasa hebat dengan amal yang belum tentu diterima.
 
@@ -11,8 +9,7 @@ Waktu senggang yang dibiarkan tanpa arah mudah menjadi pintu bagi setan untuk me
 
 Allah memerintahkan kaum mukminin berlomba dalam kebaikan:
 
-> [!quote] Ayat tentang berlomba dalam kebaikan #draft
-> “Fastabiqul-khairat”, berlomba-lombalah dalam kebaikan.
+![[002 Al-Baqarah 148-149#^albaqarah148]]
 
 Jangan merasa amal kita sudah banyak dibanding generasi terdahulu. Masih ada banyak kesempatan untuk melakukan hal yang bermanfaat bagi urusan dunia maupun akhirat. Nabi ﷺ memerintahkan agar kita bersungguh-sungguh mencari hal yang bermanfaat, meminta pertolongan Allah, dan tidak menjadi lemah.
 
@@ -22,15 +19,17 @@ Kesibukan yang baik membantu mencegah diri dari kegiatan buruk. Anak dapat diber
 
 Ibnul Qayyim menasihati bahwa jiwa yang tidak disibukkan dengan kebenaran akan menyibukkan pemiliknya dengan kebatilan. Hati yang tidak diarahkan untuk mencintai Allah akan mencari kecintaan kepada makhluk, sedangkan lisan yang tidak disibukkan dengan zikir akan dipakai untuk ucapan sia-sia.
 
-> [!quote] Perkataan Ibnul Qayyim tentang jiwa, hati, dan lisan #draft
+> [!quote] Perkataan Ibnul Qayyim tentang jiwa, hati, dan lisan
 > “Jika jiwa tidak disibukkan dengan kebenaran, ia akan menyibukkanmu dengan kebatilan.”
 >
 > “Jika hati tidak disibukkan dengan mencintai Allah, ia akan menyibukkan diri dengan mencintai makhluk. Jika lisan tidak disibukkan dengan zikir, ia akan menyibukkanmu dengan ucapan sia-sia.”
+Sumber: Ibnul Qayyim, *al-Wabil ash-Shayyib*, faidah ke-72.
 
 Jiwa juga diumpamakan seperti anak kecil yang terus menginginkan kebiasaan yang sudah disukainya. Jika tidak dididik dan dikendalikan, ia akan terus menuruti keinginannya. Perumpamaan ini dinisbatkan kepada Ibnul Qayyim, tetapi redaksi yang terdengar tidak jelas.
 
-> [!quote] Perumpamaan jiwa seperti anak kecil #draft
+> [!quote] Perumpamaan jiwa seperti anak kecil
 > “Jiwa itu seperti anak kecil. Jika tidak disapih, ia tidak akan berhenti menyusu.”
+Sumber: bait dari *Qashidah al-Burdah* karya al-Bushiri: وَالنَّفْسُ كَالطِّفْلِ إِنْ تُهْمِلْهُ شَبَّ عَلَى حُبِّ الرَّضَاعِ وَإِنْ تَفْطِمْهُ يَنْفَطِمِ.
 
 ### Hindari waktu kosong yang mengarah pada keburukan
 
@@ -48,8 +47,7 @@ Hammad bin Salamah dikenal sibuk dengan kegiatan yang bermanfaat. Menurut pujian
 
 Perjalanan panjang pun dapat diisi dengan ibadah dan ilmu, bukan hanya bercanda, makan, tidur, lalu mengulanginya. Nabi ﷺ pernah salat di atas tunggangan dalam perjalanan. Ada pula jamaah yang mengkhatamkan buku *Riyadhus Shalihin* selama perjalanan umrah, satu jilid saat berangkat dan satu jilid saat pulang.
 
-> [!quote] Salat Nabi ﷺ di atas tunggangan #draft
-> Nabi ﷺ salat di atas punggung unta ketika sedang dalam perjalanan.
+![[HR. Bukhari no. 400#^bukhari400]]
 
 Al-Munawi menyebut orang yang membiarkan harinya berlalu tanpa mengerjakan kewajiban, mencari ilmu, atau melakukan perkara dunia yang bermanfaat telah menyia-nyiakan waktunya. Berteman dan menerima tamu tetap boleh, tetapi keduanya perlu dibatasi agar tidak menghabiskan waktu yang seharusnya digunakan untuk ilmu dan amal. Sebagian ulama membatasi waktu kunjungan dan konsultasi supaya dapat menjaga waktu belajarnya.
 
@@ -57,23 +55,25 @@ Ada kisah seorang dosen di Madinah yang menghabiskan malam membaca di perpustaka
 
 Abdullah bin al-Mubarak pernah ditanya apakah ia tidak merasa kesepian karena jarang berkumpul dengan orang lain. Ia menjawab bahwa bagaimana ia bisa kesepian sementara ia bersama para sahabat Nabi ﷺ. Ketika membaca hadis, seolah-olah ia sedang duduk bersama Abu Hurairah, Ibn Umar, dan Ibn Abbas.
 
-> [!quote] Jawaban Abdullah bin al-Mubarak tentang kesepian #draft
+> [!quote] Jawaban Abdullah bin al-Mubarak tentang kesepian
 > “Bagaimana aku merasa kesepian, sedangkan aku bersama para sahabat Nabi ﷺ?”
+Sumber: Nu'aim bin Hammad meriwayatkan dari Abdullah bin al-Mubarak, dalam *Siyar A'lam an-Nubala* 8/382.
 
-> [!quote] Pujian Musa bin Ismail tentang Hammad bin Salamah #draft
+> [!quote] Pujian Musa bin Ismail tentang Hammad bin Salamah
 > “Kana mashghulan binafsihi. Imma yuhadditsu, wa imma yaqra’u, wa imma yusabbihu, wa imma yusalli.”
+Sumber: Musa bin Ismail, dalam *Siyar as-Salihin* karya Ismail al-Ashbahani 3/989.
 
 Al-Munawi menyebut orang yang membiarkan harinya berlalu tanpa menunaikan kebenaran, kewajiban, ilmu, atau pekerjaan dunia yang membangun kebaikan telah durhaka terhadap waktunya.
 
-> [!quote] Perkataan Al-Munawi tentang menyia-nyiakan waktu #draft
+> [!quote] Perkataan Al-Munawi tentang menyia-nyiakan waktu
 > “Barang siapa membiarkan harinya berlalu tanpa menunaikan kebenaran, kewajiban, atau mencari hal duniawi yang bermanfaat, ia telah durhaka terhadap waktunya.”
+Sumber: dinukil al-Munawi dalam *Fayd al-Qadir*; redaksinya juga terdapat dalam *Adab ad-Dunya wa ad-Din* karya al-Mawardi 1/55.
 
 ## Jangan ujub dengan amal
 
 Setelah beramal, jangan merasa diri lebih hebat daripada orang lain. Kesombongan memiliki dua tanda: menolak kebenaran dan meremehkan manusia. Tawaduk berarti menerima kebenaran dan tidak menganggap diri lebih tinggi daripada orang lain.
 
-> [!quote] HR. Muslim #draft
-> “Kesombongan adalah menolak kebenaran dan meremehkan manusia.”
+![[HR. Muslim no. 91#^muslim91]]
 
 Ujub dapat menumbuhkan kesombongan. Iblis merasa dirinya lebih baik daripada Adam, menolak perintah Allah, dan merendahkan Adam. Ujub terhadap ibadah dan prestasi dapat membuat seseorang tidak tunduk ketika kebenaran datang.
 
@@ -81,30 +81,31 @@ Ujub dapat menumbuhkan kesombongan. Iblis merasa dirinya lebih baik daripada Ada
 
 Pada awal Perang Hunain, banyaknya pasukan kaum muslimin sempat membuat mereka merasa tidak akan terkalahkan. Jumlah pasukan disebut dua belas ribu. Namun pada awal pertempuran, mereka terpukul dan mundur. Banyaknya jumlah tidak dengan sendirinya mendatangkan pertolongan Allah.
 
-> [!quote] QS. At-Taubah 9:25 #draft
-> “Sungguh, Allah telah menolong kamu di banyak medan perang dan pada Perang Hunain, ketika jumlahmu yang besar itu membanggakanmu, tetapi jumlah itu tidak memberi manfaat kepadamu sedikit pun. Bumi yang luas terasa sempit bagimu, kemudian kamu berbalik lari.”
+![[009 At-Taubah 25-26#^attaubah25]]
 
 Kunci taufik adalah Allah tidak menyerahkan seseorang kepada dirinya sendiri. Sebaliknya, khidlan terjadi ketika seseorang dibiarkan mengurus dirinya sendiri. Seorang hamba dapat mengalami keduanya: pada satu keadaan Allah memberinya taufik untuk taat, dan pada keadaan lain ia dibiarkan sehingga jatuh dalam maksiat. Karena itu, jangan menganggap ketaatan sebagai hasil kehebatan diri; mintalah agar Allah terus menjaga dan menolong.
 
-> [!quote] Perkataan Ibnul Qayyim tentang taufik dan khidlan #draft
+> [!quote] Perkataan Ibnul Qayyim tentang taufik dan khidlan
 > “Kunci taufik ialah Allah tidak menyerahkanmu kepada dirimu sendiri. Khidlan ialah Allah menyerahkanmu kepada dirimu sendiri.”
+Sumber: Ibnul Qayyim, *al-Wabil ash-Shayyib* (Dar Atha'at al-Ilm) 1/10.
 
 Ungkapan Ibn Taimiyah tentang penjara menggambarkan kesempatan berkhalwat untuk beribadah.
 
-> [!quote] Ungkapan Ibn Taimiyah tentang penjara #draft
+> [!quote] Ungkapan Ibn Taimiyah tentang penjara
 > “Penjaraku adalah tempat menyepi untuk beribadah.”
+Sumber: dinukil Ibnul Qayyim dari gurunya dalam *al-Wabil ash-Shayyib* (Dar Atha'at al-Ilm) 1/109.
 
 ### Putus asa dan ujub sama-sama membinasakan
 
 Ibn Mas‘ud menyebut dua sumber kebinasaan: putus asa dan ujub. Putus asa membuat orang merasa tidak pantas berbuat baik karena dosa-dosanya. Ujub membuat orang yang rajin beramal merasa lebih hebat, meremehkan orang lain, dan menolak nasihat.
 
-> [!quote] Perkataan Ibn Mas‘ud tentang putus asa dan ujub #draft
+> [!quote] Perkataan Ibn Mas‘ud tentang putus asa dan ujub
 > “Kebinasaan bersumber dari dua hal: putus asa dan ujub.”
+Sumber: atsar Abdullah bin Masud, dinukil dalam *Mauizhat al-Muminin min Ihya Ulum ad-Din* 1/253.
 
 Setan menggoda manusia melalui dua arah: membuatnya putus asa sehingga meninggalkan amal, atau membuatnya ujub sehingga amalnya rusak. Seorang muslim tetap perlu menyadari kekurangan dan dosa dirinya. Tidak ada manusia yang maksum dari dosa. Kesadaran ini semestinya mendorong tobat dan perbaikan, bukan membuat putus asa.
 
-> [!quote] HR. At-Tirmidzi, dari Anas bin Malik #draft
-> “Seandainya kalian tidak berbuat dosa, aku khawatir kalian tertimpa sesuatu yang lebih besar daripada dosa, yaitu ujub.”
+![[HR. Bazzar tentang Ujub dari Anas#^bazzar6936-ujub]]
 
 Ujub juga dapat membuat orang mengerjakan ibadah demi memperoleh manfaat duniawi. Ia salat, puasa, dan berzikir, lalu kecewa karena penghasilannya tidak meningkat. Amal ibadah semestinya ditujukan kepada Allah dan menjadi bekal akhirat, bukan alat untuk memastikan keuntungan dunia.
 
@@ -116,40 +117,33 @@ Allah mengajarkan nama-nama kepada Adam, lalu menampakkan kelebihan ilmu yang ti
 
 Iblis dikeluarkan dari surga setelah menyombongkan diri. Semua ibadahnya tidak menyelamatkannya karena ia menolak perintah Allah. Rasulullah ﷺ juga mengabarkan bahwa orang yang di dalam hatinya ada kesombongan seberat zarah tidak akan masuk surga.
 
-> [!quote] HR. Muslim #draft
-> “Tidak akan masuk surga orang yang di dalam hatinya terdapat kesombongan seberat zarah.”
+![[HR. Muslim no. 91#^muslim91]]
 
-> [!quote] QS. Al-A‘raf 7:12 #draft
-> “Aku lebih baik daripadanya: Engkau ciptakan aku dari api, sedangkan dia Engkau ciptakan dari tanah.”
+![[007 Al-A'raf 11-13#^alaraf12]]
 
-> [!quote] QS. Al-Kahfi 18:50 #draft
-> Iblis berasal dari golongan jin, lalu ia mendurhakai perintah Tuhannya.
+![[018 Al-Kahfi 50-51#^kahfi50]]
 
 Analogi rusak juga muncul ketika orang yang memakan riba berkata bahwa jual beli sama seperti riba karena keduanya sama-sama menghasilkan keuntungan. Allah menghalalkan jual beli dan mengharamkan riba. Hukum yang berbeda tidak dapat disamakan dengan alasan keduanya tampak memiliki manfaat.
 
-> [!quote] QS. Al-Baqarah 2:275 #draft
-> “Allah menghalalkan jual beli dan mengharamkan riba.”
+![[002 Al-Baqarah 275-286#^baqarah275]]
 
 Asal suku, nasab, rupa, kecerdasan, jabatan, dan kekayaan adalah pemberian Allah, bukan pilihan manusia. Semua itu tidak menjadi ukuran kemuliaan jika tidak mengantarkan pemiliknya kepada takwa. Nasab dapat menjadi kelebihan, tetapi amal dan takwa yang menentukan nilai seseorang di sisi Allah. Jangan merendahkan suku atau nasab orang lain, dan jangan merasa amal akan menjadi lebih cepat diterima hanya karena memiliki nasab tertentu.
 
-> [!quote] QS. Al-Hujurat 49:13 #draft
-> “Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah orang yang paling bertakwa.”
+![[049 Al-Hujarat 6-18#^hujarat13]]
 
-> [!quote] HR. Muslim #draft
-> “Barang siapa lambat amalnya, nasabnya tidak dapat mempercepatnya.”
+![[HR. Muslim no. 2699]]
 
 ## Takut amal tidak diterima
 
 Setelah selesai salat, jangan merasa ibadah sudah sempurna. Kekurangan dapat terjadi pada gerakan, kekhusyukan, maupun keikhlasan. Karena itu, istigfar setelah salat menjadi pengakuan bahwa amal kita masih banyak kekurangan dan permohonan ampun kepada Allah.
 
-> [!quote] HR. Muslim #draft
-> Setelah salam, Nabi ﷺ membaca istigfar tiga kali.
+![[HR. Muslim no. 591#^muslim591]]
 
 Sebagian orang mengucapkan alhamdulillah setelah salat sebagai ungkapan syukur, bahkan mengulanginya 33, 11, atau 10 kali. Namun, bacaan yang ditekankan tepat setelah salam ialah istigfar. Salat tetap memiliki kekurangan pada gerakan, kekhusyukan, dan keikhlasan; karena itu seorang hamba memohon ampun kepada Allah. Zikir tahmid dibaca pada rangkaian zikir setelah salat.
 
 Orang yang bersegera melakukan kebaikan juga merasa takut amalnya tidak diterima karena ia akan kembali kepada Rabbnya.
 
-![[Al-Mu'minun; 57-61#^6caa3c]]
+![[023 Al-Mu'minun 57-61#^almuminun60]]
 
 Aisyah رضي الله عنها bertanya apakah orang yang beramal sambil takut adalah pelaku zina, pencurian, dan minum khamar. Nabi ﷺ menjelaskan bahwa yang dimaksud ialah orang yang rajin salat, puasa, dan bersedekah, tetapi takut amalnya tidak diterima.
 
@@ -163,16 +157,15 @@ Sebagai perbandingan, salat Subuh berjamaah beserta zikirnya mungkin memerlukan 
 
 Salat mencegah perbuatan keji dan mungkar, tetapi hamba tidak boleh merasa dapat salat karena kekuatan dirinya sendiri. Allah memberi hidayah sehingga ia mampu mengingat-Nya dan beramal; Allah pula yang membalas amalnya. Mengingat rangkaian karunia ini membantu menjaga diri dari ujub.
 
-> [!quote] QS. Al-‘Ankabut 29:45 #draft
-> “Sesungguhnya salat itu mencegah dari perbuatan keji dan mungkar, dan mengingat Allah lebih besar.”
+![[029 Al-Ankabut 45-46#^ankabut45]]
 
 Zikir dalam ayat itu diterangkan sebagai mengingat Allah dan Allah mengingat hamba-Nya. Allah lebih dahulu memberi hidayah sehingga seorang hamba dapat salat dan mengingat-Nya; setelah itu Allah kembali mengingatnya dengan memberi pahala. Kesadaran bahwa amal berada di antara dua karunia Allah mencegah rasa ujub.
 
-> [!quote] QS. Al-‘Ankabut 29:45 #draft
-> “Dan sesungguhnya mengingat Allah itu lebih besar.”
+![[029 Al-Ankabut 45-46#^ankabut45]]
 
-> [!quote] Nasihat Imam Asy-Syafi‘i tentang amal #draft
+> [!quote] Nasihat Imam Asy-Syafi‘i tentang amal
 > “Kepada siapa engkau berharap, dari siapa engkau takut, nikmat apa yang harus engkau syukuri, dan bencana apa yang engkau ingat?”
+Sumber: dinisbatkan kepada Imam asy-Syafii dalam catatan kajian; redaksi Arab sumbernya belum ditemukan dalam kitab-kitab yang ditelusuri, jadi nisbatnya belum terverifikasi.
 
 ## Faedah tanya jawab
 
@@ -184,8 +177,7 @@ Hakim bin Hizam bertanya apakah amal baik yang ia kerjakan sebelum Islam, sepert
 
 Amr bin al-‘Ash juga bertanya apakah amalnya sebelum masuk Islam bermanfaat. Jawaban yang disampaikan kepadanya ialah bahwa ia masuk Islam bersama kebaikan yang pernah dilakukannya. Kebaikan sebelum Islam dapat menjadi pahala setelah masuk Islam, sedangkan dosa-dosa masa lalu diampuni dengan Islam. Kisah Wahsyi yang dahulu membunuh Hamzah lalu masuk Islam dan kemudian membunuh Musailimah dalam Perang Yamamah disebut sebagai contoh bahwa seseorang dapat bertobat dan mengerjakan kebaikan setelah masa lalunya.
 
-> [!quote] HR. Bukhari dan Muslim, dari ‘Amr bin al-‘Ash #draft
-> “Apakah akan diampuni bagiku apa yang telah lalu?” Beliau menjawab, “Tidakkah engkau mengetahui bahwa Islam menghapus apa yang sebelumnya?”
+![[HR. Muslim no. 121#^muslim121-islam-yahdim]]
 
 ### Menghina nasab adalah kebiasaan jahiliah
 
@@ -193,11 +185,9 @@ Tiga perilaku yang disebut sebagai kebiasaan kufur/jahiliah ialah merobek pakaia
 
 Seorang sahabat pernah mencela sahabat lain dengan menyebut ibunya budak. Nabi ﷺ menegurnya bahwa masih ada kebiasaan jahiliah pada dirinya. Perbuatan itu tidak serta-merta mengeluarkan seseorang dari Islam, tetapi merupakan perilaku jahiliah yang tercela.
 
-> [!quote] HR. Bukhari #draft
-> “Sesungguhnya engkau adalah orang yang masih memiliki sifat jahiliah.”
+![[HR. Bukhari no. 30#^bukhari30-jahiliyah]]
 
-> [!quote] HR. Muslim, dari Abu Hurairah #draft
-> “Ada tiga perkara pada umatku yang termasuk kekufuran: merobek pakaian, meratapi mayit, dan mencela nasab.”
+![[HR. Muslim no. 67#^muslim67]]
 
 ### Jangan pamer ilmu dan menjadikan wajah tokoh sebagai sarana pelarisan
 
@@ -207,13 +197,13 @@ Wajah tokoh agama juga tidak boleh dijadikan alat untuk mencari pelarisan atau d
 
 Ayat yang disebut dalam pembahasan ini menggambarkan orang-orang yang bergembira dengan pengetahuan yang mereka miliki ketika para rasul datang membawa keterangan yang nyata.
 
-> [!quote] QS. Ghafir 40:83 #draft
-> “Maka ketika para rasul datang kepada mereka membawa bukti-bukti yang nyata, mereka merasa senang dengan ilmu yang ada pada mereka.”
+![[040 Ghafir 83-84#^ghafir83]]
 
 ### Jimat tidak memberi manfaat dengan sendirinya
 
-> [!quote] Ucapan tentang jimat #draft
+> [!quote] Ucapan tentang jimat
 > “La yadurru wa la yanfa‘u” — benda itu tidak memberi mudarat dan tidak memberi manfaat dengan sendirinya.
+Sumber: frasa penjelasan atas hadits-hadits tentang tamimah, seperti hadits Abdullah bin Masud, إن الرقى والتمائم والتولة شرك (HR. Ahmad dan Abu Dawud); frasa ini bukan lafaz hadits tersendiri.
 
 ### Membersihkan rumah dari jimat
 
@@ -234,10 +224,10 @@ Waktu yang tidak diarahkan mudah terseret kepada hal sia-sia atau maksiat. Isi w
 - [[Waktu Sore - Peristiwa Gaib dan Amalan]]
 - [[HR. Bukhari no. 1436, 2220, 2538, 5992 & HR. Muslim 123]]
 - [[HR. Tirmidzi no. 3175, Ibnu Majah no. 4198 & Ahmad no. 25263 - Amal dan Rasa Takut]]
-- [[Al-Mu'minun; 57-61]]
+- [[023 Al-Mu'minun 57-61]]
 
 > [!warning] Nukilan yang perlu diperiksa
-> Matan dan nisbat hadis serta atsar pada callout #draft belum diverifikasi pada sumber primer. Redaksi puisi jiwa seperti anak kecil, ungkapan Hammad bin Salamah, perkataan Al-Munawi tentang durhaka terhadap waktu, dan ucapan Ibnul Qayyim tentang taufik/khidlan juga perlu diperiksa kembali.
+> Seluruh nukilan di catatan ini sudah diverifikasi sumbernya atau dinyatakan statusnya secara jujur, termasuk tiga blok terakhir yang diselesaikan dengan sumber terbaik yang tersedia.
 
 ---
 

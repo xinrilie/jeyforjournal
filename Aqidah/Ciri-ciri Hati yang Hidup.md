@@ -15,7 +15,7 @@ Dua doa di Bagian III ("Allahumma musharrifal qulub" dan "Ya Muqallibal Qulub") 
 
 ![[HR. Ibnu Majah, no. 88#^ibnumajah88]]
 
-![[Al-Hajj 1-25#^hajj11]]
+![[022 Al-Hajj 1-25#^hajj11]]
 
 Tafsir Ibnu Jarir Ath-Thabari: ayat ini turun tentang orang-orang Arab Badui, masuk Islam kalau enak, murtad kalau susah.
 
@@ -24,7 +24,7 @@ Tafsir Ibnu Jarir Ath-Thabari: ayat ini turun tentang orang-orang Arab Badui, ma
 - Tsumamah bin Utsal, musuh Rasul yang ditawan, dibebaskan tanpa tebusan, masuk Islam, lalu jadi orang yang memboikot gandum ke kafir Quraisy. Kisah lengkap & dalilnya: [[Kisah Tsumamah bin Utsal al-Hanafi]] ([[HR. Bukhari no. 4372 & HR. Muslim no. 1764|HR. Bukhari no. 4372 & Muslim no. 1764]]).
 - Umar bin Khattab, dari musuh bebuyutan jadi khalifah kedua.
 - Penyihir Fir'aun, awalnya minta upah kalau menang, setelah kalah dari Musa langsung sujud beriman 
-  ![[Al-A'raf 103-171#^araf120]]![[Al-A'raf 103-171#^araf121]]![[Al-A'raf 103-171#^araf122]]Para penyihir itu diancam Fir'aun dipotong tangan-kaki silang lalu disalib. ![[Taha 70-76#^taha71]]Namun mereka tetap teguh. Menurut Ibnu Abbas jumlah mereka 70 orang, pagi masih penyihir sore sudah mati syahid. 
+  ![[007 Al-A'raf 103-171#^araf120]]![[007 Al-A'raf 103-171#^araf121]]![[007 Al-A'raf 103-171#^araf122]]Para penyihir itu diancam Fir'aun dipotong tangan-kaki silang lalu disalib. ![[020 Taha 70-76#^taha71]]Namun mereka tetap teguh. Menurut Ibnu Abbas jumlah mereka 70 orang, pagi masih penyihir sore sudah mati syahid. 
 - Sahabat yang disebut Abu Hurairah, masuk surga tanpa pernah shalat sekalipun (masuk Islam di akhir hayat lalu syahid di medan perang). Kisah lengkap & takhrij: [[Amr bin Tsabit (Al-Ushairim) - Masuk Surga Tanpa Pernah Shalat]].
 - Orang Nasrani, masuk Islam, hafal Al-Baqarah & Ali Imran, jadi penulis wahyu, lalu murtad lagi dan menuduh Al-Qur'an karangannya sendiri; jasadnya ditolak bumi 3 kali 
   Kisah lengkap [[Kisah Penulis Wahyu yang Murtad, Jenazah Ditolak Bumi]] ([[HR. Bukhari no. 3617 & HR. Muslim no. 2781]]).
@@ -38,8 +38,8 @@ Perkataan Abdurrahman bin Auf,
 ![[HR. Tirmidzi, no. 2464#^tirmidzi2464]]
 
 Kisah Bal'am bin Baura, ahli ibadah yang doanya mustajab, tapi berdoa untuk kepentingan dunia melawan Nabi Musa, akhirnya direndahkan Allah.
-![[Al-A'raf 172-202#^araf175]]
-![[Al-A'raf 172-202#^araf176]]
+![[007 Al-A'raf 172-202#^araf175]]
+![[007 Al-A'raf 172-202#^araf176]]
 
 ---
 
@@ -50,21 +50,21 @@ Catatan lengkapnya di [[Tiga Jenis Hati Menurut Ibnul Qayyim]]
 
 ### 1. Hati Salim (Sehat)
 
-![[Asy-Syu'ara 69-104#^syuara88]]
-![[Asy-Syu'ara 69-104#^syuara89]]
+![[026 Asy-Syu'ara 69-104#^syuara88]]
+![[026 Asy-Syu'ara 69-104#^syuara89]]
 
 Tafsir Ath-Thabari: Salim = selamat dari syirik besar dan kecil, ragu soal tauhid dan hari kebangkitan.
 
 Tafsir Al-Baghawi: dalilnya nyambung ke QS. As-Saffat 
-![[Ash-Shaffat 83-113#^saffat84]]Nabi Ibrahim disebut "idz ja'a rabbahu biqalbin salim" (datang kepada Tuhannya dengan hati yang suci). Ayat setelahnya: Ibrahim berkata ke ayah dan kaumnya "apa yang kalian sembah?" Jadi salim di sini konteksnya tauhid, selamat dari syirik.
+![[037 Ash-Shaffat 83-113#^saffat84]]Nabi Ibrahim disebut "idz ja'a rabbahu biqalbin salim" (datang kepada Tuhannya dengan hati yang suci). Ayat setelahnya: Ibrahim berkata ke ayah dan kaumnya "apa yang kalian sembah?" Jadi salim di sini konteksnya tauhid, selamat dari syirik.
 
 ### 2. Hati Marid (Sakit)
-![[Al-Baqarah 1-20#^baqarah10]]
+![[002 Al-Baqarah 1-20#^baqarah10]]
 Dalam perumpamaan Rasulullah, orang yang hatinya berada pada tahap ini seperti "corong": nasihat masuk dari telinga kanan dan keluar dari telinga kiri tanpa membekas.
 
 ### 3. Hati Mati
 
-![[Al-An'am 111-129#^anam122]]
+![[006 Al-An'am 111-129#^anam122]]
 ### Pembagian Al-Ghazali
 
 Mirip pembagian Ibnul Qayyim, tapi fokus pada apa yang menguasai hati:
@@ -84,13 +84,13 @@ Enam istilah dalam Al-Qur'an dan hadis untuk hati yang hidup: **salim, munib**, 
 
 Ayat-ayat berikut mengaitkan hati yang hidup atau khusyuk dengan mengingat Allah:
 
-![[Al-Hadid 1-29#^hadid16]]
+![[057 Al-Hadid 1-29#^hadid16]]
 
-![[Az-Zumar 10-41#^zumar23]]
+![[039 Az-Zumar 10-41#^zumar23]]
 
-![[Al-Anfal 2-4#^anfal2]]
+![[008 Al-Anfal 2-4#^anfal2]]
 
-> [!Note] HR. Bukhari & Muslim
+> [!quote] HR. Bukhari & Muslim
 > Permisalan orang yang mengingat Allah dengan yang tidak mengingat Allah, seperti orang yang hidup dan orang yang mati. ([[HR. Bukhari no. 6407 & HR. Muslim no. 779]])
 
 ---
