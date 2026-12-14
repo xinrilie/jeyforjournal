@@ -13,9 +13,9 @@ Pembahasan Ibnul Qayyim tentang hati tersebar di beberapa kitab, di antaranya *A
 
 Al-Qur'an menyebut hati yang berpenyakit dan hati yang keras dalam rangkaian ayat tentang godaan setan. Ayat berikutnya menyebut orang berilmu yang beriman dan hati yang tunduk kepada kebenaran Al-Qur'an.
 
-![[Al-Hajj 49-57#^hajj53]]
+![[022 Al-Hajj 49-57#^hajj53]]
 
-![[Al-Hajj 49-57#^hajj54]]
+![[022 Al-Hajj 49-57#^hajj54]]
 
 Rangkaian ini menunjukkan hati yang terkena penyakit, hati yang keras, dan hati orang beriman yang tunduk kepada Al-Qur'an. Pembagian hati menjadi salim, marid, dan mati juga dibahas dalam [[Tiga Jenis Hati Menurut Ibnul Qayyim]].
 
@@ -27,7 +27,7 @@ Kata *syubhat* berkaitan dengan sesuatu yang samar dan menyerupai kebenaran. Al-
 
 Syubhat diobati dengan ilmu yang melahirkan keyakinan. Ibnul Qayyim dan Ibn Taimiyah menjelaskan bahwa ilmu membantu mengenali kebenaran, sedangkan keyakinan meneguhkan hati di atasnya. Kepemimpinan dalam agama diperoleh dengan sabar dan yakin:
 
-![[As-Sajdah 23-30#^sajdah24]]
+![[032 As-Sajdah 23-30#^sajdah24]]
 
 ### Syahwat menarik jiwa kepada yang diinginkan
 
@@ -35,15 +35,15 @@ Syahwat adalah kecenderungan jiwa kepada sesuatu yang disukai, sebagaimana defin
 
 QS. Ali 'Imran: 14 menggambarkan kecintaan manusia kepada sejumlah keinginan duniawi. Syekh Fadhil As-Samarra'i menjelaskan bahwa penyebutan laki-laki yang menginginkan perempuan berkaitan dengan tabiat keturunan, termasuk keinginan perempuan untuk memiliki anak.
 
-![[Ali-Imran 1-32#^aliimran14]]
+![[003 Ali-Imran 1-32#^aliimran14]]
 
 QS. Maryam: 59 mencela generasi yang menyia-nyiakan shalat dan mengikuti syahwat:
 
-![[Maryam 51-65#^maryam59]]
+![[019 Maryam 51-65#^maryam59]]
 
 Syahwat dilawan dengan sabar. Mengetahui bahwa zina haram belum cukup ketika dorongan itu memuncak; seseorang juga perlu menahan diri dan menjauhi jalan yang membawanya ke sana.
 
-![[Al-Ahzab 28-34#^alahzab32]]
+![[033 Al-Ahzab 28-34#^alahzab32]]
 
 Penyakit syubhat dan syahwat dapat saling berkaitan. Pembenaran agama yang keliru bisa dipakai untuk melegalkan keinginan seksual, misalnya dengan mengklaim pernikahan tanpa wali dan saksi. Tindakan zalim tidak boleh ditutupi hanya karena pelakunya tokoh agama; Islam berlepas diri dari perbuatan itu dan korban harus dibela. Karena itu, merasa aman dari salah satu penyakit tidak berarti aman dari penyakit yang lain.
 
@@ -61,11 +61,11 @@ Dosa menjadi sumber kerusakan hati. Jika terus berulang, dosa menumpuk hingga ha
 
 QS. Al-Baqarah: 10 menggambarkan penyakit yang bertambah di dalam hati:
 
-![[Al-Baqarah 1-20#^baqarah10]]
+![[002 Al-Baqarah 1-20#^baqarah10]]
 
-![[Al-Ma'idah 12-19#^maidah13]]
+![[005 Al-Ma'idah 12-19#^maidah13]]
 
-![[At-Taubah 73-96#^attaubah77]]
+![[009 At-Taubah 73-96#^attaubah77]]
 
 Dosa yang berulang meninggalkan noda hitam pada hati:
 
@@ -104,7 +104,7 @@ Gizi hati berporos pada iman dan amal saleh. Hati diciptakan untuk mengenal, men
 
 Al-Qur'an adalah obat bagi penyakit di dalam dada. Hati yang jauh dari Al-Qur'an kehilangan asupan; membaca, memahami makna, dan mempelajarinya perlu menjadi bagian dari perawatannya.
 
-![[Yunus 54-60#^yunus57]]
+![[010 Yunus 54-60#^yunus57]]
 
 ### Mengeluarkan racun: bertaubat
 

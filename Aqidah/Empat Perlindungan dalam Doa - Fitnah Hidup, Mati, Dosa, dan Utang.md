@@ -10,21 +10,21 @@ Empat bagian yang menjadi fokus pembahasan ini ialah fitnah al-mahya (kehidupan)
 
 Maksud fitnah kehidupan adalah segala ujian yang kita hadapi selama hidup di dunia. Dunia ini pada dasarnya adalah ajang ujian, bukan tempat bersantai. Siapa saja yang mengaku sudah beriman, mesti siap diuji:
 
-![[Al-Ankabut 1-5#^ankabut2]]
+![[029 Al-Ankabut 1-5#^ankabut2]]
 
-![[Al-Ankabut 1-5#^ankabut3]]
+![[029 Al-Ankabut 1-5#^ankabut3]]
 
-![[Al-Mulk 1-30#^mulk2]]
+![[067 Al-Mulk 1-30#^mulk2]]
 
 Ujian ini ada untuk memisahkan siapa yang pantas masuk surga dan siapa yang pantas masuk neraka, karena Allah memang sudah menetapkan keduanya:
 
-![[Asy-Syura 1-53#^syura7]]
+![[042 Asy-Syura 1-53#^syura7]]
 
-![[Al-Anbiya 21-47#^alanbiya35]]
+![[021 Al-Anbiya 21-47#^alanbiya35]]
 
 Jadi "fitnah kehidupan" mencakup semua jenis ujian: yang kita tidak sukai (kehilangan harta, berpisah dari orang tercinta) maupun yang justru diidam-idamkan banyak orang, seperti harta benda. Harta yang paling diburu orang justru hakikatnya adalah ujian:
 
-![[At-Taghabun 1-18#^taghabun15]]
+![[064 At-Taghabun 1-18#^taghabun15]]
 
 Abdurrahman bin 'Auf _radhiyallahu 'anhu_, saudagar sukses yang banyak berinfak, pernah menyadari bahwa justru lebih mudah bersabar saat diuji kesulitan dibanding saat diuji kelapangan:
 ![[HR. Tirmidzi, no. 2464#^tirmidzi2464]]
@@ -35,7 +35,7 @@ Beliau merasa rasa syukurnya belum sebanding dengan nikmat yang didapat. Inilah 
 
 Fitnah kehidupan juga termasuk ujian dari keluarga sendiri, karena terkadang istri dan anak justru jadi musuh:
 
-![[At-Taghabun 1-18#^taghabun14]]
+![[064 At-Taghabun 1-18#^taghabun14]]
 
 Menurut para ulama, fitnah Dajjal juga termasuk bagian dari fitnah al-mahya, karena Dajjal bisa saja muncul selagi kita masih hidup. Soal ini mirip dengan penjelasan ulama pada hadits niat:
 ![[HR. Bukhari no. 1 & HR. Muslim no. 1907#^bukhari1]]
@@ -53,7 +53,7 @@ Karena itulah kita diajarkan berlindung dari su'ul khatimah, sebab semua kebaika
 
 Allah menyeru agar bertakwa sebenar-benarnya takwa dan istiqamah hingga ajal menjemput dalam keadaan Islam:
 
-![[Ali-Imran 100-109#^aliimran102]]
+![[003 Ali-Imran 100-109#^aliimran102]]
 
 ## Fitnah Al-Ma'tsam: Fitnah Dosa
 
@@ -69,7 +69,7 @@ Padahal sepanjang hidupnya, Nabi hanya berutang satu kali, yaitu saat butuh maka
 
 Urusan utang bukan perkara kecil dalam syariat. Ayat terpanjang dalam Al-Qur'an, QS. Al-Baqarah ayat 282, justru mengatur soal pencatatan utang-piutang dan jumlah saksi yang dibutuhkan, jadi jangan menganggap remeh utang kecil sampai malas mencatatnya.
 
-![[Al-Baqarah 275-286#^baqarah282]]
+![[002 Al-Baqarah 275-286#^baqarah282]]
 
 Nabi bahkan pernah menolak menyalati jenazah orang yang masih punya utang (walau tetap mempersilakan sahabat lain menyalatinya) sebagai bentuk pelajaran keras, dan menyebut bahwa semua dosa orang yang mati syahid diampuni kecuali urusan utang, karena itu hak sesama manusia yang syarat taubatnya harus diselesaikan dulu dengan pemilik hak:
 
@@ -85,7 +85,7 @@ Namun ini bukan berarti kita jadi pelit meminjamkan kepada saudara yang benar-be
 
 Allah berfirman soal memberi kelonggaran bagi yang kesulitan membayar:
 
-![[Al-Baqarah 275-286#^baqarah280]]
+![[002 Al-Baqarah 275-286#^baqarah280]]
 
 Orang yang menangguhkan atau memaafkan utang saudaranya, menurut riwayat Imam Tirmidzi, termasuk golongan yang mendapat naungan Allah di hari kiamat (bukan cuma tujuh golongan yang populer disebut).
 
