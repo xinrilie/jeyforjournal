@@ -34,7 +34,7 @@ Jibril juga dapat menjelma menjadi seorang laki-laki dengan izin Allah. Dalam ha
 
 Malaikat hanya turun dan menjelma atas perintah Allah. Nabi ﷺ pernah meminta agar Jibril lebih sering datang. Jawaban Jibril dikaitkan dengan firman Allah:
 
-![[Maryam 51-65#^maryam64]]
+![[019 Maryam 51-65#^maryam64]]
 
 Malaikat yang diutus kepada Ibrahim dan Luth juga datang dalam rupa manusia.
 
@@ -64,7 +64,7 @@ Riwayat Tirmidzi menyebut pertanyaan: siapa Rabb seseorang, apa agamanya, dan si
 
 Keteguhan seseorang ketika menghadapi pertanyaan di alam kubur berkaitan dengan imannya selama hidup. QS. Ibrāhīm 14:27 menyebut keteguhan orang beriman di dunia dan akhirat; riwayat Tirmidzi mengaitkan ayat ini dengan pertanyaan di kubur.
 
-![[Ibrahim 24-27#^ibrahim27]]
+![[014 Ibrahim 24-27#^ibrahim27]]
 
 ## Kisah pembunuh seratus jiwa
 
@@ -76,7 +76,7 @@ Keteguhan seseorang ketika menghadapi pertanyaan di alam kubur berkaitan dengan 
 
 Langit hampir pecah karena keagungan Allah; para malaikat bertasbih memuji-Nya dan memohonkan ampun bagi makhluk di bumi.
 
-![[Asy-Syura 1-53#^syura5]]
+![[042 Asy-Syura 1-53#^syura5]]
 
 ### Malaikat mencari majelis ilmu dan zikir
 
@@ -92,13 +92,13 @@ Para malaikat juga menyebut seorang pendosa yang hanya lewat lalu ikut duduk di 
 
 Para malaikat yang memikul ‘Arsy dan yang berada di sekelilingnya bertasbih memuji Allah serta memohonkan ampun bagi orang-orang beriman. Mereka berdoa agar Allah mengampuni orang yang bertobat dan mengikuti jalan-Nya, menjaga mereka dari azab neraka, memasukkan mereka ke surga bersama keluarga yang saleh, dan melindungi mereka dari keburukan.
 
-![[Al-Mu'min 7-9]]
+![[040 Ghafir 7-9]]
 
 Orang yang beriman dan mengikuti jalan Allah sebagaimana diajarkan Rasulullah ﷺ diharapkan mendapat doa para malaikat. Hal ini merupakan karunia besar dan alasan untuk bersyukur.
 
 ## Nasihat Nabi ﷺ tentang akhirat
 
-![[HR. Bukhari no. 6485 & 6486 & Tirmidzi no. 2313#^bukhari6485laugh]]
+![[HR. Bukhari no. 6485 & 6486 & Tirmidzi no. 2313]]
 
 ## Kesimpulan
 

@@ -18,7 +18,7 @@ Lafaz ini diriwayatkan dari Abdullah bin Amr bin al-Ash.
 
 Allah menciptakan manusia di atas fitrah yang lurus, yaitu kecenderungan untuk mengenal dan mengesakan-Nya serta menerima kebenaran. Fitrah itu selaras dengan agama yang lurus.
 
-![[Ar-Rum 28-40#^arrum30]]
+![[030 Ar-Rum 28-40#^arrum30]]
 
 Menurut Syaikh Abdurrahman as-Sa'di, Allah menanamkan pada akal manusia kecenderungan untuk menilai kebenaran sebagai sesuatu yang baik dan kebatilan sebagai sesuatu yang buruk. Hati manusia pada dasarnya mencintai dan mengutamakan kebenaran. Penyimpangan dari fitrah terjadi karena pengaruh yang merusaknya.
 
@@ -30,13 +30,13 @@ Allah juga menerangkan bahwa Dia menciptakan para hamba dalam keadaan hanif, lal
 
 Perjanjian Allah dengan keturunan Adam menegaskan bahwa manusia telah bersaksi bahwa Allah adalah Rabb mereka. Ibnu Taimiyah memaknai fitrah sebagai fitrah Islam, yakni keadaan yang bersih dari keyakinan buruk dan siap menerima tauhid. Ibnu Katsir menjelaskan bahwa Allah mengeluarkan keturunan Adam dalam keadaan mengakui rububiyah-Nya dan bahwa hanya Dia sesembahan yang benar.
 
-![[Al-A'raf 172-202#^araf172]]
+![[007 Al-A'raf 172-202#^araf172]]
 
 ## Dosa mengotori dan menutup hati
 
 Hati yang terus-menerus tertutup dosa disebut terkena *ar-ran*. Setiap dosa meninggalkan titik hitam. Taubat, berhenti dari dosa, dan memohon ampun membersihkan hati; jika dosa bertambah, titik hitam itu pun bertambah.
 
-![[Al-Muthaffifin 10-17#^almuthaffifin14]]
+![[083 Al-Muthaffifin 10-17#^almuthaffifin14]]
 
 ![[HR. Tirmidzi no. 3334 & Ibnu Majah no. 4244#^ibnumajah4244]]
 
@@ -50,13 +50,13 @@ Ibnul Qayyim menerangkan bahwa hati yang hidup dan sehat akan menjauhi serta mem
 
 Hati yang berpaling dari fitrah juga sulit menerima Islam dan petunjuk Allah. Allah melapangkan dada orang yang Dia kehendaki mendapat petunjuk, sedangkan dada orang yang Dia kehendaki sesat menjadi sempit.
 
-![[Al-An'am 111-129#^anam125]]
+![[006 Al-An'am 111-129#^anam125]]
 
 ## Hati mengenal kebaikan dan tenteram dengan zikir
 
 Syariat Allah membimbing hati agar selamat dari tipu daya setan. Pada asalnya hati cocok dengan petunjuk Islam dan memperoleh ketenangan hakiki dengan mengenal serta mengamalkannya. Zikir menghilangkan kegalauan dan menggantinya dengan kegembiraan serta ketenteraman.
 
-![[Ar-Rad 1-43#^arrad28]]
+![[013 Ar-Rad 1-43#^arrad28]]
 
 Kebaikan adalah sesuatu yang membuat jiwa tenang dan hati tenteram.
 
@@ -64,19 +64,19 @@ Kebaikan adalah sesuatu yang membuat jiwa tenang dan hati tenteram.
 
 Ibnu Rajab menjelaskan bahwa Allah menciptakan manusia dengan fitrah yang mengenal, menerima, dan merasa tenang kepada kebenaran. Manusia mencintai kebenaran dan membenci kebalikannya. Karena itu, yang diperintahkan Allah disebut *al-ma'ruf*, sesuatu yang dikenal dan dicintai hati, sedangkan yang dilarang-Nya disebut *al-munkar*, sesuatu yang tidak dikenal dan dibenci hati.
 
-![[An-Nahl 90-100#^nahl90]]
+![[016 An-Nahl 90-100#^nahl90]]
 
-![[Al-A'raf 103-171#^araf157]]
+![[007 Al-A'raf 103-171#^araf157]]
 
 ## Mengembalikan hati kepada fitrahnya
 
 Hati kembali kepada fitrahnya dengan kembali kepada Allah: bertaubat dari dosa dan maksiat serta memahami petunjuk-Nya. Allah mengutus Rasul untuk membacakan ayat-ayat-Nya, menyucikan jiwa, dan mengajarkan Kitab serta hikmah. Penyucian itu membersihkan akhlak buruk, penyakit hati, dan perilaku jahiliah, serta mengeluarkan manusia dari kegelapan menuju cahaya.
 
-![[Ali-Imran 159-164#^aliimran164]]
+![[003 Ali-Imran 159-164#^aliimran164]]
 
 Al-Qur'an adalah obat bagi penyakit hati, termasuk kelemahan iman, keraguan, kerancuan memahami agama, dan penyakit syahwat. Al-Qur'an juga menjadi nasihat agar menjauhi maksiat, petunjuk menuju jalan yang mengantarkan ke surga, dan sebab memperoleh rahmat Allah.
 
-![[Yunus 54-60#^yunus57]]
+![[010 Yunus 54-60#^yunus57]]
 
 Upaya membersihkan hati dan mengembalikannya kepada fitrah bertumpu pada tiga perkara:
 
@@ -86,7 +86,7 @@ Upaya membersihkan hati dan mengembalikannya kepada fitrah bertumpu pada tiga pe
 
 Ibnu Taimiyah berkata, “Orang yang terpenjara adalah orang yang hatinya terhalang dari Rabb-nya, dan orang yang tertawan adalah orang yang ditawan oleh hawa nafsunya.” Ibnul Qayyim menerangkan bahwa keburukan dan kesesatan bersumber dari kelalaian hati dan mengikuti hawa nafsu. Keduanya memadamkan cahaya dan membutakan mata hati.
 
-![[Al-Kahfi 27-31#^kahfi28]]
+![[018 Al-Kahfi 27-31#^kahfi28]]
 
 ## Memohon taufik dan kemudahan dari Allah
 
@@ -96,9 +96,9 @@ Semua kebaikan berada di tangan Allah. Memohon kemudahan dan taufik kepada-Nya m
 
 Rahmat Allah dekat dengan orang yang berbuat baik. Di antara nama-Nya yang menunjukkan keluasan kebaikan dan karunia ialah *Al-Muhsin*, *Al-Barr*, *Al-Wahhab*, *Al-Mannan*, dan *Al-Fattah*. Allah juga memudahkan Al-Qur'an untuk dipelajari dan dijadikan pelajaran. Menurut as-Sa'di, Allah memudahkan lafaz Al-Qur'an untuk dihafal dan disampaikan, serta maknanya untuk dipahami. Orang yang bersungguh-sungguh mempelajarinya akan dimudahkan mencapai tujuan itu. Seorang ulama salaf berkata, “Adakah orang yang mau menuntut ilmu sehingga Allah menolongnya?”
 
-![[Al-A'raf 54-56#^alaraf56]]
+![[007 Al-A'raf 54-56#^alaraf56]]
 
-![[Al-Qamar 1-55#^alqamar17]]
+![[054 Al-Qamar 1-55#^alqamar17]]
 
 Taufik untuk menempuh jalan yang diridai Allah dan mengembalikan hati kepada fitrah kebaikannya termasuk nikmat terbesar. Syukuri nikmat taufik dan kemudahan dalam melakukan kebaikan serta menjauhi keburukan. Mohonlah kepada Allah dengan nama-nama-Nya yang indah dan sifat-sifat-Nya yang sempurna agar Dia memudahkan kita menempuh jalan yang diridai-Nya dan menerima doa kita. Dia Maha Mendengar lagi Maha Mengabulkan doa.
 

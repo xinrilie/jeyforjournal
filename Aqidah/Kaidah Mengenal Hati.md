@@ -2,7 +2,7 @@
 
 ### Hati berada di dada
 
-![[Al-Hajj 42-48#^hajj46]]
+![[022 Al-Hajj 42-48#^hajj46]]
 
 Ayat ini menjadi dasar bahwa hati berlokasi di **dada**.
 
@@ -27,7 +27,7 @@ Namun secara akar kata (*isytiqaq*), Ibnu Faris dalam **Mu'jamu Maqayisil Lughah
 
 **Contoh dalam satu ayat yang sama**: QS. **Al-Qasas [28]: 10**:
 
-![[Al-Qasas 7-13#^qasas10]]
+![[028 Al-Qasas 7-13#^qasas10]]
 
 Saat gejolak kehilangan anak memuncak → dipakai kata **fu'ad**. Saat Allah meneguhkan agar tetap tenang & yakin → dipakai kata **qalb**.
 
@@ -80,13 +80,13 @@ Jika "raja" (hati) baik, seluruh "rakyat" (anggota tubuh) akan ikut baik; jika r
 
 ### Dalil Al-Qur'an: Amal Mencerminkan Isi Hati
 
-![[Al-Isra 78-85#^alisra84]]
+![[017 Al-Isra 78-85#^alisra84]]
 
 - Tafsir Mujahid: *syakilah* = tabiat/karakter bawaan.
 - Tafsir Qatadah: *syakilah* = niat.
 
-![[Muhammad 20-38#^muhammad29]]
-![[Muhammad 20-38#^muhammad30]]
+![[047 Muhammad 20-38#^muhammad29]]
+![[047 Muhammad 20-38#^muhammad30]]
 
 Menurut tafsir Ibnu Katsir, cakupan ayat ini lebih luas dari sekadar nada bicara, termasuk **tujuan** di balik ucapan (misalnya ucapan bernada sarkas yang lafaznya memuji tapi maksudnya menghina).
 
@@ -98,10 +98,7 @@ Dari Anas bin Malik radhiyallahu 'anhu, Rasulullah ﷺ bersabda:
 
 Hadis ini menghubungkan amalan batin dengan amalan zahir. Ancaman terhadap orang yang menyakiti tetangganya juga mengingatkan bahwa iman tampak dalam perilaku:
 
-> [!Hadits] HR. Bukhari no. 6016 & HR. Muslim no.46
-> لَا يَدْخُلُ الْجَنَّةَ مَنْ لَا يَأْمَنُ جَارُهُ بَوَائِقَهُ
->
-> *"Tidak akan masuk surga orang yang tetangganya tidak merasa aman dari keburukannya."* (Dari Abu Hurairah radhiyallahu 'anhu; [[HR. Bukhari no. 6016 & Muslim no. 46]])
+![[HR. Bukhari no. 6016 & Muslim no. 46#^muslim46]]
 
 Perkataan yang dinisbahkan kepada Utsman bin Affan radhiyallahu 'anhu (perlu ditelusuri lebih lanjut kesahihan sanadnya):
 
@@ -135,7 +132,7 @@ Diriwayatkan Al-Baihaqi dalam **Syu'abul Iman** (sanad dinilai *hasan* oleh pera
 
 Ketika ditanya kabar hafalan Qur'annya, ia menjawab seluruh hafalannya hilang **kecuali satu ayat** yang terus terngiang:
 
-![[Al-Hijr 1-15#^alhijr2]]
+![[015 Al-Hijr 1-15#^alhijr2]]
 
 Kisah ini menjadi bukti nyata betapa cepatnya Allah membolak-balikkan hati seseorang, dari ahli ibadah menjadi murtad hanya dalam hitungan momen godaan.
 
