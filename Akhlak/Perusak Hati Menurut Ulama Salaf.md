@@ -28,8 +28,8 @@ Rasulullah ﷺ bersabda:
 
 Allah ﷻ berfirman:
 
-![[An-Naba 1-40#^annaba10]]
-![[An-Naba 1-40#^annaba11]]
+![[078 An-Naba 1-40#^annaba10]]
+![[078 An-Naba 1-40#^annaba11]]
 
 **Penjelasan:** Tidur yang berlebihan menjadikan tubuh malas dan hati menjadi berat dalam menerima nasihat.
 
@@ -58,8 +58,8 @@ Untuk menjaga kesehatan hati:
 
 Inilah jalan untuk memperoleh *qalbun salim* (hati yang selamat), sebagaimana Allah ﷻ firmankan:
 
-![[Asy-Syu'ara 69-104#^syuara88]]
-![[Asy-Syu'ara 69-104#^syuara89]]
+![[026 Asy-Syu'ara 69-104#^syuara88]]
+![[026 Asy-Syu'ara 69-104#^syuara89]]
 
 Setiap yang berlebihan itu tidak baik karena akan merusak hati. Rusaknya hati akan menjadikan seseorang memiliki penyakit malas. [[Penyakit Malas|Catatan lain tentang bahaya berlebihan]]
 

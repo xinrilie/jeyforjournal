@@ -2,8 +2,8 @@
 
 Riya’ berasal dari kata *ru’yah*, yaitu melihat. Secara istilah, riya’ adalah menampakkan amal saleh agar manusia melihat lalu memberi pujian, kedudukan, atau keuntungan duniawi. Al-Qur’an mencela orang yang berbuat riya dan enggan menolong:
 
-![[Al-Ma'un 1-7#^almaun6]]
-![[Al-Ma'un 1-7#^almaun7]]
+![[107 Al-Ma'un 1-7#^almaun6]]
+![[107 Al-Ma'un 1-7#^almaun7]]
 
 Sum’ah berasal dari kata *sami‘a*, yaitu mendengar. Sum’ah adalah menceritakan atau memperdengarkan amal saleh yang sebelumnya tersembunyi agar memperoleh pujian, kedudukan, atau keuntungan duniawi.
 
@@ -14,7 +14,7 @@ Perbedaan itu menjelaskan waktu dan cara penyakitnya muncul, bukan bahwa salah s
 ## Ancaman dan Tanda-tandanya
 
 Allah melarang merusak pahala sedekah dengan menyebut-nyebutnya dan menyakiti penerima, seperti orang yang berinfak demi dilihat manusia. 
-![[Al-Baqarah 261-274#^albaqarah264]]
+![[002 Al-Baqarah 261-274#^albaqarah264]]
 
 Dalam riwayat Mahmud bin Labid, Rasulullah ﷺ menyebut riya’ sebagai syirik kecil.
 
@@ -55,17 +55,17 @@ Tiga pendorong utama yang dijelaskan Syekh Izzuddin bin Abdussalam dalam *Maqash
 
 1. **Terhalang dari hidayah dan taufik.** Hidayah adalah karunia Allah bagi orang yang kembali kepada-Nya. Berpaling dari kebenaran dapat membuat hati berpaling pula. Riya’ merusak keikhlasan yang menjadi sebab seseorang menerima petunjuk dan taufik.
 
-![[Asy-Syura 1-53#^syura13]]
+![[042 Asy-Syura 1-53#^syura13]]
 
-![[As-Saff 1-14#^assaff5]]
+![[061 As-Saff 1-14#^assaff5]]
 
 2. **Gelisah dan kehilangan ketenangan.** Pelaku khawatir niatnya terbongkar atau kecewa ketika pujian tidak datang. Orang yang ikhlas tenteram karena Allah melihat dan membalas amalnya.
 
-![[Ar-Rad 1-43#^arrad28]]
+![[013 Ar-Rad 1-43#^arrad28]]
 
 3. **Kehilangan wibawa dan pengaruh.** Kemuliaan datang dari Allah. Jika Allah menghinakan seseorang, manusia tidak dapat memuliakannya. Hasan al-Bashri dan Amir bin Syarahil pernah diminta menasihati gubernur Ibnu Hubairah tentang perintah Yazid yang zalim. Amir lebih dahulu menjawab dengan lunak, sedangkan Hasan menyatakan bahwa urusan akhirat harus diutamakan daripada menyenangkan Yazid dan mengingatkan gubernur agar takut kepada Allah. Ibnu Hubairah menangis dan menerima nasihat Hasan. Setelah keluar, Amir mengakui jawabannya terlalu lunak karena ingin menyenangkan gubernur, lalu berkata bahwa Hasan lebih mengetahui Allah dan lebih mengutamakan-Nya. Keberanian menyampaikan kebenaran dengan ikhlas dapat memberi pengaruh yang tidak didapat dari mencari muka.
 
-![[Al-Hajj 1-25#^hajj18]]
+![[022 Al-Hajj 1-25#^hajj18]]
 4. **Tidak tekun dalam amal dan pekerjaan.** Karena bergantung pada perhatian manusia atau keuntungan, pelaku dapat berhenti ketika tidak lagi dilihat, diliput, diawasi, atau diberi keuntungan. Dalam pekerjaan, ia bisa bermalas-malasan ketika tidak ada atasan.
 5. **Aib terbuka.** Orang yang riya dan sum’ah ingin mendapat pujian, penghormatan, atau kedudukan, tetapi Allah dapat membuka aibnya di dunia. Di akhirat tidak ada rahasia yang tersembunyi. Dalam hadis riwayat ath-Thabarani, Allah mengancam akan menyiarkan aib orang yang memperdengarkan amalnya.
 
@@ -73,10 +73,10 @@ Tiga pendorong utama yang dijelaskan Syekh Izzuddin bin Abdussalam dalam *Maqash
 
 6. **Pahala amal terhapus.** Keikhlasan merupakan syarat diterimanya amal. QS. Al-Bayyinah: 5 memerintahkan ibadah dengan memurnikan ketaatan kepada Allah, 
 
-![[Al-Bayyinah 1-8#^bayyinah5]]
+![[098 Al-Bayyinah 1-8#^bayyinah5]]
 sedangkan QS. Al-Furqan: 23 menggambarkan amal yang dijadikan debu beterbangan. Dalam hadis qudsi, Allah tidak membutuhkan sekutu dan meninggalkan amal yang dicampuri kesyirikan. Peringatan ini menuntut seseorang menjaga niat dan memperbaruinya, bukan berputus asa dari rahmat Allah ketika mendapati kekurangan dalam diri.
 
-![[Al-Furqan 21-34#^furqan23]]
+![[025 Al-Furqan 21-34#^furqan23]]
 
 ![[HR. Muslim no. 2985#^muslim2985]]
 7. **Azab di akhirat.** Dalam hadis sahih riwayat Muslim, tiga orang pertama yang diadili ialah orang yang mati syahid, orang berilmu atau pembaca Al-Qur’an, dan orang dermawan. Mereka mengira amalnya akan memasukkan mereka ke surga, tetapi mereka beramal agar disebut pemberani, alim atau dermawan. Setelah pengakuan itu, mereka diperintahkan masuk neraka.
