@@ -21,11 +21,11 @@ Seseorang bisa mengucapkan syahadat dan takbir, tetapi belum memahami siapa Alla
 
 Allah mengajak seluruh manusia menyembah-Nya karena Dia menciptakan mereka dan orang-orang sebelum mereka. Dia menjadikan bumi sebagai hamparan, langit sebagai atap, menurunkan hujan, dan menumbuhkan buah-buahan sebagai rezeki. Karena itu, jangan menjadikan tandingan bagi-Nya.
 
-![[Al-Baqarah 21-22#^8f1b3a]]
+![[002 Al-Baqarah 21-22#^albaqarah21]]
 
 Nabi Ibrahim mengajarkan pengenalan kepada Allah melalui pengakuan bahwa ketika sakit, Allah-lah yang menyembuhkan. Orang yang memahami bahwa segala sebab berada di bawah kuasa Allah tidak menganggap dokter atau obat sebagai pemberi kesembuhan yang berdiri sendiri.
 
-![[Asy-Syu'ara 69-104#^syuara80]]
+![[026 Asy-Syu'ara 69-104#^syuara80]]
 
 
 Ayat Kursi memiliki riwayat tentang keutamaannya setelah salat wajib. Membaca maknanya membantu menghadirkan pengenalan kepada Allah, bukan sekadar mengejar keutamaan bacaan. Ayat itu diuraikan menjadi sepuluh kalimat yang memperkenalkan Allah. Di antara nama Allah yang ditekankan ialah **Al-Hayy** dan **Al-Qayyum**: Allah Mahahidup dan terus mengurus seluruh makhluk, tidak mengantuk dan tidak tidur. Berbeda dari kamera pengawas atau penjaga yang bisa rusak, lengah, tertidur, atau mati, pengawasan Allah tidak pernah terhenti. Ketika tertimpa kesulitan, seorang hamba dapat memohon pertolongan dengan doa *Ya Hayyu ya Qayyum, bi rahmatika astaghith*.
@@ -54,7 +54,7 @@ Orang yang bepergian tanpa tujuan tidak tahu ke mana harus berjalan. Demikian pu
 
 Allah menciptakan jin dan manusia untuk beribadah kepada-Nya. Bekerja, berdagang, menikah, mengurus anak, dan mencari nafkah menjadi bagian dari kehidupan, tetapi semuanya dijalani sebagai sarana untuk beribadah, bukan tujuan tertinggi. Seorang pedagang yang terus mengulang rutinitas kerja pernah merenungkan apakah hidup hanya untuk mencari makan dan mengumpulkan harta. Setelah belajar agama, ia memahami bahwa tujuan hidupnya ialah mengabdi kepada Allah.
 
-![[Adz-Dzariyat 1-60#^adzdzariyat56]]
+![[051 Adz-Dzariyat 1-60#^adzdzariyat56]]
 
 
 Ketika tujuan akhirat menjadi tujuan utama, urusan dunia tetap dikerjakan dengan baik tanpa menjadikannya sumber seluruh harapan dan kecemasan. Dunia bukan tempat tinggal yang kekal. Ambisi dunia yang menguasai hati membuat seseorang takut kehilangan dan terus merasa miskin, sedangkan rezeki telah ditetapkan Allah. Kegelisahan semata tidak menambah rezeki dan tidak menyelesaikan masalah.
@@ -73,9 +73,9 @@ Berjumpa dengan saudara seiman juga dapat menjadi kesempatan beramal. Mengucapka
 
 Orang yang tersesat khawatir tidak sampai ke tujuan dan tidak tahu cara kembali. Mengenal tujuan saja belum cukup; seorang hamba juga perlu mengetahui jalan yang Allah ridhai. Setelah diutusnya Muhammad ﷺ, jalan itu ditempuh dengan beriman kepada beliau dan mengikuti petunjuk yang beliau bawa. Syahadat menggabungkan pengakuan bahwa hanya Allah yang berhak disembah dan pengakuan bahwa Muhammad adalah utusan-Nya.
 
-![[Asy-Syura 1-53#^syura52]]
+![[042 Asy-Syura 1-53#^syura52]]
 
-![[Ali-Imran 100-109#^aliimran102]]
+![[003 Ali-Imran 100-109#^aliimran102]]
 
 ![[HR. Muslim no. 153#^muslim153]]
 
@@ -90,7 +90,7 @@ Al-Qur’an dibaca dengan memahami dan merenungi petunjuk Allah, bukan sekadar m
 
 ![[HR. Muslim no. 223#^muslim223]]
 
-![[An-Nahl 90-100#^nahl92]]
+![[016 An-Nahl 90-100#^nahl92]]
 
 
 ### Berpuasa sunah secara rutin
@@ -122,7 +122,7 @@ Jika belum mampu menjaga seluruh amalan, jangan tinggalkan zikir. Zikir dengan l
 ![[HR. Tirmidzi no. 3375#^tirmidzi3375]]
 
 
-![[Ar-Rad 1-43#^arrad28]]
+![[013 Ar-Rad 1-43#^arrad28]]
 
 ## Tanya jawab
 
@@ -160,14 +160,14 @@ Tobat harus disertai harapan kepada Allah. Kisah seorang pembunuh seratus jiwa y
 ![[HR. Al-Bukhari, no. 6309 & HR. Muslim, no. 2747a#^muslim2747a]]
 
 
-![[Az-Zumar 53-63#^zumar53]]
+![[039 Az-Zumar 53-63#^zumar53]]
 
 ### Setelah utang lunas, hati masih gelisah
 
 Seseorang pernah memiliki utang yang mengandung dosa. Ia sering salat tahajud dan menangis karena takut sampai utangnya lunas, tetapi kemudian tetap merasa tidak tenang meskipun rumah, kendaraan, usaha, dan keluarganya tercukupi. Lunasinya utang dan terpenuhinya kebutuhan dunia tidak menghilangkan keperluan untuk memikirkan akhirat. Salah satu hal besar yang belum diketahui ialah keselamatan ketika melewati sirat di atas neraka. Semua manusia akan melewatinya, kemudian Allah menyelamatkan orang-orang bertakwa.
 
-![[Maryam 66-87#^maryam71]]
-![[Maryam 66-87#^maryam72]]
+![[019 Maryam 66-87#^maryam71]]
+![[019 Maryam 66-87#^maryam72]]
 
 Ada kisah bahwa Thawus, ketika melihat kepala kambing panggang di pasar, teringat kemungkinan dirinya diazab seperti itu. Rujukan awal dan ketepatan rincian kisah ini belum ditemukan.
 
