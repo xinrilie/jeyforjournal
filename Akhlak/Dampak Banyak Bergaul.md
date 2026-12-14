@@ -1,5 +1,3 @@
-# Dampak Banyak Bergaul
-
 ## Banyak Bergaul Membuat Hati Mati
 
 ![[Bahaya Bergaul Menurut Al Fudhail#^alfudhail-bahaya-bergaul]]

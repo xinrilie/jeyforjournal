@@ -5,7 +5,7 @@ Kemunafikan terbagi menjadi dua:
 - **Nifak i‘tiqadi**: menampakkan keislaman, tetapi menyembunyikan kekafiran di dalam hati. Bentuk ini mengeluarkan seseorang dari Islam dan pelakunya mendapat ancaman berada di lapisan paling bawah neraka. Ibnul Qayyim menyoroti panjangnya pembahasan tentang kaum munafik pada awal Surah Al-Baqarah: orang beriman disebut dalam empat ayat, orang kafir dalam dua ayat, dan orang munafik dalam tiga belas ayat.
 - **Nifak ‘amali**: sifat kemunafikan yang tampak pada perbuatan lahiriah, tetapi tidak dengan sendirinya mengeluarkan seseorang dari Islam. Contohnya, seseorang menampilkan kesalehan di hadapan orang ramai, tetapi berbeda ketika sendirian.
 
-![[Al-Baqarah 1-20#^baqarah13]]
+![[002 Al-Baqarah 1-20#^baqarah13]]
 
 Ciri nifak i‘tiqadi yang disebutkan ialah mendustakan Rasulullah ﷺ atau sebagian ajarannya, membenci Rasulullah ﷺ atau sebagian ajarannya, senang ketika agama beliau direndahkan, dan tidak senang ketika agama beliau mendapat kemenangan. Muhammad Abduh Tuasikal mengaitkan ciri-ciri itu dengan kelompok berpaham liberal atau Jaringan Islam Liberal dan memohon perlindungan Allah dari kesesatan. Itu adalah penilaian beliau terhadap kelompok tersebut; ciri-ciri ini tidak menjadi dasar untuk menebak isi hati atau memvonis individu.
 
@@ -53,11 +53,11 @@ Ali bin Abi Thalib dinukil berkata bahwa janji adalah utang dan celakalah orang 
 
 Allah melarang orang beriman mengkhianati Allah, Rasul, dan amanah yang dipercayakan kepada mereka,
 
-![[Al-Anfal 27-29#^alanfal27]]
+![[008 Al-Anfal 27-29#^alanfal27]]
 
 Serta memerintahkan agar amanah disampaikan kepada yang berhak menerimanya (An-Nisa’ [4]: 58).
 
-![[An-Nisa 58-70#^annisa58]]
+![[004 An-Nisa 58-70#^annisa58]]
 
 Rasulullah ﷺ memerintahkan agar amanah dikembalikan kepada orang yang mempercayakannya dan melarang membalas pengkhianatan dengan pengkhianatan.
 
@@ -79,7 +79,7 @@ Kepandaian berargumen yang dipakai untuk menyamarkan kebenaran dan memenangkan k
 
 Allah memerintahkan agar perjanjian ditepati dan sumpah tidak dibatalkan setelah diteguhkan, 
 
-![[An-Nahl 90-100#^928598]]
+![[016 An-Nahl 90-100#^nahl91]]
 
 ![[HR. Bukhari no. 3187 & Muslim no. 1735#^bukhari3187]]
 
