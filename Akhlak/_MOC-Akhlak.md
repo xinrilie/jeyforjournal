@@ -20,3 +20,4 @@ Indeks catatan akhlak dan penyucian jiwa. Lihat [[_MOC-Kajian]] untuk indeks kaj
 - [[Barangkali Kita Termasuk Munafik]]
 - [[Musuh-Musuh Manusia]]
 - [[Rasulullah Tidak Risau Kefakiran Menimpa Umatnya]]
+- [[Karakteristik Akhlak dalam Islam - Wasiat Luqman dan Hadis Al-Ashaj]]

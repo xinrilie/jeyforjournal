@@ -30,6 +30,8 @@ Indeks nukilan perkataan sahabat dan ulama yang dicatat di vault.
 - [[Pikiran dan Kehendak - Ibnu Taimiyah]] | Keterangan Ibnu Taimiyah tentang pangkal berpikir dan kehendak
 - [[Jawaban Imam Malik tentang Istiwa]] | Perkataan Imam Malik tentang makna istiwa dan kaifiatnya
 - [[Al-Muzani tentang Penghuni Surga dan Takdir]] | Ucapan Al-Muzani tentang amal penghuni surga yang berjalan atas kehendak dan kuasa Allah
+- [[Ibnu Taimiyah tentang Ahlus Sunnah Mengikuti Kebenaran dan Menyayangi Makhluk]] | Perkataan Ibnu Taimiyah bahwa Ahlus Sunnah mengikuti kebenaran dan menyayangi makhluk
+- [[Ragu terhadap Kekafiran Orang Kafir]] | Perkataan Imam Ahmad dan Sulaiman bin Abdullah tentang ragu terhadap kekafiran orang kafir
 
 ## Akhlak dan Persahabatan
 - [[Asy Syafii tentang Menghindari Kenyang]] | Ucapan Imam Asy-Syafi‘i tentang dampak kekenyangan terhadap badan, hati, kecerdasan, tidur, dan ibadah
