@@ -16,15 +16,18 @@ push catatan ke GitHub
 GitHub webhook ──► POST /api/vault/webhook
         │
         ▼
-git pull ──► parse Markdown ──► chunk ──► embedding lokal (sentence-transformers)
+GitHub Actions (push vault) ──► build index (fastembed ONNX) ──► commit index/
+        │
+        ▼
+push/commit ──► webhook ──► git pull ──► load index prebuilt
         │
         ▼
 tanya di chat ──► cari chunk paling relevan ──► Groq LLM ──► jawaban + sumber
 ```
 
-- Embedding berjalan lokal di server (tanpa biaya per query)
+- Embedding berjalan lokal dengan fastembed (ONNX), ringan di CPU
 - LLM memakai Groq API (model `openai/gpt-oss-120b`, bisa diganti via `GROQ_MODEL`)
-- Index disimpan sebagai `vectors.npy` + `chunks.json` di persistent disk
+- Index di-precompute GitHub Actions dan disimpan di `index/` (`vectors.npy` + `chunks.json`), cocok untuk Render free yang filesystem-nya ephemeral
 - Endpoint API dilindungi `X-API-Key`; webhook diverifikasi dengan signature HMAC GitHub
 
 ## Struktur repo
@@ -42,6 +45,8 @@ tanya di chat ──► cari chunk paling relevan ──► Groq LLM ──► j
 │   ├── Ayat/
 │   ├── ...
 │   └── _MOC-Kajian.md
+├── index/                # index embedding prebuilt (auto-generated)
+├── render.yaml           # blueprint deploy Render (free)
 └── graphify-out/         # knowledge graph catatan (generated)
 ```
 

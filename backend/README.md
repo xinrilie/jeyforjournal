@@ -1,6 +1,8 @@
 ﻿# Jejak Backend
 
-Jejak: asisten catatan pribadi. Backend FastAPI untuk tanya-jawab catatan di `vault/` (RAG: sentence-transformers lokal + Groq).
+Jejak: asisten catatan pribadi. Backend FastAPI untuk tanya-jawab catatan di `vault/` (RAG: fastembed ONNX lokal + Groq).
+
+Index pencarian di-precompute oleh GitHub Actions ke `../index/` setiap catatan berubah, jadi Render free tidak perlu embedding ulang saat cold start.
 
 ## Jalankan lokal
 
@@ -40,8 +42,9 @@ curl -X POST http://localhost:8000/api/chat -H "X-API-Key: token-pribadi" -H "Co
 ## Env Render
 
 - `GROQ_API_KEY`, `API_KEY`, `GITHUB_WEBHOOK_SECRET`
-- `DATA_DIR=/opt/render/project/src/data` + persistent disk 1GB di path itu
+- `USE_PREBUILT_INDEX=1`, `DATA_DIR=/tmp/jejak-data`
 - `ALLOWED_ORIGINS=https://<frontend-vercel>`
+- Blueprint tersedia di `../render.yaml` (plan free, tanpa persistent disk)
 
 Build directory `backend`, start command:
 
@@ -49,4 +52,4 @@ Build directory `backend`, start command:
 uvicorn jejak.main:app --app-dir src --host 0.0.0.0 --port $PORT
 ```
 
-Setelah deploy pertama, panggil `POST /api/vault/sync` sekali (index tersimpan di persistent disk).
+Setelah deploy pertama, panggil `POST /api/vault/sync` sekali untuk load index prebuilt dari repo.

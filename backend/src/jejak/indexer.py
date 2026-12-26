@@ -39,11 +39,13 @@ class Indexer:
     def mark_indexing(self, notes: list[Note]) -> None:
         self.status = IndexStatus(status="indexing", progress=0.0, note_count=len(notes))
 
-    def load_existing(self) -> None:
-        store = VectorIndex.load(self.index_dir)
-        if store is not None:
-            self.store = store
-            self.status = IndexStatus(status="ready", progress=1.0, note_count=len({c.path for c in store.chunks}))
+    def load_existing(self, directory: Path | None = None) -> bool:
+        store = VectorIndex.load(directory or self.index_dir)
+        if store is None:
+            return False
+        self.store = store
+        self.status = IndexStatus(status="ready", progress=1.0, note_count=len({c.path for c in store.chunks}))
+        return True
 
     def _build_chunks(self, notes: list[Note]) -> list[Chunk]:
         chunks: list[Chunk] = []

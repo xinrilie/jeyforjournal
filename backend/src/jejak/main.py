@@ -19,7 +19,7 @@ from fastapi import BackgroundTasks, Depends, FastAPI, File, Header, HTTPExcepti
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
-from jejak.embeddings import Embedder, LocalEmbedder
+from jejak.embeddings import DEFAULT_MODEL, Embedder, LocalEmbedder
 from jejak.indexer import Indexer, IndexStatus
 from jejak.llm import GroqLLM, LLM
 from jejak.rag import answer_question
@@ -30,6 +30,7 @@ logger = logging.getLogger(__name__)
 MAX_UPLOAD_BYTES = 100 * 1024 * 1024
 REPO_ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_VAULT_DIR = REPO_ROOT / "vault"
+PREBUILT_INDEX_DIR = REPO_ROOT / "index"
 
 
 class ChatRequest(BaseModel):
@@ -71,14 +72,16 @@ def create_app(
     vault_path = Path(vault_dir) if vault_dir is not None else Path(os.getenv("VAULT_DIR") or DEFAULT_VAULT_DIR)
     resolved_api_key = api_key if api_key is not None else os.getenv("API_KEY", "")
     resolved_webhook_secret = webhook_secret if webhook_secret is not None else os.getenv("GITHUB_WEBHOOK_SECRET", "")
+    use_prebuilt = os.getenv("USE_PREBUILT_INDEX", "").lower() in {"1", "true", "yes"}
 
-    embedder = embedder or LocalEmbedder(os.getenv("EMBED_MODEL", "all-MiniLM-L6-v2"))
+    embedder = embedder or LocalEmbedder(os.getenv("EMBED_MODEL", DEFAULT_MODEL))
     indexer = Indexer(embedder=embedder, index_dir=data_path / "index")
     state: dict[str, object] = {"llm": llm}
 
     @asynccontextmanager
     async def lifespan(_: FastAPI):
-        indexer.load_existing()
+        if not indexer.load_existing() and use_prebuilt:
+            indexer.load_existing(PREBUILT_INDEX_DIR)
         yield
 
     app = FastAPI(title="Jejak API", lifespan=lifespan)
@@ -111,6 +114,8 @@ def create_app(
     async def sync_and_index() -> None:
         try:
             await asyncio.to_thread(git_pull, vault_path)
+            if use_prebuilt and indexer.load_existing(PREBUILT_INDEX_DIR):
+                return
             notes = await asyncio.to_thread(parse_vault_dir, vault_path)
         except Exception as exc:
             logger.exception("Sync vault gagal")
