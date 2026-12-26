@@ -55,6 +55,6 @@ tanya di chat ──► cari chunk paling relevan ──► Groq LLM ──► j
 - [x] Backend: sync vault dari git, indexing, RAG chat, webhook, API key
 - [x] Test suite backend (26 test)
 - [ ] Frontend PWA (mobile-first)
-- [ ] Deploy backend (Render) + frontend (Vercel)
+- [ ] Deploy backend (Hugging Face Spaces free / Render) + frontend (Vercel)
 
 Detail menjalankan backend: lihat [`backend/README.md`](backend/README.md).
