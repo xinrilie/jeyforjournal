@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+import time
 from typing import Protocol
 
 class LLM(Protocol):
@@ -10,6 +11,8 @@ class LLM(Protocol):
 
 DEFAULT_MODEL = "openai/gpt-oss-120b"
 DEFAULT_REASONING_EFFORT = "low"
+RETRY_ATTEMPTS = 3
+RETRY_DELAY_SECONDS = 1.5
 
 class GroqLLM:
     def __init__(
@@ -28,11 +31,22 @@ class GroqLLM:
         self._client = Groq(api_key=key)
 
     def generate(self, prompt: str) -> str:
-        response = self._client.chat.completions.create(
-            model=self.model,
-            messages=[{"role": "user", "content": prompt}],
-            temperature=0.3,
-            max_completion_tokens=1500,
-            reasoning_effort=self.reasoning_effort,
-        )
-        return response.choices[0].message.content or ""
+        from groq import APIConnectionError, APITimeoutError, InternalServerError
+
+        last_error: Exception | None = None
+        for attempt in range(RETRY_ATTEMPTS):
+            try:
+                response = self._client.chat.completions.create(
+                    model=self.model,
+                    messages=[{"role": "user", "content": prompt}],
+                    temperature=0.3,
+                    max_completion_tokens=1500,
+                    reasoning_effort=self.reasoning_effort,
+                )
+                return response.choices[0].message.content or ""
+            except (APIConnectionError, APITimeoutError, InternalServerError) as exc:
+                last_error = exc
+                if attempt + 1 < RETRY_ATTEMPTS:
+                    time.sleep(RETRY_DELAY_SECONDS * (attempt + 1))
+        assert last_error is not None
+        raise last_error
