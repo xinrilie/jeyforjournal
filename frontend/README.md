@@ -13,6 +13,9 @@ Buka http://localhost:4173, isi URL backend dan API key di layar awal.
 
 ## Deploy Vercel
 
-- Import repo, Root Directory = `frontend`
-- Framework Preset = Other, tanpa build command, output directory `.`
-- Setelah deploy, tambahkan domain Vercel ke `ALLOWED_ORIGINS` backend (opsional; saat ini `*`).
+Produksi: <https://jejak-jey-88cd.vercel.app> (project `jejak`, tim `jey-88cd`).
+
+- Import repo `xinrilie/jeyforjournal`, Root Directory = `frontend`
+- Framework Preset = Other, tanpa build command / output directory
+- Tiap push ke `main` yang mengubah `frontend/` otomatis deploy ulang
+- CORS backend saat ini `ALLOWED_ORIGINS=*`, jadi tidak perlu ubah env

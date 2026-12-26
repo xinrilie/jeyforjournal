@@ -6,7 +6,7 @@ Repo ini menggabungkan tiga hal:
 
 - `vault/` — catatan kajian pribadi (fiqih, hadits, ayat, aqidah, akhlak, sirah, doa, dan lainnya) dalam format Obsidian Markdown
 - `backend/` — API RAG (retrieval-augmented generation) untuk mencari dan menjawab dari catatan tersebut
-- `frontend/` — PWA mobile-first vanilla JS (tanpa build step) untuk bertanya dan membaca sumber
+- `frontend/` — PWA mobile-first vanilla JS + CSS lokal (tanpa build step) untuk bertanya dan membaca sumber
 
 ## Cara kerja
 
@@ -46,7 +46,7 @@ tanya di chat ──► cari chunk paling relevan ──► Groq LLM ──► j
 │   ├── Ayat/
 │   ├── ...
 │   └── _MOC-Kajian.md
-├── frontend/             # PWA vanilla JS + Tailwind-free CSS, manifest & service worker
+├── frontend/             # PWA vanilla JS + CSS lokal, manifest & service worker
 │   ├── index.html
 │   ├── app.js
 │   ├── styles.css
@@ -64,6 +64,6 @@ tanya di chat ──► cari chunk paling relevan ──► Groq LLM ──► j
 - [x] Test suite backend (26 test)
 - [x] Frontend PWA (mobile-first, vanilla JS, installable)
 - [x] Deploy backend ke VPS Altare (`https://patch-athletic-cameron-tender.trycloudflare.com`)
-- [ ] Deploy frontend ke Vercel
+- [x] Deploy frontend ke Vercel (`https://jejak-jey-88cd.vercel.app`)
 
 Detail menjalankan backend: lihat [`backend/README.md`](backend/README.md).
