@@ -430,6 +430,24 @@ button { -webkit-tap-highlight-color: transparent; }
   border-left: 2px solid var(--gold);
   color: var(--ink-soft);
 }
+.answer table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 0.7em 0;
+  font-family: var(--font-ui);
+  font-size: 0.82em;
+  line-height: 1.5;
+}
+.answer th, .answer td {
+  padding: 6px 9px;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.answer th { background: #eceee6; font-weight: 600; }
+.answer hr { border: none; border-top: 1px solid var(--line); margin: 1em 0; }
 
 .sources-wrap { margin-top: 14px; }
 .sources-label {
@@ -517,7 +535,13 @@ details.source[open] summary { border-color: var(--emerald); color: var(--ink); 
   font-size: 12.5px;
   color: var(--ink-soft);
 }
-.source-content { margin-top: 4px; }
+.source-content {
+  margin-top: 4px;
+  max-height: min(58dvh, 460px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 4px;
+}
 .source-content .answer {
   font-size: 15.5px;
   line-height: 1.6;
