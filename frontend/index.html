@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Jejak — catatan pribadi</title>
+  <meta name="description" content="Jejak: tanya-jawab catatan kajian pribadi, lengkap dengan sumbernya.">
+  <meta name="theme-color" content="#1d5646">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-name">Jejak</span>
+        <span class="brand-sub">catatan pribadi</span>
+      </div>
+      <button class="icon-btn" id="open-settings" type="button" aria-label="Buka pengaturan" hidden>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h10M18 7h2M4 17h2M10 17h10"/>
+          <circle cx="16" cy="7" r="2.2"/>
+          <circle cx="8" cy="17" r="2.2"/>
+        </svg>
+      </button>
+    </header>
+
+    <main class="main" id="main">
+      <section id="setup-view" class="setup-view" aria-labelledby="setup-title">
+        <div class="setup-hero">
+          <h1 id="setup-title">Jejak</h1>
+          <p class="setup-lede">Tanya catatan kajianmu. Jawaban diambil dari vault, dengan sumber yang bisa dibuka.</p>
+          <div class="rule" aria-hidden="true"></div>
+        </div>
+
+        <form id="setup-form" class="form" novalidate>
+          <div class="field">
+            <label for="setup-base">URL backend</label>
+            <input id="setup-base" name="baseUrl" type="url" inputmode="url" autocomplete="url" placeholder="https://...trycloudflare.com" required>
+          </div>
+          <div class="field">
+            <label for="setup-key">API key</label>
+            <div class="input-row">
+              <input id="setup-key" name="apiKey" type="password" autocomplete="off" placeholder="token pribadimu" required>
+              <button class="reveal-btn" type="button" data-toggle="setup-key" aria-label="Tampilkan API key">Lihat</button>
+            </div>
+          </div>
+          <p class="form-error" id="setup-error" role="alert" hidden></p>
+          <button class="btn-primary" type="submit">Mulai</button>
+        </form>
+
+        <details class="note">
+          <summary>Kenapa perlu API key?</summary>
+          <p>Backend Jejak dilindungi token pribadi supaya hanya kamu yang bisa bertanya dan memakai kuota Groq. Token disimpan hanya di browser ini.</p>
+        </details>
+      </section>
+
+      <section id="chat-view" class="chat-view" aria-label="Percakapan" hidden>
+        <div id="empty-state" class="empty-state">
+          <h2>Tanya catatanmu.</h2>
+          <p>Jawaban diambil dari 529 catatan kajian, lengkap dengan sumbernya.</p>
+          <div class="suggestions" role="group" aria-label="Contoh pertanyaan">
+            <button type="button" class="suggestion" data-query="Bagaimana panduan shalat istikharah?">Bagaimana panduan shalat istikharah?</button>
+            <button type="button" class="suggestion" data-query="Apa makna syahadat?">Apa makna syahadat?</button>
+            <button type="button" class="suggestion" data-query="Mengapa hati sulit istiqamah?">Mengapa hati sulit istiqamah?</button>
+          </div>
+        </div>
+        <div id="messages" class="messages" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer id="composer" class="composer" hidden>
+      <form id="chat-form" class="composer-form">
+        <label class="sr-only" for="chat-input">Pertanyaan</label>
+        <textarea id="chat-input" rows="1" placeholder="Tanya catatan..." maxlength="4000" enterkeyhint="send"></textarea>
+        <button id="send-btn" class="send-btn" type="submit" aria-label="Kirim pertanyaan" disabled>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+          </svg>
+        </button>
+      </form>
+    </footer>
+  </div>
+
+  <dialog id="settings-dialog" class="dialog" aria-labelledby="settings-title">
+    <form id="settings-form" class="dialog-form" novalidate>
+      <div class="dialog-head">
+        <h2 id="settings-title">Pengaturan</h2>
+        <button type="button" class="icon-btn" id="close-settings" aria-label="Tutup pengaturan">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="field">
+        <label for="settings-base">URL backend</label>
+        <input id="settings-base" name="baseUrl" type="url" inputmode="url" autocomplete="url" required>
+      </div>
+      <div class="field">
+        <label for="settings-key">API key</label>
+        <div class="input-row">
+          <input id="settings-key" name="apiKey" type="password" autocomplete="off" required>
+          <button class="reveal-btn" type="button" data-toggle="settings-key" aria-label="Tampilkan API key">Lihat</button>
+        </div>
+      </div>
+      <p class="form-error" id="settings-error" role="alert" hidden></p>
+      <div class="dialog-actions">
+        <button type="submit" class="btn-primary">Simpan</button>
+        <button type="button" class="btn-ghost" id="cancel-settings">Batal</button>
+      </div>
+    </form>
+    <div class="dialog-danger">
+      <button type="button" class="btn-danger" id="clear-history">Hapus riwayat chat</button>
+    </div>
+  </dialog>
+
+  <script src="./vendor/marked.min.js"></script>
+  <script src="./vendor/purify.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

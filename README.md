@@ -2,10 +2,11 @@
 
 Asisten catatan pribadi. Tanya konsep fiqih, hadits, ayat, atau akhlak, lalu Jejak menjawab berdasarkan catatan kajian di vault ini — bukan dari ingatan model — dan menyertakan catatan sumbernya.
 
-Repo ini menggabungkan dua hal:
+Repo ini menggabungkan tiga hal:
 
 - `vault/` — catatan kajian pribadi (fiqih, hadits, ayat, aqidah, akhlak, sirah, doa, dan lainnya) dalam format Obsidian Markdown
 - `backend/` — API RAG (retrieval-augmented generation) untuk mencari dan menjawab dari catatan tersebut
+- `frontend/` — PWA mobile-first vanilla JS (tanpa build step) untuk bertanya dan membaca sumber
 
 ## Cara kerja
 
@@ -45,7 +46,14 @@ tanya di chat ──► cari chunk paling relevan ──► Groq LLM ──► j
 │   ├── Ayat/
 │   ├── ...
 │   └── _MOC-Kajian.md
+├── frontend/             # PWA vanilla JS + Tailwind-free CSS, manifest & service worker
+│   ├── index.html
+│   ├── app.js
+│   ├── styles.css
+│   ├── manifest.webmanifest
+│   └── sw.js
 ├── index/                # index embedding prebuilt (auto-generated)
+├── deploy/hf-space/      # Dockerfile alternatif Hugging Face Spaces
 ├── render.yaml           # blueprint deploy Render (free)
 └── graphify-out/         # knowledge graph catatan (generated)
 ```
@@ -54,7 +62,8 @@ tanya di chat ──► cari chunk paling relevan ──► Groq LLM ──► j
 
 - [x] Backend: sync vault dari git, indexing, RAG chat, webhook, API key
 - [x] Test suite backend (26 test)
-- [ ] Frontend PWA (mobile-first)
-- [ ] Deploy backend (Hugging Face Spaces free / Render) + frontend (Vercel)
+- [x] Frontend PWA (mobile-first, vanilla JS, installable)
+- [x] Deploy backend ke VPS Altare (`https://patch-athletic-cameron-tender.trycloudflare.com`)
+- [ ] Deploy frontend ke Vercel
 
 Detail menjalankan backend: lihat [`backend/README.md`](backend/README.md).
