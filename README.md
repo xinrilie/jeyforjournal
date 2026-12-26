@@ -64,6 +64,6 @@ tanya di chat ──► cari chunk paling relevan ──► Groq LLM ──► j
 - [x] Test suite backend (26 test)
 - [x] Frontend PWA (mobile-first, vanilla JS, installable)
 - [x] Deploy backend ke VPS Altare (`https://patch-athletic-cameron-tender.trycloudflare.com`)
-- [x] Deploy frontend ke Vercel (`https://jejak-jey-88cd.vercel.app`)
+- [x] Deploy frontend ke Vercel (`https://jejak-jey.vercel.app`)
 
 Detail menjalankan backend: lihat [`backend/README.md`](backend/README.md).

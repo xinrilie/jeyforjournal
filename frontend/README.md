@@ -13,7 +13,7 @@ Buka http://localhost:4173, isi URL backend dan API key di layar awal.
 
 ## Deploy Vercel
 
-Produksi: <https://jejak-jey-88cd.vercel.app> (project `jejak`, tim `jey-88cd`).
+Produksi: <https://jejak-jey.vercel.app> (project `jejak-jey`, tim `jey-88cd`).
 
 - Import repo `xinrilie/jeyforjournal`, Root Directory = `frontend`
 - Framework Preset = Other, tanpa build command / output directory
