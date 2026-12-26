@@ -14,9 +14,6 @@ Repo ini menggabungkan tiga hal:
 push catatan ke GitHub
         │
         ▼
-GitHub webhook ──► POST /api/vault/webhook
-        │
-        ▼
 GitHub Actions (push vault) ──► build index (fastembed ONNX) ──► commit index/
         │
         ▼
@@ -26,9 +23,9 @@ push/commit ──► webhook ──► git pull ──► load index prebuilt
 tanya di chat ──► cari chunk paling relevan ──► Groq LLM ──► jawaban + sumber
 ```
 
-- Embedding berjalan lokal dengan fastembed (ONNX), ringan di CPU
+- Embedding berjalan lokal dengan fastembed (ONNX) model multilingual, ringan di CPU
 - LLM memakai Groq API (model `openai/gpt-oss-120b`, bisa diganti via `GROQ_MODEL`)
-- Index di-precompute GitHub Actions dan disimpan di `index/` (`vectors.npy` + `chunks.json`), cocok untuk Render free yang filesystem-nya ephemeral
+- Index di-precompute GitHub Actions dan disimpan di `index/` (`vectors.npy` + `chunks.json`)
 - Endpoint API dilindungi `X-API-Key`; webhook diverifikasi dengan signature HMAC GitHub
 
 ## Struktur repo
@@ -41,27 +38,15 @@ tanya di chat ──► cari chunk paling relevan ──► Groq LLM ──► j
 │   ├── tests/            # pytest
 │   └── README.md         # cara jalan lokal, endpoint, env, setup webhook
 ├── vault/                # catatan Obsidian
-│   ├── Fiqih/
-│   ├── Hadist/
-│   ├── Ayat/
-│   ├── ...
-│   └── _MOC-Kajian.md
 ├── frontend/             # PWA vanilla JS + CSS lokal, manifest & service worker
-│   ├── index.html
-│   ├── app.js
-│   ├── styles.css
-│   ├── manifest.webmanifest
-│   └── sw.js
 ├── index/                # index embedding prebuilt (auto-generated)
-├── deploy/hf-space/      # Dockerfile alternatif Hugging Face Spaces
-├── render.yaml           # blueprint deploy Render (free)
-└── graphify-out/         # knowledge graph catatan (generated)
+└── .github/workflows/    # rebuild index otomatis saat vault berubah
 ```
 
 ## Status
 
 - [x] Backend: sync vault dari git, indexing, RAG chat, webhook, API key
-- [x] Test suite backend (26 test)
+- [x] Test suite backend
 - [x] Frontend PWA (mobile-first, vanilla JS, installable)
 - [x] Deploy backend ke VPS Altare (`https://patch-athletic-cameron-tender.trycloudflare.com`)
 - [x] Deploy frontend ke Vercel (`https://jejak-jey.vercel.app`)

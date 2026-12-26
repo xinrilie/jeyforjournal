@@ -107,3 +107,58 @@ def test_retrieve_finds_title_match_even_when_vector_score_is_low():
     results = retrieve("Apa itu ihsan menurut Ibnu Katsir?", Embedder(), store, k=3)
 
     assert any(r.chunk.path == "Ihsan.md" for r in results)
+
+
+def test_retrieve_lexical_match_finds_paraphrase_chunk():
+    from jejak.rag import retrieve
+    from jejak.store import VectorIndex
+
+    class Embedder:
+        def embed(self, texts):
+            return np.array([[1.0, 0.0]], dtype=np.float32)
+
+    chunks = [
+        Chunk(id="lain.md#0", path="lain.md", title="Catatan Lain", text="tidak berhubungan"),
+        Chunk(
+            id="HR. Muslim no. 2654.md#0",
+            path="Hadist/Shahih/HR. Muslim no. 2654.md",
+            title="HR. Muslim no. 2654",
+            text="Allah membolak-balikkan hati manusia lalu Rasulullah berdoa agar hati kami dipalingkan kepada ketaatan.",
+        ),
+    ]
+    vectors = np.array([[0.5, 0.0], [0.2, 0.0]], dtype=np.float32)
+    store = VectorIndex(chunks=chunks, vectors=vectors)
+
+    results = retrieve("aku minta doa biar hati gak terbolak balik", Embedder(), store, k=1)
+
+    assert any("membolak-balikkan hati" in r.chunk.text for r in results)
+
+def test_retrieve_follows_obsidian_embeds_to_embedded_note():
+    from jejak.rag import retrieve
+    from jejak.store import VectorIndex
+
+    class Embedder:
+        def embed(self, texts):
+            return np.array([[1.0, 0.0]], dtype=np.float32)
+
+    chunks = [
+        Chunk(
+            id="Doa/Doa Meminta Istiqamah.md#0",
+            path="Doa/Doa Meminta Istiqamah.md",
+            title="Doa Meminta Istiqamah",
+            text="Nabi sering berdoa agar hati diteguhkan. ![[HR. Tirmidzi no. 3522#^tirmidzi3522]]",
+        ),
+        Chunk(
+            id="Hadist/Hasan/HR. Tirmidzi no. 3522.md#0",
+            path="Hadist/Hasan/HR. Tirmidzi no. 3522.md",
+            title="HR. Tirmidzi no. 3522",
+            text="Ya muqallibal qulub tsabbit qalbi ala dinik. ^tirmidzi3522",
+        ),
+    ]
+    vectors = np.array([[0.8, 0.0], [0.1, 0.0]], dtype=np.float32)
+    store = VectorIndex(chunks=chunks, vectors=vectors)
+
+    results = retrieve("minta doa biar hati ga terbolak balik", Embedder(), store, k=1)
+
+    assert results[0].chunk.path == "Doa/Doa Meminta Istiqamah.md"
+    assert any(r.chunk.path == "Hadist/Hasan/HR. Tirmidzi no. 3522.md" for r in results)

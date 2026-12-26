@@ -2,7 +2,7 @@
 
 Jejak: asisten catatan pribadi. Backend FastAPI untuk tanya-jawab catatan di `vault/` (RAG: fastembed ONNX lokal + Groq).
 
-Index pencarian di-precompute oleh GitHub Actions ke `../index/` setiap catatan berubah, jadi Render free tidak perlu embedding ulang saat cold start.
+Index pencarian di-precompute oleh GitHub Actions ke `../index/` setiap catatan berubah.
 
 ## Jalankan lokal
 
@@ -17,7 +17,7 @@ D:\Python312\python.exe -X utf8 -m uvicorn jejak.main:app --app-dir src --reload
 # Sync index dari vault di repo root
 curl -X POST http://localhost:8000/api/vault/sync -H "X-API-Key: token-pribadi"
 curl http://localhost:8000/api/vault/status -H "X-API-Key: token-pribadi"
-curl -X POST http://localhost:8000/api/chat -H "X-API-Key: token-pribadi" -H "Content-Type: application/json" -d '{"query":"Apa hukum puasa Arafah?"}'
+curl -X POST http://localhost:8000/api/chat -H "X-API-Key: token-pribadi" -H "Content-Type: application/json" -d '{"query":"Bagaimana doa agar hati tidak terbolak-balik?"}'
 ```
 
 ## Endpoint
@@ -35,22 +35,21 @@ curl -X POST http://localhost:8000/api/chat -H "X-API-Key: token-pribadi" -H "Co
 ## Webhook GitHub
 
 1. Repo -> Settings -> Webhooks -> Add webhook
-2. Payload URL: `https://<backend-render>/api/vault/webhook`
+2. Payload URL: `https://<backend>/api/vault/webhook`
 3. Content type: `application/json`
 4. Secret: sama dengan env `GITHUB_WEBHOOK_SECRET`
 5. Event: hanya `push`
 
-## Env Render
+## Env
 
 - `GROQ_API_KEY`, `API_KEY`, `GITHUB_WEBHOOK_SECRET`
-- `USE_PREBUILT_INDEX=1`, `DATA_DIR=/tmp/jejak-data`
-- `ALLOWED_ORIGINS=https://<frontend-vercel>`
-- Blueprint tersedia di `../render.yaml` (plan free, tanpa persistent disk)
+- `USE_PREBUILT_INDEX=1`, `DATA_DIR=...`, `VAULT_DIR=...`
+- `ALLOWED_ORIGINS` (default `*`)
 
-Build directory `backend`, start command:
+Start command:
 
 ```bash
-uvicorn jejak.main:app --app-dir src --host 0.0.0.0 --port $PORT
+uvicorn jejak.main:app --app-dir src --host 127.0.0.1 --port 20133
 ```
 
 Setelah deploy pertama, panggil `POST /api/vault/sync` sekali untuk load index prebuilt dari repo.
