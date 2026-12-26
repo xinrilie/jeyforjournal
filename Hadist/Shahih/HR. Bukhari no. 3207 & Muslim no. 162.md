@@ -16,4 +16,4 @@ Sumber: [Sahih al-Bukhari no. 3207](https://sunnah.com/bukhari:3207); terjemahan
 
 Sumber: [Sahih Muslim no. 162 dalam penomoran yang dipakai sebagian rujukan Indonesia](https://sunnah.com/muslim:164a); penomoran laman Sunnah.com adalah 164a. Terjemahan Indonesia sepadan: [Muslim.or.id, “Mengenal Alam Malaikat (Bag. 1)”](https://muslim.or.id/25445-mengenal-alam-malaikat-1.html).
 
-#malaikat #baitul-makmur #isra-mikraj
+#malaikat #baitul-makmur #isra-mikraj #hadits #sahih

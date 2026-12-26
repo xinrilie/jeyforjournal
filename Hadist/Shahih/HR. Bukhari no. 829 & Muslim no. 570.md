@@ -16,4 +16,4 @@
 
 Sumber: [Sahih al-Bukhari no. 1224 (penomoran Sunnah.com; no. 829 dalam rujukan Bulughul Maram)](https://sunnah.com/bukhari:1224), [Sahih Muslim no. 570a](https://sunnah.com/muslim:570a), [Bulughul Maram, hadis 350](https://portainer.sunnah.com/bulugh/2).
 
-#salat #sujud-sahwi #tasyahud-awal
+#salat #sujud-sahwi #tasyahud-awal #hadits #sahih

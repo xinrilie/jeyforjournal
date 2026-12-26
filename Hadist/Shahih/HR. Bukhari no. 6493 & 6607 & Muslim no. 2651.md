@@ -34,4 +34,4 @@ Sumber:
 - [Sahih al-Bukhari no. 6607](https://sunnah.com/bukhari:6607) · [Terjemahan Indonesia](https://www.hadits.id/hadits/bukhari/6607)
 - [Sahih Muslim no. 2651](https://sunnah.com/muslim:2651)
 
-#akhirat #suul-khatimah #takdir #amal
+#akhirat #suul-khatimah #takdir #amal #hadits #sahih

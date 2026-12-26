@@ -5,4 +5,8 @@
 > 
 > “_Sesungguhnya Allah ‘Azza wa Jalla membentangkan tangan-Nya di waktu malam agar orang yang berbuat dosa di siang hari bertaubat, dan membentangkan tangan-Nya di waktu siang agar orang yang berbuat dosa di malam hari bertaubat, hingga matahari terbit dari barat._” (HR. Muslim, no. 2759) ^322f99
 
-#hadits #sahih #taubat #dosa
+**Derajat:** Sahih, tercantum dalam *Shahih Muslim* no. 2759 dari Abu Musa al-Asy'ari radhiyallahu 'anhu.
+
+Sumber: [Shahih Muslim no. 2759](https://sunnah.com/muslim:2759).
+
+#hadits #taubat #dosa #sahih

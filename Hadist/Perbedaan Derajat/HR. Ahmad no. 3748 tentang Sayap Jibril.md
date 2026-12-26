@@ -1,7 +1,7 @@
 > [!Hadits] HR. Ahmad no. 3748
 > رَأَى رَسُولُ اللَّهِ صلى الله عليه وسلم جِبْرِيلَ فِي صُورَتِهِ، وَلَهُ سِتُّ مِائَةِ جَنَاحٍ، كُلُّ جَنَاحٍ مِنْهَا قَدْ سَدَّ الْأُفُقَ، يَسْقُطُ مِنْ جَنَاحِهِ مِنَ التَّهَاوِيلِ وَالدُّرِّ وَالْيَاقُوتِ مَا اللَّهُ بِهِ عَلِيمٌ
 >
-> Dari Abdullah bin Mas‘ud رضي الله عنه: “Rasulullah ﷺ melihat Jibril dalam rupa aslinya. Ia memiliki 600 sayap; setiap sayap menutupi ufuk. Dari sayapnya berjatuhan kilauan, mutiara, dan yaqut yang hanya Allah mengetahui kadarnya.” ^ahmad3748jibril
+> Dari Abdullah bin Mas‘ud رضي الله عنه: “Rasulullah ﷺ melihat Jibril dalam rupa aslinya. Ia memiliki 600 sayap; setiap sayap menutupi ufuk. Dari sayapnya berjatuhan kilauan, mutiara, dan yaqut yang hanya Allah mengetahuinya.” ^ahmad3748jibril
 
 **Penilaian derajat berbeda:**
 - Ibn Katsir menilai sanadnya *jayyid qawiy* (baik dan kuat) dalam *Al-Bidayah wan-Nihayah* 1/39.

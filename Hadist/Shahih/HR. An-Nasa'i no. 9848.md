@@ -9,4 +9,4 @@
 
 Sumber: [Sunan an-Nasa’i al-Kubra no. 9848](https://hadeethenc.com/id/browse/hadith/10950); [Bulugh al-Maram, Kitab Salat, no. 220](https://sunnah.com/bulugh/2/220).
 
-#zikir #ayatkursi #salat
+#zikir #ayatkursi #salat #hadits #sahih

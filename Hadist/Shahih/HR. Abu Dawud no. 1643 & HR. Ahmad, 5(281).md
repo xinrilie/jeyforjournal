@@ -16,4 +16,4 @@
 
 Sumber: [Sunan Abi Dawud no. 1643 - Sunnah.com](https://sunnah.com/abudawud:1643), [Musnad Ahmad no. 22405 - Ad-Durar as-Saniyyah](https://dorar.net/h/tyA0wIwo?osoul=1), [Larangan Meminta-Minta - Almanhaj](https://almanhaj.or.id/36406-larangan-meminta-minta.html)
 
-#akhlak #minta-minta #baiat
+#akhlak #minta-minta #baiat #hadits #sahih

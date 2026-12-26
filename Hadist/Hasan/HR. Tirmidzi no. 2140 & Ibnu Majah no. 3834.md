@@ -20,4 +20,4 @@ Kedua riwayat ini berasal dari Anas dan memuat kisah serta jawaban yang serupa, 
 
 Terkait: [[HR. Tirmidzi no. 3522]] · [[HR. Muslim no. 2654]] · [[Doa Meminta Istiqamah]]
 
-#hati #istiqamah #doa #keteguhan
+#hati #istiqamah #doa #keteguhan #hadits #hasan

@@ -8,4 +8,4 @@
 
 Sumber: [Musnad Ahmad no. 12906 dan catatan Syu'aib al-Arna'ut](https://www.islamicurdubooks.com/hadith/hadith-.php?bookid=24&hadith_number=12906) · [Takhrij Dorar](https://dorar.net/h/FNFKuOoG/osoul); rujukan penomoran lama: *Musnad Ahmad*, 3/117.
 
-#hadits #qadar #sabar #syukur
+#hadits #qadar #sabar #syukur #sahih

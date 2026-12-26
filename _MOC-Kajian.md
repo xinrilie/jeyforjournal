@@ -15,6 +15,8 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 - [[Iman kepada Malaikat - Wujud, Sifat, Tugas, dan Ibadah]]
 - [[Sifat Istiwa' Allah di Atas 'Arsy]]
 - [[Hari Perhitungan (Hisab)]]
+- [[Mahsyar - Penantian yang Panjang]]
+- [[At-Tawwab - Allah Maha Menerima Taubat]]
 - [[Kaidah Mengenal Hati]]
 - [[Lembutkan Hati, Tenangkan Diri]]
 - [[Ciri-ciri Hati yang Hidup]]
@@ -30,21 +32,27 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 - [[Bahaya Syirik Kubur dan Sujud Selain Allah]]
 - [[Makna Syahadat Muhammadur Rasulullah dan Bahaya Bidah]]
 - [[Mencintai dan Mengikuti Rasulullah]]
+- [[Kaidah Kedua Al-Qawa'id al-Arba' - Wasilah dan Syafaat]]
 
 ## Manhaj
 
 - [[Tidak Berlebihan dalam Ketaatan (Ghuluw)]]
 - [[Dampak Buruk Bid'ah]]
+- [[Mengikuti Syariat dan Melawan Hawa Nafsu]]
 
 ## Fiqih
 
 - [[Fiqih/Pembahasan Sujud Sahwi dalam Bulughul Maram|Pembahasan Sujud Sahwi dalam Bulughul Maram]]
-- [[Fiqih/Bulughul Maram - Tangan dan Jari Saat Tasyahud Awal dan Akhir|Bulughul Maram – Tangan dan Jari Saat Tasyahud Awal dan Akhir]]
+- [[Fiqih/Bulughul Maram - Tangan dan Jari Saat Tasyahud Awal dan Akhir|Bulughul Maram - Tangan dan Jari Saat Tasyahud Awal dan Akhir]]
+- [[Fiqih/Cara Menggenggam Jari Tangan Ketika Tasyahud|Cara Menggenggam Jari Tangan Ketika Tasyahud]]
+- [[Fiqih/Hukum Menggerakkan Telunjuk Saat Tasyahud|Hukum Menggerakkan Telunjuk Saat Tasyahud]]
+- [[Fiqih/Kapan Menurunkan Jari Telunjuk Saat Tasyahud|Kapan Menurunkan Jari Telunjuk Saat Tasyahud]]
 
 ## Ibadah dan Keutamaan Amal
 
 - [[Keutamaan Hari Jumat]]
 - [[Ibadah dan Keutamaan Amal/Waktu Sore - Peristiwa Gaib dan Amalan|Waktu Sore: Peristiwa Gaib dan Amalan]]
+- [[Ibadah dan Keutamaan Amal/Jangan Remehkan Sedekah|Jangan Remehkan Sedekah]]
 - [[Fiqih/Panduan Shalat Istikharah|Panduan Shalat Istikharah]]
 
 ## Sirah
@@ -60,6 +68,8 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 
 - [[Akhlak/_MOC-Akhlak|MOC Akhlak]]
 - [[Akhlak/Sibukkan Diri dengan Kebaikan dan Waspadai Ujub|Sibukkan Diri dengan Kebaikan dan Waspadai Ujub]]
+- [[Rasulullah Tidak Risau Kefakiran Menimpa Umatnya]]
+- [[Karakteristik Akhlak dalam Islam - Wasiat Luqman dan Hadis Al-Ashaj]]
 
 ## Tokoh
 
@@ -68,6 +78,11 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 - [[Kisah Abu Ubaidah bin Al-Jarrah]]
 - [[Kisah Tragis Abdullah Al-Qasimi]]
 - [[Amr bin Tsabit (Al-Ushairim) - Masuk Surga Tanpa Pernah Shalat]]
+- [[Biografi Syaikh Syu'aib al-Arnauth]]
+- [[Biografi Abu Hurairah Radhiyallahu Anhu]]
+- [[Biografi Abu Sa'id Al-Khudri]]
+- [[Biografi Imam At-Tirmidzi]]
+- [[Biografi Umar bin Khattab]]
 
 ## Ilmu dan Faedah Umum
 
@@ -75,8 +90,10 @@ Peta catatan kajian tematik. Ayat, hadis, atsar, dan doa memiliki indeks tersend
 
 ## Belum Diproses
 
-- [[Ilmu dari berbagai sumber]] | Kumpulan tautan mentah yang belum disusun menjadi catatan tematik
+- [[Ilmu dari berbagai sumber]] | Kumpulan tautan bacaan, sebagian sudah dicatat di folder tema masing-masing
 
 ---
 Jika satu tema berkembang menjadi banyak catatan, buat sub-MOC di folder tema tersebut dan tautkan dari sini.
 
+## Lainnya
+- [[GRAPH_REPORT]]

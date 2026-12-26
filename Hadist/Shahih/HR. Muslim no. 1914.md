@@ -8,4 +8,4 @@
 
 Sumber: [Shahih Muslim no. 1914](https://sunnah.com/muslim:1914). Redaksi semakna juga diriwayatkan oleh At-Tirmidzi no. 1958, yang menilainya *hasan sahih*.
 
-#amal #ampunan #sedekah #akhlak
+#amal #ampunan #sedekah #akhlak #hadits #sahih

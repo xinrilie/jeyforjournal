@@ -10,6 +10,8 @@
 > Dari Abu Hurairah رضي الله عنه, Rasulullah ﷺ bersabda, “Akan terjadi berbagai fitnah. Orang yang duduk ketika itu lebih baik daripada orang yang berdiri; orang yang berdiri lebih baik daripada orang yang berjalan; dan orang yang berjalan lebih baik daripada orang yang bergegas. Siapa yang menghadapkan diri kepada fitnah itu akan disambarnya. Siapa yang mendapatkan tempat berlindung di dalamnya, hendaklah ia berlindung di sana.”
 > ^muslim2886
 
-**Takhrij:** [Sahih al-Bukhari 7082](https://sunnah.com/bukhari:7082) dan [Sahih Muslim 2886a](https://sunnah.com/muslim:2886a). Keduanya meriwayatkan hadis ini dari Abu Hurairah رضي الله عنه.
+**Derajat:** Sahih muttafaq 'alaih: al-Bukhari no. 7082 dan Muslim no. 2886, dari Abu Hurairah radhiyallahu 'anhu.
 
-#fitnah #hati #iman
+**Takhrij:** [Sahih al-Bukhari 7082](https://sunnah.com/bukhari:7082) dan [Sahih Muslim 2886a](https://sunnah.com/muslim:2886a).
+
+#fitnah #hati #iman #hadits #sahih

@@ -14,4 +14,4 @@
 
 Sumber: [Shahih al-Bukhari — Sunnah.com, no. 1472 pada penomoran situs](https://sunnah.com/bukhari:1472), [Shahih Muslim no. 1035 — Sunnah.com](https://sunnah.com/muslim:1035), [Larangan Meminta-Minta — Almanhaj](https://almanhaj.or.id/36406-larangan-meminta-minta.html). Artikel Almanhaj menggunakan penomoran cetakan yang mencantumkan Bukhari no. 1473.
 
-#akhlak #minta-minta #zuhud
+#akhlak #minta-minta #zuhud #hadits #sahih

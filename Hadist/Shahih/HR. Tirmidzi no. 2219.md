@@ -7,4 +7,4 @@
 
 Sumber: [Jami' at-Tirmidzi no. 2219](https://sunnah.com/tirmidhi:2219) (matan Arab dan penilaian at-Tirmidzi), [Sunan Abi Dawud no. 4252](https://sunnah.com/abudawud:4252) (riwayat panjang dan penilaian Al-Albani), [Rumaysho](https://rumaysho.com/3561-bantahan-untuk-orang-musyrik-3-patung-orang-musyrik-hanya-sebagai-perantara.html) (terjemahan Indonesia dan nukilan penilaian Syu'aib al-Arnauth).
 
-#aqidah #nabi #kenabian
+#aqidah #nabi #kenabian #hadits #sahih

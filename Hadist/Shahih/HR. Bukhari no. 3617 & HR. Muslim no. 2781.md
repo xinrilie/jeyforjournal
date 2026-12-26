@@ -16,4 +16,4 @@ Sumber: [Shahih al-Bukhari no. 3617](https://sunnah.com/bukhari:3617), [Shahih M
 
 Catatan: kedua riwayat ini sama-sama dari Anas bin Malik dan membahas kejadian yang sama (penulis wahyu yang murtad, jenazahnya ditolak bumi), tapi **matannya beda**, jadi sengaja dipisah jadi 2 blok, bukan digabung 1 judul muttafaq 'alaih. Riwayat Bukhari yang menyebutkan detail dia eks-Nasrani dan ucapan "Muhammad tidak mengetahui kecuali apa yang saya tuliskan untuknya"; riwayat Muslim lebih ringkas, tidak menyebut detail itu.
 
-#sirah #murtad #mukjizat #tanda-kenabian
+#sirah #murtad #mukjizat #tanda-kenabian #hadits #sahih

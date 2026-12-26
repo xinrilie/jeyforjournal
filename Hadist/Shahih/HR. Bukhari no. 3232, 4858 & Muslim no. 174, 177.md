@@ -43,4 +43,4 @@ Sumber: [Sahih Muslim no. 177a](https://sunnah.com/muslim:177); terjemahan Indon
 
 Sumber: [Sahih al-Bukhari no. 4858](https://sunnah.com/bukhari:4858); terjemahan Indonesia sepadan: [Hadis.my, Bukhari 4858](https://hadis.my/kitab/shahih-bukhari/4480).
 
-#hadits #malaikat #jibril #isra-mikraj
+#hadits #malaikat #jibril #isra-mikraj #sahih

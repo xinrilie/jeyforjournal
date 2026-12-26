@@ -16,4 +16,4 @@ Sumber: [HadeethEnc no. 65020](https://hadeethenc.com/id/browse/hadith/65020) ·
 
 Sumber: [Al-Mu'jam al-Kabir, 13/36, no. 84](https://dorar.net/h/KK0SjWxv?osoul=1) · [Teks dan terjemahan Inggris](https://hadithunlocked.com/suyuti:5411a).
 
-#iman #hati #doa
+#iman #hati #doa #hadits #sahih

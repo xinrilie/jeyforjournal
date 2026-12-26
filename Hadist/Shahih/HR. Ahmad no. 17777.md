@@ -7,4 +7,4 @@
 
 Sumber: [Musnad Ahmad no. 17777](https://dorar.net/h/Mk7MpQU2/osoul) · [Takhrij dan penilaian Al-Albani](https://dorar.net/hadith-category/cat/d95b4c3a2153cb46c96d5c4fe0bd4677?all=&new=&page=26) · [Keterangan Ibnu Rajab](https://www.perpustakaanislamdigital.com/pdf/hd_skk15.pdf).
 
-#birr #dosa #hati
+#birr #dosa #hati #hadits #sahih

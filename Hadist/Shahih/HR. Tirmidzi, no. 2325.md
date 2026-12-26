@@ -17,4 +17,4 @@ Sumber:
 
 Konteks: bagian pertama (tiga sumpah) relevan dengan tema larangan meminta-minta. Bagian kedua (empat golongan manusia dan dunia) satu hadits yang sama menurut sanadnya, tapi temanya soal harta dan ilmu, bisa jadi bahasan tersendiri soal zuhud/harta di lain waktu.
 
-#hadits #minta-minta #zuhud #qanaah #sabar #sedekah #harta #ilmu
+#hadits #minta-minta #zuhud #qanaah #sabar #sedekah #harta #ilmu #sahih

@@ -1,5 +1,3 @@
-# HR. Bukhari no. 6485 & 6486 & Tirmidzi no. 2313
-
 > [!Hadits] HR. Al-Bukhari no. 6485 & Jami‘ at-Tirmidzi no. 2313
 > عَنْ أَبِي هُرَيْرَةَ رضي الله عنه، قَالَ رَسُولُ اللَّهِ ﷺ: «لَوْ تَعْلَمُونَ مَا أَعْلَمُ لَضَحِكْتُمْ قَلِيلًا وَلَبَكَيْتُمْ كَثِيرًا».
 >
@@ -16,4 +14,4 @@
 
 Sumber: [Sahih al-Bukhari no. 6485](https://sunnah.com/bukhari:6485) dan [terjemahan Indonesianya](https://www.hadits.id/hadits/bukhari/6485); [Sahih al-Bukhari no. 6486](https://sunnah.com/bukhari:6486) dan [terjemahan Indonesianya](https://www.hadits.id/hadits/bukhari/6486); [Jami‘ at-Tirmidzi no. 2313](https://sunnah.com/tirmidhi:2313) dan [terjemahan Indonesianya](https://www.hadits.id/hadits/tirmidzi/2313).
 
-#zuhud #akhirat #nasihat
+#zuhud #akhirat #nasihat #hadits #perbedaan-derajat

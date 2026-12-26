@@ -7,4 +7,4 @@
 
 Sumber: [Sunan Abi Dawud no. 1442](https://sunnah.com/abudawud:1442); terjemahan Indonesia [Sunnahku](https://sunnahku.org/abudawud/doa-kitab-al-salat-perintah-rinci-tentang-witir/8-10-1442). Penilaian Al-Albani tercantum pada [teks hadis dan takhrij](https://sunnah.com/abudawud:1442).
 
-#qunut #qunutnazilah #doa #sahabat
+#qunut #qunutnazilah #doa #sahabat #hadits #sahih

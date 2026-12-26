@@ -6,4 +6,8 @@
 > 
 > Abu Ma'mar melaporkan bahwa seorang lelaki memuji seorang pemimpin di antara para pemimpin, lalu Miqdad mulai melemparkan debu kepadanya dan ia berkata: "Rasulullah ﷺ memerintahkan kami untuk melemparkan debu ke wajah-wajah para pemuji yang berlebihan."
 
-#hadits #sahih #pujian
+**Derajat:** Sahih, tercantum dalam *Shahih Muslim* no. 3002 dari al-Miqdad bin al-Aswad radhiyallahu 'anhu.
+
+Sumber: [Shahih Muslim no. 3002](https://sunnah.com/muslim:3002).
+
+#hadits #pujian #sahih

@@ -12,6 +12,8 @@
 > Nabi ﷺ berkata, ‘Wahai Abu Hirr!’ Aku menjawab, ‘Aku penuhi panggilanmu, wahai Rasulullah.’ Beliau berkata, ‘Ambil dan berikan kepada mereka.’ Aku mengambil bejana itu dan memberikannya kepada setiap orang. Masing-masing minum sampai puas lalu mengembalikannya kepadaku. Aku terus memberikannya hingga semua orang selesai minum. Kemudian aku sampai kepada Nabi ﷺ, sementara semua orang telah puas. Beliau mengambil bejana itu, meletakkannya di tangan, memandangku sambil tersenyum, lalu berkata, ‘Wahai Abu Hirr, tinggal aku dan kamu.’ Aku menjawab, ‘Benar, wahai Rasulullah.’ Beliau berkata, ‘Duduk dan minumlah.’ Aku duduk dan minum. Beliau terus berkata, ‘Minumlah,’ dan aku terus minum, sampai aku berkata, ‘Tidak, demi Zat yang mengutusmu dengan kebenaran, aku sudah tidak menemukan ruang lagi.’ Beliau berkata, ‘Berikan kepadaku.’ Aku menyerahkan bejana itu. Beliau memuji Allah, membaca basmalah, lalu meminum sisanya.”
 > ^bukhari6452
 
+**Derajat:** Sahih, tercantum dalam *Shahih al-Bukhari* no. 6452 dari Abu Hurairah radhiyallahu 'anhu.
+
 Sumber: [Shahih al-Bukhari, no. 6452](https://sunnah.com/bukhari:6452), Kitab ar-Riqaq.
 
-#hadits #ahlus-shuffah #susu #keberkahan
+#hadits #ahlus-shuffah #susu #keberkahan #sahih

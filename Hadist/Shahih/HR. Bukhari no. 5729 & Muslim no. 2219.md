@@ -25,4 +25,4 @@ Sumber: [Shahih Al-Bukhari no. 5728](https://sunnah.com/bukhari:5728).
 
 Sumber: [Shahih Muslim no. 2218](https://sunnah.com/muslim:2218).
 
-#wabah #thaun #takdir
+#wabah #thaun #takdir #hadits #sahih

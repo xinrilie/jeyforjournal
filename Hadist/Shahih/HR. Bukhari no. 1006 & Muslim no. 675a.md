@@ -18,4 +18,4 @@ Sumber: [Sahih al-Bukhari no. 1006](https://sunnah.com/bukhari:1006); terjemahan
 
 Sumber: [Sahih Muslim no. 675a](https://sunnah.com/muslim:675a); terjemahan Indonesia dicocokkan dengan [Tajdidul Iman, Pembahasan Fiqih Edisi 104](https://tajdiduliman.or.id/artikel/pembahasan-fiqih-edisi-104-shalat-bagian-69-makna-qunut-dan-pandangan-ulama-tentang-qunut-shubuh/).
 
-#qunut #qunutnazilah #doa #sahabat
+#qunut #qunutnazilah #doa #sahabat #hadits #sahih

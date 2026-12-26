@@ -12,4 +12,4 @@
 
 Sumber: [Sahih al-Bukhari no. 6094](https://sunnah.com/bukhari:6094); [Sahih Muslim no. 2607a](https://sunnah.com/muslim:2607).
 
-#jujur #akhlak #dusta
+#jujur #akhlak #dusta #hadits #sahih

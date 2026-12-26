@@ -24,11 +24,11 @@ Berita itu sangat menyakitkan. Aisyah sulit tidur dan berharap Allah memberi tah
 
 Selama sebulan, Aisyah dan Rasulullah ﷺ merasakan kepedihan akibat berita dusta itu. Allah kemudian menurunkan ayat-ayat tentang peristiwa tersebut:
 
-![[An-Nur 1-64#Berita bohong dan tuduhan terhadap Ummul Mukminin]]
+![[024 An-Nur 1-64#Berita bohong dan tuduhan terhadap Ummul Mukminin]]
 
 Dengan turunnya ayat-ayat itu, perkara menjadi jelas dan Aisyah serta kaum Muslimin merasa lega. Abu Bakar ash-Shiddiq radhiyallahu ‘anhu marah ketika mengetahui Misthah bin Utsatsah, sepupunya yang selama ini ia bantu secara ekonomi, ikut menyebarkan berita tersebut. Abu Bakar bersumpah tidak akan membantunya lagi. Kemudian turun firman Allah:
 
-![[An-Nur 1-64#^nur22]]
+![[024 An-Nur 1-64#^nur22]]
 
 Abu Bakar kembali membantu Misthah karena mengharap ampunan Allah.
 

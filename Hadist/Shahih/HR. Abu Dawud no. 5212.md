@@ -9,4 +9,4 @@
 
 Sumber: [Ensiklopedia Hadis HadeethEnc, Abu Dawud no. 5212](https://hadeethenc.com/id/browse/hadith/6257); [Sunan Abi Dawud no. 5212](https://sunnah.com/abudawud:5212); [takhrij dan penilaian Syu‘aib al-Arna’uth](https://dorar.net/h/sdBSmWRa).
 
-#adab #salam #silaturahmi #ampunan
+#adab #salam #silaturahmi #ampunan #hadits #sahih

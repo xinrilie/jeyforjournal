@@ -1,5 +1,3 @@
-# HR. Muslim no. 2720
-
 > [!Hadits] HR. Muslim no. 2720
 > Dari Abu Hurairah radhiyallahu ‘anhu, Rasulullah ﷺ biasa berdoa:
 >
@@ -12,4 +10,4 @@
 
 Sumber: [Sahih Muslim no. 2720](https://sunnah.com/muslim:2720).
 
-#hadits #doa #agama #dunia #akhirat
+#hadits #doa #agama #dunia #akhirat #sahih

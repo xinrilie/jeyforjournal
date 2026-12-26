@@ -8,6 +8,6 @@
 
 Sumber: [HadeethEnc, hadis 6331](https://hadeethenc.com/id/browse/hadith/6331).
 
-#hati #istiqamah #doa
 
 Doa setema: [[Doa Meminta Istiqamah]] · [[HR. Tirmidzi no. 3522]] · [[HR. Tirmidzi no. 2140 & Ibnu Majah no. 3834]]
+#hadits #sahih #hati #istiqamah #doa

@@ -1,0 +1,30 @@
+filters:
+  and:
+    - file.hasTag("al-quran")
+    - file.ext == "md"
+properties:
+  file.name:
+    displayName: Nama File
+  file.tags:
+    displayName: Tag
+views:
+  - type: table
+    name: Semua Ayat
+    order:
+      - file.name
+      - file.tags
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Belum Bertag Struktural
+    filters:
+      and:
+        - not:
+            - file.hasTag("al-quran")
+    order:
+      - file.name
+      - file.tags
+    sort:
+      - property: file.name
+        direction: ASC

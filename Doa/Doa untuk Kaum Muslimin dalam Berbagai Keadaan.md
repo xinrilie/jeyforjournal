@@ -24,7 +24,7 @@ Ibn Taimiyah mengingatkan bahwa sebagian orang lebih dahulu mencari berbagai seb
 
 Surah Al-Hasyr ayat 8–10 menyebut kaum Muhajirin, kaum Ansar, lalu orang-orang beriman yang datang setelah mereka. Pada ayat 10, generasi setelah Muhajirin dan Ansar memohon ampun bagi diri mereka dan saudara-saudara seiman yang telah lebih dahulu beriman.
 
-![[Al-Hasyr 8-10#^hasyr10]]
+![[059 Al-Hasyr 8-10#^hasyr10]]
 
 Potongan *walladhīna jā’ū* berarti “dan orang-orang yang datang”. Ayat ini melanjutkan doanya dengan permohonan ampun bagi diri sendiri dan saudara seiman yang lebih dahulu beriman.
 
@@ -38,7 +38,7 @@ Salah satu cara melawan rasa iri adalah mendoakan kebaikan bagi orang yang mempe
 
 Mendoakan kaum Muslimin juga mengingatkan bahwa mereka adalah saudara seiman. Ayat tentang persaudaraan kaum mukminin disinggung dengan potongan berikut:
 
-![[Al-Hujarat 6-18#^3090c8]]
+![[049 Al-Hujarat 6-18#^hujarat10]]
 
 Di antara faedah mendoakan kaum Muslimin ialah Allah menjadikan kaum Muslimin turut mendoakan orang yang mendoakan mereka. Kebiasaan ini juga membantu seseorang mengharapkan kebaikan yang sama untuk dirinya dan menjauhkan hasad. Waktu antara azan dan iqamah dapat digunakan untuk mendoakan saudara-saudara seiman.
 

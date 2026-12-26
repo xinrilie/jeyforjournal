@@ -5,7 +5,7 @@
 >
 > Jika imam berdiri setelah dua rakaat, lalu teringat sebelum tegak berdiri, hendaklah ia duduk kembali. Jika telah tegak berdiri, jangan duduk kembali dan lakukanlah dua sujud sahwi. (Dari al-Mughīrah bin Syu‘bah رضي الله عنه) ^abudawud1036
 
-**Derajat:** Al-Albani menilai hadis ini sahih karena jalur-jalur penguatnya dalam *as-Silsilah ash-Shahihah* no. 321. Untuk sanad riwayat Abu Dawud dan Ibnu Majah ini secara khusus, Al-Albani menyebut Jabir al-Ju‘fi sebagai perawi yang matruk dalam *Irwa’ al-Ghalil* 2/109. Sunnah.com mencantumkan penilaian Al-Albani sahih untuk Abu Dawud no. 1036 dan Darussalam daif untuk Ibnu Majah no. 1208. Jadi, penilaian sanad tertentu dan penilaian hadis setelah penguat dibedakan.
+**Derajat:** Al-Albani menilai hadis ini sahih karena jalur-jalur penguatnya dalam *as-Silsilah ash-Shahihah* no. 321. Untuk sanad riwayat Abu Dawud dan Ibnu Majah ini secara khusus, Al-Albani menyebut Jabir al-Ju‘fi sebagai perawi yang matruk dalam *Irwa’ al-Ghalil* 2/109. Sunnah.com mencantumkan penilaian Al-Albani sahih untuk Abu Dawud no. 1036 dan Darussalam daif untuk Ibnu Majah no. 1208. Syu'aib al-Arnauth dalam *Takhrij Sunan Abi Dawud* no. 1036 juga menilai riwayat Abu Dawud ini sahih. Jadi, penilaian sanad tertentu dan penilaian hadis setelah penguat dibedakan.
 
 > [!Hadits] HR. Ibnu Majah no. 1208 
 > إِذَا قَامَ أَحَدُكُمْ مِنَ الرَّكْعَتَيْنِ فَلَمْ يَسْتَتِمَّ قَائِمًا فَلْيَجْلِسْ فَإِذَا اسْتَتَمَّ قَائِمًا فَلَا يَجْلِسْ وَيَسْجُدْ سَجْدَتَيِ السَّهْوِ.
@@ -23,7 +23,7 @@ Dalam kedua redaksi, perintah duduk kembali disebutkan untuk keadaan belum tegak
 >
 > Al-Mughīrah bin Syu‘bah mengimami kami. Ia bangkit setelah dua rakaat. Kami mengucapkan, “Subhanallah.” Ia juga mengucapkan, “Subhanallah,” lalu meneruskan salat. Setelah menyelesaikan salat dan mengucapkan salam, ia melakukan dua sujud sahwi. Setelah berpaling, ia berkata, “Aku melihat Rasulullah ﷺ melakukan seperti yang kulakukan.” (Dari Ziyād bin ‘Ilāqah) ^abudawud1037
 
-**Derajat:** At-Tirmidzi menyebut hadis no. 365 sebagai hasan sahih; Sunnah.com mencantumkan penilaian hasan dari Darussalam untuk riwayat tersebut. Sunnah.com mencantumkan penilaian sahih Al-Albani untuk Abu Dawud no. 1037.
+**Derajat:** At-Tirmidzi menyebut hadis no. 365 sebagai hasan sahih; Sunnah.com mencantumkan penilaian hasan dari Darussalam untuk riwayat tersebut. Sunnah.com mencantumkan penilaian sahih Al-Albani untuk Abu Dawud no. 1037. Syu'aib al-Arnauth dalam *Takhrij Sunan Abi Dawud* no. 1037 juga menilai sahih.
 
 ## Sumber
 
@@ -34,4 +34,4 @@ Dalam kedua redaksi, perintah duduk kembali disebutkan untuk keadaan belum tegak
 - [Penilaian Al-Albani dan jalur-jalur riwayat al-Mughīrah](https://dorar.net/h/Od2PaUAH)
 - [Penilaian Al-Albani terhadap sanad dalam Irwa’ al-Ghalil](https://dorar.net/h/rT31OfXT)
 
-#salat #sujud-sahwi #tasyahud-awal
+#salat #sujud-sahwi #tasyahud-awal #hadits #perbedaan-derajat

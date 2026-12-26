@@ -11,7 +11,7 @@ Riwayat Lain
 > 
 > Abu Sa'id al-Khudri melaporkan bahwa beberapa orang dari kalangan Anshar meminta kepada Rasulullah ﷺ dan beliau memberikannya. Mereka kembali meminta dan beliau kembali memberikannya, hingga ketika apa yang ada di tangannya habis, beliau berkata: "Apa pun kebaikan (kekayaan, barang) yang aku miliki, tidak akan aku tahan darimu. Siapa yang menahan diri dari meminta, Allah akan menjaganya dari kebutuhan. Dan siapa yang mencari kecukupan, Allah akan menjaga dia dalam keadaan cukup, dan siapa yang menunjukkan ketahanan, Allah akan memberinya kekuatan untuk bertahan, dan tidak ada yang diberi karunia yang lebih baik dan lebih besar daripada ketahanan." ^muslim1053a
 
-#akhlak #minta-minta #qanaah #sabar #kedermawanan-nabi
 
 ---
 Sumber: [Ensiklopedia Hadits (HadeethEnc.com)](https://hadeethenc.com/id/browse/hadith/4967), [en.tohed.com - Bukhari 1469](https://en.tohed.com/hadith/bukhari/1469)
+#hadits #sahih #akhlak #minta-minta #qanaah #sabar #kedermawanan-nabi

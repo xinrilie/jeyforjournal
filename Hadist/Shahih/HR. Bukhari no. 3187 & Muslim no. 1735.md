@@ -16,4 +16,4 @@ Sumber: [Sahih al-Bukhari no. 3187](https://hadithbd.com/hadith/bukhari/3187).
 
 Sumber: [Sahih Muslim no. 1735a](https://sunnah.com/muslim:1735).
 
-#akhlak #amanah #pengkhianatan
+#akhlak #amanah #pengkhianatan #hadits #sahih

@@ -29,15 +29,15 @@ Quraisy juga sebenarnya mengetahui kebenaran dakwah Nabi, tapi menolaknya karena
 
 Riwayat-riwayat berikut menyebut jumlah golongan umat terdahulu dan umat Islam. Salah satunya menerangkan golongan yang selamat sebagai golongan yang berada di atas apa yang Nabi ﷺ dan para sahabatnya jalani.
 
-![[HR. Tirmidzi no. 2640 & 2641#^tirmidzi2640]]
+![[HR. Tirmidzi no. 2640#^tirmidzi2640]]
 
-![[HR. Tirmidzi no. 2640 & 2641#^tirmidzi2641]]
+![[HR. Tirmidzi no. 2641#^tirmidzi2641]]
 
 Dalam menghadapi perselisihan, Nabi ﷺ berwasiat agar umat berpegang pada Al-Qur'an dan sunnah.
 
 ![[Hadits Arba'in ke 28 - Ikutilah Sunnah, Tinggalkan Bidah, Taat Pemimpin#^irbadh4607]]
 
-![[An-Nisa 58-70#^annisa59]]
+![[004 An-Nisa 58-70#^annisa59]]
 
 ---
 

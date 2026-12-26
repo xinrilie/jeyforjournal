@@ -7,4 +7,4 @@
 
 Sumber: [Sahih al-Bukhari no. 2457](https://sunnah.com/bukhari:2457); [Sahih Muslim no. 2668](https://sunnah.com/muslim:2668).
 
-#akhlak #perdebatan #adab
+#akhlak #perdebatan #adab #hadits #sahih

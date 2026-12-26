@@ -6,6 +6,8 @@
 > Ketika turun ayat, “Wahai orang-orang yang beriman, janganlah kamu meninggikan suaramu melebihi suara Nabi,” hingga akhir ayat, Tsabit bin Qais duduk di rumahnya dan berkata, “Aku termasuk penghuni neraka.” Ia tidak menemui Nabi ﷺ. Nabi bertanya kepada Sa’ad bin Mu’adz, “Wahai Abu ‘Amr, ada apa dengan Tsabit? Apakah dia sakit?” Sa’ad menjawab, “Dia tetanggaku. Sepengetahuanku, dia tidak sakit.” Sa’ad lalu mendatangi Tsabit dan menyampaikan perkataan Rasulullah ﷺ. Tsabit berkata, “Ayat ini telah turun. Kalian tahu bahwa suaraku paling tinggi di antara kalian di hadapan Rasulullah ﷺ. Kalau begitu, aku termasuk penghuni neraka.” Sa’ad menyampaikan hal itu kepada Nabi ﷺ, lalu beliau bersabda, “Bahkan, dia termasuk penghuni surga.”
 > ^muslim119-tsabit
 
+**Derajat:** Sahih, tercantum dalam *Shahih Muslim* no. 119 dari Anas bin Malik radhiyallahu 'anhu.
+
 Sumber: Shahih Muslim, Kitab al-Iman, no. 119. [Teks hadis](https://sunnah.com/muslim/1/221).
 
-#hadits #iman #sahabat #alhujurat
+#hadits #iman #sahabat #alhujurat #sahih

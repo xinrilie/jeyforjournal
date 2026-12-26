@@ -12,7 +12,7 @@ Di Perang Badar, Abu Ubaidah bertempur gagah berani hingga mayoritas pasukan mus
 
 Allah menurunkan ayat berkenaan dengan kejadian ini, QS. Al-Mujadilah: 22, tentang larangan berkasih sayang dengan orang yang menentang Allah dan Rasul-Nya, sekalipun ia bapak, anak, atau kerabat sendiri.
 
-![[Al-Mujadilah 1-22#^mujadilah22]]
+![[058 Al-Mujadilah 1-22#^mujadilah22]]
 
 Dari sini bisa diambil pelajaran: wala' dan bara' seorang muslim hanya untuk Allah dan Rasul-Nya, bahkan ketika itu berarti berhadapan dengan orang tua sendiri yang memerangi Islam.
 
@@ -32,7 +32,7 @@ Abu Ubaidah juga termasuk salah satu dari tujuh sahabat yang disebut Nabi ﷺ se
 
 Ketika kaum Nasrani Najran datang menemui Nabi ﷺ dan berdebat soal Nabi Isa 'alaihissalam (sampai turun ayat QS. Ali Imran: 59 tentang penciptaan Isa seperti Adam), mereka menolak kebenaran dan hendak mubahalah (saling bersumpah laknat). Setelah berpikir ulang, mereka mengurungkan niat dan meminta Nabi ﷺ mengutus satu orang yang benar-benar amanah untuk mengurus perkara mereka.
 
-![[Ali-Imran 45-68#^aliimran59]]
+![[003 Ali-Imran 45-68#^aliimran59]]
 
 Para sahabat berharap menjadi orang yang dimaksud. Nabi ﷺ lalu memanggil Abu Ubaidah dan menyebutnya orang kepercayaan umat ini. Dalam riwayat lain, Nabi ﷺ menyatakan bahwa setiap umat memiliki orang kepercayaan, dan orang kepercayaan umat ini adalah Abu Ubaidah bin Al-Jarrah.
 

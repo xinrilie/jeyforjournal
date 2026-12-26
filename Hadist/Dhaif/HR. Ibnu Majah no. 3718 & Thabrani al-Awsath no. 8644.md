@@ -18,4 +18,4 @@
 
 Sumber: [Sunan Ibnu Majah no. 3718 dan penilaian Darussalam](https://sunnah.com/ibnmajah:3718), [takhrij serta penilaian Al-Albani atas jalur Jawdan](https://dorar.net/h/yP0tzmIX), [catatan al-Bushiri dan Abu Hatim dalam Hasyiyah as-Sindi atas Ibnu Majah](https://www.islamweb.com/ar/library/content/54/6819/%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B0%D9%8A%D8%B1), [jalur Jabir dan penilaian Al-Albani](https://dorar.net/h/oVyqrkHf), [rujukan Abu Dawud al-Marasil no. 521](https://archive-1446.islamqa.info/index.php/ar/answers/116388/%D8%A7%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D9%88%D8%B9%D9%8A%D8%AF-%D8%B9%D9%84%D9%89-%D9%85%D9%86-%D9%84%D9%85-%D9%8A%D9%82%D8%A8%D9%84-%D8%A7%D8%B9%D8%AA%D8%B0%D8%A7%D8%B1-%D8%A7%D8%AE%D9%8A%D9%87-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85).
 
-#maaf #akhlak #hadis-daif
+#maaf #akhlak #hadis-daif #hadits #dhaif

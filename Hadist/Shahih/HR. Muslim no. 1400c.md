@@ -8,4 +8,4 @@
 
 Sumber: [Sahih Muslim no. 1400c—teks Arab](https://sunnah.com/muslim:1400c) · [Terjemahan Indonesia](https://sunnahku.org/muslim/kitab-pernikahan).
 
-#hadits #nikah #puasa
+#hadits #nikah #puasa #sahih

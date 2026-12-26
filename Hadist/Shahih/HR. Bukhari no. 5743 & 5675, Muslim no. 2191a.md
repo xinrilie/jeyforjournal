@@ -31,4 +31,4 @@ Sumber: [Sahih al-Bukhari no. 5675](https://sunnah.com/bukhari:5675).
 
 Sumber: [Sahih Muslim no. 2191a](https://sunnah.com/muslim:2191a).
 
-#doa #sakit #ruqyah
+#doa #sakit #ruqyah #hadits #sahih

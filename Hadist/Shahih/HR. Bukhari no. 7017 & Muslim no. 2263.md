@@ -22,4 +22,4 @@ Riwayat Muslim memuat pembagian tiga macam mimpi dalam matan riwayat Abu Huraira
 
 Sumber: [Sahih Muslim 2263a—teks Arab](https://sunnah.com/muslim:2263a) · [Terjemahan Indonesia](https://sunnahku.org/muslim/kitab-mimpi).
 
-#hadits #mimpi #istikharah
+#hadits #mimpi #istikharah #sahih

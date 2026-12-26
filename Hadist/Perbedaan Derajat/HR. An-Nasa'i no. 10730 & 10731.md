@@ -14,4 +14,4 @@
 
 Sumber: [Takhrij riwayat Ubay bin Ka‘b dan penilaian al-Mundhiri](https://dorar.net/h/iyqeplK5/osoul); [penilaian al-Albani atas tambahan lafaz](https://dorar.net/h/UA2ZPwXk).
 
-#zikir #ayatkursi #pagi-petang #perlindungan
+#zikir #ayatkursi #pagi-petang #perlindungan #hadits #perbedaan-derajat

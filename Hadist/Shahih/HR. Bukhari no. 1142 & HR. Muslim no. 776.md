@@ -10,6 +10,8 @@
 > Dari Abu Hurairah radhiyallahu ‘anhu, Nabi ﷺ bersabda, “Apabila seseorang di antara kalian tidur, setan mengikat tiga ikatan pada tengkuknya. Pada setiap ikatan ia membisikkan, ‘Malam masih panjang, tidurlah.’ Jika ia bangun lalu mengingat Allah, satu ikatan terlepas. Jika ia berwudu, dua ikatan terlepas. Jika ia salat, semua ikatan terlepas, lalu pagi harinya ia menjadi bersemangat dan berjiwa baik. Jika tidak, pagi harinya ia berjiwa buruk dan malas.”
 > ^muslim776
 
+**Derajat:** Sahih muttafaq 'alaih: al-Bukhari no. 1142 dan Muslim no. 776, dari Abu Hurairah radhiyallahu 'anhu.
+
 Sumber: [Shahih al-Bukhari, no. 1142](https://sunnah.com/bukhari:1142) · [Shahih Muslim, no. 776](https://sunnah.com/muslim:776).
 
-#tidur #zikir #salat
+#tidur #zikir #salat #hadits #sahih

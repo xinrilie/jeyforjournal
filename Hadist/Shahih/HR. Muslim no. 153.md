@@ -9,4 +9,4 @@
 
 Sumber: [Ensiklopedia Hadis HadeethEnc, Sahih Muslim no. 153](https://hadeethenc.com/id/browse/hadith/3272); [Sahih Muslim no. 153](https://sunnah.com/muslim/1/292).
 
-#iman #risalah #ahlulkitab
+#iman #risalah #ahlulkitab #hadits #sahih

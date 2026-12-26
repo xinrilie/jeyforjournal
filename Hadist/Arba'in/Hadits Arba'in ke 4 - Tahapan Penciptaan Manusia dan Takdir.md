@@ -1,4 +1,7 @@
 ![[HR. Bukhari, no. 3208 & Muslim, no. 2643#^bukhari3208]]
+
+**Derajat:** Sahih muttafaq 'alaih, diriwayatkan al-Bukhari no. 3208 dan Muslim no. 2643. Al-Albani juga menilai sahih dalam *Shahih Ibnu Majah* no. 61.
+
 ## Faedah
 
 Sahabat yang meriwayatkan hadits ini adalah Abdullah bin Mas'ud radhiyallahu 'anhu, salah seorang assabiqunal awwalun yang masuk Islam sejak muda. Usianya baru 14 tahun saat pertama kali berjumpa Rasulullah ﷺ dan Abu Bakar Ash-Shiddiq radhiyallahu 'anhu, ketika keduanya sedang kehausan dan melewati Ibnu Mas'ud yang sedang menggembala kambing. Rasulullah ﷺ meminta susu kambing, namun Ibnu Mas'ud menjawab bahwa ia hanya penggembala dan kambing itu bukan miliknya. Rasulullah ﷺ lalu meminta dibawakan satu kambing betina yang belum pernah kawin, menyentuh putingnya, dan tiba-tiba kambing itu mengeluarkan susu dengan deras hingga bisa diminum bertiga. Peristiwa ajaib itu membuat Ibnu Mas'ud takjub dan meminta diajari "mantera" tersebut, namun Rasulullah ﷺ menjelaskan bahwa itu adalah mukjizat, bukan mantera, lalu mengajarkan Islam kepadanya hingga ia masuk Islam. Sejak itu Ibnu Mas'ud tumbuh menjadi salah satu ulama di kalangan sahabat dan meriwayatkan 848 hadits, salah satunya hadits ini.
@@ -10,10 +13,10 @@ Hadits Arbain Nawawi ke-4 ini punya kedudukan yang sangat penting karena menjela
 Ada lima kandungan utama dalam hadits ini. 
 ## **1. Tahapan Perkembangan Janin**
 Pertama, tahapan perkembangan janin: 40 hari sebagai nuthfah, 40 hari berikutnya sebagai 'alaqah, lalu 40 hari berikutnya lagi sebagai mudghah. Tahapan ini sejalan dengan firman Allah dalam Surat Al-Hajj ayat 5, 
-![[Al-Hajj 1-25#^hajj5]]
+![[022 Al-Hajj 1-25#^hajj5]]
 dan lebih detail lagi dalam Surat Al-Mukminun ayat 12-14, 
-![[Al-Mu'minun 1-22#^muminun12]]
- ![[Al-Mu'minun 1-22#^muminun13]]![[Al-Mu'minun 1-22#^muminun14]]
+![[023 Al-Mu'minun 1-22#^muminun12]]
+ ![[023 Al-Mu'minun 1-22#^muminun13]]![[023 Al-Mu'minun 1-22#^muminun14]]
  Ayat inilah yang membuat Keith L. Moore, Presiden American Association of Clinical Anatomi (AACA) tahun 1989 dan ilmuwan anatomi-embriologi ternama, sangat terkejut ketika diundang memberi kuliah di Universitas King Abdul Aziz, Arab Saudi, dan ditunjukkan ayat ini oleh seorang mahasiswa. Bagaimana mungkin Al-Qur'an sudah mengabarkan tahapan perkembangan janin ini 12 abad sebelum ilmu embriologi modern ada, bahkan dalam beberapa pemberitaan disebutkan Moore akhirnya masuk Islam karena ayat ini.
 
 ## **2. Peniupan Ruh dan Larangan Aborsi**
@@ -42,4 +45,4 @@ Hadits Arbain Nawawi ke-4 ini sepatutnya jadi renungan besar, agar kita tidak so
 ---
 Sumber: [Muslim.or.id - Keadaan Seseorang Tergantung Akhir Hayatnya](https://muslim.or.id/21880-keadaan-seseorang-tergantung-akhir-hayatnya.html), [BersamaDakwah - Hadits Arbain Nawawi 4](https://bersamadakwah.net/arbain-nawawi-4/), [Rumaysho - Amalan Tergantung pada Akhirnya](https://rumaysho.com/13187-amalan-tergantung-pada-akhirnya.html) (untuk hadits Sahl bin Sa'd)
 
-#hadits #arbain #takdir #penciptaan-manusia
+#hadits #arbain #takdir #penciptaan-manusia #sahih

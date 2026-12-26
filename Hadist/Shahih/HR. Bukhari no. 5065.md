@@ -6,4 +6,4 @@
 
 Sumber: [Sahih al-Bukhari no. 5065](https://sunnah.com/bukhari:5065).
 
-#hadits #nikah #puasa
+#hadits #nikah #puasa #sahih

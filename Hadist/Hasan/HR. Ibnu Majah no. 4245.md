@@ -8,4 +8,4 @@
 
 Sumber: [Sunan Ibnu Majah, no. 4245](https://sunnah.com/ibnmajah:4245) · [Artikel BersamaDakwah](https://bersamadakwah.net/riya-dan-sumah/).
 
-#hadits #ikhlas #riya #maksiat
+#hadits #ikhlas #riya #maksiat #hasan

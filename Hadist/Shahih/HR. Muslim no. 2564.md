@@ -10,4 +10,8 @@
 
 ^635210
 
-#hati #dengki #menawar #benci #berpaling #bersaudara #zalim #merendahkan #takwa 
+**Derajat:** Sahih, tercantum dalam *Shahih Muslim* no. 2564 dari Abu Hurairah radhiyallahu 'anhu.
+
+Sumber: [Shahih Muslim no. 2564](https://sunnah.com/muslim:2564).
+
+#hati #dengki #menawar #benci #berpaling #bersaudara #zalim #merendahkan #takwa #hadits #sahih

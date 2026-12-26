@@ -23,4 +23,4 @@
 
 Sumber: [Sahih al-Bukhari no. 2448](https://sunnah.com/bukhari:2448), [Sahih al-Bukhari no. 1496](https://sunnah.com/bukhari:1496), [Sahih Muslim no. 19a](https://sunnah.com/muslim:19a), [takhrij riwayat al-Bukhari no. 2448](https://dorar.net/h/iih3KCcK/osoul).
 
-#doa #kezaliman #hak-sesama #muamalah
+#doa #kezaliman #hak-sesama #muamalah #hadits #sahih

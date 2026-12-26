@@ -4,15 +4,15 @@
 > مَنْ أَحْدَثَ فِى أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ
 >
 > Dari Ummul Mukminin, 'Aisyah radhiyallahu 'anha, ia berkata bahwa Rasulullah shallallahu 'alaihi wa sallam bersabda, "Barangsiapa membuat suatu perkara baru dalam agama kami ini yang tidak ada asalnya, maka perkara tersebut tertolak."
-> Muttafaq 'alaih (diriwayatkan Al-Bukhari)
 > ^aisyah20
 
 > [!Hadits] HR. Muslim, no. 1718
 > مَنْ عَمِلَ عَمَلًا لَيْسَ عَلَيْهِ أَمْرُنَا فَهُوَ رَدٌّ
 >
 > Dalam riwayat lain, Rasulullah shallallahu 'alaihi wa sallam bersabda, "Barangsiapa melakukan suatu amalan yang bukan ajaran kami, maka amalan tersebut tertolak."
-> Diriwayatkan Muslim
 > ^muslim1718
+
+**Derajat:** Sahih muttafaq 'alaih: al-Bukhari no. 20 dan Muslim no. 1718 dari 'Aisyah radhiyallahu 'anha. Al-Albani menilai isnadnya sahih dalam *Irwa' al-Ghalil* 1/128.
 
 Sumber: [Hadits Arbain #05: Peringatan Bahaya Bid'ah - Rumaysho.com](https://rumaysho.com/17359-hadits-arbain-05-peringatan-bahaya-bidah.html)
 
@@ -33,4 +33,4 @@ Dijabarkan lebih lengkap di [[Dampak Buruk Bid'ah]], mencakup atsar Ayyub As-Sik
 - Pelaku bid'ah tidak akan diberi minum oleh Nabi shallallahu 'alaihi wa sallam dari telaga (al-haudh) beliau di akhirat.
 - Pelaku bid'ah tidak akan mendapatkan syafaat Nabi shallallahu 'alaihi wa sallam.
 
-#hadits #arbain #bidah #ittiba #ikhlas
+#hadits #arbain #bidah #ittiba #ikhlas #sahih

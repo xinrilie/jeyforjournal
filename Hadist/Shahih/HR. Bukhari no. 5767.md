@@ -7,4 +7,4 @@
 
 Sumber: [Sahih al-Bukhari no. 5767](https://sunnah.com/bukhari:5767); [terjemahan Indonesia pada Rumaysho](https://rumaysho.com/10836-barangkali-kita-termasuk-munafik.html).
 
-#adab #lisan #perdebatan
+#adab #lisan #perdebatan #hadits #sahih

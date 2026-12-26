@@ -14,4 +14,8 @@
 > 
 > 'Abd al-Rahman bin Abu Bakra melaporkan dari ayahnya bahwa seseorang memuji orang lain di hadapan Rasulullah ﷺ, lalu beliau bersabda: "Celakalah kamu, engkau telah mematahkan leher temanmu, engkau telah mematahkan leher temanmu." Beliau mengucapkannya dua kali. Jika salah seorang di antara kalian harus memuji temannya, maka hendaklah ia mengatakan: "Saya mengira (dia) seperti itu dan Allah yang mengetahuinya, dan saya tidak tahu rahasia hati dan Allah yang mengetahui akhir yang ditentukan, dan saya tidak dapat bersaksi tentang kesuciannya di hadapan Allah, tetapi (ia tampak) seperti itu dan itu."
 
-#hadits #sahih #pujian
+**Derajat:** Sahih muttafaq 'alaih: al-Bukhari no. 2662 dan Muslim no. 3000, dari Abu Bakrah radhiyallahu 'anhu.
+
+Sumber: [Sahih al-Bukhari no. 2662](https://sunnah.com/bukhari:2662) · [Sahih Muslim no. 3000](https://sunnah.com/muslim:3000).
+
+#hadits #pujian #sahih

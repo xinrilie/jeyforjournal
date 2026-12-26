@@ -24,7 +24,7 @@ Doa afiat tadi juga memohon keselamatan bagi tubuh:
 
 Pendengaran dapat digunakan untuk hal bermanfaat, tetapi juga dapat menjadi jalan masuk gibah, fitnah, dan perkataan sia-sia. Surah Al-Hujurat mengingatkan agar menjauhi prasangka buruk, mencari-cari kesalahan, dan menggunjing:
 
-![[Al-Hujarat 6-18#^53f0ee]]
+![[049 Al-Hujarat 6-18#^hujarat12]]
 
 Pilihlah hal yang didengar: Al-Qur’an, ilmu, dan nasihat yang baik. Menjaga pendengaran berjalan bersama menjaga ucapan:
 
@@ -34,7 +34,7 @@ Pilihlah hal yang didengar: Al-Qur’an, ilmu, dan nasihat yang baik. Menjaga pe
 
 Pandangan yang dibiarkan dapat membuka jalan bagi syahwat dan merusak hati. Allah memerintahkan laki-laki beriman untuk menahan pandangan dan menjaga kemaluan:
 
-![[An-Nur 1-64#^nuran30]]
+![[024 An-Nur 1-64#^nuran30]]
 
 Menjaga pandangan semakin menuntut perhatian ketika berbagai media mudah menyajikan hal yang tidak pantas. Memohon pertolongan Allah dan menghindari sumber fitnah membantu menjaga hati dan iman.
 
@@ -44,8 +44,8 @@ Menjaga pandangan semakin menuntut perhatian ketika berbagai media mudah menyaji
 
 Ibadah dan zikir menenangkan hati serta membantu mengendalikan diri. Allah menerangkan bahwa setan tidak berkuasa atas hamba yang beriman dan bertawakal kepada-Nya:
 
-![[An-Nahl 90-100#^nahl99]]
-![[An-Nahl 90-100#^nahl100]]
+![[016 An-Nahl 90-100#^nahl99]]
+![[016 An-Nahl 90-100#^nahl100]]
 
 Hadis tentang ikatan setan ketika seseorang tidur mengingatkan manfaat bangun, berzikir, berwudu, dan salat:
 

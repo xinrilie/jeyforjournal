@@ -10,6 +10,8 @@
 > Dari Ali bin Abi Thalib radhiyallahu ‘anhu, Fatimah datang kepada Nabi ﷺ meminta seorang pembantu. Beliau bersabda, “Maukah aku beritahukan kepadamu sesuatu yang lebih baik daripada itu? Ketika hendak tidur, bertasbihlah 33 kali, bertahmidlah 33 kali, dan bertakbirlah 34 kali.”
 > ^bukhari5362
 
+**Derajat:** Sahih muttafaq 'alaih: Muslim no. 2727 dan al-Bukhari no. 5362, dari Ali bin Abi Thalib radhiyallahu 'anhu.
+
 Sumber: [Shahih Muslim, no. 2727a](https://sunnah.com/muslim:2727) · [Shahih al-Bukhari, no. 5362](https://sunnah.com/bukhari:5362).
 
-#doa #zikir #tidur
+#doa #zikir #tidur #hadits #sahih

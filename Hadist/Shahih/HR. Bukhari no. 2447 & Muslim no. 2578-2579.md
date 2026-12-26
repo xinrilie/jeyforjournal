@@ -23,4 +23,4 @@
 
 Sumber: [Sahih Muslim no. 2578](https://sunnah.com/muslim:2578), [Sahih al-Bukhari no. 2447](https://sunnah.com/bukhari:2447), [Sahih Muslim no. 2579](https://sunnah.com/muslim:2579), [takhrij riwayat Jabir dan Ibn ‘Umar di ad-Durar as-Saniyyah](https://dorar.net/h/FYgysVux/osoul).
 
-#kezaliman #akhlak #akhirat
+#kezaliman #akhlak #akhirat #hadits #sahih

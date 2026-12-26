@@ -22,4 +22,4 @@ Sumber:
 - [3 Keadaan yang Menyebabkan Boleh Meminta-minta - Muslim.or.id](https://muslim.or.id/89984-3-keadaan-yang-menyebabkan-boleh-meminta-minta.html)
 - [Sunan Nasa'i #2532-2533 - Hadits Tazkia](https://hadits.tazkia.ac.id/hadits/bab/5:1287)
 
-#hadits #minta-minta #zuhud #qanaah
+#hadits #minta-minta #zuhud #qanaah #sahih

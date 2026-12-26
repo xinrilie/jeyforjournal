@@ -10,13 +10,15 @@
 >
 > Dari Hudzaifah radhiyallahu 'anhu, ia berkata: Penduduk Najran datang kepada Nabi ﷺ dan meminta agar beliau mengutus seorang yang amanah. Beliau bersabda, “Aku benar-benar akan mengutus kepada kalian orang yang amanah, benar-benar amanah.” Orang-orang berharap menjadi orang itu, lalu beliau mengutus Abu Ubaidah bin Al-Jarrah. ^bukhari4381
 
-**Sumber:** [Shahih al-Bukhari no. 4381](https://sunnah.com/bukhari:4381). Hadis sahih.
+**Sumber:** [Shahih al-Bukhari no. 4381](https://sunnah.com/bukhari:4381).
 
 > [!Hadits] HR. Bukhari no. 4382
 > عَنْ أَنَسٍ رضي الله عنه، عَنِ النَّبِيِّ ﷺ قَالَ: «لِكُلِّ أُمَّةٍ أَمِينٌ، وَأَمِينُ هَذِهِ الْأُمَّةِ أَبُو عُبَيْدَةَ بْنُ الْجَرَّاحِ».
 >
 > Dari Anas radhiyallahu 'anhu, Nabi ﷺ bersabda, “Setiap umat memiliki orang kepercayaan, dan orang kepercayaan umat ini adalah Abu Ubaidah bin Al-Jarrah.” ^bukhari4382
 
-**Sumber:** [Shahih al-Bukhari no. 4382](https://sunnah.com/bukhari:4382), juga bernomor 3745 pada penomoran lain. Hadis sahih.
+**Sumber:** [Shahih al-Bukhari no. 4382](https://sunnah.com/bukhari:4382), juga bernomor 3745 pada penomoran lain.
 
-#abu-ubaidah #amanah #najran
+**Derajat:** Sahih, tercantum dalam *Shahih al-Bukhari* no. 4380, 4381, dan 4382.
+
+#abu-ubaidah #amanah #najran #hadits #sahih

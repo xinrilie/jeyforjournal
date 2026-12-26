@@ -12,7 +12,7 @@
 
 **Derajat:** Shahih; diriwayatkan dalam *Shahih Muslim*.
 
-#akhlak #minta-minta #kemiskinan #qanaah
 
 ---
 Sumber: [Shahih al-Bukhari no. 1476 - Sunnah.com](https://sunnah.com/bukhari:1476), [Shahih Muslim no. 1039a - Sunnah.com](https://sunnah.com/muslim:1039a), [Larangan Meminta-Minta - Almanhaj](https://almanhaj.or.id/36406-larangan-meminta-minta.html)
+#hadits #sahih #akhlak #minta-minta #kemiskinan #qanaah

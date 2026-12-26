@@ -8,4 +8,4 @@
 
 Sumber: [Jami' at-Tirmidzi no. 681 - Sunnah.com](https://sunnah.com/tirmidhi:681), [3 Keadaan yang Menyebabkan Boleh Meminta-minta - Muslim.or.id](https://muslim.or.id/89984-3-keadaan-yang-menyebabkan-boleh-meminta-minta.html)
 
-#hadits #minta-minta #zuhud #qanaah
+#hadits #minta-minta #zuhud #qanaah #sahih

@@ -17,4 +17,4 @@ Sumber teks Arab: [Sahih Muslim no. 8 (Sunnah.com: 8a)](https://sunnah.com/musli
 
 **Riwayat terkait dengan jalur atau redaksi lain:** [Sahih al-Bukhari no. 50](https://sunnah.com/bukhari:50) merupakan riwayat Abu Hurairah dengan redaksi berbeda. Jalur Umar juga diriwayatkan dalam [Sunan Abi Dawud no. 4695](https://sunnah.com/abudawud:4695) (Al-Albani menilainya sahih), [Jami‘ at-Tirmidzi no. 2610](https://sunnah.com/tirmidhi:2610), dan [Sunan Ibnu Majah no. 63](https://sunnah.com/ibnmajah:63) (keduanya dinilai sahih oleh Darussalam). Redaksi Tirmidzi mengurutkan pertanyaan tentang iman sebelum Islam dan menyebut, “Ia datang untuk mengajarkan pokok-pokok agama kalian”.
 
-#hadits #iman #islam #ihsan #jibril #kiamat
+#hadits #iman #islam #ihsan #jibril #kiamat #sahih

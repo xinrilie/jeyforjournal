@@ -20,4 +20,4 @@
 
 Sumber: [Dorar, takhrij dan syarah hadis](https://dorar.net/hadith/sharh/28806).
 
-#doa #afiat #zikir-pagi-petang #azab-kubur
+#doa #afiat #zikir-pagi-petang #azab-kubur #hadits #hasan

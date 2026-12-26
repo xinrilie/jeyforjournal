@@ -8,4 +8,4 @@
 
 Sumber: [Sahih al-Bukhari no. 6326](https://sunnah.com/bukhari:6326); [Sahih Muslim no. 2705a](https://sunnah.com/muslim:2705a); [terjemahan Indonesia, Hadits Tazkia](https://hadits.tazkia.ac.id/hadits/tema/1?page_haditses=734).
 
-#doa #taubat #salat
+#doa #taubat #salat #hadits #sahih

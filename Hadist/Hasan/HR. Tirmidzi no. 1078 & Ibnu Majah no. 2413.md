@@ -7,4 +7,4 @@
 
 **Sumber:** [Jami' At-Tirmidzi no. 1078](https://sunnah.com/tirmidhi/10/114), [Sunan Ibnu Majah no. 2413](https://sunnah.com/ibnmajah:2413). Riwayat Ahmad no. 9679 memiliki sedikit perbedaan redaksi.
 
-#hadits #utang #abu-hurairah
+#hadits #utang #abu-hurairah #hasan

@@ -3,7 +3,7 @@
 >
 > “Di antara kebaikan Islam seseorang adalah meninggalkan apa yang tidak bermanfaat baginya.” (Dari Abu Hurairah radhiyallahu 'anhu; diriwayatkan At-Tirmidzi no. 2317 dan Ibnu Majah no. 3976.) ^tirmidzi2317
 
-(At-Tirmidzi menyebutnya gharīb; An-Nawawi mencantumkannya sebagai hadis hasan dalam Al-Arba'in no. 12; Al-Albani mensahihkannya dengan syawahid.) 
+**Derajat:** Gharib menurut at-Tirmidzi dalam *Jami' at-Tirmidzi* no. 2317. An-Nawawi mencantumkannya sebagai hadits hasan dalam *al-Arba'in* no. 12. 
 
 Sumber:
 - [Hadits Tirmidzi No. 2317 - Hadits.id](https://www.hadits.id/hadits/tirmidzi/2317)

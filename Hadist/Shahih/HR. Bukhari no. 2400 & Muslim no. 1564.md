@@ -7,4 +7,4 @@
 
 **Sumber:** [Shahih al-Bukhari no. 2400](https://sunnah.com/bukhari:2400), [Shahih Muslim no. 1564](https://sunnah.com/muslim:1564).
 
-#hadits #utang #abu-hurairah
+#hadits #utang #abu-hurairah #sahih

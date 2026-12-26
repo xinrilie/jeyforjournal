@@ -8,4 +8,4 @@
 
 Sumber: [Musnad Ahmad no. 23630 dan penilaian al-Albani dalam Sahih at-Targhib](https://dorar.net/h/am4LCByk?osoul=1) · [Penilaian al-Albani dalam Hidayat ar-Ruwat](https://dorar.net/h/4ZNaPtYe) · [Penilaian Ibn Hajar dalam Bulugh al-Maram](https://dorar.net/h/N2OU57yT?osoul=1).
 
-#hadits #riya #ikhlas #syirik-kecil
+#hadits #riya #ikhlas #syirik-kecil #hasan

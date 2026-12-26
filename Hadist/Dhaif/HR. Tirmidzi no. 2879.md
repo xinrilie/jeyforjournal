@@ -9,4 +9,4 @@
 
 Sumber: [Jami’ at-Tirmidzi no. 2879, teks dan terjemahan](https://sunnahku.org/tirmidhi/bab-tentang-keutamaan-al-qur-an/45-2-2879); [teks dan keterangan derajat](https://sunnah.com/tirmidhi:2879).
 
-#zikir #ayatkursi #pagi-petang
+#zikir #ayatkursi #pagi-petang #hadits #dhaif

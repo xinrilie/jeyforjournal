@@ -8,4 +8,4 @@
 
 Sumber: [Sahih Muslim no. 783b](https://sunnah.com/muslim/6/258); [Muslim.or.id, “Amalan Lebih Baik Kontinu Walaupun Sedikit”](https://muslim.or.id/3009-amalan-lebih-kontinu-walaupun-sedikit.html).
 
-#amal #istiqamah #ibadah
+#amal #istiqamah #ibadah #hadits #sahih

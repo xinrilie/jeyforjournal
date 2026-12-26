@@ -8,4 +8,4 @@
 
 Sumber: [Shahih al-Bukhari, no. 6499](https://sunnah.com/bukhari:6499).
 
-#hadits #riya #sumah #ikhlas
+#hadits #riya #sumah #ikhlas #sahih

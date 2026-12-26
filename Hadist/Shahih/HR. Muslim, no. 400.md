@@ -8,8 +8,10 @@
  فَإِنَّهُ نَهْرٌ وَعَدَنِيهِ رَبِّى عَزَّ وَجَلَّ عَلَيْهِ خَيْرٌ كَثِيرٌ هُوَ حَوْضٌ تَرِدُ عَلَيْهِ أُمَّتِى يَوْمَ الْقِيَامَةِ آنِيَتُهُ عَدَدُ النُّجُومِ فَيُخْتَلَجُ الْعَبْدُ مِنْهُمْ فَأَقُولُ رَبِّ إِنَّهُ مِنْ أُمَّتِى. فَيَقُولُ مَا تَدْرِى مَا أَحْدَثَتْ بَعْدَكَ 
  "Al-Kautsar adalah sungai yang dijanjikan oleh Rabbku 'azza wa jalla. Sungai tersebut memiliki kebaikan yang banyak. Ia adalah telaga yang nanti akan didatangi umatku pada hari kiamat. Bejananya sejumlah bintang di langit. Namun ada sebagian hamba yang tidak bisa minum dari telaga tersebut. Allah berfirman, 'Tidakkah engkau tahu bahwa mereka telah membuat amalan baru sesudahmu.'" ^kautsar400
 
+**Derajat:** Sahih, tercantum dalam *Shahih Muslim* no. 400 dari Anas bin Malik radhiyallahu 'anhu.
+
 Sumber: [Mereka yang Terhalang Minum dari Telaga Al Kautsar - Rumaysho.com](https://rumaysho.com/13161-mereka-yang-terhalang-minum-dari-telaga-al-kautsar.html)
 
 Konteks: hadits tentang sebab turunnya Surat Al-Kautsar sekaligus penjelasan bahwa Al-Kautsar adalah nama sungai di surga dan telaga Nabi shallallahu 'alaihi wa sallam. Lihat [[Dampak Buruk Bid'ah]].
 
-#hadits #kautsar #haudh #manhaj #akhirat
+#hadits #kautsar #haudh #manhaj #akhirat #sahih

@@ -16,4 +16,4 @@ Sumber: [Jami‘ at-Tirmidzi no. 3334](https://sunnah.com/tirmidhi:3334) · [Laf
 
 Sumber: [Sunan Ibnu Majah no. 4244](https://sunnah.com/ibnmajah:4244) · [Lafaz, penilaian, dan takhrij](https://dorar.net/hadith/sharh/36273).
 
-#dosa #taubat #hati #ran
+#dosa #taubat #hati #ran #hadits #hasan

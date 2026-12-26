@@ -9,4 +9,4 @@
 
 Riwayat dengan redaksi sama: Adh-Dhiya Al-Maqdisi, *Al-Mukhtarah*, no. 924. Riwayat Abdurrazzaq no. 20997 memiliki redaksi lebih panjang.
 
-#hadits #sabar #harta #ujian
+#hadits #sabar #harta #ujian #hasan

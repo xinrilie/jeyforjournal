@@ -9,6 +9,10 @@
 > فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ
 > إِلَى مَا هَاجَرَ إِلَيْهِ " .
 > 
-> Telah diriwayatkan dari Umar bin Khattab bahwa Rasulullah ﷺ bersabda: "Sesungguhnya amal itu tergantung pada niatnya. Seseorang akan mendapatkan pahala sesuai dengan apa yang ia niatkan. Maka, hijrahnya orang yang hijrah karena Allah dan Rasul-Nya adalah untuk Allah dan Rasul-Nya; dan hijrahnya orang yang hijrah untuk mendapatkan keuntungan duniawi atau untuk menikahi seorang wanita adalah sesuai dengan apa yang ia hijrahkan."
+> Telah diriwayatkan dari Umar bin Khattab bahwa Rasulullah ﷺ bersabda: "Sesungguhnya amal itu tergantung pada niatnya. Seseorang akan mendapatkan pahala sesuai dengan apa yang ia niatkan. Maka, hijrahnya orang yang hijrah karena Allah dan Rasul-Nya adalah untuk Allah dan Rasul-Nya; dan hijrahnya orang yang hijrah untuk mendapatkan keuntungan duniawi atau untuk menikahi seorang wanita adalah sesuai dengan apa yang ia hijrahkan.”
 
-#hadits #sahih #niat #ikhlas
+**Derajat:** Sahih muttafaq 'alaih, diriwayatkan al-Bukhari no. 1 dan Muslim no. 1907 dari Umar bin Khattab radhiyallahu 'anhu.
+
+Sumber: [Sahih al-Bukhari no. 1](https://sunnah.com/bukhari:1) · [Sahih Muslim no. 1907](https://sunnah.com/muslim:1907).
+
+#hadits #niat #ikhlas #sahih

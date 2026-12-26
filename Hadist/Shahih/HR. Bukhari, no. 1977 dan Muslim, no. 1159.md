@@ -27,4 +27,4 @@ Sumber: [Tidak Berlebihan Dalam Ketaatan - Almanhaj.or.id, oleh Al-Ustadz Yazid 
 
 Konteks: dalil larangan puasa dahr (puasa terus menerus sepanjang tahun tanpa jeda), termasuk bentuk ghuluw dalam ibadah. Lihat [[Tidak Berlebihan dalam Ketaatan (Ghuluw)]].
 
-#hadits #ghuluw #puasa #manhaj
+#hadits #ghuluw #puasa #manhaj #sahih

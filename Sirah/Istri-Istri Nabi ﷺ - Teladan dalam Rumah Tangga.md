@@ -1,5 +1,3 @@
-# Istri-Istri Nabi ﷺ: Teladan dalam Rumah Tangga
-
 ## Jumlah istri dan keluarga Nabi ﷺ
 
 Istri terakhir yang dinikahi Nabi ﷺ adalah Maimunah radhiyallahu ‘anha. Khadijah dan Saudah dinikahi sebelum hijrah, sedangkan akad dengan Aisyah berlangsung sebelum hijrah dan kehidupan bersama dimulai setelah hijrah. Ketika Nabi ﷺ wafat, sembilan istri masih hidup. Zainab binti Khuzaimah wafat ketika Nabi ﷺ masih hidup. Setelah beliau wafat, Zainab binti Jahsy menjadi istri pertama yang menyusul beliau.
@@ -16,8 +14,7 @@ Ketika menerima wahyu pertama, Nabi ﷺ pulang dalam keadaan takut dan meminta K
 
 Khadijah kemudian membawa Nabi ﷺ kepada Waraqah bin Nawfal, sepupunya yang telah memeluk Nasrani dan memahami tulisan Ibrani. Waraqah mengenali peristiwa itu sebagai turunnya Namus yang dahulu datang kepada Musa. Ia memperkirakan kaumnya akan mengusir Nabi ﷺ dan menyatakan ingin membela beliau jika masih hidup saat itu terjadi. Waraqah wafat pada masa terhentinya wahyu.
 
-> [!quote] HR. Bukhari #draft
-> Khadijah menguatkan Nabi ﷺ setelah wahyu pertama dengan menyebut bahwa beliau menyambung silaturahmi, menanggung beban orang lain, memberi orang yang tidak memiliki, memuliakan tamu, dan membantu orang yang tertimpa musibah.
+![[HR. Bukhari no. 3#^bukhari3]]
 
 Pelajaran: dukungan kepada pasangan dapat berupa ketenangan emosional sekaligus langkah nyata mencari bantuan yang tepat.
 
@@ -25,8 +22,7 @@ Pelajaran: dukungan kepada pasangan dapat berupa ketenangan emosional sekaligus 
 
 Ketika Halah binti Khuwaylid, saudari Khadijah, datang, Nabi ﷺ mengenali suaranya dan teringat kepada Khadijah. Aisyah merasa cemburu dan menyebut Khadijah dengan kata-kata yang merendahkan. Nabi ﷺ menunjukkan ketidaksukaan, lalu mengingatkan kebaikan Khadijah: ia beriman ketika orang lain mendustakan, membenarkan Nabi ﷺ ketika orang lain menolak, membantu dengan hartanya ketika orang lain tidak memberi, dan Allah menganugerahkan anak-anak kepada Nabi ﷺ melalui Khadijah.
 
-> [!quote] HR. Bukhari dan Muslim #draft
-> Nabi ﷺ menyebut Khadijah sebagai perempuan yang beriman ketika orang-orang mengingkari beliau, membenarkan beliau ketika orang-orang mendustakan, membantu dengan hartanya, dan menjadi sebab Allah menganugerahkan keturunan kepada beliau.
+![[HR. Bukhari no. 3816 & Muslim no. 2435#^bukhari3816]]
 
 Kisah tersebut mengajarkan kesetiaan dan penghargaan terhadap jasa pasangan. Redaksi tambahan bahwa Khadijah tidak digantikan dengan perempuan yang lebih baik dinilai lemah pada jalur yang membawanya, sedangkan riwayat tentang keutamaan Khadijah memiliki jalur lain yang sahih. Tambahan tersebut tidak dipastikan sebagai sabda Nabi ﷺ tanpa pemeriksaan khusus.
 
@@ -34,13 +30,11 @@ Kisah tersebut mengajarkan kesetiaan dan penghargaan terhadap jasa pasangan. Red
 
 Saudah adalah istri Nabi ﷺ setelah Khadijah. Kesetiaannya tampak ketika ia menyerahkan giliran hari dan malamnya kepada Aisyah. Saudah khawatir diceraikan dan ingin tetap menjadi istri Nabi ﷺ. Ia rela melepaskan giliran di dunia demi mempertahankan pernikahan dan berharap bersama Nabi ﷺ di akhirat.
 
-> [!quote] HR. Bukhari #draft
-> Saudah memberikan giliran harinya kepada Aisyah.
+![[HR. Bukhari no. 5212#^bukhari5212]]
 
 Peristiwa ini dikaitkan dengan firman Allah tentang kesepakatan damai antara suami dan istri ketika seorang istri khawatir suaminya bersikap tidak acuh atau berpaling:
 
-> [!quote] QS. An-Nisa 4:128 #draft
-> “Jika seorang perempuan khawatir suaminya akan nusyuz atau bersikap tidak acuh, maka keduanya dapat mengadakan perdamaian yang sebenarnya. Perdamaian itu lebih baik.”
+![[004 An-Nisa 116-139#^annisa128]]
 
 Pelajaran: seseorang boleh merelakan hak pribadi melalui kesepakatan yang baik demi kemaslahatan yang lebih besar. Nabi ﷺ tetap berkeliling mengunjungi rumah istri-istrinya meskipun Saudah menyerahkan jatah gilirannya; riwayat tentang kebiasaan mengunjungi mereka setiap sore perlu diperiksa kembali.
 
@@ -52,8 +46,7 @@ Aisyah termasuk sahabat yang paling banyak meriwayatkan hadis. Banyak hukum agam
 
 Aisyah menceritakan bahwa ia menyiapkan wewangian terbaik untuk Nabi ﷺ dan mengoleskannya pada kepala serta janggut beliau. Ia juga merapikan rambut Nabi ﷺ ketika beliau beri‘tikaf. Perhatian kepada pasangan dapat terlihat melalui tindakan sehari-hari yang sederhana.
 
-> [!quote] HR. Bukhari #draft
-> Aisyah mengoleskan wewangian terbaik yang ia miliki pada kepala dan janggut Nabi ﷺ.
+![[HR. Bukhari no. 5923#^bukhari5923]]
 
 Kasih sayang tidak cukup hanya diucapkan. Perhatian, bantuan, dan kesediaan mengerjakan hal-hal kecil dapat membuat pasangan merasa dihargai. Nabi ﷺ juga membantu pekerjaan rumah tangga dan mengerjakan keperluannya sendiri.
 
@@ -79,8 +72,7 @@ Ummu Salamah berhijrah ke Habasyah dan kemudian ke Madinah. Ia termasuk istri Na
 
 Setelah perjanjian Hudaibiyah, para sahabat merasa berat menjalankan perintah Nabi ﷺ untuk menyembelih hewan kurban dan mencukur rambut karena mereka kecewa dengan isi perjanjian. Nabi ﷺ masuk ke tendanya dan menceritakan keadaan itu kepada Ummu Salamah. Ia menyarankan agar beliau keluar, menyembelih hewan kurban, dan memanggil tukang cukur tanpa menunggu tanggapan para sahabat. Nabi ﷺ melakukannya; para sahabat kemudian mengikuti.
 
-> [!quote] Peristiwa Hudaibiyah #draft
-> Ummu Salamah menyarankan Nabi ﷺ untuk keluar, menyembelih hewan kurban, dan mencukur rambut tanpa berbicara lagi kepada para sahabat. Ketika melihat beliau melakukannya, para sahabat pun mengikuti.
+![[HR. Bukhari no. 2731 & 2732#^bukhari2731-2732-ummu-salamah]]
 
 Kisah ini menunjukkan pentingnya mendengar nasihat pasangan dan memberi teladan melalui tindakan. Dalam mendidik anak, tindakan orang tua sering lebih berpengaruh daripada nasihat lisan semata.
 
@@ -96,29 +88,25 @@ Pelajaran: mengakui kesalahan dan berhenti menyakiti orang lain adalah bagian da
 
 Zainab binti Jahsy dikenal bersaing dengan Aisyah, tetapi tidak memanfaatkan fitnah terhadap Aisyah untuk menjatuhkannya. Ketika Nabi ﷺ meminta keterangannya tentang Aisyah, Zainab berkata bahwa ia menjaga pendengaran dan penglihatannya serta tidak mengetahui dari Aisyah kecuali kebaikan.
 
-> [!quote] HR. Bukhari #draft
-> Zainab binti Jahsy berkata bahwa ia menjaga pendengaran dan penglihatannya, dan tidak mengetahui dari Aisyah kecuali kebaikan.
+![[HR. Muslim tentang Fitnah Aisyah (Zainab bint Jahsy)#^muslim2770-zainab]]
 
 Sikap Zainab menjadi teladan untuk tidak mudah menerima kabar buruk, menjaga mata dan telinga, berprasangka baik, serta tidak menjadikan kesalahan atau musibah orang lain sebagai kesempatan untuk menyerangnya.
 
 Zainab juga dikenal rajin bersedekah dan bekerja dengan tangannya sendiri. Nabi ﷺ pernah menyebut bahwa istri yang paling cepat menyusul beliau setelah wafat adalah yang paling panjang tangannya. Para istri memahami ungkapan itu secara harfiah dan mengukur tangan mereka. Setelah Nabi ﷺ wafat, diketahui bahwa yang paling cepat menyusul beliau adalah Zainab, yang panjang tangannya bermakna paling banyak bersedekah. Ia bekerja lalu menyedekahkan hasilnya.
 
-> [!quote] HR. Muslim #draft
-> Istri Nabi ﷺ yang paling cepat menyusul beliau adalah yang paling panjang tangannya. Yang dimaksud dengan panjang tangan adalah paling banyak bersedekah.
+![[HR. Muslim no. 2452#^muslim2452]]
 
 ## Juwairiyah binti al-Harits
 
 Juwairiyah dikenal cantik dan mudah menerima nasihat. Setelah salat Subuh, ia duduk berzikir hingga waktu duha. Nabi ﷺ mengajarkan zikir singkat yang pahalanya menyamai zikir panjang yang ia lakukan sejak pagi.
 
-> [!quote] HR. Muslim #draft
-> Nabi ﷺ mengajarkan Juwairiyah zikir: “Subhanallahi wa bihamdihi, ‘adada khalqihi, wa ridha nafsihi, wa zinata ‘arsyihi, wa midada kalimatihi,” yang dibaca tiga kali.
+![[HR. Muslim no. 2726#^muslim2726]]
 
 ## Ummu Habibah
 
 Ummu Habibah mencontohkan keteguhan mengamalkan ilmu. Ia menyampaikan bahwa siapa yang menjaga dua belas rakaat salat sunah dalam sehari semalam akan dibangunkan rumah di surga. Dua belas rakaat tersebut adalah salat rawatib: dua rakaat sebelum Subuh, empat sebelum Zuhur, dua setelah Zuhur, dua setelah Magrib, dan dua setelah Isya. Ummu Habibah berkata bahwa ia tidak pernah meninggalkan salat-salat tersebut setelah mendengar keutamaannya dari Nabi ﷺ.
 
-> [!quote] HR. Muslim #draft
-> Siapa yang mengerjakan dua belas rakaat dalam sehari semalam, akan dibangunkan untuknya sebuah rumah di surga. Ummu Habibah berkata bahwa ia tidak meninggalkannya sejak mendengarnya dari Rasulullah ﷺ.
+![[HR. Muslim no. 728#^muslim728]]
 
 ## Safiyyah binti Huyay dan Maimunah binti al-Harits
 
@@ -128,4 +116,4 @@ Maimunah adalah istri terakhir Nabi ﷺ. Ia meriwayatkan hadis dan membantu meng
 
 ## Catatan batas materi
 
-Pembahasan tentang Juwairiyah, Safiyyah, Maimunah, dan istri-istri lainnya tidak dirinci karena waktu kajian terbatas. Beberapa angka, rincian kronologi, dan riwayat yang disebut secara lisan masih perlu dicocokkan sebelum dijadikan kepastian sejarah. Nukilan berlabel `#draft` belum diverifikasi satu per satu dan perlu diperiksa sebelum dipindahkan ke catatan hadis.
+Pembahasan tentang Juwairiyah, Safiyyah, Maimunah, dan istri-istri lainnya tidak dirinci karena waktu kajian terbatas. Beberapa angka, rincian kronologi, dan riwayat yang disebut secara lisan masih perlu dicocokkan sebelum dijadikan kepastian sejarah. Seluruh nukilan di catatan ini kini sudah di-embed dari file sumbernya di folder Hadist dan Ayat.

@@ -8,4 +8,4 @@
 
 Sumber: [Musnad Ahmad no. 19622 dan penilaian al-Haytsami di ad-Durar as-Saniyyah](https://dorar.net/h/JNYNLB4A) · [Penilaian al-Albani dalam Sahih at-Targhib no. 36](https://hdith.com/h/-_yIYDcwuJ) · [Fatwa IslamWeb yang menukil penilaian hasan al-Albani](https://www.islamweb.net/ar/fatwa/print.php?id=117812).
 
-#hadits #doa #ikhlas #syirik-tersembunyi
+#hadits #doa #ikhlas #syirik-tersembunyi #hasan

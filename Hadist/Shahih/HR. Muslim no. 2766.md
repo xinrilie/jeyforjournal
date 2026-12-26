@@ -10,4 +10,4 @@
 
 Sumber: [Sahih Muslim 2766a](https://sunnah.com/muslim:2766a); [terjemahan Indonesia Muslim 2766a](https://hadits.net/id/muslim:2766a).
 
-#taubat #rahmat-allah #malaikat #akhirat
+#taubat #rahmat-allah #malaikat #akhirat #hadits #sahih

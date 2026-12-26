@@ -7,4 +7,4 @@
 
 Sumber: [Shahih al-Bukhari no. 832](https://sunnah.com/bukhari:832) · [Shahih Muslim no. 589](https://sunnah.com/muslim:589) · [Al-Lu’lu’ wa al-Marjan no. 345](https://d1.islamhouse.com/data/ar/ih_books/single6/ar_loaloa_wa_margan.pdf)
 
-#doa #perlindungan #fitnah #utang #aisyah
+#doa #perlindungan #fitnah #utang #aisyah #hadits #sahih

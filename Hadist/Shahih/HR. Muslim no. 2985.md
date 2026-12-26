@@ -8,4 +8,4 @@
 
 Sumber: [Shahih Muslim, no. 2985](https://sunnah.com/muslim:2985).
 
-#hadits #ikhlas #riya #hadits-qudsi
+#hadits #ikhlas #riya #hadits-qudsi #sahih

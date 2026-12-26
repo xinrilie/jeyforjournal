@@ -8,4 +8,4 @@
 
 Sumber: [Sahih al-Bukhari no. 1166](https://sunnah.com/bukhari:1166) · [Teks Arab dan terjemahan Indonesia](https://almanhaj.or.id/2355-shalat-istikharah.html).
 
-#hadits #istikharah #doa #pilihan
+#hadits #istikharah #doa #pilihan #sahih

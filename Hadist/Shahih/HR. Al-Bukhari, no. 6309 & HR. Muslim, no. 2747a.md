@@ -14,4 +14,4 @@
 
 Sumber: [Sahih al-Bukhari no. 6309](https://sunnah.com/bukhari:6309); [Sahih Muslim no. 2747a](https://sunnah.com/muslim:2747a); [Ensiklopedia Hadis HadeethEnc](https://hadeethenc.com/id/browse/hadith/4313).
 
-#taubat #rahmat-allah #ampunan
+#taubat #rahmat-allah #ampunan #hadits #sahih

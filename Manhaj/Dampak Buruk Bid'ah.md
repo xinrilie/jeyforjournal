@@ -1,5 +1,3 @@
-# Dampak Buruk Bid'ah
-
 Bid'ah bukan cuma soal "amalannya tertolak". Ada beberapa dampak lanjutan yang disebutkan dalam dalil, khususnya menyangkut kedudukan pelakunya di akhirat.
 
 ## Pertama: Bid'ah semakin menjauhkan pelakunya dari Allah

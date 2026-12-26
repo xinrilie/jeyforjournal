@@ -14,4 +14,4 @@
 
 Sumber: [Shahih Muslim no. 1043 - Sunnah.com](https://sunnah.com/muslim:1043), [Sunan Abi Dawud no. 1642 - Sunnah.com](https://sunnah.com/abudawud:1642)
 
-#akhlak #minta-minta #baiat
+#akhlak #minta-minta #baiat #hadits #sahih

@@ -17,7 +17,7 @@ Padahal Rasulullah bersabda:
 > “Seandainya bukan karena alasan itu tentu kubur Nabi _shallallahu ‘alaihi wa sallam_ sudah ditampakkan di luar rumah. Namun karena khawatir saja kubur beliau dijadikan masjid.” (HR. Bukhari, no. 1330; Muslim, no. 529)
 
 Allah Azza wa Jalla berfirman,
-![[Muhammad 7-19#^muhammad19]]
+![[047 Muhammad 7-19#^muhammad19]]
 
 # Kisah Muadz bin Jabal Selamat karena Ilmu
 Ketika Mu‘adz kembali dari Syam, ia mendapati penduduknya bersujud kepada para uskup dan pemuka mereka. Ia lalu sujud kepada Nabi ﷺ karena menganggap beliau lebih layak dihormati. Nabi ﷺ melarangnya.

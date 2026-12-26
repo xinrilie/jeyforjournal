@@ -16,4 +16,4 @@ Sumber: [Jami' At-Tirmidzi no. 3749](https://sunnah.com/tirmidhi:3749).
 
 Sumber: [Musnad Ahmad, *Kitab az-Zuhd*, no. 1097](https://ablibrary.net/book_content/b/11153/162) · [Al-Mustadrak, no. 5356](https://dorar.net/h/bYJlC1RM?osoul=1) · [Almanhaj](https://almanhaj.or.id/3801-abdurrahman-bin-auf-sahabat-yang-sangat-dermawan.html).
 
-#aisyah #abdurrahman-bin-auf #keutamaan-sahabat
+#aisyah #abdurrahman-bin-auf #keutamaan-sahabat #hadits #hasan

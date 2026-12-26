@@ -12,4 +12,4 @@
 
 Sumber: [Sahih Muslim no. 59a](https://sunnah.com/muslim/1/117); [Sahih Muslim no. 59c](https://sunnah.com/muslim:59c).
 
-#nifak #akhlak #jujur #amanah #menepati-janji
+#nifak #akhlak #jujur #amanah #menepati-janji #hadits #sahih

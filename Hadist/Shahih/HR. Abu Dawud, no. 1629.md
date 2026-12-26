@@ -18,4 +18,4 @@ Sumber:
 - [Sunan Abi Dawud 1629 - Sunnah.com](https://sunnah.com/abudawud:1629)
 - [Larangan Kebiasaan Minta-minta - Kajian Nida al-Islam](https://www.kajiannidaal-islam.com/2022/02/mengemis-buat-penghidupan.html)
 
-#hadits #minta-minta #zuhud #qanaah
+#hadits #minta-minta #zuhud #qanaah #sahih

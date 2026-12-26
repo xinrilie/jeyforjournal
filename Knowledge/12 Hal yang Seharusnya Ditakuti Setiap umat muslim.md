@@ -1,5 +1,5 @@
 # 1. Takut kepada Allah Azza wa Jalla
-![[Ali-Imran 169-175#^imran175]]
+![[003 Ali-Imran 169-175#^imran175]]
 
 Ali bin Abi Thalib RA. berkata:
 > *"Janganlah seorang hamba berharap kecuali kepada Rabbnya, dan janganlah ia takut kecuali terhadap dosanya"* 
@@ -10,7 +10,7 @@ Ali bin Abi Thalib RA. berkata:
 > #takut #cinta #harap 
 
 # 2. Takut terjatuh dalam Syirik 
-![[An-Nisa 44-57#^nisa48]]
+![[004 An-Nisa 44-57#^nisa48]]
 
 > Imran bin Husain _radhiyallahu ‘anhu_ menuturkan bahwa Rasulullah _shallallahu ‘alaihi wa sallam_ melihat seorang laki-laki memakai gelang yang terbuat dari kuningan, kemudian beliau bertanya:
 > 
@@ -39,7 +39,7 @@ Ali bin Abi Thalib RA. berkata:
 > *"Seorang hamba sangat membutuhkan doa diwafatkan di atas Islam hingga akhir hayatnya"*
 
 # 4. Takut Amal Tidak Diterima
-![[Al-Mu'minun; 60-61]]
+![[023 Al-Mu'minun 57-61]]
 
 > _Dari Aisyah radhiallahu’anha berkata,
 > Saya bertanya Rasulullah sallallahu’alaihi wa sallam tentang ayat ini; 
@@ -53,7 +53,7 @@ Ali bin Abi Thalib RA. berkata:
 >  #takut #amal 
 
 # 5. Takut Hati Menyimpang Setelah Mendapat Hidayah
-![[Ali-Imran 1-32#^aliimran8]]
+![[003 Ali-Imran 1-32#^aliimran8]]
 
 > Ummu Salamah pernah bertanya pada Rasulullah shallallahu ‘alaihi wa sallam,
 > *“Wahai Rasulullah kenapa engkau lebih sering berdo’a dengan do’a, ’Ya muqollibal quluub tsabbit qolbii ‘ala diinik?"*
@@ -74,20 +74,20 @@ Rasullullah bersabda:
 ![[HR. Muslim no. 58#^muslim58]]
 
 # 7. Takut kepada Hari Kiamat
-![[Al-Hajj 1-25#^hajj1]]
+![[022 Al-Hajj 1-25#^hajj1]]
 
 Rasulullah Bersabda:
 ![[HR. Ibnu Hibban no. 7289#^cf6637]]
 
 Ibnu  Abi Hatim membawakan sebuah hadits yang sanadnya sampai pada Ibnu Abbas, tentang makna firman Allah ta’ala:
-![[Al-Ma'arij 1-18#^maarij4]]
+![[070 Al-Ma'arij 1-18#^maarij4]]
 Beliau mengatakan: ‘Yaitu pada hari kiamat”. Sanadnya shahih sebagaimana dinyatakan oleh al-Hafidh Ibnu Katsir dalam tafsirnya 14/127.
 
 # 8. Takut Masuk Neraka
 ![[Bersedekahlah Walaupun Setengah Biji Kurma#^7925d5]]
 Selain itu, terdapat pula kisah dari Abdullah bin Rawahah _radhiyallahu ‘anhu_, bahwasanya ia dahulu berada dalam rumahnya di sisi istrinya dalam keadaan menangis. Kemudian istrinya tersebut bertanya sebab tangisannya. Ia mengatakan, “Aku mengingat firman Allah __‘Azza wa Jalla__,  
-![[Maryam 66-87#^maryam71]]
-![[Maryam 66-87#^maryam72]]
+![[019 Maryam 66-87#^maryam71]]
+![[019 Maryam 66-87#^maryam72]]
 “Aku tidak tahu apakah kita akan selamat darinya ataukah tidak!” (HR. Al-Hakim di dalam _Al-Mustadrak,_ 4: 631)
 
 # 9. Takut Fitnah Dunia
@@ -96,7 +96,7 @@ Selain itu, terdapat pula kisah dari Abdullah bin Rawahah _radhiyallahu ‘anhu
 # 10. Takut Meninggal Sebelum Bertaubat
 ![[HR. Muslim, no. 2759#^322f99]]
 
-> [!Note]
+> [!quote]
 > Ali bin Abi Thalib RA. berkata,
 > "Taubat adalah nama yang mencakup enam perkara:
 > 1. Menyesali dosa-dosa yang telah berlalu.
@@ -107,8 +107,8 @@ Selain itu, terdapat pula kisah dari Abdullah bin Rawahah _radhiyallahu ‘anhu
 > 6. Menangisi dosa sebagai ganti dari tawa yang dahulu menyertainya
 
 # 11. Takut Mengikuti Hawa Nafsu
-![[An-Nazi'at 34-46#^naziat40]]
-![[An-Nazi'at 34-46#^naziat41]]
+![[079 An-Nazi'at 34-46#^naziat40]]
+![[079 An-Nazi'at 34-46#^naziat41]]
 
 # 12. Takut Menzalimi Orang Lain
 Dari Abu Hurairah _radhiyallahu ‘anhu_, Nabi _shallallahu ‘alaihi wa sallam_ bersabda,

@@ -14,4 +14,4 @@
 
 Sumber: [Sahih al-Bukhari no. 2692](https://sunnah.com/bukhari:2692); [Sahih Muslim no. 2605a](https://sunnah.com/muslim:2605a).
 
-#jujur #akhlak #mendamaikan
+#jujur #akhlak #mendamaikan #hadits #sahih

@@ -4,8 +4,10 @@
 > Dari Abu Dzarr, ia berkata, "Wahai Rasulullah, bagaimana dengan bejana yang ada di al-haudh (telaga Al-Kautsar)?" Nabi shallallahu 'alaihi wa sallam menjawab, "Demi jiwa Muhammad yang berada di tangan-Nya, wadah untuk minum yang ada di telaga Al-Kautsar banyaknya seperti jumlah bintang dan benda yang ada di langit pada malam yang gelap gulita. Itulah gelas-gelas di surga. Barangsiapa yang minum air telaga tersebut, maka ia tidak akan merasa haus selamanya. Di telaga tersebut ada dua saluran air yang tersambung ke surga. Barangsiapa meminum airnya, maka ia tidak akan merasa haus. Lebarnya sama dengan panjangnya, yaitu seukuran antara Amman dan Ailah. Airnya lebih putih daripada susu dan rasanya lebih manis daripada madu."
 > ^kautsar2300
 
+**Derajat:** Sahih, tercantum dalam *Shahih Muslim* no. 2300 dari Abu Dzarr radhiyallahu 'anhu.
+
 Sumber: [Mereka yang Terhalang Minum dari Telaga Al Kautsar - Rumaysho.com](https://rumaysho.com/13161-mereka-yang-terhalang-minum-dari-telaga-al-kautsar.html)
 
 Konteks: penggambaran keindahan telaga Al-Kautsar. Lihat [[Dampak Buruk Bid'ah]].
 
-#hadits #kautsar #haudh #manhaj #akhirat
+#hadits #kautsar #haudh #manhaj #akhirat #sahih

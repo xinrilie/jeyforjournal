@@ -16,4 +16,4 @@ Sumber: [Jami' At-Tirmidzi no. 3795](https://sunnah.com/tirmidhi:3795) · [Al-Al
 
 Sumber: [Musnad Ahmad no. 9062](https://islammu.umy.ac.id/haditsmu/8/9062/) · [Al-Albani, *Silsilah al-Ahadits ash-Shahihah*, no. 875](https://islamicurdubooks.com/hadith/book.php?bc_id=1722&page=15).
 
-#keutamaan-sahabat #abu-ubaidah #gua-hira
+#keutamaan-sahabat #abu-ubaidah #gua-hira #hadits #sahih

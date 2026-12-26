@@ -7,4 +7,4 @@
 
 Sumber: [Sunan An-Nasa'i no. 4069](https://sunnah.com/nasai:4069), [Sunan Abu Dawud no. 4358](https://sunnah.com/abudawud:4358).
 
-#hadits #sirah #fathu-makkah
+#hadits #sirah #fathu-makkah #hasan

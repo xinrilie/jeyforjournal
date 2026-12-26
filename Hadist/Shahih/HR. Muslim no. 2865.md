@@ -7,4 +7,4 @@
 
 Sumber: [Sahih Muslim no. 2865a](https://sunnah.com/muslim:2865a) · [Teks Arab dan takhrij](https://dorar.net/h/ByBp9xOB?osoul=1).
 
-#fitrah #tauhid #setan
+#fitrah #tauhid #setan #hadits #sahih

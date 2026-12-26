@@ -10,4 +10,8 @@
 > Diriwayatkan dari Abu Hurairah bahwa Rasulullah ﷺ bersabda: 'Barangsiapa yang beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau diam; dan barangsiapa yang beriman kepada Allah dan hari akhir, hendaklah ia memuliakan tetangganya; dan barangsiapa yang beriman kepada Allah dan hari akhir, hendaklah ia memuliakan tamunya.'
 > ^muslim47
 
-#hadits #sahih #tetangga #adab
+**Derajat:** Sahih muttafaq 'alaih: al-Bukhari no. 6018 dan Muslim no. 47, dari Abu Hurairah radhiyallahu 'anhu.
+
+Sumber: [Sahih al-Bukhari no. 6018](https://sunnah.com/bukhari:6018) · [Sahih Muslim no. 47](https://sunnah.com/muslim:47).
+
+#hadits #tetangga #adab #sahih

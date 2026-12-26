@@ -20,6 +20,6 @@ Kedua redaksi ini berasal dari Anas dan mengisahkan doa Nabi ﷺ serta kekhawati
 
 Mu’adz bin Mu’adz membacakan ayat berikut setelah mendengar hadis riwayat Ummu Salamah:
 
-![[Ali-Imran 1-32#^aliimran8]]
+![[003 Ali-Imran 1-32#^aliimran8]]
 
 #istiqamah #hati #doa

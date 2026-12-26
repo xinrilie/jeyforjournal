@@ -19,4 +19,4 @@ Sumber:
 - Orang yang benar-benar tidak mampu bekerja diperbolehkan meminta, tapi tidak boleh memaksa.
 - Imam An-Nawawi menyebutkan, hadits ini juga jadi dalil anjuran bersedekah, makan dari hasil kerja sendiri, dan mencari rezeki lewat cara yang halal.
 
-#hadits #minta-minta #zuhud #qanaah #kerja
+#hadits #minta-minta #zuhud #qanaah #kerja #sahih

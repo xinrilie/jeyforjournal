@@ -1,0 +1,90 @@
+filters:
+  and:
+    - file.hasTag("hadits")
+    - file.ext == "md"
+properties:
+  file.name:
+    displayName: Nama File
+  file.folder:
+    displayName: Folder
+  file.tags:
+    displayName: Tag
+views:
+  - type: table
+    name: Semua Hadits
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - file.tags
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Sahih
+    filters:
+      and:
+        - file.hasTag("sahih")
+    order:
+      - file.name
+      - file.folder
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Hasan
+    filters:
+      and:
+        - file.hasTag("hasan")
+    order:
+      - file.name
+      - file.folder
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Dhaif
+    filters:
+      and:
+        - file.hasTag("dhaif")
+    order:
+      - file.name
+      - file.folder
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Perbedaan Derajat
+    filters:
+      and:
+        - file.hasTag("perbedaan-derajat")
+    order:
+      - file.name
+      - file.folder
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Belum Bertag Derajat
+    filters:
+      and:
+        - not:
+            - file.hasTag("sahih")
+        - not:
+            - file.hasTag("hasan")
+        - not:
+            - file.hasTag("dhaif")
+        - not:
+            - file.hasTag("perbedaan-derajat")
+        - not:
+            - file.hasTag("hadits-qudsi")
+        - not:
+            - file.hasTag("draft")
+    order:
+      - file.name
+      - file.folder
+      - file.tags
+    sort:
+      - property: file.name
+        direction: ASC

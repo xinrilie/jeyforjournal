@@ -28,4 +28,4 @@ Sumber: [Jami‘ at-Tirmidzi 3556—teks dan terjemahan Indonesia](https://www.h
 
 Sumber: [Sunan Ibnu Majah 3865—teks Arab dan terjemahan](https://sunnah.com/ibnmajah:3865) · [terjemahan Indonesia lafaz dasar](https://www.hadits.id/hadits/ibnmajah/3865/penjelasan).
 
-#hadits #doa #mengangkat-tangan #istikharah
+#hadits #doa #mengangkat-tangan #istikharah #hasan

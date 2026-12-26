@@ -9,4 +9,4 @@ Dalam salah satu jalur Sufyan terdapat redaksi: “Jika ia memiliki satu sifat d
 
 Sumber: [Sahih Muslim no. 58](https://sunnah.com/muslim:58).
 
-#nifak #akhlak #amanah #jujur #menepati-janji
+#nifak #akhlak #amanah #jujur #menepati-janji #hadits #sahih

@@ -10,6 +10,10 @@
 > عَبْدِ اللَّهِ بْنِ أَبِي بُرْدَةَ عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى، قَالَ سَمِعَ النَّبِيُّ ﷺ
 > رَجُلاً يُثْنِي عَلَى رَجُلٍ وَيُطْرِيهِ فِي الْمِدْحَةِ فَقَالَ " لَقَدْ أَهْلَكْتُمْ أَوْ قَطَعْتُمْ ظَهْرَ الرَّجُلِ "
 > 
-> Abu Musa melaporkan bahwa Rasulullah ﷺ melihat seseorang memuji orang lain atau memujinya secara berlebihan. Maka beliau bersabda: "Kamu telah membunuhnya, atau kamu telah memotong punggung seseorang."
+> Abu Musa melaporkan bahwa Rasulullah ﷺ melihat seseorang memuji orang lain atau memujinya secara berlebihan. Maka beliau bersabda: "Sungguh kalian telah membinasakan, atau memotong punggung orang itu."
 
-#hadits #sahih #pujian
+**Derajat:** Sahih muttafaq 'alaih: al-Bukhari no. 2663 dan Muslim no. 3001, dari Abu Musa al-Asy'ari radhiyallahu 'anhu.
+
+Sumber: [Sahih al-Bukhari no. 2663](https://sunnah.com/bukhari:2663) · [Sahih Muslim no. 3001](https://sunnah.com/muslim:3001).
+
+#hadits #pujian #sahih

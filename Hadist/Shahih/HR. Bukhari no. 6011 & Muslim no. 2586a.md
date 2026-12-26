@@ -16,4 +16,4 @@ Sumber: [Sahih al-Bukhari no. 6011](https://sunnah.com/bukhari/78/42). `
 
 Sumber: [Sahih Muslim no. 2586a](https://sunnah.com/muslim:2586a); terjemahan Indonesia [Ensiklopedia Hadis HadeethEnc](https://hadeethenc.com/id/browse/hadith/4969).
 
-#hadits #akhlak #persaudaraan #kaummuslimin
+#hadits #akhlak #persaudaraan #kaummuslimin #sahih

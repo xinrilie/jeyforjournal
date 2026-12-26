@@ -2,9 +2,9 @@
 
 Istikharah adalah memohon kepada Allah agar memilihkan dan memudahkan kebaikan dalam urusan yang sedang dipertimbangkan. Manusia tidak mengetahui perkara gaib dan akibat masa depan; doa istikharah menyerahkan pilihan kepada ilmu, kekuasaan, dan karunia Allah. QS. Al-Qashash 28:68–70 mengingatkan bahwa Allah menciptakan dan memilih, mengetahui yang tersembunyi maupun yang tampak, serta memiliki segala pujian dan keputusan:
 
-![[Al-Qashash 58-88#^qashash68]]
-![[Al-Qashash 58-88#^qashash69]]
-![[Al-Qashash 58-88#^qashash70]]
+![[028 Al-Qasas 58-88#^qashash68]]
+![[028 Al-Qasas 58-88#^qashash69]]
+![[028 Al-Qasas 58-88#^qashash70]]
 
 Sebelum Islam, masyarakat jahiliah mencari pilihan melalui azlam (undian). Istikharah mengganti cara itu dengan salat dan doa kepada Allah.
 
@@ -22,11 +22,11 @@ Salat istikharah sendiri adalah sunah, bukan kewajiban. Dalam hadis Talhah bin �
 
 Sebelum memutuskan, pikirkan pilihan yang tersedia dan mintalah pertimbangan orang yang berilmu, berpengalaman, dan dapat dipercaya. Musyawarah merupakan sifat orang beriman (QS. Asy-Syura 42:38). 
 
-![[Asy-Syura 1-53#^syura38]]
+![[042 Asy-Syura 1-53#^syura38]]
 
 Allah juga memerintahkan musyawarah dan tawakal setelah tekad bulat (QS. Ali ‘Imran 3:159).
 
-![[Ali-Imran 159-164#^aliimran159]]
+![[003 Ali-Imran 159-164#^aliimran159]]
 
  Istikharah bukan ramalan atau cara membuka perkara gaib, melainkan doa agar Allah menetapkan yang terbaik.
 
@@ -64,7 +64,7 @@ Hadis istikharah tidak menyebut tata cara mengangkat tangan. Muslim.or.id dan ka
 
 ![[HR. Bukhari no. 7017 & Muslim no. 2263#^muslim2263a]]
 - Sumber memberi penekanan berbeda tentang langkah sesudah salat. Rumaysho menganjurkan memilih di antara opsi terlebih dahulu, kemudian menjalankan tekad tanpa menunggu hati mantap; bila dimudahkan, lanjutkan, dan bila terhalang, pertimbangkan untuk meninggalkannya. KonsultasiSyariah juga menganjurkan menjalankan tekad. Muslim.or.id menganjurkan musyawarah dengan orang baik yang dipercaya dan mengikuti pilihan yang menenangkan hati. Semua itu adalah panduan ikhtiar; kemudahan, hambatan, atau rasa tenteram bukan wahyu atau kepastian gaib.
-- Istikharah dapat diulang jika masih diperlukan. Muslim.or.id menyebut pengulangan kedua, ketiga, dan seterusnya. Rumaysho menukil atsar tentang Ibnu Zubair yang menunggu tiga hari sebelum memutuskan pembangunan ulang Ka‘bah. Ini atsar sahabat, bukan sabda Nabi dan bukan batas wajib jumlah salat istikharah. ![[Atsar Ibnu Zubair dalam HR. Muslim no. 1333#^atsaribnuzubair1333]]
+- Istikharah dapat diulang jika masih diperlukan. Muslim.or.id menyebut pengulangan kedua, ketiga, dan seterusnya. Rumaysho menukil atsar tentang Ibnu Zubair yang menunggu tiga hari sebelum memutuskan pembangunan ulang Ka‘bah. Ini atsar sahabat, bukan sabda Nabi dan bukan batas wajib jumlah salat istikharah. ![[Atsar Ibnu Zubair dalam HR. Muslim no. 1333]]
 - Terima hasil akhirnya dengan ridha. Doa istikharah sendiri memohon agar Allah menetapkan kebaikan dan menjadikan hamba ridha terhadapnya, meskipun hasilnya berbeda dari harapan awal.
 
 ## Hal yang Sering Disalahpahami
@@ -79,17 +79,17 @@ Hadis istikharah tidak menyebut tata cara mengangkat tangan. Muslim.or.id dan ka
 
 - QS. Fathir 35:2 mengingatkan bahwa rahmat yang Allah buka tidak dapat ditahan siapa pun, dan yang Allah tahan tidak dapat dibuka siapa pun. Ayat ini menjadi pengingat untuk bertawakal kepada Allah.
 
-![[Fathir 1-4#^fathir2]]
-- QS. Ar-Ra‘d 13:10 menerangkan bahwa Allah mengetahui ucapan rahasia maupun terang-terangan. Ayat ini menguatkan makna bahwa ilmu Allah meliputi perkara gaib dan yang tampak. ![[Ar-Rad 1-43#^arrad10]]
+![[035 Fatir 1-4#^fathir2]]
+- QS. Ar-Ra‘d 13:10 menerangkan bahwa Allah mengetahui ucapan rahasia maupun terang-terangan. Ayat ini menguatkan makna bahwa ilmu Allah meliputi perkara gaib dan yang tampak. ![[013 Ar-Rad 1-43#^arrad10]]
 - QS. An-Nur 24:32 dan hadis Nabi, “Wahai para pemuda, siapa yang mampu menikah hendaklah menikah,” menjadi dalil perintah menikah secara umum. Istikharah bukan untuk menentukan apakah perintah itu ditaati; ia dapat digunakan untuk memilih pasangan atau waktu pernikahan.
 
-![[An-Nur 1-64#^nuran32]]
+![[024 An-Nur 1-64#^nuran32]]
 
 ![[HR. Bukhari no. 5065#^bukhari5065]]
 
 ![[HR. Muslim no. 1400c#^muslim1400c]]
 - Bila dua amalan sunah bertabrakan dan tidak mungkin dikerjakan sekaligus, istikharah dapat membantu menentukan mana yang didahulukan. Contoh yang diberikan Rumaysho ialah memilih antara umrah sunah dan mengajar ilmu pada waktu yang sama. Rumaysho juga menyebut pendapat yang membolehkan istikharah untuk memilih waktu pelaksanaan kewajiban yang masih longgar.
-- Syaikh Abdurrazzaq mengaitkan permohonan kebaikan bagi agama, kehidupan, dan akhirat dengan doa Nabi yang meminta perbaikan agama, dunia, dan akhirat. Doa ini merupakan penjelas makna, bukan bagian dari lafaz doa istikharah. ![[HR. Muslim no. 2720#^muslim2720]]
+- Syaikh Abdurrazzaq mengaitkan permohonan kebaikan bagi agama, kehidupan, dan akhirat dengan doa Nabi yang meminta perbaikan agama, dunia, dan akhirat. Doa ini merupakan penjelas makna, bukan bagian dari lafaz doa istikharah. ![[HR. Muslim no. 2720]]
 
 ## Ringkasan Praktis
 

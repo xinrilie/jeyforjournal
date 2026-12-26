@@ -4,7 +4,7 @@
 > Dari Miqdam bin Ma‘dikarib radhiyallahu ‘anhu, ia berkata bahwa dirinya mendengar Rasulullah ﷺ bersabda, “Tidaklah seorang manusia mengisi wadah yang lebih buruk daripada perutnya. Beberapa suap yang menegakkan punggungnya sudah cukup bagi anak Adam. Jika ia harus makan lebih banyak, maka sepertiga untuk makanannya, sepertiga untuk minumannya, dan sepertiga untuk napasnya.”
 > ^tirmidzi2380
 
-Imam Tirmidzi menilai hadis ini *hasan sahih*. Al-Albani juga mensahihkannya.
+**Derajat:** Hasan sahih menurut at-Tirmidzi dalam *Jami' at-Tirmidzi* no. 2380; al-Albani juga menilainya sahih dalam *Shahih at-Tirmidzi* no. 2380.
 
 Sumber: [Jami‘ at-Tirmidzi, no. 2380](https://sunnah.com/tirmidhi:2380); [penilaian Al-Albani](https://dorar.net/h/Y6W8oQjs?osoul=1).
 

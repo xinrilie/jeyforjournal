@@ -8,4 +8,4 @@
 
 Sumber: [Shahih Muslim no. 1041 - Sunnah.com](https://sunnah.com/muslim:1041), [Larangan Meminta-Minta - Almanhaj](https://almanhaj.or.id/36406-larangan-meminta-minta.html)
 
-#hadits #minta-minta #zuhud #qanaah
+#hadits #minta-minta #zuhud #qanaah #sahih

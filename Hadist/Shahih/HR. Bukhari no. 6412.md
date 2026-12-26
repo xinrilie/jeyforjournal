@@ -8,4 +8,4 @@
 
 Sumber: [Shahih al-Bukhari, no. 6412](https://sunnah.com/bukhari:6412), Kitab ar-Riqaq, Bab Kesehatan dan waktu luang.
 
-#hadits #kesehatan #waktu-luang #nikmat
+#hadits #kesehatan #waktu-luang #nikmat #sahih

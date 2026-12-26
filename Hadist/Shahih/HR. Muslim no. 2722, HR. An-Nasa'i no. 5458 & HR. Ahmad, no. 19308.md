@@ -16,6 +16,8 @@
 > Zaid bin Arqam رضي الله عنه meriwayatkan bahwa Rasulullah ﷺ biasa berdoa, “Ya Allah, aku berlindung kepada-Mu dari ketidakmampuan, kemalasan, usia tua, sifat pengecut, kekikiran, dan azab kubur. Ya Allah, anugerahkan ketakwaan kepada jiwaku dan sucikanlah ia. Engkaulah sebaik-baik yang menyucikannya. Engkaulah Pelindung dan Penguasanya. Ya Allah, aku berlindung kepada-Mu dari hati yang tidak khusyuk, jiwa yang tidak pernah puas, ilmu yang tidak bermanfaat, dan doa yang tidak dikabulkan.”
 > ^ahmad19308
 
+**Derajat:** Sahih: Muslim no. 2722 dari Zaid bin Arqam radhiyallahu 'anhu; jalur an-Nasa'i dinilai sahih oleh al-Albani dalam *Shahih an-Nasa'i*; dan Syu'aib al-Arnauth menilai isnad Musnad Ahmad no. 19308 sahih atas syarat asy-Syaikhain dalam *Takhrij al-Musnad*.
+
 **Takhrij:** [Sahih Muslim 2722](https://sunnah.com/muslim:2722), [Sunan An-Nasa'i 5458](https://sunnah.com/nasai:5458), dan [Musnad Ahmad 19308](https://dorar.net/h/5BabH1eE?osoul=1). 
 
-#doa #tazkiyatun-nafs #hati
+#doa #tazkiyatun-nafs #hati #hadits #sahih

@@ -7,4 +7,4 @@
 
 Sumber: [Sahih Muslim no. 654](https://sunnah.com/search?q=Sahih+Muslim+654); [teks dan takhrij di ad-Durar as-Saniyyah](https://dorar.net/hadith/sharh/25376).
 
-#salat #salat-berjemaah #masjid
+#salat #salat-berjemaah #masjid #hadits #sahih

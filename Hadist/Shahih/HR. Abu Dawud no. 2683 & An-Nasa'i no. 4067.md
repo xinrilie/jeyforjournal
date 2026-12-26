@@ -7,4 +7,4 @@
 
 Sumber: [Sunan Abu Dawud no. 2683](https://sunnah.com/abudawud:2683), [Sunan An-Nasa'i no. 4067](https://sunnah.com/nasai:4067).
 
-#hadits #sirah #fathu-makkah
+#hadits #sirah #fathu-makkah #sahih

@@ -7,4 +7,4 @@
 
 Sumber: [Sahih al-Bukhari no. 1358](https://sunnah.com/bukhari:1358) · [Sahih Muslim no. 2658b](https://sunnah.com/urn/264230).
 
-#fitrah #anak #iman
+#fitrah #anak #iman #hadits #sahih

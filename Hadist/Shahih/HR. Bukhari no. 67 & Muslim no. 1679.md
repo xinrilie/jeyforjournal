@@ -7,4 +7,4 @@
 
 **Sumber:** [Shahih al-Bukhari no. 67](https://sunnah.com/bukhari:67), [Shahih Muslim no. 1679](https://sunnah.com/muslim:1679).
 
-#hadits #kehormatan #abu-bakrah
+#hadits #kehormatan #abu-bakrah #sahih

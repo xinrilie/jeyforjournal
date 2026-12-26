@@ -9,4 +9,4 @@
 
 Sumber: [Almanhaj, “Jadikanlah Akhirat Sebagai Niatmu!”](https://almanhaj.or.id/12638-jadikanlah-akhirat-sebagai-niatmu-2.html); [Sunan Ibnu Majah no. 4105](https://sunnah.com/ibnmajah:4105); [takhrij dan penilaian al-Albani](https://dorar.net/h/3h9yLJQ7/osoul).
 
-#dunia #akhirat #zuhud
+#dunia #akhirat #zuhud #hadits #sahih
