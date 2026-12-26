@@ -5,6 +5,8 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
+import numpy as np
+
 from jejak.embeddings import Embedder
 from jejak.llm import LLM
 from jejak.store import Chunk, SearchResult, VectorIndex
@@ -27,6 +29,7 @@ Pertanyaan: {question}"""
 EXCERPT_CHARS = 400
 TITLE_BOOST = 0.2
 MAX_TITLE_BOOST = 0.4
+TITLE_MATCH_BOOST = 0.5
 DEFAULT_K = 6
 MAX_CONTEXT_CHUNKS = 10
 TOKEN_RE = re.compile(r"[a-z0-9]+")
@@ -35,7 +38,8 @@ STOPWORDS = {
     "catatan", "dalam", "dan", "dari", "dengan", "di", "ini", "isi", "itu",
     "jelaskan", "kamu", "ke", "kenapa", "mengapa", "menurut", "mohon", "pada",
     "saja", "saya", "sebutkan", "secara", "tampilkan", "tentang", "tolong",
-    "tuliskan", "untuk", "yang",
+    "tuliskan", "untuk", "yang", "siapa", "berapa", "kapan", "dimana", "mana",
+    "harus", "dapat",
 }
 
 
@@ -98,6 +102,30 @@ def _expand_neighbors(selected: list[SearchResult], store: VectorIndex, limit: i
     return result
 
 
+def _title_notes(
+    chunks: list[Chunk], scores: np.ndarray, query_tokens: set[str]
+) -> list[tuple[int, list[SearchResult]]]:
+    """Find notes whose title shares at least 2 query keywords (or 1 in a tiny query)."""
+    grouped: dict[str, list[int]] = {}
+    for row, chunk in enumerate(chunks):
+        grouped.setdefault(chunk.path, []).append(row)
+    matches: list[tuple[int, str, list[SearchResult]]] = []
+    for path, rows in grouped.items():
+        title = chunks[rows[0]].title
+        shared = query_tokens & tokenize(title)
+        if not (
+            len(shared) >= 2
+            or (len(shared) == 1 and len(query_tokens) <= 2 and len(next(iter(shared))) >= 5)
+        ):
+            continue
+        overlap = len(shared)
+        ranked_rows = sorted(rows, key=lambda row: float(scores[row]), reverse=True)[:3]
+        matched = [SearchResult(chunk=chunks[row], score=float(scores[row])) for row in ranked_rows]
+        matches.append((overlap, path, matched))
+    matches.sort(key=lambda item: (-item[0], item[1]))
+    return [(overlap, matched) for overlap, _, matched in matches[:3]]
+
+
 def retrieve(
     question: str,
     embedder: Embedder,
@@ -105,17 +133,34 @@ def retrieve(
     k: int = DEFAULT_K,
     max_chunks: int = MAX_CONTEXT_CHUNKS,
 ) -> list[SearchResult]:
-    """Vector search + title-keyword boost + neighbor chunks from the same note."""
+    """Vector search + title/lexical match + title boost + neighbor chunks from the same note."""
     query_vector = embedder.embed([question])[0]
     pool_size = max(k * 3, 18)
     pool = store.search(query_vector, k=pool_size)
     if not pool:
         return []
     query_tokens = tokenize(question)
-    ranked = sorted(pool, key=lambda result: _rank_score(result, query_tokens), reverse=True)
+    boosted_ids: set[str] = set()
+    chunks = getattr(store, "chunks", None)
+    vectors = getattr(store, "vectors", None)
+    if chunks is not None and vectors is not None and query_tokens:
+        scores = vectors @ query_vector.astype(np.float32)
+        existing_ids = {result.chunk.id for result in pool}
+        for overlap, matched in _title_notes(list(chunks), scores, query_tokens):
+            for result in matched:
+                boosted_ids.add(result.chunk.id)
+                if result.chunk.id not in existing_ids:
+                    existing_ids.add(result.chunk.id)
+                    pool.append(result)
+
+    def rank(result: SearchResult) -> float:
+        bonus = TITLE_MATCH_BOOST if result.chunk.id in boosted_ids else 0.0
+        return _rank_score(result, query_tokens) + bonus
+
+    ranked = sorted(pool, key=rank, reverse=True)
     selected = _expand_neighbors(ranked[:k], store, max_chunks)
     # Relevance order for sources; build_prompt groups chunks per note for coherent reading.
-    return sorted(selected, key=lambda result: _rank_score(result, query_tokens), reverse=True)
+    return sorted(selected, key=rank, reverse=True)
 
 
 def build_context(results: list[SearchResult]) -> str:

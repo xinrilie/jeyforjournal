@@ -89,3 +89,21 @@ def test_answer_question_returns_excerpts():
 
     result = answer_question("tanya", embedder=Embedder(), store=Store(), llm=LLM())
     assert result.sources[0].excerpt == "Isi catatan penting."
+
+
+def test_retrieve_finds_title_match_even_when_vector_score_is_low():
+    from jejak.rag import retrieve
+    from jejak.store import VectorIndex
+
+    class Embedder:
+        def embed(self, texts):
+            return np.array([[1.0, 0.0]], dtype=np.float32)
+
+    chunks = [Chunk(id=f"Lain{i}.md#0", path=f"Lain{i}.md", title=f"Catatan Lain {i}", text="isi") for i in range(20)]
+    chunks.append(Chunk(id="Ihsan.md#0", path="Ihsan.md", title="Tafsir Ibnu Katsir tentang Ihsan", text="ihsan penjelasan"))
+    vectors = np.array([[0.9, 0.0]] * 20 + [[0.05, 0.0]], dtype=np.float32)
+    store = VectorIndex(chunks=chunks, vectors=vectors)
+
+    results = retrieve("Apa itu ihsan menurut Ibnu Katsir?", Embedder(), store, k=3)
+
+    assert any(r.chunk.path == "Ihsan.md" for r in results)
