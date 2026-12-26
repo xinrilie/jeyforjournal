@@ -28,7 +28,8 @@ curl -X POST http://localhost:8000/api/chat -H "X-API-Key: token-pribadi" -H "Co
 | `POST /api/vault/sync` | `X-API-Key` | git pull + re-index vault |
 | `POST /api/vault/webhook` | signature GitHub | trigger sync otomatis saat push |
 | `GET /api/vault/status` | `X-API-Key` | status/progress indexing |
-| `POST /api/chat` | `X-API-Key` | tanya jawab RAG |
+| `POST /api/chat` | `X-API-Key` | tanya jawab RAG (+ cuplikan sumber) |
+| `GET /api/note?path=...` | `X-API-Key` | baca isi lengkap satu catatan vault |
 | `POST /api/vault/upload` | `X-API-Key` | upload zip vault (alternatif) |
 
 ## Webhook GitHub

@@ -5,8 +5,8 @@
   const STORAGE_MESSAGES = "jejak.messages.v1";
   const MAX_MESSAGES = 40;
   const DEFAULT_BASE_URL = "https://patch-athletic-cameron-tender.trycloudflare.com";
-  const GITHUB_VAULT = "https://github.com/xinrilie/jeyforjournal/blob/main/vault/";
   const CHAT_TIMEOUT_MS = 120000;
+  const noteCache = new Map();
 
   const $ = (sel) => document.querySelector(sel);
 
@@ -157,9 +157,37 @@
       .replace(/"/g, "&quot;");
   }
 
+  function obsidianToMarkdown(text) {
+    return text
+      .replace(/!\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|([^\]]+))?\]\]/g, (_, target, alias) => "*↳ " + (alias || target) + "*")
+      .replace(/\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|([^\]]+))?\]\]/g, (_, target, alias) => alias || target);
+  }
+
+  async function fetchNote(path) {
+    if (noteCache.has(path)) return noteCache.get(path);
+    const response = await fetch(state.config.baseUrl + "/api/note?path=" + encodeURIComponent(path), {
+      headers: { "X-API-Key": state.config.apiKey },
+    });
+    let data = null;
+    try {
+      data = await response.json();
+    } catch {
+      data = null;
+    }
+    if (!response.ok) {
+      throw new ApiError(response.status, data && typeof data.detail === "string" ? data.detail : "");
+    }
+    const note = {
+      title: data && typeof data.title === "string" ? data.title : "",
+      content: data && typeof data.content === "string" ? data.content : "",
+    };
+    noteCache.set(path, note);
+    return note;
+  }
+
   function renderSources(sources) {
     const wrap = el("div", "sources-wrap");
-    wrap.append(el("p", "sources-label", "Sumber"));
+    wrap.append(el("p", "sources-label", "Sumber · ketuk untuk membaca catatannya"));
     const list = el("div", "sources");
     sources.forEach((source, index) => {
       if (!source || typeof source !== "object") return;
@@ -167,17 +195,47 @@
       const title = typeof source.title === "string" && source.title.trim()
         ? source.title.trim()
         : (path.split("/").pop() || "Catatan").replace(/\.md$/i, "");
+      const excerpt = typeof source.excerpt === "string" ? source.excerpt : "";
       const details = el("details", "source");
       const summary = el("summary", "source-summary");
       summary.append(el("span", "source-num", String(index + 1)), el("span", "source-title", title));
       const body = el("div", "source-body");
       if (path) {
         body.append(el("p", "source-path", path));
-        const link = el("a", "source-link", "Buka catatan");
-        link.href = GITHUB_VAULT + path.split("/").map(encodeURIComponent).join("/");
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
-        body.append(link);
+        const preview = el("p", "source-excerpt", excerpt || "Memuat catatan…");
+        const status = el("p", "source-status", "Memuat catatan lengkap…");
+        status.hidden = true;
+        const contentBox = el("div", "source-content");
+        contentBox.hidden = true;
+        body.append(preview, status, contentBox);
+
+        let loading = false;
+        let loaded = false;
+        details.addEventListener("toggle", () => {
+          if (!details.open || loaded || loading || !state.config) return;
+          loading = true;
+          status.hidden = false;
+          fetchNote(path)
+            .then((note) => {
+              loaded = true;
+              status.hidden = true;
+              preview.hidden = true;
+              const markdown = obsidianToMarkdown(note.content || "");
+              contentBox.replaceChildren(renderMarkdown(markdown || "(catatan kosong)"));
+              contentBox.hidden = false;
+            })
+            .catch((error) => {
+              status.hidden = true;
+              const message = error instanceof ApiError && error.status === 401
+                ? "API key tidak valid. Periksa Pengaturan."
+                : "Gagal memuat catatan lengkap.";
+              contentBox.replaceChildren(el("p", "source-status", message));
+              contentBox.hidden = false;
+            })
+            .finally(() => {
+              loading = false;
+            });
+        });
       }
       details.append(summary, body);
       list.append(details);
@@ -359,6 +417,7 @@
       return;
     }
     state.config = { baseUrl: result.baseUrl, apiKey: result.apiKey };
+    noteCache.clear();
     persistConfig();
     settingsDialog.close();
   });

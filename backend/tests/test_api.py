@@ -164,3 +164,20 @@ def test_webhook_without_secret_returns_503(tmp_path: Path):
     with TestClient(app) as client:
         r = client.post("/api/vault/webhook", content=b"{}")
     assert r.status_code == 503
+
+
+def test_note_endpoint_returns_content_and_rejects_traversal(tmp_path: Path):
+    vault_dir = tmp_path / "vault"
+    make_vault(vault_dir)
+    (tmp_path / "secret.md").write_text("# Rahasia", encoding="utf-8")
+    app = create_app(embedder=FakeEmbedder(), llm=FakeLLM(), data_dir=tmp_path / "data", vault_dir=vault_dir, api_key="rahasia")
+    headers = {"X-API-Key": "rahasia"}
+    with TestClient(app) as client:
+        assert client.get("/api/note", params={"path": "Fiqih/Puasa.md"}).status_code == 401
+        ok = client.get("/api/note", params={"path": "Fiqih/Puasa.md"}, headers=headers)
+        assert ok.status_code == 200
+        body = ok.json()
+        assert body["title"] == "Puasa Arafah"
+        assert "Puasa Arafah sunnah." in body["content"]
+        assert client.get("/api/note", params={"path": "../secret.md"}, headers=headers).status_code == 400
+        assert client.get("/api/note", params={"path": "Fiqih/Tidak Ada.md"}, headers=headers).status_code == 404

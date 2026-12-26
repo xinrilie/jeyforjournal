@@ -492,7 +492,7 @@ details.source[open] summary { border-color: var(--emerald); color: var(--ink); 
 
 .source-body {
   margin-top: 6px;
-  padding: 9px 11px;
+  padding: 10px 12px;
   border-left: 2px solid var(--gold);
   border-radius: 0 8px 8px 0;
   background: var(--surface);
@@ -502,16 +502,29 @@ details.source[open] summary { border-color: var(--emerald); color: var(--ink); 
 .source-path {
   margin: 0 0 6px;
   font-family: var(--font-mono);
-  font-size: 11.5px;
+  font-size: 11px;
   word-break: break-all;
   color: var(--ink-soft);
 }
-.source-link {
-  color: var(--emerald);
-  font-weight: 600;
-  text-decoration: none;
+.source-excerpt {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ink-soft);
 }
-.source-link:hover { text-decoration: underline; }
+.source-status {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--ink-soft);
+}
+.source-content { margin-top: 4px; }
+.source-content .answer {
+  font-size: 15.5px;
+  line-height: 1.6;
+}
+.source-content .answer h1 { font-size: 1.25em; }
+.source-content .answer h2 { font-size: 1.16em; }
+.source-content .answer h3, .source-content .answer h4 { font-size: 1.04em; }
 
 .msg-loading {
   display: flex;

@@ -39,3 +39,53 @@ def test_answer_question_retrieves_and_returns_unique_sources():
     assert result.answer == "jawaban ai"
     assert [s.path for s in result.sources] == ["A.md", "B.md"]
     assert "pertanyaan" in llm.prompt
+
+
+def test_retrieve_prefers_matching_title_and_expands_neighbors():
+    from jejak.rag import retrieve
+    from jejak.store import VectorIndex
+
+    class Embedder:
+        def embed(self, texts):
+            return np.array([[1.0, 0.0]], dtype=np.float32)
+
+    chunks = [
+        Chunk(id="Istikharah.md#0", path="Istikharah.md", title="Panduan Shalat Istikharah", text="pembukaan"),
+        Chunk(id="Istikharah.md#1", path="Istikharah.md", title="Panduan Shalat Istikharah", text="tata cara"),
+        Chunk(id="Istikharah.md#2", path="Istikharah.md", title="Panduan Shalat Istikharah", text="doa"),
+        Chunk(id="Lain.md#0", path="Lain.md", title="Catatan Lain", text="tidak nyambung"),
+    ]
+    vectors = np.array(
+        [
+            [0.55, 0.0],
+            [0.50, 0.0],
+            [0.45, 0.0],
+            [0.90, 0.0],
+        ],
+        dtype=np.float32,
+    )
+    store = VectorIndex(chunks=chunks, vectors=vectors)
+
+    results = retrieve("jelaskan isi catatan tentang shalat istikharah", Embedder(), store, k=1, max_chunks=3)
+
+    assert results[0].chunk.path == "Istikharah.md"
+    ids = {r.chunk.id for r in results}
+    assert "Istikharah.md#1" in ids
+    assert "Lain.md#0" not in ids
+
+
+def test_answer_question_returns_excerpts():
+    class Embedder:
+        def embed(self, texts):
+            return np.array([[1.0, 0.0]], dtype=np.float32)
+
+    class Store:
+        def search(self, vector, k):
+            return [SearchResult(chunk=Chunk(id="a#0", path="A.md", title="A", text="Isi catatan penting."), score=0.9)]
+
+    class LLM:
+        def generate(self, prompt):
+            return "jawaban"
+
+    result = answer_question("tanya", embedder=Embedder(), store=Store(), llm=LLM())
+    assert result.sources[0].excerpt == "Isi catatan penting."

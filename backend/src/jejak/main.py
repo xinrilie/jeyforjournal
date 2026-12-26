@@ -23,7 +23,7 @@ from jejak.embeddings import DEFAULT_MODEL, Embedder, LocalEmbedder
 from jejak.indexer import Indexer, IndexStatus
 from jejak.llm import GroqLLM, LLM
 from jejak.rag import answer_question
-from jejak.vault import extract_vault_zip, parse_vault_dir
+from jejak.vault import extract_vault_zip, parse_markdown, parse_vault_dir
 
 logger = logging.getLogger(__name__)
 
@@ -76,7 +76,7 @@ def create_app(
 
     embedder = embedder or LocalEmbedder(os.getenv("EMBED_MODEL", DEFAULT_MODEL))
     indexer = Indexer(embedder=embedder, index_dir=data_path / "index")
-    state: dict[str, object] = {"llm": llm}
+    state: dict[str, object] = {"llm": llm, "note_root": vault_path}
 
     @asynccontextmanager
     async def lifespan(_: FastAPI):
@@ -112,6 +112,7 @@ def create_app(
         return state["llm"]  # type: ignore[return-value]
 
     async def sync_and_index() -> None:
+        state["note_root"] = vault_path
         try:
             await asyncio.to_thread(git_pull, vault_path)
             if use_prebuilt and indexer.load_existing(PREBUILT_INDEX_DIR):
@@ -160,6 +161,7 @@ def create_app(
         finally:
             tmp_path.unlink(missing_ok=True)
 
+        state["note_root"] = uploaded_dir
         indexer.mark_indexing(notes)
         background.add_task(indexer.index_async, notes)
         return {"vault_id": "default", "note_count": len(notes), "status": "indexing"}
@@ -204,8 +206,23 @@ def create_app(
             raise HTTPException(status_code=502, detail="Gagal mendapatkan jawaban dari LLM") from exc
         return {
             "answer": result.answer,
-            "sources": [{"path": s.path, "title": s.title} for s in result.sources],
+            "sources": [{"path": s.path, "title": s.title, "excerpt": s.excerpt} for s in result.sources],
         }
+
+    @app.get("/api/note", dependencies=[Depends(require_api_key)])
+    async def read_note(path: str) -> dict[str, str]:
+        root = Path(state.get("note_root") or vault_path).resolve()
+        try:
+            target = (root / path).resolve()
+            target.relative_to(root)
+        except (ValueError, OSError):
+            raise HTTPException(status_code=400, detail="Path catatan tidak valid") from None
+        if target.suffix.lower() != ".md" or not target.is_file():
+            raise HTTPException(status_code=404, detail="Catatan tidak ditemukan")
+        raw = await asyncio.to_thread(target.read_text, encoding="utf-8", errors="ignore")
+        normalized = path.replace("\\", "/")
+        note = parse_markdown(normalized, raw)
+        return {"path": note.path, "title": note.title, "content": note.body}
 
     return app
 
