@@ -29,6 +29,7 @@ logger = logging.getLogger(__name__)
 
 MAX_UPLOAD_BYTES = 100 * 1024 * 1024
 REPO_ROOT = Path(__file__).resolve().parents[3]
+DEFAULT_VAULT_DIR = REPO_ROOT / "vault"
 
 
 class ChatRequest(BaseModel):
@@ -67,7 +68,7 @@ def create_app(
     webhook_secret: str | None = None,
 ) -> FastAPI:
     data_path = Path(data_dir or os.getenv("DATA_DIR", "./data"))
-    vault_path = Path(vault_dir) if vault_dir is not None else Path(os.getenv("VAULT_DIR") or REPO_ROOT)
+    vault_path = Path(vault_dir) if vault_dir is not None else Path(os.getenv("VAULT_DIR") or DEFAULT_VAULT_DIR)
     resolved_api_key = api_key if api_key is not None else os.getenv("API_KEY", "")
     resolved_webhook_secret = webhook_secret if webhook_secret is not None else os.getenv("GITHUB_WEBHOOK_SECRET", "")
 

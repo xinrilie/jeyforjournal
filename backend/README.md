@@ -1,6 +1,6 @@
 ﻿# Jejak Backend
 
-Jejak: asisten catatan pribadi. Backend FastAPI untuk tanya-jawab catatan di repo ini (RAG: sentence-transformers lokal + Groq).
+Jejak: asisten catatan pribadi. Backend FastAPI untuk tanya-jawab catatan di `vault/` (RAG: sentence-transformers lokal + Groq).
 
 ## Jalankan lokal
 
